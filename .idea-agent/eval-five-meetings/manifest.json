@@ -1,0 +1,42 @@
+{
+  "started_at_utc": "2026-11-15T02:35:16.650371+00:00",
+  "agent_sha256": "987da96676e226cddb34fe539703eb97133804fabed9dcaa6679456d13b12ad5",
+  "backend": "DeepSeek Search",
+  "meetings": {
+    "ES2004a": {
+      "audio": "AMI ES2004a.m4a",
+      "audio_sha256": "70c5f97b2ac843664e70f12ac857765f079899403469028248bc803ce1ea6b67",
+      "reused_transcript": "c416cd53-97fe-46ad-89a4-d966e60c0a88",
+      "error": null,
+      "transcript_sha256": "b3a8a7dc2d6cd14afe996bf819d29e8c9e795c5cf139538bb4d94e72cbb795ac"
+    },
+    "Canada policy": {
+      "audio": "00 加拿大会议 - 完整录音.m4a",
+      "audio_sha256": "cb1200cdb5f99c77b088f4fda9067b3e07cff4298942e6cbb40e2f7395cd0cae",
+      "reused_transcript": "4007b708-fb7e-4713-8765-bc145088b392",
+      "error": null,
+      "transcript_sha256": "c985bec91cd81311677bf0389d9a486003b2e1fb9a588a88d4f1f31197eaa0cd"
+    },
+    "ES2010a": {
+      "audio": "AMI ES2010a.m4a",
+      "audio_sha256": "6dd90d48e6e96fe009e69d6633f0e92da9b7c2451501fd52fdaab2f9367155ed",
+      "reused_transcript": null,
+      "error": null,
+      "transcript_sha256": "9627dd06fbd2b21a327dc6fe033e704e01a0802b92fcc04c43a054d3e018542f"
+    },
+    "IS1004a": {
+      "audio": "AMI IS1004a.m4a",
+      "audio_sha256": "191a84a87ce772c2c2ca615564b0e8580d51824764c1886063bec82892a14bc1",
+      "reused_transcript": null,
+      "error": "音频处理失败。请检查录音、FFmpeg 和 WhisperX 安装，详情见本机终端。",
+      "transcript_sha256": null
+    },
+    "ES2013a": {
+      "audio": "AMI ES2013a.m4a",
+      "audio_sha256": "ec3d263b7c0ca6f9dd230774588471ad1d359c053752474480bd688ab9bd534b",
+      "reused_transcript": null,
+      "error": null,
+      "transcript_sha256": "7b74699ba1c6c3e5d2059d128cbc01a076daa77c82537221efaec71b74a9c43d"
+    }
+  }
+}

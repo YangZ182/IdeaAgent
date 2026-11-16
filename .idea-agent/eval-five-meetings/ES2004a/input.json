@@ -1,0 +1,2519 @@
+[
+  {
+    "chunk_index": 0,
+    "content": "Are we?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 10.998,
+    "end_timestamp": 11.358,
+    "duration_seconds": 0.3600000000000012,
+    "events": []
+  },
+  {
+    "chunk_index": 1,
+    "content": "We're not allowed to dim lights, so we can see that a bit better.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 12.159,
+    "end_timestamp": 14.521,
+    "duration_seconds": 2.362,
+    "events": []
+  },
+  {
+    "chunk_index": 2,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_02",
+    "start_timestamp": 17.943,
+    "end_timestamp": 18.163,
+    "duration_seconds": 0.21999999999999886,
+    "events": []
+  },
+  {
+    "chunk_index": 3,
+    "content": "OK. That's fine.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 18.944,
+    "end_timestamp": 20.265,
+    "duration_seconds": 1.3210000000000015,
+    "events": []
+  },
+  {
+    "chunk_index": 4,
+    "content": "Am I supposed to be standing up there?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 22.406,
+    "end_timestamp": 23.707,
+    "duration_seconds": 1.301000000000002,
+    "events": []
+  },
+  {
+    "chunk_index": 5,
+    "content": "So we've got both of these clipped on.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 25.148,
+    "end_timestamp": 26.509,
+    "duration_seconds": 1.3610000000000007,
+    "events": []
+  },
+  {
+    "chunk_index": 6,
+    "content": "Is she going to answer me?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 29.111,
+    "end_timestamp": 29.951,
+    "duration_seconds": 0.8399999999999999,
+    "events": []
+  },
+  {
+    "chunk_index": 7,
+    "content": "Yeah, I've got both of them.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 29.991,
+    "end_timestamp": 31.472,
+    "duration_seconds": 1.4810000000000016,
+    "events": []
+  },
+  {
+    "chunk_index": 8,
+    "content": "I'm just gonna follow if it doesn't let you put it on.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 50.642,
+    "end_timestamp": 55.386,
+    "duration_seconds": 4.744,
+    "events": []
+  },
+  {
+    "chunk_index": 9,
+    "content": "Yep, yep, yep.",
+    "speaker": "未识别",
+    "start_timestamp": 58.229,
+    "end_timestamp": 66.216,
+    "duration_seconds": 7.986999999999995,
+    "events": []
+  },
+  {
+    "chunk_index": 10,
+    "content": "Okay.",
+    "speaker": "未识别",
+    "start_timestamp": 66.316,
+    "end_timestamp": 67.016,
+    "duration_seconds": 0.7000000000000028,
+    "events": []
+  },
+  {
+    "chunk_index": 11,
+    "content": "Okay, hello everybody.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 80.574,
+    "end_timestamp": 83.017,
+    "duration_seconds": 2.442999999999998,
+    "events": []
+  },
+  {
+    "chunk_index": 12,
+    "content": "I'm Sarah, the project manager, and this is our first meeting, surprisingly enough.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 84.658,
+    "end_timestamp": 91.406,
+    "duration_seconds": 6.748000000000005,
+    "events": []
+  },
+  {
+    "chunk_index": 13,
+    "content": "Okay, this is our agenda.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 92.086,
+    "end_timestamp": 93.127,
+    "duration_seconds": 1.0409999999999968,
+    "events": []
+  },
+  {
+    "chunk_index": 14,
+    "content": "We will do some stuff, get to know each other a bit better, feel more comfortable with each other.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 95.81,
+    "end_timestamp": 101.315,
+    "duration_seconds": 5.5049999999999955,
+    "events": []
+  },
+  {
+    "chunk_index": 15,
+    "content": "Then we'll go do tool training, talk about the project plan, discuss our own ideas and everything.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 102.536,
+    "end_timestamp": 109.823,
+    "duration_seconds": 7.286999999999992,
+    "events": []
+  },
+  {
+    "chunk_index": 16,
+    "content": "And we've got 25 minutes to do that as far as I can understand.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 112.185,
+    "end_timestamp": 115.748,
+    "duration_seconds": 3.5630000000000024,
+    "events": []
+  },
+  {
+    "chunk_index": 17,
+    "content": "Now, we're developing a remote control, which you probably already know.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 117.699,
+    "end_timestamp": 120.922,
+    "duration_seconds": 3.222999999999999,
+    "events": []
+  },
+  {
+    "chunk_index": 18,
+    "content": "We want it to be original, something that people haven't thought of.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 122.504,
+    "end_timestamp": 127.008,
+    "duration_seconds": 4.503999999999991,
+    "events": []
+  },
+  {
+    "chunk_index": 19,
+    "content": "It's not out in the shops.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 127.048,
+    "end_timestamp": 129.09,
+    "duration_seconds": 2.0420000000000016,
+    "events": []
+  },
+  {
+    "chunk_index": 20,
+    "content": "Trendy, appealing to a wide market, but not a hunk of metal.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 129.391,
+    "end_timestamp": 134.916,
+    "duration_seconds": 5.525000000000006,
+    "events": []
+  },
+  {
+    "chunk_index": 21,
+    "content": "And user-friendly, grannies to kids, maybe even poochers, should be able to use it.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 135.617,
+    "end_timestamp": 141.022,
+    "duration_seconds": 5.405000000000001,
+    "events": []
+  },
+  {
+    "chunk_index": 22,
+    "content": "Okay, first is the functional design.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 142.933,
+    "end_timestamp": 145.974,
+    "duration_seconds": 3.040999999999997,
+    "events": []
+  },
+  {
+    "chunk_index": 23,
+    "content": "This is where we all go off and do our individual work.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 146.854,
+    "end_timestamp": 149.935,
+    "duration_seconds": 3.080999999999989,
+    "events": []
+  },
+  {
+    "chunk_index": 24,
+    "content": "What needs need to be fulfilled by the product, what effect the product has to have, and how it's actually going to do that.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 150.515,
+    "end_timestamp": 159.678,
+    "duration_seconds": 9.163000000000011,
+    "events": []
+  },
+  {
+    "chunk_index": 25,
+    "content": "Conceptual design, what we're thinking, how it's going to go, and then the detailed design, how we're actually going to put it into practice and make it work.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 159.778,
+    "end_timestamp": 167.74,
+    "duration_seconds": 7.9620000000000175,
+    "events": []
+  },
+  {
+    "chunk_index": 26,
+    "content": "OK, right.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 170.507,
+    "end_timestamp": 171.608,
+    "duration_seconds": 1.100999999999999,
+    "events": []
+  },
+  {
+    "chunk_index": 27,
+    "content": "We're going to practice with the pens and draw our favourite animal on the whiteboard.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 172.048,
+    "end_timestamp": 178.254,
+    "duration_seconds": 6.205999999999989,
+    "events": []
+  },
+  {
+    "chunk_index": 28,
+    "content": "I'll go first.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 178.414,
+    "end_timestamp": 179.054,
+    "duration_seconds": 0.6400000000000148,
+    "events": []
+  },
+  {
+    "chunk_index": 29,
+    "content": "And sum up the characteristics of that animal.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 179.935,
+    "end_timestamp": 183.378,
+    "duration_seconds": 3.4429999999999836,
+    "events": []
+  },
+  {
+    "chunk_index": 30,
+    "content": "OK, space for everyone else.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 189.984,
+    "end_timestamp": 191.144,
+    "duration_seconds": 1.1599999999999966,
+    "events": []
+  },
+  {
+    "chunk_index": 31,
+    "content": "That's my thing.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 211.441,
+    "end_timestamp": 212.318,
+    "duration_seconds": 0.8770000000000095,
+    "events": []
+  },
+  {
+    "chunk_index": 32,
+    "content": "We're running out of blue.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 243.2,
+    "end_timestamp": 244.241,
+    "duration_seconds": 1.0410000000000252,
+    "events": []
+  },
+  {
+    "chunk_index": 33,
+    "content": "OK.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 247.022,
+    "end_timestamp": 247.342,
+    "duration_seconds": 0.3200000000000216,
+    "events": []
+  },
+  {
+    "chunk_index": 34,
+    "content": "I'm not going to ask you to guess.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 247.942,
+    "end_timestamp": 248.903,
+    "duration_seconds": 0.9609999999999843,
+    "events": []
+  },
+  {
+    "chunk_index": 35,
+    "content": "I'm going to tell you that's supposed to be a tiger.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 248.923,
+    "end_timestamp": 250.584,
+    "duration_seconds": 1.6610000000000014,
+    "events": []
+  },
+  {
+    "chunk_index": 36,
+    "content": "And I see them as majestic and independent and proud.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 254.826,
+    "end_timestamp": 269.033,
+    "duration_seconds": 14.207000000000022,
+    "events": []
+  },
+  {
+    "chunk_index": 37,
+    "content": "No.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 272.372,
+    "end_timestamp": 272.552,
+    "duration_seconds": 0.18000000000000682,
+    "events": []
+  },
+  {
+    "chunk_index": 38,
+    "content": "Who would like to go next?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 273.252,
+    "end_timestamp": 274.353,
+    "duration_seconds": 1.100999999999999,
+    "events": []
+  },
+  {
+    "chunk_index": 39,
+    "content": "Me.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 275.273,
+    "end_timestamp": 275.473,
+    "duration_seconds": 0.19999999999998863,
+    "events": []
+  },
+  {
+    "chunk_index": 40,
+    "content": "Okay.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 275.493,
+    "end_timestamp": 275.833,
+    "duration_seconds": 0.34000000000003183,
+    "events": []
+  },
+  {
+    "chunk_index": 41,
+    "content": "Wish.",
+    "speaker": "SPEAKER_02",
+    "start_timestamp": 277.814,
+    "end_timestamp": 278.394,
+    "duration_seconds": 0.5799999999999841,
+    "events": []
+  },
+  {
+    "chunk_index": 42,
+    "content": "Got.",
+    "speaker": "SPEAKER_02",
+    "start_timestamp": 279.234,
+    "end_timestamp": 279.594,
+    "duration_seconds": 0.36000000000001364,
+    "events": []
+  },
+  {
+    "chunk_index": 43,
+    "content": "Where did this come from?",
+    "speaker": "SPEAKER_02",
+    "start_timestamp": 285.156,
+    "end_timestamp": 286.357,
+    "duration_seconds": 1.2010000000000218,
+    "events": []
+  },
+  {
+    "chunk_index": 44,
+    "content": "The little panel one.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 287.677,
+    "end_timestamp": 288.517,
+    "duration_seconds": 0.839999999999975,
+    "events": []
+  },
+  {
+    "chunk_index": 45,
+    "content": "Oh, here you go.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 289.338,
+    "end_timestamp": 290.298,
+    "duration_seconds": 0.9599999999999795,
+    "events": []
+  },
+  {
+    "chunk_index": 46,
+    "content": "Thank you.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 290.718,
+    "end_timestamp": 291.098,
+    "duration_seconds": 0.37999999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 47,
+    "content": "Maybe you can guess what I'm trying to make.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 294.079,
+    "end_timestamp": 295.98,
+    "duration_seconds": 1.9010000000000105,
+    "events": []
+  },
+  {
+    "chunk_index": 48,
+    "content": "A kind of talk.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 306.435,
+    "end_timestamp": 307.176,
+    "duration_seconds": 0.7409999999999854,
+    "events": []
+  },
+  {
+    "chunk_index": 49,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 309.338,
+    "end_timestamp": 309.618,
+    "duration_seconds": 0.2799999999999727,
+    "events": []
+  },
+  {
+    "chunk_index": 50,
+    "content": "It's actually sitting.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 313.561,
+    "end_timestamp": 314.342,
+    "duration_seconds": 0.7810000000000059,
+    "events": []
+  },
+  {
+    "chunk_index": 51,
+    "content": "Sorry.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 314.862,
+    "end_timestamp": 316.544,
+    "duration_seconds": 1.6819999999999595,
+    "events": []
+  },
+  {
+    "chunk_index": 52,
+    "content": "It's sitting.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 317.064,
+    "end_timestamp": 317.584,
+    "duration_seconds": 0.5199999999999818,
+    "events": []
+  },
+  {
+    "chunk_index": 53,
+    "content": "It's not standing.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 317.664,
+    "end_timestamp": 318.425,
+    "duration_seconds": 0.7610000000000241,
+    "events": []
+  },
+  {
+    "chunk_index": 54,
+    "content": "Okay.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 319.246,
+    "end_timestamp": 319.566,
+    "duration_seconds": 0.3199999999999932,
+    "events": []
+  },
+  {
+    "chunk_index": 55,
+    "content": "I see it as one thing.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 319.766,
+    "end_timestamp": 320.707,
+    "duration_seconds": 0.9409999999999741,
+    "events": []
+  },
+  {
+    "chunk_index": 56,
+    "content": "It's very supportive.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 320.747,
+    "end_timestamp": 321.708,
+    "duration_seconds": 0.9610000000000127,
+    "events": []
+  },
+  {
+    "chunk_index": 57,
+    "content": "It's your best friend in you.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 324.218,
+    "end_timestamp": 325.379,
+    "duration_seconds": 1.1610000000000014,
+    "events": []
+  },
+  {
+    "chunk_index": 58,
+    "content": "You can talk to a dog.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 326.199,
+    "end_timestamp": 327.02,
+    "duration_seconds": 0.8209999999999695,
+    "events": []
+  },
+  {
+    "chunk_index": 59,
+    "content": "It can be your best friend.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 327.06,
+    "end_timestamp": 327.741,
+    "duration_seconds": 0.6809999999999832,
+    "events": []
+  },
+  {
+    "chunk_index": 60,
+    "content": "It doesn't discriminate between you based on what you are.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 327.781,
+    "end_timestamp": 330.542,
+    "duration_seconds": 2.7609999999999673,
+    "events": []
+  },
+  {
+    "chunk_index": 61,
+    "content": "Second, it's loyal.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 331.483,
+    "end_timestamp": 333.885,
+    "duration_seconds": 2.401999999999987,
+    "events": []
+  },
+  {
+    "chunk_index": 62,
+    "content": "And third thing, it's got intuition.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 335.606,
+    "end_timestamp": 340.91,
+    "duration_seconds": 5.3040000000000305,
+    "events": []
+  },
+  {
+    "chunk_index": 63,
+    "content": "Dogs can sometimes make out between a thief and a person.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 341.01,
+    "end_timestamp": 345.533,
+    "duration_seconds": 4.523000000000025,
+    "events": []
+  },
+  {
+    "chunk_index": 64,
+    "content": "So basically, these are the three unique features I think belong to a dog.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 345.573,
+    "end_timestamp": 349.335,
+    "duration_seconds": 3.7620000000000005,
+    "events": []
+  },
+  {
+    "chunk_index": 65,
+    "content": "Thank you.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 350.636,
+    "end_timestamp": 351.016,
+    "duration_seconds": 0.37999999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 66,
+    "content": "Please leave me a space at the bottom, I'm little.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 354.277,
+    "end_timestamp": 358.783,
+    "duration_seconds": 4.506000000000029,
+    "events": []
+  },
+  {
+    "chunk_index": 67,
+    "content": "I can get to the top.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 359.163,
+    "end_timestamp": 360.064,
+    "duration_seconds": 0.9010000000000105,
+    "events": []
+  },
+  {
+    "chunk_index": 68,
+    "content": "We're standing on a chair.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 360.485,
+    "end_timestamp": 361.666,
+    "duration_seconds": 1.1809999999999832,
+    "events": []
+  },
+  {
+    "chunk_index": 69,
+    "content": "Well, since you guys have chosen the ones I wanted to do, I have to go for something a bit random.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 361.726,
+    "end_timestamp": 367.273,
+    "duration_seconds": 5.5470000000000255,
+    "events": []
+  },
+  {
+    "chunk_index": 70,
+    "content": "And also my drawing skill isn't that great.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 371.593,
+    "end_timestamp": 373.796,
+    "duration_seconds": 2.2029999999999745,
+    "events": []
+  },
+  {
+    "chunk_index": 71,
+    "content": "Well as you can see the quality of the work today.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 373.896,
+    "end_timestamp": 376.719,
+    "duration_seconds": 2.822999999999979,
+    "events": []
+  },
+  {
+    "chunk_index": 72,
+    "content": "I think it's outstandingly good.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 376.859,
+    "end_timestamp": 378.12,
+    "duration_seconds": 1.261000000000024,
+    "events": []
+  },
+  {
+    "chunk_index": 73,
+    "content": "Okay now I'm going to have to change what it was originally going to be because that looks like a beak now.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 378.14,
+    "end_timestamp": 384.387,
+    "duration_seconds": 6.247000000000014,
+    "events": []
+  },
+  {
+    "chunk_index": 74,
+    "content": "Crocodile?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 391.194,
+    "end_timestamp": 391.755,
+    "duration_seconds": 0.5609999999999786,
+    "events": []
+  },
+  {
+    "chunk_index": 75,
+    "content": "Yeah, it can be a crocodile.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 394.219,
+    "end_timestamp": 395.6,
+    "duration_seconds": 1.3810000000000286,
+    "events": []
+  },
+  {
+    "chunk_index": 76,
+    "content": "It can be a crocodile.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 395.98,
+    "end_timestamp": 398.542,
+    "duration_seconds": 2.561999999999955,
+    "events": []
+  },
+  {
+    "chunk_index": 77,
+    "content": "Firstly it was an attempt at a t-rex and then it sort of changed into a pelican, but it can be a crocodile.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 399.822,
+    "end_timestamp": 406.126,
+    "duration_seconds": 6.303999999999974,
+    "events": []
+  },
+  {
+    "chunk_index": 78,
+    "content": "That's lovely.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 420.14,
+    "end_timestamp": 420.841,
+    "duration_seconds": 0.7010000000000218,
+    "events": []
+  },
+  {
+    "chunk_index": 79,
+    "content": "Yeah, and I have to think on the spot of things that it is.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 421.261,
+    "end_timestamp": 425.166,
+    "duration_seconds": 3.9049999999999727,
+    "events": []
+  },
+  {
+    "chunk_index": 80,
+    "content": "Scary.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 425.186,
+    "end_timestamp": 426.387,
+    "duration_seconds": 1.2010000000000218,
+    "events": []
+  },
+  {
+    "chunk_index": 81,
+    "content": "Strong.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 426.407,
+    "end_timestamp": 428.63,
+    "duration_seconds": 2.223000000000013,
+    "events": []
+  },
+  {
+    "chunk_index": 82,
+    "content": "Yeah, that's about it, I think.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 438.793,
+    "end_timestamp": 442.096,
+    "duration_seconds": 3.3029999999999973,
+    "events": []
+  },
+  {
+    "chunk_index": 83,
+    "content": "I'm very impressed with your artistic skills.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 443.438,
+    "end_timestamp": 445.34,
+    "duration_seconds": 1.9019999999999868,
+    "events": []
+  },
+  {
+    "chunk_index": 84,
+    "content": "Minds are dreadful.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 445.38,
+    "end_timestamp": 446.541,
+    "duration_seconds": 1.1610000000000014,
+    "events": []
+  },
+  {
+    "chunk_index": 85,
+    "content": "Oops, this is now coming apart.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 447.962,
+    "end_timestamp": 449.363,
+    "duration_seconds": 1.4010000000000105,
+    "events": []
+  },
+  {
+    "chunk_index": 86,
+    "content": "Let me just put the top in.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 449.383,
+    "end_timestamp": 450.665,
+    "duration_seconds": 1.282000000000039,
+    "events": []
+  },
+  {
+    "chunk_index": 87,
+    "content": "I hope that clicks in.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 451.005,
+    "end_timestamp": 455.009,
+    "duration_seconds": 4.004000000000019,
+    "events": []
+  },
+  {
+    "chunk_index": 88,
+    "content": "I'll hold it on.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 455.249,
+    "end_timestamp": 456.13,
+    "duration_seconds": 0.8809999999999718,
+    "events": []
+  },
+  {
+    "chunk_index": 89,
+    "content": "Oops, oh dear.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 456.651,
+    "end_timestamp": 458.993,
+    "duration_seconds": 2.3419999999999845,
+    "events": []
+  },
+  {
+    "chunk_index": 90,
+    "content": "What happened there?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 459.854,
+    "end_timestamp": 460.574,
+    "duration_seconds": 0.7200000000000273,
+    "events": []
+  },
+  {
+    "chunk_index": 91,
+    "content": "Technical help.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 461.135,
+    "end_timestamp": 462.016,
+    "duration_seconds": 0.8810000000000286,
+    "events": []
+  },
+  {
+    "chunk_index": 92,
+    "content": "Hopefully that'll stay on.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 465.453,
+    "end_timestamp": 466.634,
+    "duration_seconds": 1.18100000000004,
+    "events": []
+  },
+  {
+    "chunk_index": 93,
+    "content": "Two-handed version.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 466.754,
+    "end_timestamp": 469.056,
+    "duration_seconds": 2.301999999999964,
+    "events": []
+  },
+  {
+    "chunk_index": 94,
+    "content": "Again, this is off the top of my head.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 474.48,
+    "end_timestamp": 475.922,
+    "duration_seconds": 1.4420000000000073,
+    "events": []
+  },
+  {
+    "chunk_index": 95,
+    "content": "I was going to do a big cat too.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 475.942,
+    "end_timestamp": 478.504,
+    "duration_seconds": 2.562000000000012,
+    "events": []
+  },
+  {
+    "chunk_index": 96,
+    "content": "It doesn't look like what I want it to be.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 481.586,
+    "end_timestamp": 483.228,
+    "duration_seconds": 1.641999999999996,
+    "events": []
+  },
+  {
+    "chunk_index": 97,
+    "content": "It's not a vampire bat, honestly.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 488.752,
+    "end_timestamp": 493.396,
+    "duration_seconds": 4.6440000000000055,
+    "events": []
+  },
+  {
+    "chunk_index": 98,
+    "content": "Somewhere there's a body behind.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 493.436,
+    "end_timestamp": 494.637,
+    "duration_seconds": 1.2010000000000218,
+    "events": []
+  },
+  {
+    "chunk_index": 99,
+    "content": "That's my dreadful, that's the worst, yeah.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 497.829,
+    "end_timestamp": 500.371,
+    "duration_seconds": 2.541999999999973,
+    "events": []
+  },
+  {
+    "chunk_index": 100,
+    "content": "It's meant to be an eagle.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 500.471,
+    "end_timestamp": 501.592,
+    "duration_seconds": 1.120999999999981,
+    "events": []
+  },
+  {
+    "chunk_index": 101,
+    "content": "You can tell it's a flying animal.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 502.073,
+    "end_timestamp": 504.575,
+    "duration_seconds": 2.5020000000000095,
+    "events": []
+  },
+  {
+    "chunk_index": 102,
+    "content": "Could have been a seagull, I never thought of a seagull.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 505.696,
+    "end_timestamp": 508.999,
+    "duration_seconds": 3.3029999999999973,
+    "events": []
+  },
+  {
+    "chunk_index": 103,
+    "content": "Again, I'm thinking on my feet, goodness.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 509.199,
+    "end_timestamp": 510.82,
+    "duration_seconds": 1.620999999999981,
+    "events": []
+  },
+  {
+    "chunk_index": 104,
+    "content": "Suppose they're also independent, I'd put that one down again.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 511.561,
+    "end_timestamp": 514.003,
+    "duration_seconds": 2.442000000000064,
+    "events": []
+  },
+  {
+    "chunk_index": 105,
+    "content": "They're good at golf.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 518.271,
+    "end_timestamp": 521.254,
+    "duration_seconds": 2.983000000000061,
+    "events": []
+  },
+  {
+    "chunk_index": 106,
+    "content": "Independent, right?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 521.455,
+    "end_timestamp": 522.796,
+    "duration_seconds": 1.3410000000000082,
+    "events": []
+  },
+  {
+    "chunk_index": 107,
+    "content": "Did you say they're good at golf?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 523.216,
+    "end_timestamp": 524.277,
+    "duration_seconds": 1.0610000000000355,
+    "events": []
+  },
+  {
+    "chunk_index": 108,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 524.297,
+    "end_timestamp": 524.618,
+    "duration_seconds": 0.3210000000000264,
+    "events": []
+  },
+  {
+    "chunk_index": 109,
+    "content": "Are they?",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 524.958,
+    "end_timestamp": 525.258,
+    "duration_seconds": 0.3000000000000682,
+    "events": []
+  },
+  {
+    "chunk_index": 110,
+    "content": "Eagle.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 525.539,
+    "end_timestamp": 525.919,
+    "duration_seconds": 0.37999999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 111,
+    "content": "Oh, right, okay.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 526.44,
+    "end_timestamp": 527.941,
+    "duration_seconds": 1.5009999999999764,
+    "events": []
+  },
+  {
+    "chunk_index": 112,
+    "content": "I'm not good at golf.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 527.961,
+    "end_timestamp": 528.842,
+    "duration_seconds": 0.8809999999999718,
+    "events": []
+  },
+  {
+    "chunk_index": 113,
+    "content": "I'll say they're quite free spirited, flying around everywhere, doing their own thing.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 529.242,
+    "end_timestamp": 536.59,
+    "duration_seconds": 7.34800000000007,
+    "events": []
+  },
+  {
+    "chunk_index": 114,
+    "content": "And birds of prey, aren't they?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 541.652,
+    "end_timestamp": 544.835,
+    "duration_seconds": 3.1829999999999927,
+    "events": []
+  },
+  {
+    "chunk_index": 115,
+    "content": "Oh dear.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 545.015,
+    "end_timestamp": 545.395,
+    "duration_seconds": 0.37999999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 116,
+    "content": "Intrepid.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 546.156,
+    "end_timestamp": 546.796,
+    "duration_seconds": 0.6400000000001,
+    "events": []
+  },
+  {
+    "chunk_index": 117,
+    "content": "Intrepid.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 547.997,
+    "end_timestamp": 548.678,
+    "duration_seconds": 0.68100000000004,
+    "events": []
+  },
+  {
+    "chunk_index": 118,
+    "content": "There we go.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 553.662,
+    "end_timestamp": 554.222,
+    "duration_seconds": 0.5599999999999454,
+    "events": []
+  },
+  {
+    "chunk_index": 119,
+    "content": "I hope that pen is going to be OK. Whoops.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 554.242,
+    "end_timestamp": 561.188,
+    "duration_seconds": 6.946000000000026,
+    "events": []
+  },
+  {
+    "chunk_index": 120,
+    "content": "OK.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 561.228,
+    "end_timestamp": 561.428,
+    "duration_seconds": 0.20000000000004547,
+    "events": []
+  },
+  {
+    "chunk_index": 121,
+    "content": "That was fine.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 563.145,
+    "end_timestamp": 564.546,
+    "duration_seconds": 1.4010000000000673,
+    "events": []
+  },
+  {
+    "chunk_index": 122,
+    "content": "Right.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 564.566,
+    "end_timestamp": 565.828,
+    "duration_seconds": 1.2619999999999436,
+    "events": []
+  },
+  {
+    "chunk_index": 123,
+    "content": "Finance wise, we've got a selling price at 25 euros, which I don't actually know what that is in pounds at all.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 566.188,
+    "end_timestamp": 573.615,
+    "duration_seconds": 7.427000000000021,
+    "events": []
+  },
+  {
+    "chunk_index": 124,
+    "content": "Any ideas?",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 574.716,
+    "end_timestamp": 576.778,
+    "duration_seconds": 2.062000000000012,
+    "events": []
+  },
+  {
+    "chunk_index": 125,
+    "content": "17.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 576.798,
+    "end_timestamp": 576.938,
+    "duration_seconds": 0.13999999999998636,
+    "events": []
+  },
+  {
+    "chunk_index": 126,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 576.958,
+    "end_timestamp": 577.238,
+    "duration_seconds": 0.2800000000000864,
+    "events": []
+  },
+  {
+    "chunk_index": 127,
+    "content": "1.4 euro would make a bond or something like that.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 577.258,
+    "end_timestamp": 582.183,
+    "duration_seconds": 4.9249999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 128,
+    "content": "Yeah, yeah, something like that.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 582.583,
+    "end_timestamp": 585.185,
+    "duration_seconds": 2.6019999999999754,
+    "events": []
+  },
+  {
+    "chunk_index": 129,
+    "content": "Yeah, about 17.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 585.205,
+    "end_timestamp": 585.626,
+    "duration_seconds": 0.4209999999999354,
+    "events": []
+  },
+  {
+    "chunk_index": 130,
+    "content": "17 pounds.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 585.666,
+    "end_timestamp": 586.106,
+    "duration_seconds": 0.4399999999999409,
+    "events": []
+  },
+  {
+    "chunk_index": 131,
+    "content": "OK. That's expensive.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 586.466,
+    "end_timestamp": 587.988,
+    "duration_seconds": 1.5220000000000482,
+    "events": []
+  },
+  {
+    "chunk_index": 132,
+    "content": "Should we be making notes of this?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 588.435,
+    "end_timestamp": 589.556,
+    "duration_seconds": 1.1210000000000946,
+    "events": []
+  },
+  {
+    "chunk_index": 133,
+    "content": "We can just refer to this later.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 589.596,
+    "end_timestamp": 591.018,
+    "duration_seconds": 1.4220000000000255,
+    "events": []
+  },
+  {
+    "chunk_index": 134,
+    "content": "I think so.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 591.078,
+    "end_timestamp": 591.638,
+    "duration_seconds": 0.5600000000000591,
+    "events": []
+  },
+  {
+    "chunk_index": 135,
+    "content": "I think so.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 591.658,
+    "end_timestamp": 592.219,
+    "duration_seconds": 0.5610000000000355,
+    "events": []
+  },
+  {
+    "chunk_index": 136,
+    "content": "I'd be able to pull it up or put it in the shared folder.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 592.259,
+    "end_timestamp": 595.242,
+    "duration_seconds": 2.9829999999999472,
+    "events": []
+  },
+  {
+    "chunk_index": 137,
+    "content": "Having said that though, if you want to get one of those, the ones on the market at the moment, they're about 20 pounds anyway.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 595.302,
+    "end_timestamp": 601.968,
+    "duration_seconds": 6.66599999999994,
+    "events": [
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "de2c4f64-3bf4-4268-b9b0-161307d53501",
+          "created_topic": {
+            "id": "de2c4f64-3bf4-4268-b9b0-161307d53501",
+            "name": "科研构思综述",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "f0fe12df-b7f0-4476-bcb6-3045c047c03d",
+            "type": "text",
+            "title": "科研构思综述",
+            "content": "核心构思 · 本项目拟设计一款面向全年龄用户的通用遥控器，采用简单按键与LCD菜单双模交互，外壳为塑料，需满足25欧元售价与12.5欧元成本的强约束。核心挑战在于兼顾老年用户可及性、低成本显示方案与信号可靠性。\n学术定位 · 学术研究表明，老年用户使用遥控器的主要障碍包括按键过小过密、标签难辨、功能过多导致认知负荷，以及手部震颤造成的误操作；简化遥控器虽减少按键但信息不足，传统遥控器则易造成记忆负担。可插拔用户界面（如URC框架）在理论上支持个性化适配，但实证经验显示实现成本较高。多项研究建议采用大按键、功能分组、有限按键数量和清晰视觉搜索布局，并考虑为老年用户提供大字体或简化模式。翻盖大屏设计在手机和部分专业遥控器中有少量案例，但多为配件或专利构想，消费级通用遥控器市场尚未见成熟低成本产品。\n可行性 · 有条件可行。概念方向有学术证据支持，但需在成本约束下谨慎选择显示方案（段码LCD成本可低至0.25-0.5美元，但仅适合固定图标，无法支持菜单滚动），并解决学习型遥控器信号丢失与重编程的可靠性问题。翻盖大屏方案会显著增加结构复杂度和成本，在12.5欧元成本下可行性低。\n关键缺口 · 低成本段码LCD无法支持菜单滚动与动态文字，与双模交互中的LCD菜单需求存在根本矛盾，需明确菜单是图标式还是点阵式。；学习型遥控器信号丢失与重编程问题有学术方案（如EEPROM持久存储），但需验证在目标成本微控制器上的实现可行性。；25欧元价位竞品多为无屏或简单按键遥控器，带LCD菜单的通用遥控器在此价位缺乏成熟案例，成本与功能平衡需实证。\n优先路径 · 优先采用段码LCD配合固定图标菜单，避免点阵屏带来的成本与功耗上升，同时保留简单按键作为主交互通道。；选用带EEPROM的微控制器并实现学习码持久存储，参考低成本可学习遥控架构，解决信号丢失问题。；开展老年用户与普通用户的小规模可用性测试，验证按键布局、图标菜单可理解性与双模切换逻辑。\n[fc50ef2d-4622-491d-8402-cc470a5cbf96] [c4bb176f-4363-4596-b956-788767d3db50] [66e59dc8-76c9-4da2-a7da-22887f584291] [358516e8-d9a6-40e7-afd8-c96ebdb733f5] [fc5dc51a-f219-437d-9944-d1c3dbec658e] [55dab255-fc60-400a-81db-1138297947f8] [73fbd610-baef-4bd2-acfa-a2a71abc5adf] [ed2d3b33-f264-4842-989d-25f1825b0beb] [33906236-3376-46b5-9eed-ff3bbeb52a0c] [51e49b86-75f9-41bc-8b0d-1560301e78f6] [16270495-4183-43ae-b48b-f9909e3852a9] [0c5cf6e0-50cd-434c-a187-ad86bf416cab] [eaa9673a-5b49-47bd-a167-1162d8d7d9c0] [9ad54121-4c23-412c-af27-980606cd6a9b] [fa7790a9-6548-4617-a391-fbc788bc6e5f] [9b978114-5598-4539-9983-fb7f4ce9ddf3] [b6dc4f9e-ab9c-4c2b-80cc-1c90b3d51de3] [7fa990c3-6d54-48e4-ae84-87f7350f1b0a] [2b1a21ad-f9a0-4ae9-951c-e08e23261905] [99f19d4a-cb25-437e-a1d6-f5bb194ad5fd] [b33748af-0777-4ddc-b326-06c7e0a64cce] [a003ebcc-608d-4f4c-b31e-cf460785b6e1] [6b9ba353-e6ba-4826-ad2e-9ea98dd9ba68] [78e00a84-77b6-4dd1-a463-e6704a2f13c2] [bd169c77-6f3d-47e7-97d6-f4d073d2fedc] [440b7227-d705-433e-8cb4-75eabe29be8b] [98b1731e-b87a-41d2-a42b-be5aaf7a6777] [40632bd1-d65d-421b-adae-6a11d05eb87b] [57764333-ab37-454d-99c7-75735f009ad7] [83b6ce06-0a82-4f98-ad6c-1e80b9831293] [3dcad19d-441d-4d69-ac8d-c2d0a312991e] [651f8109-6261-4985-b66b-2be97e7ddef2] [40a875cf-6637-4df6-a0eb-f6c29fdaebb7] [8f74f8ad-93b0-4c0e-af5a-d1c0271b331b] [65150428-d12e-41ea-afb3-2827f1e94e85] [0170a14e-ed17-4f74-a883-6bc985b938fb] [efa07b46-31d1-4877-8105-0f6a76da224b] [7b480ed4-e6a9-49fe-b878-1f9dcce4accd] [dc3165d5-8ac7-4f84-bbcc-cb2f17d498e9] [282775bc-77b1-4cc6-af54-2ebc8b10d462]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "f0fe12df-b7f0-4476-bcb6-3045c047c03d",
+              "topic_id": "de2c4f64-3bf4-4268-b9b0-161307d53501",
+              "insight_ids": [
+                "f0fe12df-b7f0-4476-bcb6-3045c047c03d"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "fc50ef2d-4622-491d-8402-cc470a5cbf96",
+                "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1#1#1"
+              },
+              {
+                "document_id": "c4bb176f-4363-4596-b956-788767d3db50",
+                "source_url": "https://www.dfki.de/fileadmin/user_upload/import/6197_tsmpad2010.pdf#1#1#1"
+              },
+              {
+                "document_id": "66e59dc8-76c9-4da2-a7da-22887f584291",
+                "source_url": "https://www.igi-global.com/viewtitlesample.aspx?id=46728&ptid=41761&t=Meeting+the+Needs+of+Diverse+User+Groups:+Benefits+and+Costs+of+Pluggable+User+Interfaces+in+Designing+for+Older+People+and+People+with+Cognitive+Impairments&isxn=9781615208258#1#1#1"
+              },
+              {
+                "document_id": "358516e8-d9a6-40e7-afd8-c96ebdb733f5",
+                "source_url": "http://koreascience.kr/article/CFKO200625752347157.pdf#1#2#1"
+              },
+              {
+                "document_id": "fc5dc51a-f219-437d-9944-d1c3dbec658e",
+                "source_url": "https://www.vicomtech.org/upload/download/publicaciones/20100204_GottfriedZimmermann_Intelligen_inbook_8.pdf#1#2#1"
+              },
+              {
+                "document_id": "55dab255-fc60-400a-81db-1138297947f8",
+                "source_url": "https://ria.ua.pt/bitstream/10773/30906/1/jAUTI_2020_Proceedings.pdf#14#36#14"
+              },
+              {
+                "document_id": "73fbd610-baef-4bd2-acfa-a2a71abc5adf",
+                "source_url": "https://www.igi-global.com/viewtitlesample.aspx?id=46728&ptid=41761&t=meeting+the+needs+of+diverse+user+groups:+benefits+and+costs+of+pluggable+user+interfaces+in+designing+for+older+people+and+people+with+cognitive+impairments#1#1#1"
+              },
+              {
+                "document_id": "ed2d3b33-f264-4842-989d-25f1825b0beb",
+                "source_url": "https://thesis.lib.ncku.edu.tw/thesis/detail/e6ed318b3709f3de7df4f5791410d25f/?seq=2&goto=1#1"
+              },
+              {
+                "document_id": "33906236-3376-46b5-9eed-ff3bbeb52a0c",
+                "source_url": "https://www.vicomtech.org/upload/download/publicaciones/20081015_MartinKlima_UserInter_inproceedings_133.pdf#1#1#1"
+              },
+              {
+                "document_id": "51e49b86-75f9-41bc-8b0d-1560301e78f6",
+                "source_url": "https://d.wanfangdata.com.cn/thesis/Y1397854"
+              },
+              {
+                "document_id": "16270495-4183-43ae-b48b-f9909e3852a9",
+                "source_url": "https://www.madeinchina.com/mall/show-Custom-Tn-Stn-Va-Programmable-Monochrome-LCD-Panel-7-Segment-Replacement-Display-LCD-Display-Provide-Free-Sample_615737.html#1"
+              },
+              {
+                "document_id": "0c5cf6e0-50cd-434c-a187-ad86bf416cab",
+                "source_url": "https://www.globalsyt.com/product/745/inch-segment-lcd-screen"
+              },
+              {
+                "document_id": "eaa9673a-5b49-47bd-a167-1162d8d7d9c0",
+                "source_url": "https://www.bossgoo.com/product-detail/customized-oem-screen-segment-va-lcd-65352109.html"
+              },
+              {
+                "document_id": "9ad54121-4c23-412c-af27-980606cd6a9b",
+                "source_url": "https://www.madeinchina.com/mall/show-Segment-LCD-Display-for-Communications_615714.html#1"
+              },
+              {
+                "document_id": "fa7790a9-6548-4617-a391-fbc788bc6e5f",
+                "source_url": "https://www.cdtech-display.com/knowledges/how-can-bom-optimization-reduce-costs-for-a-custom-lcd-controller-board/###1"
+              },
+              {
+                "document_id": "9b978114-5598-4539-9983-fb7f4ce9ddf3",
+                "source_url": "https://www.scjhdlcd.com/7-segment-monochrome-lcd-display-a-technical-reference-for-engineers-and-procurement-specialists.html"
+              },
+              {
+                "document_id": "b6dc4f9e-ab9c-4c2b-80cc-1c90b3d51de3",
+                "source_url": "https://focuslcds.com/journals/key-benefits-and-downfalls-of-a-segment-display/"
+              },
+              {
+                "document_id": "7fa990c3-6d54-48e4-ae84-87f7350f1b0a",
+                "source_url": "http://mp.weixin.qq.com/s?__biz=MzcwNDQ1NjgxMA==&mid=2247483686&idx=1&sn=42e70c160a2f414416fe0dbbd724be4d"
+              },
+              {
+                "document_id": "2b1a21ad-f9a0-4ae9-951c-e08e23261905",
+                "source_url": "https://italian.genyudisplay.com/sale-54181874-white-leds-backlight-large-va-black-color-display-screen-for-customized-monochrome-segment-lcd-in-mo.html"
+              },
+              {
+                "document_id": "99f19d4a-cb25-437e-a1d6-f5bb194ad5fd",
+                "source_url": "https://sindadisplay.com/index.php/CompanyNews/custom-segment-lcd-displays-a-buyer-s-guide-to-design-cost-sourcing.html"
+              },
+              {
+                "document_id": "b33748af-0777-4ddc-b326-06c7e0a64cce",
+                "source_url": "https://patentimages.storage.googleapis.com/c2/73/00/b08366b99092d3/CA2312300A1.pdf#3#4#3"
+              },
+              {
+                "document_id": "a003ebcc-608d-4f4c-b31e-cf460785b6e1",
+                "source_url": "https://patentimages.storage.googleapis.com/89/0d/07/a5e272cc05da34/US6097309.pdf#1#2#1"
+              },
+              {
+                "document_id": "6b9ba353-e6ba-4826-ad2e-9ea98dd9ba68",
+                "source_url": "https://patentimages.storage.googleapis.com/f6/12/ab/b7393cbfd9a004/US20060114120A1.pdf#3#4#3"
+              },
+              {
+                "document_id": "78e00a84-77b6-4dd1-a463-e6704a2f13c2",
+                "source_url": "https://aio.lv/document/product/11169722/2184413#11#39#11"
+              },
+              {
+                "document_id": "bd169c77-6f3d-47e7-97d6-f4d073d2fedc",
+                "source_url": "https://patents.google.com/patent/JPS60254898A/en#5"
+              },
+              {
+                "document_id": "440b7227-d705-433e-8cb4-75eabe29be8b",
+                "source_url": "https://www.oneforall.com/en-gb/support/faq/urc2981-how-can-i-learn-missing-function-my-ofa-8-using-original-remote-control"
+              },
+              {
+                "document_id": "98b1731e-b87a-41d2-a42b-be5aaf7a6777",
+                "source_url": "https://www.sumobrain.com/patents/usapp/Programming-universal-remote-control/20040155793.html#2"
+              },
+              {
+                "document_id": "40632bd1-d65d-421b-adae-6a11d05eb87b",
+                "source_url": "https://patents.google.com/patent/US20040155793#4"
+              },
+              {
+                "document_id": "57764333-ab37-454d-99c7-75735f009ad7",
+                "source_url": "https://ieeexplore.ieee.org/document/11448777#1"
+              },
+              {
+                "document_id": "83b6ce06-0a82-4f98-ad6c-1e80b9831293",
+                "source_url": "https://urcsupport.com/urc_product/ofa-simple-1-urc6410/?product-provider=747"
+              },
+              {
+                "document_id": "3dcad19d-441d-4d69-ac8d-c2d0a312991e",
+                "source_url": "https://www.amazon.in/Compatible-Remote-Control-Premium-Android/dp/B09WK68FDZ/ref=pd_bxgy_d_sccl_2/262-0083631-7359216?pd_rd_w=UeotI&content-id=amzn1.sym.6ae36c32-0ec4-4834-b0e5-aed692648c05&pf_rd_p=6ae36c32-0ec4-4834-b0e5-aed692648c05&pf_rd_r=AX5PQZ94A2RB00501AK1&pd_rd_wg=ewyPi&pd_rd_r=9925d3e9-6b07-43fa-82ed-831135d13553&pd_rd_i=B09WK68FDZ&psc=1#1"
+              },
+              {
+                "document_id": "651f8109-6261-4985-b66b-2be97e7ddef2",
+                "source_url": "https://www.amazon.in/Compatible-Remote-Control-Premium-Android/dp/B09WK68FDZ/ref=pd_bxgy_d_sccl_2/259-6835291-3519412?pd_rd_w=zfApJ&content-id=amzn1.sym.f406cf11-1229-4650-9e74-6c521f43ef93&pf_rd_p=f406cf11-1229-4650-9e74-6c521f43ef93&pf_rd_r=WTCRDN2E56049RXPQFVA&pd_rd_wg=0tYci&pd_rd_r=f910df91-f427-43ef-85f9-fafb8d05cdca&pd_rd_i=B09WK68FDZ&psc=1#1"
+              },
+              {
+                "document_id": "40a875cf-6637-4df6-a0eb-f6c29fdaebb7",
+                "source_url": "https://www.fruugo.de/pre-dialkovy-ovladac-dji-rc-pro-2-slnecna-clona-%25E2%2580%258B%25E2%2580%258Bochranny-kryt-obrazovky-ochrana-obrazovky-proti-kolizii-slnecna-clona/p-470820746-985682367?language=sk#1"
+              },
+              {
+                "document_id": "8f74f8ad-93b0-4c0e-af5a-d1c0271b331b",
+                "source_url": "https://www.asiaaircond.com/showproducts/productid/6409576/cid/622873/"
+              },
+              {
+                "document_id": "65150428-d12e-41ea-afb3-2827f1e94e85",
+                "source_url": "https://www.fruugo.se/pour-dji-rc-pro-2-startrc-telecommande-pare-soleil-housse-de-protection-gris/p-413770745-874382725?language=es#1"
+              },
+              {
+                "document_id": "0170a14e-ed17-4f74-a883-6bc985b938fb",
+                "source_url": "https://www.fruugo.co.uk/for-dji-rc-pro-2-startrc-remote-control-sunshade-protection-cover-grey/p-440043602-923278783#1"
+              },
+              {
+                "document_id": "efa07b46-31d1-4877-8105-0f6a76da224b",
+                "source_url": "https://www.photogear.com.au/products/startrc-2-in-1-protective-cover-for-dji-rc-pro-2-controller?pr_prod_strat=e5_desc&pr_rec_id=6e383effb&pr_rec_pid=7635014320334&pr_ref_pid=7662428389582&pr_seq=uniform"
+              },
+              {
+                "document_id": "7b480ed4-e6a9-49fe-b878-1f9dcce4accd",
+                "source_url": "https://www.coverstore.com/products/outdoor-flip-tv-cover-ultima-ripstop-black-585?variant=53191996899695"
+              },
+              {
+                "document_id": "dc3165d5-8ac7-4f84-bbcc-cb2f17d498e9",
+                "source_url": "https://patents.google.com/patent/US5471254#3"
+              },
+              {
+                "document_id": "282775bc-77b1-4cc6-af54-2ebc8b10d462",
+                "source_url": "https://FreePatentsOnline.com/7123242.html#1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "a90964e2-d3d6-4c4b-b182-f1cade98b2e8",
+          "created_topic": {
+            "id": "a90964e2-d3d6-4c4b-b182-f1cade98b2e8",
+            "name": "遥控器竞品价格",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "80bb9631-4327-4d57-a47d-6e6188ec1d3c",
+            "type": "text",
+            "title": "遥控器竞品价格",
+            "content": "结论 · 25欧元价位竞品主要为无屏或简单按键的通用遥控器，带LCD屏和编程功能的产品多在30欧元以上，20欧元以下产品功能有限。\n路线影响 · 25欧元定价需在功能与成本间精准取舍，LCD菜单可作为差异化卖点但需控制成本。\n仍缺 · 缺乏该价位带LCD通用遥控器的成功商业案例证据。\n验证 · 调研竞品BOM与功能配置，明确25欧元价位可支撑的显示与交互规格。\n[6767a04e-744d-4a44-bfd8-7dca893e5fc1] [5535c0da-c8da-4fd5-ae29-c4be63c125f5] [21bfd69a-213a-44c5-a2ef-25dee60e5376]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "80bb9631-4327-4d57-a47d-6e6188ec1d3c",
+              "topic_id": "a90964e2-d3d6-4c4b-b182-f1cade98b2e8",
+              "insight_ids": [
+                "80bb9631-4327-4d57-a47d-6e6188ec1d3c"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "6767a04e-744d-4a44-bfd8-7dca893e5fc1",
+                "source_url": "https://preisvergleich.heise.de/?cat=tvfernbed&xf=11238_5%7E7396_2017#1"
+              },
+              {
+                "document_id": "5535c0da-c8da-4fd5-ae29-c4be63c125f5",
+                "source_url": "https://www.idealo.es/cat/8636F9054729/mandos-a-distancia.html#1"
+              },
+              {
+                "document_id": "21bfd69a-213a-44c5-a2ef-25dee60e5376",
+                "source_url": "https://www.hardwareluxx.de/index.php/artikel/consumer-electronics/heimkino/15399-test-vier-universalfernbeidenungen-ab-100-euro-sp-1928258186.html?start=8#1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "chunk_index": 138,
+    "content": "Right.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 603.43,
+    "end_timestamp": 604.551,
+    "duration_seconds": 1.1210000000000946,
+    "events": []
+  },
+  {
+    "chunk_index": 139,
+    "content": "Yeah, we have to buy one.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 604.591,
+    "end_timestamp": 606.313,
+    "duration_seconds": 1.72199999999998,
+    "events": []
+  },
+  {
+    "chunk_index": 140,
+    "content": "So I suppose later it depends if we want to undercut the price, or is it going to make our product look a cheapy cheapy option?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 608.134,
+    "end_timestamp": 613.956,
+    "duration_seconds": 5.822000000000003,
+    "events": []
+  },
+  {
+    "chunk_index": 141,
+    "content": "Yeah, production costs at 12.50, so half of the selling price is taken out by building it.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 613.976,
+    "end_timestamp": 624.719,
+    "duration_seconds": 10.743000000000052,
+    "events": []
+  },
+  {
+    "chunk_index": 142,
+    "content": "And profit aim is 50 million euros, which is...",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 625.659,
+    "end_timestamp": 629.381,
+    "duration_seconds": 3.72199999999998,
+    "events": []
+  },
+  {
+    "chunk_index": 143,
+    "content": "In our first year?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 630.461,
+    "end_timestamp": 631.181,
+    "duration_seconds": 0.7200000000000273,
+    "events": []
+  },
+  {
+    "chunk_index": 144,
+    "content": "Yes.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 631.761,
+    "end_timestamp": 632.902,
+    "duration_seconds": 1.1410000000000764,
+    "events": []
+  },
+  {
+    "chunk_index": 145,
+    "content": "Yeah, I presume so.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 633.282,
+    "end_timestamp": 635.242,
+    "duration_seconds": 1.9599999999999227,
+    "events": []
+  },
+  {
+    "chunk_index": 146,
+    "content": "You've got Market Range International, and you did say earlier it's got to be accessible and usable by all age groups.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 638.101,
+    "end_timestamp": 645.432,
+    "duration_seconds": 7.331000000000017,
+    "events": []
+  },
+  {
+    "chunk_index": 147,
+    "content": "We're not focusing on business market, any particular thing.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 646.193,
+    "end_timestamp": 649.037,
+    "duration_seconds": 2.844000000000051,
+    "events": []
+  },
+  {
+    "chunk_index": 148,
+    "content": "It's everyone, user-friendly to everyone.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 649.057,
+    "end_timestamp": 650.76,
+    "duration_seconds": 1.7029999999999745,
+    "events": []
+  },
+  {
+    "chunk_index": 149,
+    "content": "Big target group.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 653.423,
+    "end_timestamp": 654.224,
+    "duration_seconds": 0.8010000000000446,
+    "events": []
+  },
+  {
+    "chunk_index": 150,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 654.464,
+    "end_timestamp": 655.385,
+    "duration_seconds": 0.9209999999999354,
+    "events": []
+  },
+  {
+    "chunk_index": 151,
+    "content": "I don't think we have to I don't think it's a case of worrying about different languages and things like that Making that key point just that it's going to be an international market like Australia, America things like that Okay What are your experiences from these controls?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 655.745,
+    "end_timestamp": 677.622,
+    "duration_seconds": 21.876999999999953,
+    "events": []
+  },
+  {
+    "chunk_index": 152,
+    "content": "I mean, we had three videos, a TV and a sort of amp thing all set up.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 679.269,
+    "end_timestamp": 687.954,
+    "duration_seconds": 8.684999999999945,
+    "events": []
+  },
+  {
+    "chunk_index": 153,
+    "content": "So we got one of the universal remote controls that you program each of your things into.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 688.434,
+    "end_timestamp": 694.157,
+    "duration_seconds": 5.72300000000007,
+    "events": []
+  },
+  {
+    "chunk_index": 154,
+    "content": "But that kept losing the signals.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 694.817,
+    "end_timestamp": 697.178,
+    "duration_seconds": 2.36099999999999,
+    "events": [
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "5357160c-d12f-4aec-87a6-04516c45d650",
+          "created_topic": {
+            "id": "5357160c-d12f-4aec-87a6-04516c45d650",
+            "name": "遥控器信号稳定性",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "32e8f690-015d-4710-8c78-a42688bf2b0f",
+            "type": "text",
+            "title": "遥控器信号稳定性",
+            "content": "结论 · 学习型遥控器信号丢失常因记忆管理薄弱或断电导致，采用EEPROM持久存储学习码可保证掉电不丢失，且低成本微控制器可实现。\n路线影响 · 为信号丢失问题提供明确技术路线，增强产品可靠性。\n仍缺 · 需在目标成本微控制器上验证EEPROM容量是否足够存储多设备多按键码。\n验证 · 选型带EEPROM的微控制器并评估存储容量与学习码数量需求。\n[78e00a84-77b6-4dd1-a463-e6704a2f13c2] [440b7227-d705-433e-8cb4-75eabe29be8b] [57764333-ab37-454d-99c7-75735f009ad7]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "32e8f690-015d-4710-8c78-a42688bf2b0f",
+              "topic_id": "5357160c-d12f-4aec-87a6-04516c45d650",
+              "insight_ids": [
+                "32e8f690-015d-4710-8c78-a42688bf2b0f"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "78e00a84-77b6-4dd1-a463-e6704a2f13c2",
+                "source_url": "https://aio.lv/document/product/11169722/2184413#11#39#11"
+              },
+              {
+                "document_id": "440b7227-d705-433e-8cb4-75eabe29be8b",
+                "source_url": "https://www.oneforall.com/en-gb/support/faq/urc2981-how-can-i-learn-missing-function-my-ofa-8-using-original-remote-control"
+              },
+              {
+                "document_id": "57764333-ab37-454d-99c7-75735f009ad7",
+                "source_url": "https://ieeexplore.ieee.org/document/11448777#1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "chunk_index": 155,
+    "content": "So we'd have to reprogram it every now and again.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 697.458,
+    "end_timestamp": 699.399,
+    "duration_seconds": 1.941000000000031,
+    "events": []
+  },
+  {
+    "chunk_index": 156,
+    "content": "I think it was quite cheapy as well.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 699.439,
+    "end_timestamp": 700.86,
+    "duration_seconds": 1.4210000000000491,
+    "events": []
+  },
+  {
+    "chunk_index": 157,
+    "content": "So that might have had something to do with it.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 701.48,
+    "end_timestamp": 702.721,
+    "duration_seconds": 1.2409999999999854,
+    "events": []
+  },
+  {
+    "chunk_index": 158,
+    "content": "But that was quite good, the fact that you could",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 702.741,
+    "end_timestamp": 704.502,
+    "duration_seconds": 1.7609999999999673,
+    "events": []
+  },
+  {
+    "chunk_index": 159,
+    "content": "use all the ones.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 705.387,
+    "end_timestamp": 706.087,
+    "duration_seconds": 0.7000000000000455,
+    "events": []
+  },
+  {
+    "chunk_index": 160,
+    "content": "You didn't have six remote controls.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 706.107,
+    "end_timestamp": 708.849,
+    "duration_seconds": 2.7420000000000755,
+    "events": []
+  },
+  {
+    "chunk_index": 161,
+    "content": "You want to integrate everything into one.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 709.189,
+    "end_timestamp": 710.889,
+    "duration_seconds": 1.7000000000000455,
+    "events": []
+  },
+  {
+    "chunk_index": 162,
+    "content": "My experience has only been given the remote control with the object I buy, not doing any tampering with it and programming, using it to program TV videos and things, but basically on-off volume up and down, channel one to that basic function.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 712.95,
+    "end_timestamp": 727.636,
+    "duration_seconds": 14.685999999999922,
+    "events": []
+  },
+  {
+    "chunk_index": 163,
+    "content": "I don't think I could go any further with it.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 727.796,
+    "end_timestamp": 729.357,
+    "duration_seconds": 1.5609999999999218,
+    "events": []
+  },
+  {
+    "chunk_index": 164,
+    "content": "than that, so I suppose it's got to be something usable by someone like me as well.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 730.517,
+    "end_timestamp": 734.979,
+    "duration_seconds": 4.461999999999989,
+    "events": []
+  },
+  {
+    "chunk_index": 165,
+    "content": "Yeah, that's the main stuff anyway.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 735.079,
+    "end_timestamp": 737.24,
+    "duration_seconds": 2.161000000000058,
+    "events": []
+  },
+  {
+    "chunk_index": 166,
+    "content": "I mean, and you don't want to, I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the text button or something like that.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 737.38,
+    "end_timestamp": 751.185,
+    "duration_seconds": 13.80499999999995,
+    "events": [
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "d0f4b6e0-43a3-4972-9a3d-a1395e7dcfa6",
+          "created_topic": {
+            "id": "d0f4b6e0-43a3-4972-9a3d-a1395e7dcfa6",
+            "name": "老年人遥控器可用性",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "3ed156b9-24a6-4826-9033-883585c318c6",
+            "type": "text",
+            "title": "老年人遥控器可用性",
+            "content": "结论 · 多项研究表明老年用户偏好大按键、少按键数量、功能分组和清晰标签，简化遥控器信息不足，传统遥控器按键小且密集易致误操作。\n路线影响 · 为双模交互中按键布局和LCD菜单信息层级提供设计依据。\n仍缺 · 缺乏针对双模（按键+LCD菜单）通用遥控器的老年用户实证研究。\n验证 · 基于已有设计原则制作纸原型，开展老年用户可用性测试。\n[fc50ef2d-4622-491d-8402-cc470a5cbf96] [358516e8-d9a6-40e7-afd8-c96ebdb733f5] [ed2d3b33-f264-4842-989d-25f1825b0beb]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "3ed156b9-24a6-4826-9033-883585c318c6",
+              "topic_id": "d0f4b6e0-43a3-4972-9a3d-a1395e7dcfa6",
+              "insight_ids": [
+                "3ed156b9-24a6-4826-9033-883585c318c6"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "fc50ef2d-4622-491d-8402-cc470a5cbf96",
+                "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1#1#1"
+              },
+              {
+                "document_id": "358516e8-d9a6-40e7-afd8-c96ebdb733f5",
+                "source_url": "http://koreascience.kr/article/CFKO200625752347157.pdf#1#2#1"
+              },
+              {
+                "document_id": "ed2d3b33-f264-4842-989d-25f1825b0beb",
+                "source_url": "https://thesis.lib.ncku.edu.tw/thesis/detail/e6ed318b3709f3de7df4f5791410d25f/?seq=2&goto=1#1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "chunk_index": 167,
+    "content": "And symbols that you don't necessarily understand, symbols you're meant to understand that you don't.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 751.205,
+    "end_timestamp": 755.326,
+    "duration_seconds": 4.120999999999981,
+    "events": []
+  },
+  {
+    "chunk_index": 168,
+    "content": "when you've got the main things on the front of it and a section opens up or something to the other functions when you can do sound or options kind of recording things like that inside it because it doesn't make when you pick it up it doesn't make it really complicated to look at it's obvious what you're doing",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 759.108,
+    "end_timestamp": 778.556,
+    "duration_seconds": 19.448000000000093,
+    "events": []
+  },
+  {
+    "chunk_index": 169,
+    "content": "Actually, that just raises a point.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 779.877,
+    "end_timestamp": 781.099,
+    "duration_seconds": 1.2220000000000937,
+    "events": []
+  },
+  {
+    "chunk_index": 170,
+    "content": "I wonder what our design people think.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 781.119,
+    "end_timestamp": 782.76,
+    "duration_seconds": 1.6409999999999627,
+    "events": []
+  },
+  {
+    "chunk_index": 171,
+    "content": "But you know, on a mobile phone, you can press a key and it gives you a menu.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 783.281,
+    "end_timestamp": 787.065,
+    "duration_seconds": 3.7840000000001055,
+    "events": []
+  },
+  {
+    "chunk_index": 172,
+    "content": "It's got a menu display.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 787.085,
+    "end_timestamp": 788.227,
+    "duration_seconds": 1.141999999999939,
+    "events": []
+  },
+  {
+    "chunk_index": 173,
+    "content": "I wonder if incorporating that into the design of a remote control might be useful.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 788.267,
+    "end_timestamp": 792.491,
+    "duration_seconds": 4.223999999999933,
+    "events": []
+  },
+  {
+    "chunk_index": 174,
+    "content": "So you've got a little LCD display.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 792.551,
+    "end_timestamp": 794.514,
+    "duration_seconds": 1.9629999999999654,
+    "events": [
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "0eb41cdb-8891-4813-a364-96f157de10da",
+          "created_topic": {
+            "id": "0eb41cdb-8891-4813-a364-96f157de10da",
+            "name": "低成本LCD交互可行性",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "7b772b3d-f744-48c5-9426-0c4454ef33f8",
+            "type": "text",
+            "title": "低成本LCD交互可行性",
+            "content": "结论 · 段码单色LCD批量单价可低至0.25-0.5美元，功耗极低，但仅能显示固定数字和图标，无法自由显示文字或滚动菜单。\n路线影响 · 段码LCD成本满足约束，但菜单设计必须限定为预定义图标和固定字段，不能实现动态文字菜单。\n仍缺 · 尚未验证在12.5欧元总成本下，段码LCD加驱动IC加外壳加PCBA的整体BOM可行性。\n验证 · 完成详细BOM估算，确认段码LCD方案在目标成本内的余量。\n[9ad54121-4c23-412c-af27-980606cd6a9b] [b6dc4f9e-ab9c-4c2b-80cc-1c90b3d51de3] [7fa990c3-6d54-48e4-ae84-87f7350f1b0a]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "7b772b3d-f744-48c5-9426-0c4454ef33f8",
+              "topic_id": "0eb41cdb-8891-4813-a364-96f157de10da",
+              "insight_ids": [
+                "7b772b3d-f744-48c5-9426-0c4454ef33f8"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "9ad54121-4c23-412c-af27-980606cd6a9b",
+                "source_url": "https://www.madeinchina.com/mall/show-Segment-LCD-Display-for-Communications_615714.html#1"
+              },
+              {
+                "document_id": "b6dc4f9e-ab9c-4c2b-80cc-1c90b3d51de3",
+                "source_url": "https://focuslcds.com/journals/key-benefits-and-downfalls-of-a-segment-display/"
+              },
+              {
+                "document_id": "7fa990c3-6d54-48e4-ae84-87f7350f1b0a",
+                "source_url": "http://mp.weixin.qq.com/s?__biz=MzcwNDQ1NjgxMA==&mid=2247483686&idx=1&sn=42e70c160a2f414416fe0dbbd724be4d"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "chunk_index": 175,
+    "content": "Right.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 794.614,
+    "end_timestamp": 794.754,
+    "duration_seconds": 0.13999999999998636,
+    "events": []
+  },
+  {
+    "chunk_index": 176,
+    "content": "I was thinking on the same lines here, instead of having too many buttons and make it complicated for the user.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 794.914,
+    "end_timestamp": 800.0,
+    "duration_seconds": 5.086000000000013,
+    "events": []
+  },
+  {
+    "chunk_index": 177,
+    "content": "Maybe have an LCD display or something like that, like a mobile.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 800.88,
+    "end_timestamp": 803.441,
+    "duration_seconds": 2.5610000000000355,
+    "events": []
+  },
+  {
+    "chunk_index": 178,
+    "content": "With menus.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 803.821,
+    "end_timestamp": 805.841,
+    "duration_seconds": 2.019999999999982,
+    "events": []
+  },
+  {
+    "chunk_index": 179,
+    "content": "And if it's somewhat similar to what you have on mobile phone, people might find it easier to browse and navigate also.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 806.101,
+    "end_timestamp": 810.943,
+    "duration_seconds": 4.8419999999999845,
+    "events": []
+  },
+  {
+    "chunk_index": 180,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 811.183,
+    "end_timestamp": 812.063,
+    "duration_seconds": 0.8799999999999955,
+    "events": []
+  },
+  {
+    "chunk_index": 181,
+    "content": "What about the older generation?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 812.363,
+    "end_timestamp": 813.663,
+    "duration_seconds": 1.2999999999999545,
+    "events": []
+  },
+  {
+    "chunk_index": 182,
+    "content": "What about Granny and Grandad's?",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 813.683,
+    "end_timestamp": 816.924,
+    "duration_seconds": 3.2409999999999854,
+    "events": []
+  },
+  {
+    "chunk_index": 183,
+    "content": "My Grandad can answer his mobile phone, but he couldn't even dream of texting or something like that.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 817.664,
+    "end_timestamp": 823.206,
+    "duration_seconds": 5.54200000000003,
+    "events": []
+  },
+  {
+    "chunk_index": 184,
+    "content": "Can he program his remote controller?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 823.846,
+    "end_timestamp": 825.787,
+    "duration_seconds": 1.941000000000031,
+    "events": []
+  },
+  {
+    "chunk_index": 185,
+    "content": "Is he basic with that too?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 825.827,
+    "end_timestamp": 826.907,
+    "duration_seconds": 1.080000000000041,
+    "events": []
+  },
+  {
+    "chunk_index": 186,
+    "content": "I don't think they tape things.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 828.167,
+    "end_timestamp": 830.348,
+    "duration_seconds": 2.1809999999999263,
+    "events": []
+  },
+  {
+    "chunk_index": 187,
+    "content": "My grandad is actually better than me at using teletext.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 830.428,
+    "end_timestamp": 833.53,
+    "duration_seconds": 3.1019999999999754,
+    "events": []
+  },
+  {
+    "chunk_index": 188,
+    "content": "So that's a problem regardless of any design modifications you come up with.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 834.671,
+    "end_timestamp": 838.933,
+    "duration_seconds": 4.261999999999944,
+    "events": []
+  },
+  {
+    "chunk_index": 189,
+    "content": "That's going to be a problem anyway with the older generation perhaps.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 839.313,
+    "end_timestamp": 841.935,
+    "duration_seconds": 2.6219999999999573,
+    "events": []
+  },
+  {
+    "chunk_index": 190,
+    "content": "And that's another issue, how we tackle that.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 842.515,
+    "end_timestamp": 844.656,
+    "duration_seconds": 2.1409999999999627,
+    "events": []
+  },
+  {
+    "chunk_index": 191,
+    "content": "Well it just needs to be, as long as it's sort of self-intuitive and you can work out.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 844.696,
+    "end_timestamp": 849.579,
+    "duration_seconds": 4.8829999999999245,
+    "events": []
+  },
+  {
+    "chunk_index": 192,
+    "content": "why everything's doing.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 851.013,
+    "end_timestamp": 851.954,
+    "duration_seconds": 0.9409999999999172,
+    "events": []
+  },
+  {
+    "chunk_index": 193,
+    "content": "Because I mean, menus on phones now, they've got all these pictures and stuff which makes it fairly obvious what you're trying to do.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 852.174,
+    "end_timestamp": 861.921,
+    "duration_seconds": 9.747000000000071,
+    "events": []
+  },
+  {
+    "chunk_index": 194,
+    "content": "I don't know how.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 864.332,
+    "end_timestamp": 865.472,
+    "duration_seconds": 1.1399999999999864,
+    "events": []
+  },
+  {
+    "chunk_index": 195,
+    "content": "I don't like the new phones that kind of got a Windows based running system.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 866.373,
+    "end_timestamp": 871.677,
+    "duration_seconds": 5.303999999999974,
+    "events": []
+  },
+  {
+    "chunk_index": 196,
+    "content": "I find it really confusing.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 872.978,
+    "end_timestamp": 874.539,
+    "duration_seconds": 1.5610000000000355,
+    "events": []
+  },
+  {
+    "chunk_index": 197,
+    "content": "I kept getting lost in the phone.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 874.84,
+    "end_timestamp": 877.202,
+    "duration_seconds": 2.3619999999999663,
+    "events": []
+  },
+  {
+    "chunk_index": 198,
+    "content": "I have not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lost.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 877.222,
+    "end_timestamp": 882.846,
+    "duration_seconds": 5.624000000000024,
+    "events": []
+  },
+  {
+    "chunk_index": 199,
+    "content": "That's just me.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 884.407,
+    "end_timestamp": 885.927,
+    "duration_seconds": 1.5199999999999818,
+    "events": []
+  },
+  {
+    "chunk_index": 200,
+    "content": "I don't know how for twenty five or twelve euros fifty how much of an excellent screen you could get.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 885.967,
+    "end_timestamp": 894.129,
+    "duration_seconds": 8.162000000000035,
+    "events": []
+  },
+  {
+    "chunk_index": 201,
+    "content": "You'd have to sort of keep it down to a black and white LCD thing.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 894.209,
+    "end_timestamp": 898.69,
+    "duration_seconds": 4.481000000000108,
+    "events": []
+  },
+  {
+    "chunk_index": 202,
+    "content": "Is it possible that for the older generation you could have like an extra button that you press for large print like you do in large print books?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 898.75,
+    "end_timestamp": 904.771,
+    "duration_seconds": 6.020999999999958,
+    "events": []
+  },
+  {
+    "chunk_index": 203,
+    "content": "Obviously it displays less on the screen.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 905.672,
+    "end_timestamp": 907.512,
+    "duration_seconds": 1.8399999999999181,
+    "events": []
+  },
+  {
+    "chunk_index": 204,
+    "content": "It displays less on the screen but as long as they can read it that's the main thing.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 908.312,
+    "end_timestamp": 911.593,
+    "duration_seconds": 3.280999999999949,
+    "events": []
+  },
+  {
+    "chunk_index": 205,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 911.935,
+    "end_timestamp": 912.255,
+    "duration_seconds": 0.32000000000005,
+    "events": []
+  },
+  {
+    "chunk_index": 206,
+    "content": "What about kind of a dual function in that you've got the basic buttons just for your play, volume, program, things.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 914.237,
+    "end_timestamp": 923.604,
+    "duration_seconds": 9.367000000000075,
+    "events": []
+  },
+  {
+    "chunk_index": 207,
+    "content": "And also, and then a menu to go into with obvious pictures, obvious symbols.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 924.384,
+    "end_timestamp": 930.609,
+    "duration_seconds": 6.225000000000023,
+    "events": []
+  },
+  {
+    "chunk_index": 208,
+    "content": "And that's where you control recording and things like that.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 930.969,
+    "end_timestamp": 934.852,
+    "duration_seconds": 3.8829999999999245,
+    "events": []
+  },
+  {
+    "chunk_index": 209,
+    "content": "The other thing is, just tacking into mobile phone design features again, you can have a flip top remote control so that when you flip over the top, you can have a bigger screen in the flip over.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 935.212,
+    "end_timestamp": 947.003,
+    "duration_seconds": 11.791000000000054,
+    "events": [
+      {
+        "event": "topic_detector",
+        "data": {
+          "current_topic_id": "aae36dbe-4c42-42f4-b51e-2b9d8dad96c7",
+          "created_topic": {
+            "id": "aae36dbe-4c42-42f4-b51e-2b9d8dad96c7",
+            "name": "翻盖大屏设计案例",
+            "description": "",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "updated_at": "2026-11-15T02:35:35.809162+00:00"
+          }
+        }
+      },
+      {
+        "event": "insight_generated",
+        "data": {
+          "insight": {
+            "id": "fcf69c96-3276-4442-bc4e-a31ba86e994f",
+            "type": "text",
+            "title": "翻盖大屏设计案例",
+            "content": "结论 · 翻盖大屏设计在遥控器领域多见于专利构想或配件（如防晒罩），消费级通用遥控器鲜有量产案例，结构复杂度高。\n路线影响 · 翻盖方案会显著增加模具、铰链和组装成本，在12.5欧元成本约束下可行性低。\n仍缺 · 缺少翻盖通用遥控器在目标成本内的量产可行性数据。\n验证 · 将翻盖方案列为备选，优先验证非翻盖的固定LCD方案。\n[40a875cf-6637-4df6-a0eb-f6c29fdaebb7] [8f74f8ad-93b0-4c0e-af5a-d1c0271b331b] [dc3165d5-8ac7-4f84-bbcc-cb2f17d498e9]",
+            "created_at": "2026-11-15T02:35:35.809162+00:00",
+            "thread": {
+              "thread_id": "fcf69c96-3276-4442-bc4e-a31ba86e994f",
+              "topic_id": "aae36dbe-4c42-42f4-b51e-2b9d8dad96c7",
+              "insight_ids": [
+                "fcf69c96-3276-4442-bc4e-a31ba86e994f"
+              ]
+            },
+            "cited_documents": [
+              {
+                "document_id": "40a875cf-6637-4df6-a0eb-f6c29fdaebb7",
+                "source_url": "https://www.fruugo.de/pre-dialkovy-ovladac-dji-rc-pro-2-slnecna-clona-%25E2%2580%258B%25E2%2580%258Bochranny-kryt-obrazovky-ochrana-obrazovky-proti-kolizii-slnecna-clona/p-470820746-985682367?language=sk#1"
+              },
+              {
+                "document_id": "8f74f8ad-93b0-4c0e-af5a-d1c0271b331b",
+                "source_url": "https://www.asiaaircond.com/showproducts/productid/6409576/cid/622873/"
+              },
+              {
+                "document_id": "dc3165d5-8ac7-4f84-bbcc-cb2f17d498e9",
+                "source_url": "https://patents.google.com/patent/US5471254#3"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "chunk_index": 210,
+    "content": "I think that's a cost thing.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 948.5,
+    "end_timestamp": 949.661,
+    "duration_seconds": 1.1609999999999445,
+    "events": []
+  },
+  {
+    "chunk_index": 211,
+    "content": "I don't know how much we're going to know about.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 949.941,
+    "end_timestamp": 952.703,
+    "duration_seconds": 2.7619999999999436,
+    "events": []
+  },
+  {
+    "chunk_index": 212,
+    "content": "It might save a bit of space.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 952.743,
+    "end_timestamp": 954.364,
+    "duration_seconds": 1.620999999999981,
+    "events": []
+  },
+  {
+    "chunk_index": 213,
+    "content": "Instead of looking bulky, it might look small.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 954.404,
+    "end_timestamp": 957.447,
+    "duration_seconds": 3.0430000000000064,
+    "events": []
+  },
+  {
+    "chunk_index": 214,
+    "content": "But it might have cost implications.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 957.467,
+    "end_timestamp": 959.248,
+    "duration_seconds": 1.7810000000000628,
+    "events": []
+  },
+  {
+    "chunk_index": 215,
+    "content": "And there's no reason we need to make it look as fashionable and stylish as a mobile phone.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 959.728,
+    "end_timestamp": 963.731,
+    "duration_seconds": 4.003000000000043,
+    "events": []
+  },
+  {
+    "chunk_index": 216,
+    "content": "It can still be lightweight plastic, something that's easily molded and produced.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 963.751,
+    "end_timestamp": 968.815,
+    "duration_seconds": 5.064000000000078,
+    "events": []
+  },
+  {
+    "chunk_index": 217,
+    "content": "Sorry I'm chatting on your territory guys.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 969.235,
+    "end_timestamp": 973.281,
+    "duration_seconds": 4.045999999999935,
+    "events": []
+  },
+  {
+    "chunk_index": 218,
+    "content": "Right, okay we've got half an hour before the next meeting so we're all going to go off and do our individual things.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 973.741,
+    "end_timestamp": 978.428,
+    "duration_seconds": 4.687000000000012,
+    "events": []
+  },
+  {
+    "chunk_index": 219,
+    "content": "I think that's probably about it and then we'll come back in days again and I get to do another fantastic presentation.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 981.271,
+    "end_timestamp": 989.5,
+    "duration_seconds": 8.229000000000042,
+    "events": []
+  },
+  {
+    "chunk_index": 220,
+    "content": "Just a quick thing about the, what you were saying about the, it doesn't need to be fashionable, so I had a quick look at the company website and it's like the",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 989.8,
+    "end_timestamp": 1001.193,
+    "duration_seconds": 11.393000000000029,
+    "events": []
+  },
+  {
+    "chunk_index": 221,
+    "content": "We put the fashion into electronics, so I think the whole design thing might be quite good.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 1002.793,
+    "end_timestamp": 1010.295,
+    "duration_seconds": 7.501999999999953,
+    "events": []
+  },
+  {
+    "chunk_index": 222,
+    "content": "You can still have plastic and it looks quite good.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 1011.195,
+    "end_timestamp": 1014.176,
+    "duration_seconds": 2.9809999999999945,
+    "events": []
+  },
+  {
+    "chunk_index": 223,
+    "content": "That was my main point, we don't have to use metal, I don't know if using plastic does make it cheaper, I presume it would.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 1015.536,
+    "end_timestamp": 1021.997,
+    "duration_seconds": 6.461000000000013,
+    "events": []
+  },
+  {
+    "chunk_index": 224,
+    "content": "I mean the sky remote controls and everything.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1025.078,
+    "end_timestamp": 1026.9,
+    "duration_seconds": 1.8220000000001164,
+    "events": []
+  },
+  {
+    "chunk_index": 225,
+    "content": "They're kind of molded and look a bit different than the tele-west remote controls.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1026.92,
+    "end_timestamp": 1030.983,
+    "duration_seconds": 4.0629999999998745,
+    "events": []
+  },
+  {
+    "chunk_index": 226,
+    "content": "They're silver plastic, which looks a bit smarter.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1031.023,
+    "end_timestamp": 1034.705,
+    "duration_seconds": 3.6820000000000164,
+    "events": []
+  },
+  {
+    "chunk_index": 227,
+    "content": "So yeah, I guess that's it.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1035.166,
+    "end_timestamp": 1037.788,
+    "duration_seconds": 2.622000000000071,
+    "events": []
+  },
+  {
+    "chunk_index": 228,
+    "content": "Okay, so let's break it up there.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1038.728,
+    "end_timestamp": 1041.57,
+    "duration_seconds": 2.841999999999871,
+    "events": []
+  },
+  {
+    "chunk_index": 229,
+    "content": "Okay, so see you in half an hour.",
+    "speaker": "SPEAKER_03",
+    "start_timestamp": 1042.271,
+    "end_timestamp": 1044.192,
+    "duration_seconds": 1.9210000000000491,
+    "events": []
+  },
+  {
+    "chunk_index": 230,
+    "content": "Do we go back to our room?",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 1046.434,
+    "end_timestamp": 1048.115,
+    "duration_seconds": 1.68100000000004,
+    "events": []
+  },
+  {
+    "chunk_index": 231,
+    "content": "Yeah.",
+    "speaker": "SPEAKER_04",
+    "start_timestamp": 1048.155,
+    "end_timestamp": 1048.435,
+    "duration_seconds": 0.2799999999999727,
+    "events": []
+  }
+]

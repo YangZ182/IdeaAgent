@@ -1,0 +1,344 @@
+[
+  {
+    "chunk_index": 0,
+    "content": "Since 1990, Canada has set out many plans, measures, and targets to reduce greenhouse gas emissions, but no target has been met.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 2.845,
+    "end_timestamp": 12.754,
+    "duration_seconds": 9.908999999999999,
+    "events": []
+  },
+  {
+    "chunk_index": 1,
+    "content": "According to Environment and Climate Change Canada, national emissions in 2022 were 708 megatens.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 13.935,
+    "end_timestamp": 18.039,
+    "duration_seconds": 4.104000000000001,
+    "events": []
+  },
+  {
+    "chunk_index": 2,
+    "content": "This is 7% lower than in 2005, but 16% higher than in 1990.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 18.099,
+    "end_timestamp": 20.721,
+    "duration_seconds": 2.622,
+    "events": []
+  },
+  {
+    "chunk_index": 3,
+    "content": "According to the department's most recent projections, with existing measures, Canada will not deliver on its commitment to reduce emissions by 40 to 45 percent below 2005 levels by 2030.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 29.983,
+    "end_timestamp": 41.693,
+    "duration_seconds": 11.709999999999997,
+    "events": []
+  },
+  {
+    "chunk_index": 4,
+    "content": "While Canada's overall emissions have increased since 1990, some sectors have achieved reductions with the electricity sector leading the pack.",
+    "speaker": "SPEAKER_00",
+    "start_timestamp": 43.114,
+    "end_timestamp": 51.621,
+    "duration_seconds": 8.507000000000005,
+    "events": []
+  },
+  {
+    "chunk_index": 5,
+    "content": "There was a recent analysis on the part of the Climate Change Institute and in that analysis it says that carbon pricing for industries is the biggest driver of greenhouse gas reductions.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 56.258,
+    "end_timestamp": 70.147,
+    "duration_seconds": 13.889000000000003,
+    "events": []
+  },
+  {
+    "chunk_index": 6,
+    "content": "300 economists supported this measure as being the most efficient and the least invasive.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 70.348,
+    "end_timestamp": 76.672,
+    "duration_seconds": 6.323999999999998,
+    "events": []
+  },
+  {
+    "chunk_index": 7,
+    "content": "The conservative members in Quebec obviously repeat what their leader has said.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 78.537,
+    "end_timestamp": 85.238,
+    "duration_seconds": 6.700999999999993,
+    "events": []
+  },
+  {
+    "chunk_index": 8,
+    "content": "That is to say they want to abolish carbon pricing.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 85.278,
+    "end_timestamp": 88.019,
+    "duration_seconds": 2.7409999999999997,
+    "events": []
+  },
+  {
+    "chunk_index": 9,
+    "content": "But what I want to note is if carbon pricing was abolished at a federal government, what impact would that have on Quebec's greenhouse gas emissions targets?",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 88.059,
+    "end_timestamp": 99.161,
+    "duration_seconds": 11.102000000000004,
+    "events": []
+  },
+  {
+    "chunk_index": 10,
+    "content": "Because they actually have a carbon market and they have one that they share with California.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 99.881,
+    "end_timestamp": 104.842,
+    "duration_seconds": 4.9609999999999985,
+    "events": []
+  },
+  {
+    "chunk_index": 11,
+    "content": "So would that penalize Quebec because it would become actually responsible for all those emissions targets reductions?",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 106.285,
+    "end_timestamp": 115.828,
+    "duration_seconds": 9.543000000000006,
+    "events": []
+  },
+  {
+    "chunk_index": 12,
+    "content": "Well, we don't necessarily know what measures would replace that measure.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 118.489,
+    "end_timestamp": 125.172,
+    "duration_seconds": 6.682999999999993,
+    "events": []
+  },
+  {
+    "chunk_index": 13,
+    "content": "So we don't know what it would be.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 125.552,
+    "end_timestamp": 126.732,
+    "duration_seconds": 1.1799999999999926,
+    "events": []
+  },
+  {
+    "chunk_index": 14,
+    "content": "It's very difficult then to comment.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 126.852,
+    "end_timestamp": 128.493,
+    "duration_seconds": 1.6409999999999911,
+    "events": []
+  },
+  {
+    "chunk_index": 15,
+    "content": "on giving you any sort of conclusive answer because we don't know, we're not familiar with the theory underlying this.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 130.82,
+    "end_timestamp": 140.783,
+    "duration_seconds": 9.962999999999994,
+    "events": []
+  },
+  {
+    "chunk_index": 16,
+    "content": "So I can't necessarily say.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 140.803,
+    "end_timestamp": 145.844,
+    "duration_seconds": 5.040999999999997,
+    "events": []
+  },
+  {
+    "chunk_index": 17,
+    "content": "I don't know if there would be a negative effect on Quebec or on British Columbia or on California, for example, who have this carbon market like Quebec does.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 147.124,
+    "end_timestamp": 157.307,
+    "duration_seconds": 10.182999999999993,
+    "events": []
+  },
+  {
+    "chunk_index": 18,
+    "content": "However, what I have said previously is that there already is this gap between 36% and 40%.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 159.442,
+    "end_timestamp": 166.746,
+    "duration_seconds": 7.304000000000002,
+    "events": []
+  },
+  {
+    "chunk_index": 19,
+    "content": "And if one measure is taken out of the picture, and if that measure is responsible for a large part of the reductions, then we need something as significant as that to replace that",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 167.847,
+    "end_timestamp": 189.058,
+    "duration_seconds": 21.210999999999984,
+    "events": []
+  },
+  {
+    "chunk_index": 20,
+    "content": "Ms. Chatel's questions are very relevant, and I'd like to follow up on them, but I only have two and a half minutes.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 192.012,
+    "end_timestamp": 197.393,
+    "duration_seconds": 5.381,
+    "events": []
+  },
+  {
+    "chunk_index": 21,
+    "content": "So perhaps we can come back to this at a later date.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 197.793,
+    "end_timestamp": 201.574,
+    "duration_seconds": 3.781000000000006,
+    "events": []
+  },
+  {
+    "chunk_index": 22,
+    "content": "I want to ask you how the current pricing system in Canada compares with what's happening, for example, in other countries, in the other G20 countries.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 203.655,
+    "end_timestamp": 214.657,
+    "duration_seconds": 11.00200000000001,
+    "events": []
+  },
+  {
+    "chunk_index": 23,
+    "content": "Well,",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 220.218,
+    "end_timestamp": 220.458,
+    "duration_seconds": 0.2400000000000091,
+    "events": []
+  },
+  {
+    "chunk_index": 24,
+    "content": "Canada has a national pricing system.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 220.9,
+    "end_timestamp": 223.342,
+    "duration_seconds": 2.4420000000000073,
+    "events": []
+  },
+  {
+    "chunk_index": 25,
+    "content": "Either the federal system applies, or there's a province or territory that has a pricing system.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 225.543,
+    "end_timestamp": 231.267,
+    "duration_seconds": 5.7239999999999895,
+    "events": []
+  },
+  {
+    "chunk_index": 26,
+    "content": "But there is one in each area of the country.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 233.869,
+    "end_timestamp": 237.832,
+    "duration_seconds": 3.962999999999994,
+    "events": []
+  },
+  {
+    "chunk_index": 27,
+    "content": "And they are similar to Europe's system.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 238.552,
+    "end_timestamp": 244.096,
+    "duration_seconds": 5.544000000000011,
+    "events": []
+  },
+  {
+    "chunk_index": 28,
+    "content": "However,",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 246.258,
+    "end_timestamp": 246.618,
+    "duration_seconds": 0.3599999999999852,
+    "events": []
+  },
+  {
+    "chunk_index": 29,
+    "content": "They have a cap and trade system, but that's also carbon pricing.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 247.597,
+    "end_timestamp": 251.279,
+    "duration_seconds": 3.681999999999988,
+    "events": []
+  },
+  {
+    "chunk_index": 30,
+    "content": "It's just another tool that they use.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 251.68,
+    "end_timestamp": 255.662,
+    "duration_seconds": 3.9819999999999993,
+    "events": []
+  },
+  {
+    "chunk_index": 31,
+    "content": "Yes, but I'm sorry, I don't mean to be impolite.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 259.344,
+    "end_timestamp": 262.086,
+    "duration_seconds": 2.7420000000000186,
+    "events": []
+  },
+  {
+    "chunk_index": 32,
+    "content": "But in terms of efficiency, do you feel that Canada's system is more efficient than the one in place in Europe, or less, or are there other areas in the world that we should maybe use as a model for our own system?",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 262.967,
+    "end_timestamp": 274.654,
+    "duration_seconds": 11.687000000000012,
+    "events": []
+  },
+  {
+    "chunk_index": 33,
+    "content": "Well, once again, you're asking me to make a choice between the policies and the options available.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 277.462,
+    "end_timestamp": 283.945,
+    "duration_seconds": 6.483000000000004,
+    "events": []
+  },
+  {
+    "chunk_index": 34,
+    "content": "What I can say is this.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 283.985,
+    "end_timestamp": 285.326,
+    "duration_seconds": 1.3410000000000082,
+    "events": []
+  },
+  {
+    "chunk_index": 35,
+    "content": "In other G7 countries, I haven't looked at all the G20 countries, but in the G7 countries, or amongst the G7 countries, rather, we really have the worst curb in terms of emissions reductions.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 286.726,
+    "end_timestamp": 300.533,
+    "duration_seconds": 13.807000000000016,
+    "events": []
+  },
+  {
+    "chunk_index": 36,
+    "content": "And that's going back to 1990 up to today.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 300.633,
+    "end_timestamp": 304.555,
+    "duration_seconds": 3.9220000000000255,
+    "events": []
+  },
+  {
+    "chunk_index": 37,
+    "content": "Carbon pricing is rather recent.",
+    "speaker": "SPEAKER_01",
+    "start_timestamp": 305.135,
+    "end_timestamp": 306.496,
+    "duration_seconds": 1.36099999999999,
+    "events": []
+  }
+]
