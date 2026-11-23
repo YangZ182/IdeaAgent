@@ -9,8 +9,8 @@
 | 本地转写 | 接收 WAV、MP3、M4A。生成逐字稿、起止时间和 `SPEAKER_00` 等说话人标签，保留原始 `audio.json`。 | 直接调用 **WhisperX 3.8.6 CLI**，转写、时间对齐和 pyannote 说话人区分由 WhisperX 完成。**FFmpeg** 转换音频。IdeaAgent 负责 Windows 运行适配和 JSON 字段转换。 |
 | 跨文件说话人匹配和报告名单 | 报告生成后，在本机比较 WhisperX 声纹。网页可回听每个本场标签并确认或撤销身份。网页和 Markdown 下载件都标出本场已确认的可查看人员。 | 声纹、联系人和匹配结果保存在 `.idea-agent`。名单由本场的人工登记生成，同一个联系人只显示一次。 |
 | 网页交互 | 使用音频播放器回听录音，查看时间线和字幕、展开卡片、定位主依据发言、点开网页来源。支持上传录音、运行本地会议样本、查看状态和下载 Markdown。 | 复用 **InsightToast React Demo** 的时间线、字幕、卡片、原话侧栏和引用组件。IdeaAgent 接入浏览器音频播放器，添加上传、样本选择、状态和下载入口，并把结果映射为 Demo 可读取的数据。 |
-| 制定调研计划 | 一次 DeepSeek JSON 调用判断研究阶段，从整场转写提出值得查的问题。每项任务记录相关路线、触发发言和公开查询。同一检索类型下的重复查询只执行一次。没有成形科研构思时不检索。 | 提示词参照 [Omakase 附录 C.4–C.5](https://arxiv.org/html/2604.08898v1)。 |
-| 执行检索 | 所有公开调研任务默认用 **DeepSeek Search**，包括论文相关问题。配置 **ScholarQA** 后，跨论文比较任务使用该服务。每项保存来源、证据和执行状态。 | IdeaAgent 负责调用和字段转换，网页复用 InsightToast 的引用展示。 |
+| 制定调研计划 | 一次 DeepSeek JSON 调用组织当前想法并初步确认可行性，最多保留五项会改变路线判断的高层问题。排除模型版本、API、硬件参数和工程步骤等实现细节。 | 提示词参照 [Omakase 附录 C.4–C.5](https://arxiv.org/html/2604.08898v1)。 |
+| 执行检索 | 所有公开调研任务统一用 **DeepSeek Search**，包括论文相关问题和跨论文比较。每项保存来源、证据和执行状态。 | IdeaAgent 负责调用和字段转换，网页复用 InsightToast 的引用展示。 |
 | 生成报告 | 有证据时，用一次 DeepSeek 调用把检索结果整理成发现、路线影响、证据缺口和下一步验证。输出 `research.json`、`input.json` 和 `report.md`，并用同一份结果生成侧栏条目。 | 建议生成参照 Omakase 附录 C.6。FastAPI 提供上传、后台任务、状态和文件导出。 |
 
 ## Windows 启动
@@ -49,6 +49,8 @@ npm.cmd run build
 
 在网页选择「会议样本」，点「运行样本」。也可以点「上传录音」，从项目下的 `meeting-samples` 选择录音，或上传自己的 WAV、MP3、M4A。处理完成后，用卡片上的引号按钮查看依据，点「下载 Markdown」保存简报。运行产物在 `.idea-agent`。
 
+规划发现会改变检索方向的问题时，网页会暂停检索并显示「继续确认」。回答后重新规划；也可选「稍后回答」，同一问题第三次仍未回答时按常见情形继续。每场最多询问五个问题。当前问题状态写入 `draft_plan.json`，用户原始答复单独写入 `user_answers.json`。
+
 新录音处理完成后，展开「报告可查看人员（本地名单）」。点「回听」核对原话，再点「确认人员」，选择已有联系人或新建联系人。声纹匹配给出的候选需要点「确认并加入名单」才会显示在名单里。可以用「撤销确认」移除本场对应关系。下载 Markdown 时，会在标题下标注当时的名单，原始报告内容仍保存在 `report.md`。旧结果没有声纹时仍可回看和下载。「本地名单」供手动分享时核对，实际文档的访问权限由分享平台设置。
 
 本机验收时已提前缓存 WhisperX 和 pyannote 权重，并在启动处理服务前设置 `$env:HF_HUB_OFFLINE = '1'`。这个设置只影响 Hugging Face 的模型加载，DeepSeek 调研仍联网。初次下载模型时使用默认的在线模式。
@@ -60,12 +62,6 @@ npm.cmd run build
 ```
 
 已有 WhisperX 文件可用 `idea_agent.load_transcript(Path("已有目录/audio.json"))` 直接读入，再交给 `plan_research()` 检查计划。规划会调用真实 DeepSeek。加拿大样本是政策讨论，可用于检查无科研构思时的报告和录音回看。
-
-## 可选：ScholarQA 学术检索增强
-
-在独立 Linux 环境运行 [上游 ScholarQA API](https://github.com/allenai/ai2-scholarqa-lib#async-api)。服务端配置 `S2_API_KEY` 和 `DEEPSEEK_API_KEY`，并在上游 `run_config.pipeline_args` 中显式设置 `llm_model` 与 `decomposer_llm` 为已验证的 LiteLLM DeepSeek 模型。将 `fallback_llm` 显式设为 `null`，避免上游回退到其他供应商。首轮验证可将 `reranker_args` 设为 `null`，并将 `run_table_generation` 设为 `false`，只验证论文检索、引文和正文生成。上游 `validate` 调用 OpenAI 审核接口，DeepSeek-only 环境设为 `false`，将服务限制在本地或可信网络内。
-
-先在 Linux 服务上用一个公开问题检查模型和引用输出。再在 Windows 项目 `.env` 设置完整接口地址，例如 `SCHOLARQA_URL=http://127.0.0.1:8000/query_corpusqa`，重启 IdeaAgent。地址留空时，所有任务都由 DeepSeek Search 执行，无需 Linux 服务或 `S2_API_KEY`。ScholarQA 客户端的提交、轮询和证据映射已用模拟响应测试，真实服务需单独验收。
 
 ## 加拿大会议样本
 

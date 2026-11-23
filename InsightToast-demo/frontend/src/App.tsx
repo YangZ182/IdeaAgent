@@ -227,30 +227,38 @@ function SpeakerPanel({ resultPath, play }: { resultPath: string; play: (time: n
 }
 
 interface IdeaStatus {
-  phase: "idle" | "running" | "done" | "partial" | "error";
+  phase: "idle" | "running" | "waiting_user" | "done" | "partial" | "error";
   message: string;
   result: string | null;
+  pending_questions: number;
+  questions: Array<{ id: number; question: string; reason: string; attempts: number }>;
 }
 
 type ReportView = { mode: "latest" | "preview" } | { mode: "submitted"; jobId: string };
 
 export default function App({ onBack }: DemoAppProps) {
-  const [status, setStatus] = useState<IdeaStatus>({ phase: "idle", message: "", result: null });
+  const [status, setStatus] = useState<IdeaStatus>({
+    phase: "idle", message: "", result: null, pending_questions: 0, questions: [],
+  });
   const [uploading, setUploading] = useState(false);
+  const [clarifying, setClarifying] = useState(false);
+  const [answers, setAnswers] = useState<Record<number, string>>({});
   const [uploadError, setUploadError] = useState("");
   const [samples, setSamples] = useState<string[]>([]);
   const [selectedSample, setSelectedSample] = useState("");
   const [view, setView] = useState<ReportView>({ mode: "latest" });
   const fileInput = useRef<HTMLInputElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
-  const visibleResult = view.mode === "latest" || (view.mode === "submitted" && view.jobId === status.result)
+  const resultReady = status.phase !== "running" && status.phase !== "error";
+  const visibleResult = resultReady && (view.mode === "latest" || (view.mode === "submitted" && view.jobId === status.result))
     ? status.result : null;
   const resultPath = visibleResult ? `${ideaApi}/result/${visibleResult}` : undefined;
   const previewing = view.mode !== "latest" && !resultPath;
   const selectedAudio = selectedSample
     ? `${ideaApi}/samples/${encodeURIComponent(selectedSample)}`
     : undefined;
-  const busy = uploading || status.phase === "running";
+  const busy = uploading || status.phase === "running" || status.phase === "waiting_user";
+  const finished = status.phase === "done" || status.phase === "partial";
 
   useEffect(() => {
     const controller = new AbortController();
@@ -298,13 +306,39 @@ export default function App({ onBack }: DemoAppProps) {
       const update = await response.json();
       if (!response.ok) throw new Error(update.detail || "上传失败。");
       setView({ mode: "submitted", jobId: update.job_id });
-      setStatus((previous) => previous.result === update.job_id ? previous :
-        { ...previous, phase: update.phase, message: update.message });
+      setStatus({
+        phase: update.phase, message: update.message, result: update.job_id,
+        pending_questions: 0, questions: [],
+      });
     } catch (error) {
       setUploadError(error instanceof Error && !(error instanceof SyntaxError) && !(error instanceof TypeError)
         ? error.message : "无法连接本机录音处理服务。");
     } finally {
       setUploading(false);
+    }
+  };
+
+  const clarify = async (action: "open" | "submit" | "later") => {
+    if (!status.result) return;
+    setClarifying(true);
+    setUploadError("");
+    try {
+      const submitted = action === "submit" ? status.questions
+        .map((question) => ({ id: question.id, answer: answers[question.id]?.trim() ?? "" }))
+        .filter((item) => item.answer) : [];
+      const response = await fetch(`${ideaApi}/result/${status.result}/clarifications`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Idea-Agent": "1" },
+        body: JSON.stringify({ action, answers: submitted }),
+      });
+      const update = await response.json();
+      if (!response.ok) throw new Error(update.detail || "提交失败。");
+      setStatus(update);
+      if (action !== "open") setAnswers({});
+    } catch (error) {
+      setUploadError(error instanceof Error ? error.message : "无法提交回答。");
+    } finally {
+      setClarifying(false);
     }
   };
 
@@ -321,8 +355,8 @@ export default function App({ onBack }: DemoAppProps) {
           <Button size="sm" disabled={busy} onClick={() => fileInput.current?.click()}>
             上传录音
           </Button>
-          {resultPath && <Link href={`${resultPath}/report.md`}>下载 Markdown</Link>}
-          {resultPath && <SpeakerPanel key={resultPath} resultPath={resultPath} play={(time) => {
+          {resultPath && finished && <Link href={`${resultPath}/report.md`}>下载 Markdown</Link>}
+          {resultPath && finished && <SpeakerPanel key={resultPath} resultPath={resultPath} play={(time) => {
             const audio = audioRef.current;
             if (audio) {
               audio.currentTime = time;
@@ -353,6 +387,32 @@ export default function App({ onBack }: DemoAppProps) {
           {uploadError || (uploading ? "正在上传…" : view.mode !== "preview" ? status.message :
             status.phase === "running" ? "后台有录音正在处理，当前样本可试听。" : "")}
         </Text>
+        {status.phase === "waiting_user" && status.result && status.questions.length === 0 && (
+          <Button size="sm" disabled={clarifying} onClick={() => void clarify("open")}>
+            {status.pending_questions ? `继续确认（${status.pending_questions}）` : "重试规划"}
+          </Button>
+        )}
+        {status.phase === "waiting_user" && status.questions.length > 0 && (
+          <Stack w="100%" maxW="720px" gap="3" py="2">
+            {status.questions.map((question) => (
+              <chakra.label key={question.id} display="grid" gap="1" fontSize="sm" fontWeight="semibold">
+                <Text>{question.question}</Text>
+                <Text fontSize="xs" color="fg.muted">{question.reason} · 第 {question.attempts}/3 次</Text>
+                <chakra.textarea value={answers[question.id] ?? ""} rows={2} px="3" py="2"
+                  borderWidth="1px" borderRadius="md" fontWeight="normal"
+                  onChange={(event) => setAnswers((current) => ({
+                    ...current, [question.id]: event.target.value,
+                  }))} />
+              </chakra.label>
+            ))}
+            <Flex gap="2">
+              <Button size="sm" disabled={clarifying || !Object.values(answers).some((answer) => answer.trim())}
+                onClick={() => void clarify("submit")}>提交回答</Button>
+              <Button size="sm" variant="outline" disabled={clarifying}
+                onClick={() => void clarify("later")}>稍后回答</Button>
+            </Flex>
+          </Stack>
+        )}
       </Stack>
       <Box flex="1" minH="0" position="relative">
         {previewing ? (
@@ -360,7 +420,8 @@ export default function App({ onBack }: DemoAppProps) {
             {selectedAudio && <chakra.audio key={selectedAudio} src={selectedAudio} aria-label="会议录音"
               controls preload="metadata" w="100%" maxW="520px" />}
           </Center>
-        ) : <DemoReplay key={resultPath ?? "sample"} onBack={onBack} resultPath={resultPath} audioRef={audioRef} />}
+        ) : <DemoReplay key={`${resultPath ?? "sample"}-${status.phase}`} onBack={onBack}
+          resultPath={resultPath} audioRef={audioRef} />}
       </Box>
     </Flex>
   );

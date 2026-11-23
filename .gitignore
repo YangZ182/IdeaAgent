@@ -8,3 +8,6 @@
 /__pycache__/
 /InsightToast-demo/frontend/node_modules/
 /InsightToast-demo/frontend/dist/
+/InsightToast-demo/frontend/public/input.json
+/meeting-samples/
+/WhisperX/whisperx/assets/pytorch_model.bin

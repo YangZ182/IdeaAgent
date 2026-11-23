@@ -4,7 +4,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 from uuid import uuid4
 
 from fastapi import HTTPException
@@ -20,6 +20,14 @@ TRANSCRIPT = {"segments": [
 ]}
 TASK = {"question": "Which dataset has pause annotations?", "reason": "To choose evaluation data",
         "routes": ["pause"], "evidence_ids": [0], "source_type": "web", "query": "public pause dataset"}
+
+
+class CapturingTasks:
+    def __init__(self):
+        self.calls = []
+
+    def add_task(self, function, *args):
+        self.calls.append((function, args))
 
 
 class ResearchWorkflowTests(unittest.TestCase):
@@ -38,6 +46,16 @@ class ResearchWorkflowTests(unittest.TestCase):
                 execute.assert_not_called()
             llm.assert_called_once()
         self.assertTrue(all(not chunk["events"] for chunk in self.chunks))
+
+    def test_planning_prompt_stays_at_idea_and_early_feasibility_level(self):
+        with patch.object(agent, "complete", return_value={"stage": "", "tasks": []}) as llm:
+            agent.plan_research(self.chunks)
+        instruction = llm.call_args.args[0]
+        self.assertIn("组织研究想法并初步确认可行性", instruction)
+        self.assertIn("不询问或检索具体实现细节", instruction)
+        self.assertIn("最多输出5项任务", instruction)
+        self.assertNotIn("实际可用 GPU", instruction)
+        self.assertNotIn("显存要求", instruction)
 
     def test_audio_timeout_has_clear_error(self):
         with patch.object(agent.subprocess, "run", side_effect=subprocess.TimeoutExpired("whisperx", 3600)), \
@@ -99,12 +117,52 @@ class ResearchWorkflowTests(unittest.TestCase):
             }), self.assertRaises(RuntimeError):
                 agent.plan_research(self.chunks)
 
-    def test_default_search_covers_academic_tasks_and_merges_shared_queries(self):
+    def test_user_questions_and_dependencies_remain_pending(self):
+        question = {**TASK, "id": 1, "source_type": "user", "question": "Which GPU can we use?",
+                    "query": "internal GPU inventory"}
+        dependent = {**TASK, "id": 2, "source_type": "academic", "depends_on": [1]}
+        with patch.object(agent, "complete", return_value={"stage": "design", "tasks": [question, dependent]}) as llm, \
+                patch.object(agent, "search_web") as web:
+            plan = agent.plan_research(self.chunks)
+            self.assertEqual([task.query for task in plan.tasks], ["", ""])
+            self.assertTrue(agent.generate_result(self.folder, self.chunks, plan))
+        web.assert_not_called()
+        llm.assert_called_once()
+        tasks = json.loads((self.folder / "research.json").read_text(encoding="utf-8"))["tasks"]
+        self.assertEqual([task["status"] for task in tasks], ["waiting_user", "waiting_dependency"])
+        self.assertEqual(tasks[1]["depends_on"], [1])
+        report = (self.folder / "report.md").read_text(encoding="utf-8")
+        self.assertIn(question["question"], report)
+        self.assertIn("阶段性结果", report)
+
+    def test_duplicate_tasks_preserve_dependency_references(self):
+        first = {**TASK, "id": 1}
+        duplicate = {**TASK, "id": 2, "routes": ["button"]}
+        dependent = {**TASK, "id": 3, "source_type": "user", "question": "Which route should we choose?",
+                     "query": "", "depends_on": [2]}
+        with patch.object(agent, "complete", return_value={"stage": "design", "tasks": [first, duplicate, dependent]}):
+            plan = agent.plan_research(self.chunks)
+        self.assertEqual([task.id for task in plan.tasks], [1, 3])
+        self.assertEqual(plan.tasks[0].routes, ["pause", "button"])
+        self.assertEqual(plan.tasks[1].depends_on, [1])
+
+    def test_invalid_task_dependencies_rejected(self):
+        for tasks in [
+            [{**TASK, "id": 1, "depends_on": [99]}],
+            [{**TASK, "id": 1, "depends_on": [1]}],
+            [{**TASK, "id": 1, "depends_on": [2]}, {**TASK, "id": 2, "depends_on": [1]}],
+            [{**TASK, "id": 1}, {**TASK, "id": 1}],
+        ]:
+            with self.subTest(tasks=tasks), patch.object(agent, "complete", return_value={
+                "stage": "design", "tasks": tasks,
+            }), self.assertRaises(RuntimeError):
+                agent.plan_research(self.chunks)
+
+    def test_search_covers_academic_tasks_and_merges_shared_queries(self):
         academic = {**TASK, "source_type": "academic", "evidence_ids": [1]}
         web = {**TASK, "query": "another dataset"}
         source = {"id": "paper", "url": "https://example.org/paper", "summary": "Evidence"}
-        with patch.dict(agent.os.environ, {"SCHOLARQA_URL": ""}), \
-                patch.object(agent, "complete", return_value={"stage": "design", "tasks": [academic, TASK, web]}), \
+        with patch.object(agent, "complete", return_value={"stage": "design", "tasks": [academic, TASK, web]}), \
                 patch.object(agent, "search_web", return_value=[source]) as search:
             plan = agent.plan_research(self.chunks)
             self.assertEqual(len(plan.tasks), 2)
@@ -114,25 +172,122 @@ class ResearchWorkflowTests(unittest.TestCase):
         self.assertEqual(result["status"], "done")
         self.assertEqual(result["sources"], [source])
 
-    def test_scholarqa_contract(self):
-        task = agent.ResearchTask.model_validate({**TASK, "source_type": "academic"})
-        started = Mock()
-        started.json.return_value = {"task_id": "123", "task_result": None}
-        completed = Mock()
-        completed.json.return_value = {"task_result": {"sections": [{
-            "text": "Comparison", "citations": [
-                {"paper": {"corpus_id": 13756489, "title": "Paper"}, "snippets": ["Passage"]},
-            ],
-        }]}}
-        with patch.dict(agent.os.environ, {"SCHOLARQA_URL": "http://localhost:8000/query_corpusqa"}), \
-                patch.object(agent.requests, "post", side_effect=[started, completed]) as post, \
-                patch.object(agent, "sleep"):
-            result = agent.execute_task(task)
-        self.assertEqual(post.call_args.kwargs["json"]["task_id"], "123")
-        self.assertFalse(post.call_args.kwargs["json"]["opt_in"])
-        self.assertEqual(result["status"], "done")
-        self.assertEqual(result["answer"], "Comparison")
-        self.assertEqual(result["sources"][0]["summary"], "Passage")
+    def test_web_and_academic_tasks_use_deepseek_search(self):
+        source = {"title": "Paper", "url": "https://example.org/paper", "snippet": "Evidence"}
+        for source_type in ("web", "academic"):
+            with self.subTest(source_type=source_type), patch.object(
+                agent, "deepseek", return_value={"results": [source]}
+            ) as deepseek:
+                task = agent.ResearchTask.model_validate({**TASK, "source_type": source_type})
+                result = agent.execute_task(task)
+            deepseek.assert_called_once_with("/v1/tools/search", {"query": TASK["query"]})
+            self.assertEqual(result["status"], "done")
+            self.assertEqual(result["sources"][0]["summary"], source["snippet"])
+
+    def test_process_pauses_every_search_for_user_questions(self):
+        data = self.folder / "data"
+        result = data / str(uuid4())
+        result.mkdir(parents=True)
+        question = agent.ResearchTask.model_validate({
+            **TASK, "id": 1, "source_type": "user", "question": "Which GPU can we use?", "query": "",
+        })
+        public = agent.ResearchTask.model_validate({**TASK, "id": 2})
+        plan = agent.ResearchPlan(stage="design", tasks=[question, public])
+        with patch.object(agent, "DATA_DIR", data), patch.object(agent, "job", {
+            "phase": "running", "message": "", "result": result.name,
+        }), patch.object(agent, "transcribe", return_value=self.chunks), \
+                patch.object(agent, "plan_research", return_value=plan), \
+                patch.object(agent, "generate_result") as generate:
+            agent.process(result, None)
+        generate.assert_not_called()
+        latest = agent.read_json(data / "latest.json", {})
+        self.assertEqual(latest["phase"], "waiting_user")
+        self.assertEqual(latest["result"], result.name)
+        self.assertEqual(agent.read_json(result / "draft_plan.json", {})["questions"][0]["attempts"], 0)
+        self.assertEqual(agent.read_json(result / "user_answers.json", {}), {"answers": []})
+        self.assertTrue((result / "input.json").is_file())
+
+    def test_open_is_idempotent_and_third_later_resumes(self):
+        data = self.folder / "data"
+        result_id = uuid4()
+        result = data / str(result_id)
+        result.mkdir(parents=True)
+        state = {"plan": None, "open_ids": [], "questions": [{
+            "id": 1, "question": "Which GPU can we use?", "reason": "Choose a model",
+            "attempts": 0, "defaulted": False,
+        }]}
+        agent.save_json(result / "draft_plan.json", state)
+        agent.save_json(result / "user_answers.json", {"answers": []})
+        agent.save_json(data / "latest.json", {
+            "result": result.name, "phase": "waiting_user", "message": "Waiting",
+        })
+        queued = CapturingTasks()
+        with patch.object(agent, "DATA_DIR", data), patch.object(agent, "job", {
+            "phase": "waiting_user", "message": "", "result": result.name,
+        }):
+            open_action = agent.ClarificationAction(action="open")
+            later = agent.ClarificationAction(action="later")
+            agent.update_clarifications(result_id, open_action, queued, x_idea_agent="1")
+            agent.update_clarifications(result_id, open_action, queued, x_idea_agent="1")
+            self.assertEqual(agent.clarification_state(result)["questions"][0]["attempts"], 1)
+            agent.update_clarifications(result_id, later, queued, x_idea_agent="1")
+            for _ in range(2):
+                agent.update_clarifications(result_id, open_action, queued, x_idea_agent="1")
+                agent.update_clarifications(result_id, later, queued, x_idea_agent="1")
+        question = agent.clarification_state(result)["questions"][0]
+        self.assertEqual(question["attempts"], 3)
+        self.assertTrue(question["defaulted"])
+        self.assertEqual(queued.calls, [(agent.resume_research, (result,))])
+        self.assertEqual(agent.read_json(data / "latest.json", {})["phase"], "running")
+
+    def test_answers_are_saved_separately_before_resume(self):
+        data = self.folder / "data"
+        result_id = uuid4()
+        result = data / str(result_id)
+        result.mkdir(parents=True)
+        agent.save_json(result / "draft_plan.json", {"plan": None, "open_ids": [], "questions": [{
+            "id": 1, "question": "Which GPU can we use?", "reason": "Choose a model",
+            "attempts": 0, "defaulted": False,
+        }]})
+        agent.save_json(result / "user_answers.json", {"answers": []})
+        agent.save_json(data / "latest.json", {
+            "result": result.name, "phase": "waiting_user", "message": "Waiting",
+        })
+        queued = CapturingTasks()
+        with patch.object(agent, "DATA_DIR", data), patch.object(agent, "job", {
+            "phase": "waiting_user", "message": "", "result": result.name,
+        }):
+            agent.update_clarifications(
+                result_id, agent.ClarificationAction(action="open"), queued, x_idea_agent="1",
+            )
+            agent.update_clarifications(result_id, agent.ClarificationAction(
+                action="submit", answers=[agent.ClarificationAnswer(id=1, answer="RTX 4090")],
+            ), queued, x_idea_agent="1")
+        saved = agent.user_answers(result)["answers"]
+        self.assertEqual(saved, [{"id": 1, "question": "Which GPU can we use?", "answer": "RTX 4090"}])
+        self.assertEqual(queued.calls, [(agent.resume_research, (result,))])
+
+    def test_resume_replans_with_answers_then_generates_once(self):
+        data = self.folder / "data"
+        result = data / str(uuid4())
+        result.mkdir(parents=True)
+        agent.save_json(result / "audio.json", TRANSCRIPT)
+        agent.save_json(result / "draft_plan.json", {"plan": None, "open_ids": [], "questions": [{
+            "id": 1, "question": "Which GPU can we use?", "reason": "Choose a model",
+            "attempts": 1, "defaulted": False,
+        }]})
+        answers = [{"id": 1, "question": "Which GPU can we use?", "answer": "RTX 4090"}]
+        agent.save_json(result / "user_answers.json", {"answers": answers})
+        plan = agent.ResearchPlan(stage="design", tasks=[agent.ResearchTask.model_validate({**TASK, "id": 1})])
+        with patch.object(agent, "DATA_DIR", data), patch.object(agent, "job", {
+            "phase": "running", "message": "", "result": result.name,
+        }), patch.object(agent, "plan_research", return_value=plan) as planning, \
+                patch.object(agent, "generate_result", return_value=False) as generate, \
+                patch.object(agent, "refresh_speaker_matches"):
+            agent.resume_research(result)
+        planning.assert_called_once_with(self.chunks, answers, [], True)
+        generate.assert_called_once()
+        self.assertEqual(agent.read_json(data / "latest.json", {})["phase"], "done")
 
 
 class SpeakerWorkflowTests(unittest.TestCase):
