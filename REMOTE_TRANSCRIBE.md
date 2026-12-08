@@ -36,6 +36,8 @@ docker run --gpus all -d --name ideaagent-transcribe \
   ideaagent-transcribe
 ```
 
+阿里云 GPU 实例可改用 `aliyun-setup.sh` 一键完成：驱动检查、Docker 与 nvidia-container-toolkit 安装、`docker compose up` 构建启动；用法见脚本开头注释（注意用 `sudo -E bash aliyun-setup.sh` 以保留 `HF_TOKEN` 环境变量）。
+
 `--gpus all` 需要宿主机装好 NVIDIA 驱动与 nvidia-container-toolkit。缓存统一落在容器 `/models`（`HF_HOME` / `TORCH_HOME` / `NLTK_DATA` 已指向其子目录），挂载命名卷后重建容器也能保留权重。
 
 ## 运行方式二：裸机
