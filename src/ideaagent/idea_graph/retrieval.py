@@ -3,6 +3,10 @@
 import networkx as nx
 
 
+def _order(seeds, expanded, direct, limit):
+    return list(dict.fromkeys([*seeds, *expanded, *direct]))[:limit]
+
+
 def retrieve(cards, edges, direct_ids, intent="neutral", limit=5):
     indexed = {card["meeting_id"]: card for card in cards}
     direct = list(dict.fromkeys(value for value in direct_ids if value in indexed))[:limit]
@@ -25,10 +29,12 @@ def retrieve(cards, edges, direct_ids, intent="neutral", limit=5):
         return result
     scores = nx.pagerank(graph, alpha=0.85, personalization={seed: 1 / len(seeds) for seed in seeds}, weight="query_weight")
     expanded = sorted(reachable - set(seeds), key=lambda key: (-scores[key], key))
-    selected = list(dict.fromkeys([*seeds, *expanded, *direct]))[:limit]
+    selected = _order(seeds, expanded, direct, limit)
     paths = {}
     for target in selected:
         candidates = [nx.shortest_path(graph, seed, target) for seed in seeds if nx.has_path(graph, seed, target)]
         if candidates:
             paths[target] = min(candidates, key=lambda path: (len(path), path))
-    return {**result, "selected_ids": selected, "scores": scores, "paths": paths}
+    return {**result, "selected_ids": selected,
+            "scores": {key: value for key, value in scores.items() if key in reachable},
+            "paths": paths}

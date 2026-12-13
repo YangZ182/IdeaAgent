@@ -5,6 +5,8 @@ from itertools import combinations
 
 from .relations import PROMPT_VERSION, judge_pair
 
+RETRIEVAL_BONUS = False
+
 
 class GraphStore:
     def __init__(self, meeting_store):
@@ -32,6 +34,12 @@ class GraphStore:
                     prompt_version TEXT NOT NULL, edges_json TEXT NOT NULL,
                     PRIMARY KEY(source_meeting_id,first_id,second_id)
                 );
+                CREATE TABLE IF NOT EXISTS idea_graph_pair_candidates (
+                    first_id TEXT NOT NULL, second_id TEXT NOT NULL,
+                    first_hash TEXT NOT NULL, second_hash TEXT NOT NULL,
+                    prompt_version TEXT NOT NULL,
+                    PRIMARY KEY(first_id,second_id,first_hash,second_hash,prompt_version)
+                );
             ''')
 
     @staticmethod
@@ -39,10 +47,15 @@ class GraphStore:
         first, second = sorted((first, second), key=lambda card: card["meeting_id"])
         return (first["meeting_id"], second["meeting_id"], first["content_hash"], second["content_hash"], PROMPT_VERSION)
 
-    def ensure_relations(self, cards, complete):
-        for first, second in combinations(cards, 2):
+    def ensure_relations(self, cards, complete, pairs=None):
+        prefiltered = bool(pairs)
+        if not pairs:
+            pairs = combinations(cards, 2)
+        for first, second in pairs:
             key = self._key(first, second)
             with self.meetings.connect() as db:
+                if prefiltered:
+                    db.execute("INSERT OR IGNORE INTO idea_graph_pair_candidates VALUES (?,?,?,?,?)", key)
                 cached = db.execute('''SELECT 1 FROM idea_graph_pair_decisions WHERE
                     first_id=? AND second_id=? AND first_hash=? AND second_hash=? AND prompt_version=?''', key).fetchone()
             if cached is None:
@@ -78,9 +91,11 @@ class GraphStore:
                 continue
             key = (row["first_id"], row["second_id"], row["first_hash"], row["second_hash"])
             counts = increments.get(key, {})
-            bonus = 0.10 * counts.get("co_mention", 0) + min(0.10, 0.02 * counts.get("co_retrieval", 0))
+            bonus = 0.10 * counts.get("co_mention", 0)
+            if RETRIEVAL_BONUS:
+                bonus += min(0.10, 0.02 * counts.get("co_retrieval", 0))
             for edge in json.loads(row["edges_json"]):
-                found[(edge["source_id"], edge["target_id"])] = {**edge, "weight": edge["base_weight"] + bonus}
+                found[(edge["source_id"], edge["target_id"])] = {**edge, "weight": min(1.0, edge["base_weight"] + bonus)}
         return list(found.values())
 
     def replace_feedback(self, meeting_id, cards, selected_ids, mentions, complete=None):
@@ -128,3 +143,4 @@ class GraphStore:
         db.execute("DELETE FROM idea_graph_feedback WHERE meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
         db.execute("DELETE FROM idea_graph_pair_decisions WHERE source_meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
         db.execute("DELETE FROM idea_graph_meeting_relations WHERE source_meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
+        db.execute("DELETE FROM idea_graph_pair_candidates WHERE first_id=? OR second_id=?", (value, value))

@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 from datetime import datetime
+from itertools import combinations
 from pathlib import Path
 from threading import Lock
 from typing import TYPE_CHECKING, Annotated, Any, Literal
@@ -64,6 +65,7 @@ from ideaagent.idea_cards.store import CardStore
 from ideaagent.idea_graph.store import GraphStore
 from ideaagent.idea_graph.relations import detect_mentions, detect_intent
 from ideaagent.idea_graph.retrieval import retrieve
+from ideaagent.idea_graph.prefilter import rank_pairs
 
 
 class OrganizerService:
@@ -289,10 +291,6 @@ class OrganizerService:
         plan.history_ids = [item["id"] for item in selected]
         snapshot_candidates = list(by_id.values())
         self.memory.save_context(meeting_id, snapshot_candidates, plan.history_ids)
-        self.pipeline.replace_json(folder / "history_context.json", {
-            "candidates": snapshot_candidates, "selected_ids": plan.history_ids, "people": people,
-            "graph": graph_snapshot, "limits": {"selected": 5, "characters": 12000},
-        })
         self.store.update_meeting(meeting_id, "processing", "正在检索并生成会后简报…")
         revision = self.store.meeting(meeting_id)["revision"] + 1
         partial = self.pipeline.generate_result(
@@ -304,13 +302,21 @@ class OrganizerService:
         try:
             card = self.cards.load(meeting_id, revision=revision)
             all_cards = graph_cards + ([card] if card and card.get("idea") else [])
-            self.graph.ensure_relations(all_cards, self.pipeline.complete)
+            pairs = rank_pairs(all_cards)
+            total = len(list(combinations(all_cards, 2)))
+            graph_snapshot["pair_counts"] = {"selected": len(pairs), "total": total}
+            graph_snapshot["prefiltered"] = len(pairs) < total
+            self.graph.ensure_relations(all_cards, self.pipeline.complete, pairs=pairs)
             if not partial:
                 mentions = detect_mentions(graph_cards, chunks, self.pipeline.complete)
                 self.graph.replace_feedback(meeting_id, graph_cards, plan.history_ids, mentions,
                                             complete=self.pipeline.complete)
         except Exception:
             logging.getLogger(__name__).exception("Graph update incomplete; saved report remains available")
+        self.pipeline.replace_json(folder / "history_context.json", {
+            "candidates": snapshot_candidates, "selected_ids": plan.history_ids, "people": people,
+            "graph": graph_snapshot, "limits": {"selected": 5, "characters": 12000},
+        })
         return ("draft", "报告已保存；部分检索未完成，请检查。") if partial else (
             "draft", "报告已保存。")
 

@@ -3,7 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from uuid import uuid4
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
@@ -27,6 +27,7 @@ class IdeaGraphTests(unittest.TestCase):
                            (value, value, "", f"2026-01-{index+1:02d}", ""))
         self.edge = {"source_id": self.ids[0], "target_id": self.ids[1], "relation": "objection", "base_weight": 0.6, "reason": "constraint"}
 
+    @patch("ideaagent.idea_graph.store.RETRIEVAL_BONUS", True)
     def test_cache_feedback_restart_versions_and_time(self):
         complete = Mock(return_value={"edges": [self.edge]})
         self.graph.ensure_relations(self.cards[:2], complete)
@@ -45,6 +46,7 @@ class IdeaGraphTests(unittest.TestCase):
         changed = [{**card, "content_hash": "changed"} for card in self.cards]
         self.assertEqual(reopened.edges(changed, "2026-02-01"), [])
 
+    @patch("ideaagent.idea_graph.store.RETRIEVAL_BONUS", True)
     def test_empty_decisions_and_retrieval_cap_delete(self):
         complete = Mock(return_value={"edges": []})
         self.graph.ensure_relations(self.cards[:2], complete)
@@ -140,6 +142,33 @@ class IdeaGraphTests(unittest.TestCase):
         self.assertEqual(set(json.loads(rows[0]["evidence_json"])["card_ids"]), set(self.ids[:3]))
         group["evidence"].pop()
         self.assertEqual(detect_mentions(self.cards, chunks, Mock(return_value={"mentions": [group]})), [])
+
+    def test_dependency_relation_accepted(self):
+        edge = {**self.edge, "relation": "dependency"}
+        result = judge_pair(self.cards[0], self.cards[1], Mock(return_value={"edges": [edge]}))
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["relation"], "dependency")
+
+    def test_unknown_relation_rejected(self):
+        edge = {**self.edge, "relation": "unrelated"}
+        with self.assertRaises(ValueError):
+            judge_pair(self.cards[0], self.cards[1], Mock(return_value={"edges": [edge]}))
+
+    def test_weight_capped_at_one(self):
+        strong = {**self.edge, "base_weight": 0.95}
+        self.graph.ensure_relations(self.cards[:2], Mock(return_value={"edges": [strong]}))
+        mention = [{"source_id": self.ids[0], "target_id": self.ids[1], "evidence": []}]
+        self.graph.replace_feedback(self.ids[3], self.cards, [], mention)
+        self.graph.replace_feedback(self.ids[4], self.cards, [], mention)
+        self.assertEqual(self.graph.edges(self.cards, "2026-02-01")[0]["weight"], 1.0)
+
+    def test_retrieval_bonus_disabled_by_default(self):
+        self.graph.ensure_relations(self.cards[:2], Mock(return_value={"edges": [self.edge]}))
+        self.graph.replace_feedback(self.ids[3], self.cards, self.ids[:2], [])
+        self.assertAlmostEqual(self.graph.edges(self.cards, "2026-02-01")[0]["weight"], 0.6)
+        mention = [{"source_id": self.ids[0], "target_id": self.ids[1], "evidence": []}]
+        self.graph.replace_feedback(self.ids[4], self.cards, self.ids[:2], mention)
+        self.assertAlmostEqual(self.graph.edges(self.cards, "2026-02-01")[0]["weight"], 0.7)
 
 if __name__ == "__main__":
     unittest.main()

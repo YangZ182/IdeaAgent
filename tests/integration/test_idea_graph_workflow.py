@@ -119,6 +119,19 @@ class IdeaGraphWorkflowTests(unittest.TestCase):
         self.pipeline.generate_result.assert_not_called()
         feedback.assert_not_called()
 
+    def test_prefilter_bounds_judging_for_21_cards(self):
+        from ideaagent.idea_graph.prefilter import rank_pairs
+        cards = [{"meeting_id": f"card-{index:02d}", "idea": f"research proposal number {index}",
+                  "content_hash": f"hash-{index}"} for index in range(21)]
+        pairs = rank_pairs(cards, limit=8)
+        self.assertLessEqual(len(pairs), 84)
+        complete = Mock(return_value={"edges": []})
+        self.service.graph.ensure_relations(cards, complete, pairs=pairs)
+        self.assertLessEqual(complete.call_count, 84)
+        self.assertEqual(complete.call_count, len(pairs))
+        with self.store.connect() as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM idea_graph_pair_candidates").fetchone()[0], len(pairs))
+
 
 if __name__ == "__main__":
     unittest.main()
