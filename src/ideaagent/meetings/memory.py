@@ -249,6 +249,26 @@ class MemoryStore:
             result.append(row)
         return result
 
+    def graph_candidates(self, meeting_id, cards):
+        current = self.store.meeting(meeting_id)
+        excluded = set(json.loads(current["excluded_history"]))
+        with self.store.connect() as db:
+            rows = db.execute("""SELECT m.id,m.title,m.created_at,m.revision,n.version
+                FROM meetings m LEFT JOIN meeting_memories n ON n.meeting_id=m.id
+                WHERE m.id<>? AND m.created_at<? AND m.status IN ('draft','published')
+                AND m.stale=0 ORDER BY m.created_at,m.id""",
+                (meeting_id, current["created_at"])).fetchall()
+        result = []
+        for row in rows:
+            if row["id"] in excluded:
+                continue
+            card = cards.load(row["id"], revision=row["revision"],
+                              legacy_folder=self.store.meeting_folder(row["id"]))
+            if card and card.get("idea"):
+                result.append({**card, **dict(row), "summary": card["idea"],
+                               "version": row["version"] or row["revision"]})
+        return result
+
     def save_memory(self, meeting_id, plan, chunks):
         indexed = {chunk["chunk_index"]: chunk for chunk in chunks}
         items = []
@@ -280,4 +300,6 @@ class MemoryStore:
                 (meeting_id,)).fetchall()
         snapshot = self.pipeline.read_json(self.store.meeting_folder(meeting_id) / "history_context.json", {})
         summaries = {item["id"]: item["summary"] for item in snapshot.get("candidates", [])}
+        order = {value: index for index, value in enumerate(snapshot.get("selected_ids", []))}
+        rows = sorted(rows, key=lambda row: (order.get(row["source_id"], len(order)), row["source_id"]))
         return [{**dict(row), "summary": summaries.get(row["source_id"], "")} for row in rows]

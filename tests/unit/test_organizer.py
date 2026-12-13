@@ -150,7 +150,7 @@ class OrganizerServiceTests(unittest.TestCase):
         self.assertEqual(self.store.meeting(imported["meeting_id"])["source_type"], "upload")
 
     def test_legacy_sources_restore_default_sample_names_and_preserve_renames(self):
-        self.service.samples.mkdir()
+        self.service.samples.mkdir(parents=True)
         (self.service.samples / "AMI IS1008a.m4a").touch()
         sample = self.store.create_meeting("会议 2026-12-01 17:08:15", "AMI IS1008a.m4a")
         custom = self.store.create_meeting("自定义名称", "AMI IS1008a.m4a")

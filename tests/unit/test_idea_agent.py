@@ -34,7 +34,11 @@ class ResearchWorkflowTests(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
-        self.folder = Path(folder.name)
+        self.folder = Path(folder.name) / str(uuid4())
+        self.folder.mkdir()
+        data_patch = patch.object(agent, "DATA_DIR", Path(folder.name))
+        data_patch.start()
+        self.addCleanup(data_patch.stop)
         agent.save_json(self.folder / "audio.json", TRANSCRIPT)
         self.chunks = agent.load_transcript(self.folder / "audio.json")
 
@@ -122,7 +126,7 @@ class ResearchWorkflowTests(unittest.TestCase):
         self.assertIn(source["url"], report)
         self.assertTrue(report.startswith("# 主动提示与手动提示的路线比较\n"))
         report_json = json.loads((self.folder / "report.json").read_text(encoding="utf-8"))
-        self.assertEqual(report_json["idea"], "围绕暂停与按钮触发设计可比较的主动提示实验。")
+        self.assertEqual(agent.CardStore(agent.DATA_DIR / "runtime").idea(self.folder.name), "围绕暂停与按钮触发设计可比较的主动提示实验。")
         self.assertEqual(report_json["report_markdown"], report)
         card = self.chunks[0]["events"][1]["data"]["insight"]
         self.assertEqual(card["title"], "讨论总结")

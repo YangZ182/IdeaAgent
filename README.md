@@ -221,3 +221,20 @@ $adb = 'D:\projects\IdeaAgent\.tools\android-platform-tools-usb\scrcpy-win64-v3.
 | AMI IS1008a.m4a | 15:44 | 产品设计场景 | [WAV](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IS1008a.Mix-Headset.wav) |
 | AMI IS1009a.m4a | 13:59 | 产品设计场景 | [WAV](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/IS1009a.Mix-Headset.wav) |
 | AMI TS3010a.m4a | 17:21 | 产品设计场景 | [WAV](https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/TS3010a.Mix-Headset.wav) |
+
+## Idea Cards 与 Idea Graph
+
+短 Idea 生成与存储位于 `src/ideaagent/idea_cards`，关系判断、SQLite 反馈和 NetworkX 3.6.1 有向加权 PPR 位于 `src/ideaagent/idea_graph`。会议编排负责调用两个模块。
+
+每场卡片独立保存到 `.idea-agent/runtime/idea_cards/<meeting_id>.json`，记录报告修订号和文本哈希。现有详情、报告 JSON 下载和发布快照提供对应的 Idea。旧报告内嵌的 Idea 可兼容读取并由既有迁移入口导入。
+
+召回使用直接排序前两张有效卡作为等权种子，图可扩展到组织者全库中通过时间、状态和手动排除过滤的历史卡，最多采用五张。找旧质疑或验证方法时，对应关系的查询权重乘二。本场的历史快照记录实际采用的卡片与图路径。
+
+会后反馈按来源会议和卡片对保存。局部讨论中有双方原话依据的共同提及每场增加 0.10，共同进入报告上下文的卡片每场增加 0.02，后者累计上限 0.10。同场采用较强信号，重跑覆盖本场记录，后续会议才使用这些增量。图数据保存在原有 SQLite 中。
+
+持续回归在项目解释器下运行。
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests\unit -t .
+.\.venv\Scripts\python.exe -m unittest discover -s tests\integration -t .
+```

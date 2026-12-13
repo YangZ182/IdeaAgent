@@ -70,6 +70,19 @@ class MigrationTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
+    def test_migration_extracts_legacy_idea_without_model_calls(self):
+        from ideaagent.idea_cards import CardStore
+        source = self.root_source / self.root_report / "report.json"
+        source.write_text(json.dumps({"idea": "A reusable research idea", "report_markdown": "# Draft"}), encoding="utf-8")
+        plan = build_plan(self.root_source, self.subapp, self.target)
+        self.assertFalse(self.target.exists())
+        apply_plan(plan, self.subapp, self.target)
+        cards = CardStore(self.target)
+        self.assertEqual(cards.idea(self.root_report, 0), "A reusable research idea")
+        original = cards._path(self.root_report).read_bytes()
+        apply_plan(plan, self.subapp, self.target)
+        self.assertEqual(cards._path(self.root_report).read_bytes(), original)
+
     def test_preview_is_read_only_and_apply_is_idempotent(self):
         source_hash, _ = manifest(self.subapp / "meetings" / self.sub_meeting)
         plan = build_plan(self.root_source, self.subapp, self.target)

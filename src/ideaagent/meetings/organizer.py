@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 import shutil
@@ -59,12 +60,20 @@ class PublishInput(BaseModel):
     acknowledge_history: bool = False
 
 
+from ideaagent.idea_cards.store import CardStore
+from ideaagent.idea_graph.store import GraphStore
+from ideaagent.idea_graph.relations import detect_mentions, detect_intent
+from ideaagent.idea_graph.retrieval import retrieve
+
+
 class OrganizerService:
     def __init__(self, root: Path, pipeline: Any, store: MeetingStore, memory: MemoryStore):
         self.root = root
         self.pipeline = pipeline
         self.store = store
         self.memory = memory
+        self.cards = CardStore(store.data_dir)
+        self.graph = GraphStore(store)
         self.samples = root / "data" / "datasets"
         self.restore_meeting_sources()
         self.process_lock = Lock()
@@ -104,6 +113,7 @@ class OrganizerService:
                 raise HTTPException(404, "找不到这场会议。")
             if meeting["processing_token"] or meeting["status"] in {"processing", "running", "recording", "finalizing"}:
                 raise HTTPException(409, "会议正在处理，请完成后再删除。")
+            self.graph.delete_meeting(meeting_id, db=db)
             self.memory.invalidate(db, [meeting_id])
             db.execute("DELETE FROM context_uses WHERE source_id=?", (meeting_id,))
             db.execute("DELETE FROM voice_samples WHERE meeting_id=?", (meeting_id,))
@@ -111,6 +121,7 @@ class OrganizerService:
             db.execute("DELETE FROM meetings WHERE id=?", (meeting_id,))
             if folder.is_dir():
                 shutil.rmtree(folder)
+        self.cards.delete(meeting_id)
 
     @staticmethod
     def save_upload(upload: UploadFile, target: Path) -> None:
@@ -225,6 +236,12 @@ class OrganizerService:
         self.store.update_meeting(meeting_id, "processing", "正在匹配人物并读取相关历史…")
         people = self.memory.identify(meeting_id, chunks)
         candidates = self.memory.candidates(meeting_id)
+        for candidate in candidates:
+            source = self.store.meeting(candidate["id"])
+            idea = self.cards.idea(candidate["id"], revision=source["revision"],
+                                   legacy_folder=self.store.meeting_folder(candidate["id"]))
+            if idea:
+                candidate["summary"] = idea
         answers, defaults, known = self._answers_and_defaults(meeting_id)
         plan = self.pipeline.plan_research(
             chunks, answers, defaults,
@@ -249,14 +266,51 @@ class OrganizerService:
             )
             self.memory.save_memory(meeting_id, plan, chunks)
             self.memory.save_context(meeting_id, candidates, plan.history_ids)
-        selected = [item for item in candidates if item["id"] in plan.history_ids]
+        by_id = {item["id"]: item for item in candidates}
+        selected_ids = list(plan.history_ids)
+        graph_cards = self.memory.graph_candidates(meeting_id, self.cards)
+        graph_snapshot = {}
+        try:
+            if graph_cards and selected_ids:
+                current = self.store.meeting(meeting_id)
+                intent = "neutral"
+                try:
+                    intent = detect_intent(chunks, self.pipeline.complete)
+                except Exception:
+                    logging.getLogger(__name__).exception("Query intent unavailable; using neutral graph weights")
+                graph_snapshot = retrieve(graph_cards, self.graph.edges(graph_cards, current["created_at"]),
+                                          selected_ids, intent=intent)
+                if graph_snapshot["seeds"] and graph_snapshot["paths"]:
+                    selected_ids = graph_snapshot["selected_ids"]
+                by_id.update({card["id"]: card for card in graph_cards})
+        except Exception:
+            logging.getLogger(__name__).exception("Graph retrieval unavailable; using direct history")
+        selected = [by_id[value] for value in selected_ids if value in by_id]
+        plan.history_ids = [item["id"] for item in selected]
+        snapshot_candidates = list(by_id.values())
+        self.memory.save_context(meeting_id, snapshot_candidates, plan.history_ids)
+        self.pipeline.replace_json(folder / "history_context.json", {
+            "candidates": snapshot_candidates, "selected_ids": plan.history_ids, "people": people,
+            "graph": graph_snapshot, "limits": {"selected": 5, "characters": 12000},
+        })
         self.store.update_meeting(meeting_id, "processing", "正在检索并生成会后简报…")
+        revision = self.store.meeting(meeting_id)["revision"] + 1
         partial = self.pipeline.generate_result(
-            folder, chunks, plan, history=selected,
+            folder, chunks, plan, history=selected, card_store=self.cards, report_revision=revision,
             progress=lambda phase, message: self.store.update_meeting(meeting_id, phase, message),
         )
         with self.store.connect() as db:
-            db.execute("UPDATE meetings SET stale=0,revision=revision+1 WHERE id=?", (meeting_id,))
+            db.execute("UPDATE meetings SET stale=0,revision=? WHERE id=?", (revision, meeting_id))
+        try:
+            card = self.cards.load(meeting_id, revision=revision)
+            all_cards = graph_cards + ([card] if card and card.get("idea") else [])
+            self.graph.ensure_relations(all_cards, self.pipeline.complete)
+            if not partial:
+                mentions = detect_mentions(graph_cards, chunks, self.pipeline.complete)
+                self.graph.replace_feedback(meeting_id, graph_cards, plan.history_ids, mentions,
+                                            complete=self.pipeline.complete)
+        except Exception:
+            logging.getLogger(__name__).exception("Graph update incomplete; saved report remains available")
         return ("draft", "报告已保存；部分检索未完成，请检查。") if partial else (
             "draft", "报告已保存。")
 
@@ -356,7 +410,7 @@ class OrganizerService:
         markdown = report_json.get("report_markdown", "") if isinstance(report_json, dict) else ""
         if not isinstance(markdown, str) or not markdown:
             markdown = (folder / "report.md").read_text(encoding="utf-8") if (folder / "report.md").is_file() else ""
-        idea = report_json.get("idea") if isinstance(report_json, dict) else None
+        idea = self.cards.idea(meeting_id, revision=meeting["revision"], legacy_folder=folder)
         if not isinstance(idea, str):
             idea = None
         batch = self.store.pending_batch(meeting_id)
@@ -470,7 +524,11 @@ def create_router(service: OrganizerService) -> APIRouter:
         folder = service.store.meeting_folder(meeting_id)
         path = folder / "report.json"
         if path.is_file():
-            return FileResponse(path, media_type="application/json", filename="report.json")
+            payload = service.pipeline.read_json(path, {})
+            meeting = service.store.meeting(meeting_id)
+            payload["idea"] = service.cards.idea(str(meeting_id), revision=meeting["revision"], legacy_folder=folder)
+            return Response(json.dumps(payload, ensure_ascii=False), media_type="application/json",
+                            headers={"Content-Disposition": 'attachment; filename="report.json"'})
         markdown_path = folder / "report.md"
         if not markdown_path.is_file():
             raise HTTPException(404, "报告尚未生成。")
@@ -530,7 +588,7 @@ def create_router(service: OrganizerService) -> APIRouter:
         markdown = report_json.get("report_markdown", "") if isinstance(report_json, dict) else ""
         if not isinstance(markdown, str) or not markdown:
             markdown = report.read_text(encoding="utf-8")
-        idea = report_json.get("idea") if isinstance(report_json, dict) else None
+        idea = service.cards.idea(str(meeting_id), revision=meeting["revision"], legacy_folder=folder)
         if not isinstance(idea, str):
             idea = None
         payload = service.report_payload(meeting, chunks, markdown, idea)

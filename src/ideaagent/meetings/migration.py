@@ -13,6 +13,7 @@ from uuid import NAMESPACE_URL, UUID, uuid5
 
 from .store import MeetingStore, iso_now
 from .memory import MemoryStore
+from ideaagent.idea_cards import CardStore
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -192,6 +193,14 @@ def apply_plan(plan: dict, subapp_source: Path, target: Path) -> dict:
                 record["source_id"], meeting_id, record["manifest_hash"], iso_now()))
         occupied.add(meeting_id)
         completed.append(meeting_id)
+    cards = CardStore(target)
+    for record in plan["records"]:
+        meeting_id = id_by_source_key[record["source_key"]]
+        meeting = store.meeting(meeting_id)
+        if not cards._path(meeting_id).exists():
+            card = cards.load(meeting_id, meeting["revision"], store.meeting_folder(meeting_id))
+            if card:
+                cards.save(meeting_id, meeting["revision"], card)
     subapp_map = {record["source_id"]: id_by_source_key[record["source_key"]]
                   for record in plan["records"] if record["source"] == "subapp"}
     copy_subapp_relations(subapp_source / "insighttoast.sqlite3", store, subapp_map)
