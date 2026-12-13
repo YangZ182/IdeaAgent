@@ -92,7 +92,10 @@ class GraphStore:
         for mention in mentions:
             first, second = sorted((mention["source_id"], mention["target_id"]))
             if first in indexed and second in indexed and first != second:
-                events[(first, second)] = ("co_mention", mention["evidence"])
+                evidence = mention["evidence"]
+                if "card_ids" in mention:
+                    evidence = {"card_ids": mention["card_ids"], "reason": mention["reason"], "quotes": evidence}
+                events[(first, second)] = ("co_mention", evidence)
         new_relations = []
         if complete is not None:
             for (first, second), (signal, evidence) in events.items():

@@ -1,3 +1,4 @@
+import json
 import sys
 import tempfile
 import unittest
@@ -111,14 +112,34 @@ class IdeaGraphTests(unittest.TestCase):
         self.graph.replace_feedback(self.ids[4], self.cards, [], [])
         self.assertEqual(self.graph.edges(self.cards, "2026-02-01"), [])
 
-    def test_mentions_reject_distant_discussions(self):
+    def test_mentions_accept_distant_discussions(self):
         first, second = self.ids[:2]
         chunks = [{"chunk_index": i, "content": f"quote {i}"} for i in range(8)]
         mention = {"source_id": first, "target_id": second, "evidence": [
             {"card_id": first, "chunk_index": 0, "quote": "quote 0"},
             {"card_id": second, "chunk_index": 7, "quote": "quote 7"}]}
-        self.assertEqual(detect_mentions(self.cards, chunks, Mock(return_value={"mentions": [mention]})), [])
+        self.assertEqual(len(detect_mentions(self.cards, chunks, Mock(return_value={"mentions": [mention]}))), 1)
 
+
+    def test_meeting_wide_group_expands_with_evidence_and_deduplicates_feedback(self):
+        chunks = [{"chunk_index": i, "content": f"idea quote {i}"} for i in range(30)]
+        group = {"card_ids": self.ids[:3], "reason": "Compare three constraints in the same decision",
+                 "evidence": [{"card_id": self.ids[i], "chunk_index": index, "quote": f"idea quote {index}"}
+                              for i, index in enumerate([0, 15, 29])]}
+        mentions = detect_mentions(self.cards, chunks, Mock(return_value={"mentions": [group, group]}))
+        self.assertEqual(len(mentions), 6)
+        self.graph.ensure_relations(self.cards[:2], Mock(return_value={"edges": [self.edge]}))
+        self.graph.replace_feedback(self.ids[4], self.cards, self.ids[:3], mentions)
+        self.graph.replace_feedback(self.ids[4], self.cards, self.ids[:3], mentions)
+        self.assertAlmostEqual(self.graph.edges(self.cards, "2026-02-01")[0]["weight"], .7)
+        with self.meetings.connect() as db:
+            rows = db.execute("SELECT signal,evidence_json FROM idea_graph_feedback").fetchall()
+        self.assertEqual(len(rows), 3)
+        self.assertTrue(all(row["signal"] == "co_mention" for row in rows))
+        import json
+        self.assertEqual(set(json.loads(rows[0]["evidence_json"])["card_ids"]), set(self.ids[:3]))
+        group["evidence"].pop()
+        self.assertEqual(detect_mentions(self.cards, chunks, Mock(return_value={"mentions": [group]})), [])
 
 if __name__ == "__main__":
     unittest.main()
