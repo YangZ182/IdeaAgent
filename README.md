@@ -27,21 +27,37 @@ IdeaAgent 通过一个本地服务处理会议录音、主动澄清、调研、�
 
 同步转写使用本地 faster-whisper，不需要 DeepSeek 凭据；会后分析仍需要原有模型与服务凭据。初稿独立保存在 `live_transcript.json`，不会作为正式人物或调研依据。 本地转写按音频顺序处理，PCM缓冲最多40秒；持续落后超过30秒时暂停字幕并提示，完整录音仍可在结束后保存。字幕连接失败时录音继续，结束后仍可保存完整录音；保存成功前不要刷新或关闭网页，保存失败时使用重试或下载录音。 如果强制关闭录音网页而没有完成保存，当前录音预约会保留；重启 Start-IdeaAgent.cmd 后可恢复其他操作，中断音频会明确标记，不能当作完整录音。
 
-## 云端转写（路线 B）
-
-会后正式转写可交给带 GPU 的云端 worker，本机仍保留实时字幕与网页交互。在根目录 `.env` 配置 `REMOTE_TRANSCRIBE_URL`（如 `http://<云主机IP>:8001`）后，`transcribe()` 会把 FFmpeg 转出的 `audio.m4a` 上传到远端 `/transcribe`，取回完整 WhisperX JSON（含 `segments` 与 `speaker_embeddings`），人物区分与声纹匹配不变；留空则继续使用本机 CPU WhisperX。云端实例准备、Docker / 裸机运行与验证详见 [REMOTE_TRANSCRIBE.md](REMOTE_TRANSCRIBE.md)。
-
 ## 代码边界
 
-- `idea_agent.py` 是唯一服务入口，保留 WhisperX、规划、检索、报告和手机协议的兼容实现。
-- `ideaagent/organizer.py` 负责会议编排、会议与人物 API；个人使用无需网页登录鉴权。
-- `meeting_store.py` 与 `memory_store.py` 分别负责会议状态和跨会议人物记忆，数据统一写入 `.idea-agent\runtime`。
+- `idea_agent.py` 是根目录兼容入口，实际服务组装位于 `src/ideaagent/app.py`。
+- `src/ideaagent/` 按 API、转写、调研、会议、交互和埋点模块组织。会议编排位于 `meetings/`；个人使用无需网页登录鉴权。
+- `src/ideaagent/meetings/store.py` 与 `src/ideaagent/meetings/memory.py` 分别负责会议状态和跨会议人物记忆，数据统一写入 `.idea-agent\runtime`。
 - `frontend/` 是唯一在运行时提供的网页，生产构建由根服务直接挂载。
 - 两个旧应用目录已归档到 `D:\projects\IdeaAgent-archive-20261126\legacy-apps`，不再参与主项目运行。旧数据如需导入，可向迁移工具显式提供归档路径。
 
+## 项目结构
+
+```text
+src/ideaagent/       服务包：api、transcription、research、meetings、interaction、observability
+tests/unit/         单元测试
+tests/integration/  集成测试
+data/               datasets、annotations、feedback、literature
+experiments/        clarification、transcription、speaker_attribution
+artifacts/          transcripts、runs、baselines、training、statistics、figures、presentations、manuscripts
+tools/              data、evaluation、maintenance、presentations
+docs/               研究文档与演示源文件
+frontend/           React 网页
+mobile/             Android 与 HarmonyOS 客户端
+models/             模型权重和许可证
+vendor/WhisperX/    固定版本的第三方源码
+.idea-agent/        本机运行数据和缓存
+```
+
+数据集、人工标注和反馈按类别分开放在 `data/`。转写、每次运行、固定基线、统计、图表和交付文件分别放在 `artifacts/` 下；`.idea-agent/runtime` 继续保存用户会议与人物记忆。
+
 ## Windows 启动
 
-工作目录为 `D:\projects\IdeaAgent`。前端基于 InsightToast 提交 `d394ef86da8c20d569a4923fec08b56703488ee0`，其旧参考代码已归档；WhisperX 源码固定到标签 `v3.8.6`，位于 `WhisperX`。
+工作目录为 `D:\projects\IdeaAgent`。前端基于 InsightToast 提交 `d394ef86da8c20d569a4923fec08b56703488ee0`，其旧参考代码已归档；WhisperX 源码固定到标签 `v3.8.6`，位于 `vendor/WhisperX`。
 
 首次安装依赖，在项目根目录执行：
 
@@ -50,7 +66,7 @@ $env:UV_CACHE_DIR = Join-Path (Get-Location) '.uv-cache'
 $env:UV_PYTHON_INSTALL_DIR = Join-Path (Get-Location) '.uv-python'
 uv python install 3.11
 uv venv --python 3.11
-uv pip install --python .\.venv\Scripts\python.exe 'torch==2.8.0' 'torchaudio==2.8.0' 'torchvision==0.23.0' 'whisperx==3.8.6' 'faster-whisper==1.2.1' 'pyannote-audio==4.0.0' 'torchcodec==0.7.0' 'fastapi==0.116.1' 'uvicorn==0.35.0' 'websockets==15.0.1' 'python-multipart' 'python-dotenv' 'requests' 'scipy==1.17.1' 'ai-edge-litert==2.3.0'
+uv pip install --python .\.venv\Scripts\python.exe 'torch==2.8.0' 'torchaudio==2.8.0' 'torchvision==0.23.0' 'whisperx==3.8.6' 'faster-whisper==1.2.1' 'pyannote-audio==4.0.0' 'torchcodec==0.7.0' 'fastapi==0.116.1' 'uvicorn==0.35.0' 'websockets==15.0.1' 'python-multipart' 'python-dotenv' 'requests' 'networkx==3.6.1' 'scipy==1.17.1' 'ai-edge-litert==2.3.0'
 .\.venv\Scripts\python.exe -m nltk.downloader -d .\.idea-agent\nltk-data punkt_tab
 ```
 
@@ -64,6 +80,15 @@ uv pip install --python .\.venv\Scripts\python.exe 'torch==2.8.0' 'torchaudio==2
 Set-Location D:\projects\IdeaAgent
 .\Start-IdeaAgent.cmd
 ```
+
+运行单元测试（从项目根目录执行）：
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+.\.venv\Scripts\python.exe -m unittest discover -s tests\unit -t .
+```
+
+本地回放评估脚本位于 `tools/evaluation/replay_idea_agent.py`；实验脚本和输出位置见各实验目录的 README。
 
 首次构建或修改前端后，运行下面的命令更新网页文件：
 
@@ -79,8 +104,8 @@ npm.cmd run build
 
 ```powershell
 Set-Location D:\projects\IdeaAgent
-.\.venv\Scripts\python.exe .\migrate_ideaagent.py
-.\.venv\Scripts\python.exe .\migrate_ideaagent.py `
+.\.venv\Scripts\python.exe .\tools\data\migrate_ideaagent.py
+.\.venv\Scripts\python.exe .\tools\data\migrate_ideaagent.py `
   --subapp-source D:\projects\IdeaAgent-archive-20261126\legacy-apps\IdeaAgent-insighttoast\private
 # 人工确认预览清单后才可在同一命令末尾增加 --apply
 ```
@@ -161,7 +186,7 @@ $adb = 'D:\projects\IdeaAgent\.tools\android-platform-tools-usb\scrcpy-win64-v3.
 
 ## 加拿大会议样本
 
-上游 Demo 附带一份加拿大会议录像。`meeting-samples` 收录从该录像提取的完整音轨和三段议题片段。默认 Demo 使用完整音轨。01 与此前端到端验收的录音文件一致。 [InsightToast 原始录像](https://github.com/ubixgroup/InsightToast/blob/d394ef86da8c20d569a4923fec08b56703488ee0/frontend/public/video.mp4)
+上游 Demo 附带一份加拿大会议录像。本机历史会议记录中保留了该场完整录音和处理结果；当前 `data/datasets` 样本目录存放 20 段 AMI 音频，不含加拿大音轨或下列切片。下表记录的是上游录像的议题范围，方便查阅来源。 [InsightToast 原始录像](https://github.com/ubixgroup/InsightToast/blob/d394ef86da8c20d569a4923fec08b56703488ee0/frontend/public/video.mp4)
 
 | 文件 | 原录像范围 | 长度 |
 | --- | --- | --- |
@@ -172,7 +197,7 @@ $adb = 'D:\projects\IdeaAgent\.tools\android-platform-tools-usb\scrcpy-win64-v3.
 
 ## AMI 长会议样本
 
-`meeting-samples` 另有 20 段 AMI 英语会议录音，可在 IdeaAgent 的「会议样本」下拉菜单中选择 `AMI` 开头的文件。原音频由 AMI Consortium 发布，来源为爱丁堡大学的 [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/)，许可为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。样本由原始混合耳麦音轨转为单声道 M4A，超过 20 分钟的场次取开头 20 分钟。
+`data/datasets` 另有 20 段 AMI 英语会议录音，可在 IdeaAgent 的「会议样本」下拉菜单中选择 `AMI` 开头的文件。原音频由 AMI Consortium 发布，来源为爱丁堡大学的 [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/)，许可为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。样本由原始混合耳麦音轨转为单声道 M4A，超过 20 分钟的场次取开头 20 分钟。
 
 | 文件 | 时长 | 内容 | 原始音频 |
 | --- | ---: | --- | --- |
