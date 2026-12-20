@@ -1,0 +1,852 @@
+[
+ {
+  "qid": "ES2003c_630",
+  "team": "ES2003",
+  "discussion": "D: the one before that uh so it just says what it does translate the key press into an infra-red signal and this is received by the T_V_ Uh the chip just needs to detect the signal or detect the key press and then uh it'll send it to the tr the amplifier\nB: Okay\nD: And uh then the next slide just shows how the uh copper wires uh interact with the buttons the rubber buttons uh to uh get sent to the chip So that's just how the control works inside Um we have to decide on what buttons we're gonna use\nB: Okay Um So in the information that you've been supplied how feasible would you say that the idea of using an L_C_D_ looks\nD: Um I think we can do it if uh we use conventional batteries and not have solar cells or kinetic Um and then maybe use single curved uh case Because we might need it to be curved for the uh thumb to use the joyst joystick",
+  "hits": 12,
+  "end": 630,
+  "swap": 2,
+  "on": [
+   "ES2003b-I03",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+  ],
+  "off": [
+   "ES2003b-I03",
+   "ES2003b-I01",
+   "ES2003b-I02"
+  ],
+  "cards": {
+   "ES2003b-I01": [
+    "极简摇杆加菜单式电视遥控器界面",
+    "采用小摇杆控制主要功能（上下音量、左右频道），配合极少数功能按钮（电源、菜单、确认），所有其他功能通过LCD菜单导航，类似手机操作方式。"
+   ],
+   "ES2003b-I02": [
+    "黑白LCD显示遥控器状态与菜单",
+    "在遥控器上集成一块黑白LCD显示屏，用于显示当前功能映射、菜单导航及状态信息，尺寸接近手机屏幕，以控制成本。"
+   ],
+   "ES2003b-I03": [
+    "电视端触发蜂鸣与LED闪烁的遥控器防丢机制",
+    "在电视上安装一个小型发射器/按钮，按下后遥控器通过扬声器发出蜂鸣声并可能闪烁LED以指示位置；发射器可外置或内置于电视。"
+   ],
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+    "面向游戏/交互式电视的专门控制布局",
+    "为游戏和交互式电视提供专门的输入布局，包括用于上下左右的较大按键及射击按钮，以及切换视角和交互的按键；并进一步提出用类似游戏主机的小型摇杆或方向键替代部分按钮，因为用户已熟悉这类界面，便于导航。"
+   ],
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05": [
+    "可编程宏功能的用户界面与编程反馈机制",
+    "为宏功能设计需要程序化的用户界面，要求具备某种响应或反馈，以便用户设置多设备联动动作。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "ES2003b-I02": "A",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05": "B",
+   "ES2003b-I03": "C",
+   "ES2003b-I01": "D",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": "E"
+  },
+  "panels": {
+   "left": [
+    "A",
+    "D"
+   ],
+   "right": [
+    "B",
+    "E"
+   ]
+  }
+ },
+ {
+  "qid": "ES2003d_990",
+  "team": "ES2003",
+  "discussion": "C: have uh speakers here The like uh we uh what about speakers and transmitters and stuff like that Have we factored that in\nD: Mm\nB: Uh no we haven't\nC: Transmitter\nB: not\nC: receiver speakers Plus the extra device itself that's gonna be on a T_V_ Is that gonna be a button or\nB: That'll it literally would just be a button\nC: Yeah\nD: That's\nB: We might have to\nD: too expensive isn't it\nB: It looks like almost nothing Mm Oh good call I missed that\nC: I I mean it's not on here but um\nB: that's a very valid point\nC: Did they s do we have to use an advanced chip for the L_C_D_\nD: Yeah\nC: Okay Well that's\nB: So\nC: yeah\nB: if we're gonna go with the L_C_ display then that's\nC: What's a hand dyna dynamo You have to wind it up\nB: I believe so yeah That would probably not be in keeping with the um\nC: Technology\nB: the fashion\nD: Fashion\nB: statement\nC: Yeah\nB: and such yeah\nC: Okay\nD: So basically the only new thing is the L_C_D_ on the\nB: Being\nD: remote\nB: manipulated\nD: now\nB: by the joystick yeah\nD: Oh and joystick yeah\nB: Which I'm defining as scroll wheel Um\nC: And we couldn't replace the joystick right Because we would need four extra buttons to replace it up down left and right and that would be more expensive than a but is a scroll wheel\nA: Mm\nC: not just back and forward\nB: Yeah",
+  "hits": 9,
+  "end": 990,
+  "swap": 2,
+  "on": [
+   "ES2003c-I02",
+   "ES2003b-I03",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03"
+  ],
+  "off": [
+   "ES2003c-I02",
+   "ES2003b-I01",
+   "ES2003c-I05"
+  ],
+  "cards": {
+   "ES2003b-I01": [
+    "极简摇杆加菜单式电视遥控器界面",
+    "采用小摇杆控制主要功能（上下音量、左右频道），配合极少数功能按钮（电源、菜单、确认），所有其他功能通过LCD菜单导航，类似手机操作方式。"
+   ],
+   "ES2003b-I03": [
+    "电视端触发蜂鸣与LED闪烁的遥控器防丢机制",
+    "在电视上安装一个小型发射器/按钮，按下后遥控器通过扬声器发出蜂鸣声并可能闪烁LED以指示位置；发射器可外置或内置于电视。"
+   ],
+   "ES2003c-I02": [
+    "双模式摇杆与 LCD 菜单交互",
+    "使用小摇杆和 LCD 构成基本模式与菜单模式：基本模式下左右切换频道、上下调节音量；菜单模式提供频道分组、名称浏览和自定义功能。两个功能按钮分别承担电源/确认及模式切换。"
+   ],
+   "ES2003c-I05": [
+    "带电脑连接的可编程遥控器",
+    "通过可选 USB 连接将遥控器接至电脑，在电脑端软件中为不同电视品牌下载或编辑控制程序；同时保留无需电脑的编程模式。"
+   ],
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+    "面向游戏/交互式电视的专门控制布局",
+    "为游戏和交互式电视提供专门的输入布局，包括用于上下左右的较大按键及射击按钮，以及切换视角和交互的按键；并进一步提出用类似游戏主机的小型摇杆或方向键替代部分按钮，因为用户已熟悉这类界面，便于导航。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "ES2003c-I02": "A",
+   "ES2003b-I03": "B",
+   "ES2003c-I05": "C",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": "D",
+   "ES2003b-I01": "E"
+  },
+  "panels": {
+   "left": [
+    "B",
+    "D"
+   ],
+   "right": [
+    "E",
+    "C"
+   ]
+  }
+ },
+ {
+  "qid": "ES2003c_90",
+  "team": "ES2003",
+  "discussion": "B: Alright yeah crack on Okay so we'll start off with a quick overview of the minutes I think to sum up the last meeting would be to say um the requirements that we've um set out Those are we were going to go for what seemed to be a fairly minimal design based on uh a small joystick L_C_D_ and a couple of other buttons for navigation um with power being I suppose one of the main single purpose buttons Um we were also going to use novelty of being able to locate the remote control again via a small transmitter with any luck the idea to try and separate us and also because of the minimal design um looks like we'll be able to be fairly adventurous in the actual physical shape of our remote control with any luck Um that pretty much sums up the last one So we'll just crack on um like to maybe start with the Industrial Designer if it's possible\nD: Uh\nB: Um\nD: uh okay\nB: uh\nD: I'll just\nB: the con today is the concep today This uh meeting is the conceptual design phase and is um",
+  "hits": 7,
+  "end": 90,
+  "swap": 2,
+  "on": [
+   "ES2003b-I03",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+  ],
+  "off": [
+   "ES2003b-I03",
+   "ES2003b-I01",
+   "ES2003b-I02"
+  ],
+  "cards": {
+   "ES2003b-I01": [
+    "极简摇杆加菜单式电视遥控器界面",
+    "采用小摇杆控制主要功能（上下音量、左右频道），配合极少数功能按钮（电源、菜单、确认），所有其他功能通过LCD菜单导航，类似手机操作方式。"
+   ],
+   "ES2003b-I02": [
+    "黑白LCD显示遥控器状态与菜单",
+    "在遥控器上集成一块黑白LCD显示屏，用于显示当前功能映射、菜单导航及状态信息，尺寸接近手机屏幕，以控制成本。"
+   ],
+   "ES2003b-I03": [
+    "电视端触发蜂鸣与LED闪烁的遥控器防丢机制",
+    "在电视上安装一个小型发射器/按钮，按下后遥控器通过扬声器发出蜂鸣声并可能闪烁LED以指示位置；发射器可外置或内置于电视。"
+   ],
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+    "面向游戏/交互式电视的专门控制布局",
+    "为游戏和交互式电视提供专门的输入布局，包括用于上下左右的较大按键及射击按钮，以及切换视角和交互的按键；并进一步提出用类似游戏主机的小型摇杆或方向键替代部分按钮，因为用户已熟悉这类界面，便于导航。"
+   ],
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05": [
+    "可编程宏功能的用户界面与编程反馈机制",
+    "为宏功能设计需要程序化的用户界面，要求具备某种响应或反馈，以便用户设置多设备联动动作。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "ES2003b-I03": "A",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I05": "B",
+   "ES2003b-I02": "C",
+   "f53f1f74-6018-43a4-a417-0b57e1488336-I03": "D",
+   "ES2003b-I01": "E"
+  },
+  "panels": {
+   "left": [
+    "E",
+    "C"
+   ],
+   "right": [
+    "D",
+    "B"
+   ]
+  }
+ },
+ {
+  "qid": "ES2007c_1710",
+  "team": "ES2007",
+  "discussion": "D: okay in the fashion how it's supposed to look Next year's fashion i very much in fruit and vegetables are thm are like the theme for cloths shoes and furniture So next year people will be buying I found this really funny you know strawberry shaped chairs\nC: Okay so we\nD: and\nC: could have\nD: things\nC: keys that are like a b like a broccoli key and a\nA: Yeah\nC: uh\nD: Yeah\nC: and an avocado\nD: Rubber\nA: I wanna\nC: key\nA: watch\nC: on\nA: the\nC: them\nD: things\nA: pineapple channel\nD: Um and as it's rubber the feel which is in this year is spongy so it's it's not quite spongy\nA: Well\nD: but\nA: spongy\nD: spongy\nA: that's\nD: I would\nA: where\nD: say\nA: Yeah\nD: is\nC: Yeah\nA: we're\nC: that's\nD: yeah\nC: great\nA: we're\nC: for us\nD: so\nA: ahead\nD: we're\nA: of\nD: in\nA: the game there\nD: Yeah And so personal what I was just saying like move away from the current remote controls uh like the look and the feel of the current ones and change the look and feel while still keeping to the company's image basically So yeah\nA: Okay\nD: I had to say So\nC: Right\nD: we're moving in the right direction\nA: Alright\nD: like\nA: yeah no\nC: Yeah\nA: this i this is good so through all that we've we go we're right we're gonna go go back to um going with the kinetic\nC: Yeah\nB: Yep\nC: that's great\nA: thing that's great using the spongy rubber that we were talking about that anti-R_S_I_ you can as you squeeze it you are not only therapeuticising yourself you are charging the batteries\nD: Mm",
+  "hits": 8,
+  "end": 1710,
+  "swap": 2,
+  "on": [
+   "ES2007b-I02",
+   "ES2007b-I04",
+   "ES2007b-I06"
+  ],
+  "off": [
+   "ES2007b-I02",
+   "ES2007b-I07",
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01"
+  ],
+  "cards": {
+   "ES2007b-I02": [
+    "遥控器锁定功能（物理锁/翻盖）",
+    "在遥控器上增加锁定功能，防止误操作；可考虑物理开关或物理翻盖，设想为简单实现。"
+   ],
+   "ES2007b-I04": [
+    "面向老年用户的易用性设计",
+    "设计更易学、易操作的遥控器，尤其考虑老年用户学习新遥控器耗时的问题。"
+   ],
+   "ES2007b-I06": [
+    "触摸式操作替代实体按压键",
+    "用触摸感应替代实体按键按压，以减轻手指/手腕按压负担。"
+   ],
+   "ES2007b-I07": [
+    "遥控器外观与企业形象识别设计",
+    "遥控器外观需符合公司品牌形象，保持可识别性；可考虑不同颜色但需保留公司图案/标志（如锁按钮附近放置公司标志或配色）。"
+   ],
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": [
+    "翻盖/折叠式遥控器：外侧基本按键、翻开后显示完整按键",
+    "提出类似翻盖手机的遥控器：合上时外侧只保留基本按键，翻开后露出全部按键；可与侧边滑出独立控制面（电视、DVD等）的嵌套滑出式结构结合，使用时滑出对应面、收纳时合成一个紧凑遥控器。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": "A",
+   "ES2007b-I07": "B",
+   "ES2007b-I02": "C",
+   "ES2007b-I06": "D",
+   "ES2007b-I04": "E"
+  },
+  "panels": {
+   "left": [
+    "D",
+    "E"
+   ],
+   "right": [
+    "B",
+    "A"
+   ]
+  }
+ },
+ {
+  "qid": "ES2007c_630",
+  "team": "ES2007",
+  "discussion": "A: wheel\nB: Yeah\nC: If it's rubber isn't it malleable anyway it doesn't matter if it's double I mean isn't a rubber case mean it's completely flexed I mean it it flexes to whatever they want it to Mean so what's the difference between a normal rubber case and a rubble doub double rubber double curved\nB: No but\nA: rubble\nC: case\nA: double double\nB: na le you see you've got okay the energy that's\nA: I'll have\nB: one\nA: a Big\nB: thing\nA: Mac please\nB: then you have the case is uh whether it's flat or curved And that's we don't care if it's rub rubber or not but then we've decided that we going for rubber for the case material So if we've chosen rub rubber and if now we have the choice for the case whether it's flat single curved or double curved And I'm just saying if it if we choose it to be double curved then we need to go I dunno why but we need to go for uh rubber push-buttons\nC: Okay\nB: So either I dunno we just need to decide on the\nA: Let's have\nB: on\nA: rubber\nB: the case\nA: push buttons hey\nC: Okay Go rubber Go\nB: Let's\nC: rubber\nB: go crazy\nC: the whole way\nB: And then do I have a last slide Yes I do Um so the push-buttons themselves they can be just simple or they can be so that's just the electronics between the but behind the push-buttons\nA: Yeah\nB: Um and the price that go with it with it so the simple push-buttons are gonna be the cheapest Uh if we get a scroll-wheel that's a higher price",
+  "hits": 9,
+  "end": 630,
+  "swap": 1,
+  "on": [
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+   "ES2007b-I07",
+   "ES2007b-I06"
+  ],
+  "off": [
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+   "ES2007b-I02",
+   "ES2007b-I07"
+  ],
+  "cards": {
+   "ES2007b-I02": [
+    "遥控器锁定功能（物理锁/翻盖）",
+    "在遥控器上增加锁定功能，防止误操作；可考虑物理开关或物理翻盖，设想为简单实现。"
+   ],
+   "ES2007b-I06": [
+    "触摸式操作替代实体按压键",
+    "用触摸感应替代实体按键按压，以减轻手指/手腕按压负担。"
+   ],
+   "ES2007b-I07": [
+    "遥控器外观与企业形象识别设计",
+    "遥控器外观需符合公司品牌形象，保持可识别性；可考虑不同颜色但需保留公司图案/标志（如锁按钮附近放置公司标志或配色）。"
+   ],
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": [
+    "翻盖/折叠式遥控器：外侧基本按键、翻开后显示完整按键",
+    "提出类似翻盖手机的遥控器：合上时外侧只保留基本按键，翻开后露出全部按键；可与侧边滑出独立控制面（电视、DVD等）的嵌套滑出式结构结合，使用时滑出对应面、收纳时合成一个紧凑遥控器。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "ES2007b-I06": "A",
+   "ES2007b-I07": "B",
+   "ES2007b-I02": "C",
+   "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": "D"
+  },
+  "panels": {
+   "left": [
+    "B",
+    "C"
+   ],
+   "right": [
+    "B",
+    "A"
+   ]
+  }
+ },
+ {
+  "qid": "ES2007c_810",
+  "team": "ES2007",
+  "discussion": "B: Yeah\nA: Um\nB: So let's not\nA: we\nB: go\nA: wanna\nB: for\nA: go\nB: the\nA: for an i i all so long as it works\nB: Yeah yeah\nA: you\nB: I\nA: know\nB: agree\nA: So let's not let's uh not bother with the chip on print\nB: So it's either um the scroll-wheel or the push-buttons\nA: Yeah S yeah push buttons\nD: What about the just\nC: I\nD: developed\nC: think push-buttons\nD: uh sample\nC: is\nD: sensor\nA: What about what\nD: G there the sample sensor sample\nB: Well\nD: speaker thing\nA: Well what do we need a speaker for in a remote control unit\nD: Mm I dunno Be cool\nB: It'd\nD: Channel\nB: be it'd\nC: Yeah\nB: be cool\nD: two\nB: but they are saying they've just developed it I'm just guessing But it's gonna\nA: S\nB: be the most expensive option probably and\nC: Th the the speech recognition um option is it doesn't seem really very promising for us\nA: Yeah\nC: uh 'cause\nA: It's not\nC: uh\nA: something that we wanna t go into with this\nC: The\nA: product\nC: yeah the example that they're already using it for is with the coffee machine where basically you can program a sample wi um That when you say something it will give a response and you program the response as well Just uh clips of tha that you record yourself So you can program your coffee-maker that when you say good morning to it it says hello Rick or whatever\nA: Yeah\nC: But I mean it's not it would\nB: Hm\nC: be one thing if it was speech recognition where you say something and it turns the T_V_ on like turn the T_V_ on and i turns comes on but it's not that It just gives\nD: Oh\nC: you\nD: it\nC: a\nD: just gives an answer\nC: it just gives you a verbal response So yeah I mean\nD: Oh then then\nC: like what's the point of",
+  "hits": 8,
+  "end": 810,
+  "swap": 1,
+  "on": [
+   "ES2007b-I02",
+   "ES2007b-I04",
+   "ES2007b-I01"
+  ],
+  "off": [
+   "ES2007b-I02",
+   "ES2007b-I07",
+   "ES2007b-I04"
+  ],
+  "cards": {
+   "ES2007b-I01": [
+    "红外信号强度增强以支持隔墙/跨房间操作",
+    "增强红外信号发射强度，使遥控器可在另一房间或隔墙条件下操作电视。"
+   ],
+   "ES2007b-I02": [
+    "遥控器锁定功能（物理锁/翻盖）",
+    "在遥控器上增加锁定功能，防止误操作；可考虑物理开关或物理翻盖，设想为简单实现。"
+   ],
+   "ES2007b-I04": [
+    "面向老年用户的易用性设计",
+    "设计更易学、易操作的遥控器，尤其考虑老年用户学习新遥控器耗时的问题。"
+   ],
+   "ES2007b-I07": [
+    "遥控器外观与企业形象识别设计",
+    "遥控器外观需符合公司品牌形象，保持可识别性；可考虑不同颜色但需保留公司图案/标志（如锁按钮附近放置公司标志或配色）。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "ES2007b-I07": "A",
+   "ES2007b-I01": "B",
+   "ES2007b-I04": "C",
+   "ES2007b-I02": "D"
+  },
+  "panels": {
+   "left": [
+    "A",
+    "C"
+   ],
+   "right": [
+    "B",
+    "C"
+   ]
+  }
+ },
+ {
+  "qid": "ES2008d_270",
+  "team": "ES2008",
+  "discussion": "B: that see how it feels in your hand That's our number one prototype Um do you wanna present the potato\nA: like a little\nB: or\nA: lightning\nB: shall I\nC: Okay\nB: present\nA: in it\nB: the Martian\nC: um\nA: The little lightning bolt in it\nC: What\nA: very cute\nC: We call that one\nD: I could\nC: the rhombus uh\nA: The v the rhombus\nC: the rhombus\nB: That's\nA: rhombus\nB: the rhombus yep\nC: Um this one is known as the potato uh it's it's a how can I present it It's an ergonomic shape so it it fits in your hand nicely Um it's designed to be used either in your left hand or or in your right hand Um I've gone here just for just for four buttons on this one Um the two blue buttons here are for adjusting the volume So you've got volume up and volume down on the other side here Um the red ones are for uh changing channels channel up and channel down and that's um moves between your favourite channels that you've selected Uh this middle button here brings up the on-screen menu and when you're working in the on-screen menu you use the other four buttons to navigate around the menu system and the middle button uh to select and that's basically it that's the potato\nA: Um on off\nC: Uh that would be one of your channels basically so\nA: Okay\nC: like channel zero would be t to switch\nA: Yeah we turn\nC: switch\nA: it off\nC: the machine off yeah\nD: Could the middle button of the on-screen menu function as a power button",
+  "hits": 10,
+  "end": 270,
+  "swap": 2,
+  "on": [
+   "ES2008b-I01",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04"
+  ],
+  "off": [
+   "ES2008b-I01",
+   "ES2008c-I05",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+  ],
+  "cards": {
+   "ES2008b-I01": [
+    "可隐藏/可展开的额外功能按钮",
+    "提出在遥控器上仅保留基本大按钮，额外功能按钮可通过滑动盖板或拉出式舱门隐藏，需要时再显露。"
+   ],
+   "ES2008c-I05": [
+    "屏幕菜单与简化按键的界面方案",
+    "遥控器本身仅保留少量常用功能按键（开关、音量、收藏频道、菜单等），通过电视屏幕上的菜单访问其他高级功能，使用按键进行菜单导航。"
+   ],
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+    "大尺寸、可见且减少按键的电视遥控器按键布局",
+    "提出在遥控器上减少按键数量，只保留主要功能（开关、换台、音量），使用大而醒目的按键，避免手机大小的迷你按键，以方便老年人或手眼协调较差者操作。"
+   ],
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": [
+    "避免红外方向限制的遥控操作",
+    "提出寻找替代方案，使用户无需在房间内移动遥控器去对准电视（红外线）即可操作。"
+   ],
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+    "分区空间布局的电视遥控器",
+    "提出将不同设备或功能（如电视、录像机等）的按键在空间上分区排列，而不是把所有开关按钮集中在一起，以减少混淆。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": "A",
+   "ES2008b-I01": "B",
+   "ES2008c-I05": "C",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": "D",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": "E"
+  },
+  "panels": {
+   "left": [
+    "E",
+    "D"
+   ],
+   "right": [
+    "A",
+    "C"
+   ]
+  }
+ },
+ {
+  "qid": "ES2008c_270",
+  "team": "ES2008",
+  "discussion": "B: what should we make our specific remote control out of Um So we need to examine each element separately but we're designing a full thing so you wanna keep it integrated as a whole The main elements of remote controls in general and therefore ours as well are the case the buttons the circuit board with the chip and the battery These are all things that we had sort of addressed before but I'm gonna take each one a little bit separately here as we figure out what they should be made of and what they should look like The case uh the options that I've gotten from headquarters about what we can do um there's there's the shape of a case we could do a flat sh a flat case a curved case or maybe even a double double-curved case I haven't seen any pictures of what this exactly looks like yet just keep that in mind but these are the options that we have from manufacturing and we can make our case out of plastic the m the main base will be plastic but we have all these sort of fashion and technological elements we can add in wood latex titanium rubber or other coloured types of plastic That would be our case Um buttons for buttons we have um pushbuttons which is what Real Reaction uses the most often but we also have scror scroll wheels which can\nA: Mm\nB: have integrated pushbuttons or we could go all high-tech and have an L_ L_C_D_ screen Um circuit board and chip we can have a simple one a regular one or an advanced one depending on what our other",
+  "hits": 11,
+  "end": 270,
+  "swap": 1,
+  "on": [
+   "ES2008b-I01",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+   "ES2008b-I03"
+  ],
+  "off": [
+   "ES2008b-I01",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+  ],
+  "cards": {
+   "ES2008b-I01": [
+    "可隐藏/可展开的额外功能按钮",
+    "提出在遥控器上仅保留基本大按钮，额外功能按钮可通过滑动盖板或拉出式舱门隐藏，需要时再显露。"
+   ],
+   "ES2008b-I03": [
+    "可充电电池与充电基座",
+    "提议研究遥控器是否必须使用一次性电池，或采用可充电电池并配一个类似手机或iPod的充电 cradle/基座。"
+   ],
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+    "分区空间布局的电视遥控器",
+    "提出将不同设备或功能（如电视、录像机等）的按键在空间上分区排列，而不是把所有开关按钮集中在一起，以减少混淆。"
+   ],
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+    "主功能遥控器与特殊功能控制器分离的设计",
+    "提出一个日常遥控器仅保留主要功能（开关、换台、音量），另外设置一个用于复杂或特殊功能的控制器，以涵盖电视上已没有的按键。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": "A",
+   "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": "B",
+   "ES2008b-I01": "C",
+   "ES2008b-I03": "D"
+  },
+  "panels": {
+   "left": [
+    "D",
+    "B"
+   ],
+   "right": [
+    "A",
+    "B"
+   ]
+  }
+ },
+ {
+  "qid": "ES2008d_1530",
+  "team": "ES2008",
+  "discussion": "D: I like\nB: Yeah\nD: it like that\nA: So\nB: okay\nA: Special form They're all kind of just push button\nB: No I think\nA: right\nC: Yeah\nB: they're fine\nA: Special material\nB: Material we want them rubber as well probably yeah\nA: Uh Oh do I have to do it per button do I\nB: No I don't think so I think they're if they're all\nA: Okay\nB: gonna be rubber then it that's what it matters\nD: Yeah 'cause it\nB: Yeah\nD: wouldn't make sense\nA: Yeah\nD: otherwise 'cause for the whole mat case material it's only one\nA: Mm-hmm\nB: Yeah\nD: It's I mean it's two to make it rubber\nB: Okay\nD: Oh wait so maybe\nA: Thirteen point seven\nB: Oh oh\nA: Yeah what can we reduce\nB: Okay let's have our buttons all be one colour\nD: Mm I kind of like\nA: Let's\nD: the\nA: see\nD: buttons\nA: what that would do It's only gonna bring us down to thirteen point three anyway\nB: Alright\nA: Okay um\nB: Uh\nA: are we sure this is double-curved Maybe it's single-curved\nB: We have no idea\nA: we have no idea\nB: I dunno I didn't get any pictures\nD: It's\nB: It's single curved\nD: single curved\nB: Why not\nA: Well it's not the yeah Okay it's the kinetic battery that's kind of expensive but we have a simple chip single curve case material is rubber and it's a special colour\nB: Yeah\nA: but that's important\nB: That is important\nA: Six buttons\nB: How did it\nA: we\nB: get\nA: have\nB: more\nA: to\nB: expensive\nA: have six buttons\nB: what did you just change It\nA: What\nB: was it was thirteen and now it's fifteen\nA: No okay maybe not I don't know what just",
+  "hits": 11,
+  "end": 1530,
+  "swap": 1,
+  "on": [
+   "ES2008c-I03",
+   "ES2008b-I01",
+   "ES2008c-I01"
+  ],
+  "off": [
+   "ES2008c-I03",
+   "ES2008b-I01",
+   "ES2008b-I03"
+  ],
+  "cards": {
+   "ES2008b-I01": [
+    "可隐藏/可展开的额外功能按钮",
+    "提出在遥控器上仅保留基本大按钮，额外功能按钮可通过滑动盖板或拉出式舱门隐藏，需要时再显露。"
+   ],
+   "ES2008b-I03": [
+    "可充电电池与充电基座",
+    "提议研究遥控器是否必须使用一次性电池，或采用可充电电池并配一个类似手机或iPod的充电 cradle/基座。"
+   ],
+   "ES2008c-I01": [
+    "乳胶外壳与水果蔬菜色系设计",
+    "采用硬质内壳、外覆乳胶层的外壳设计，提供握持感，并以水果或蔬菜颜色作为时尚配色。"
+   ],
+   "ES2008c-I03": [
+    "动力电池（kinetic battery）方案",
+    "利用遥控器日常晃动或按键动作将动能转化为电能，为遥控器充电，从而无需更换电池。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "ES2008b-I03": "A",
+   "ES2008c-I01": "B",
+   "ES2008c-I03": "C",
+   "ES2008b-I01": "D"
+  },
+  "panels": {
+   "left": [
+    "D",
+    "B"
+   ],
+   "right": [
+    "D",
+    "A"
+   ]
+  }
+ },
+ {
+  "qid": "IS1007c_270",
+  "team": "IS1007",
+  "discussion": "C: the remote So uh it's a point to discuss Then uh the case material we have uh uh also several choices like wood rubber titanium or latex But uh well it's not a a re uh well a real issue for the from the technical uh point of view Concerning the interface uh we can we can put mm just simple buttons or scrolls or buttons uh much more complicated but it also requires that the chip to process\nB: Mm\nC: the button is more complicated so And uh this is the last point the choice of chips So what I have f found is that I think basic battery or kinetic uh energy uh collection is the is the better way to provide energy because I think solar energy wi won't work in a cluttered uh\nB: Mm\nC: uh environment So um so I think we can start with these two main things For the case uh well uh I think that uh titanium is um is a good choice because it's trendy and it's uh it's uh well it's modern",
+  "hits": 11,
+  "end": 270,
+  "swap": 2,
+  "on": [
+   "IS1007b-I01",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+   "IS1007b-I04"
+  ],
+  "off": [
+   "IS1007b-I01",
+   "IS1007b-I03",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+  ],
+  "cards": {
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+    "按节目内容分类检索与分类按钮选择",
+    "从网页等来源获取电视节目单数据（如XML格式），按节目类型分类，用户通过少量分类按钮选择类别，再从排序后的节目列表中挑选节目，而不是从上百个频道中逐个查找。"
+   ],
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+    "语音识别选台与节目检索接口",
+    "在遥控器中加入语音识别接口，用户直接说出想看的频道或请求列出当晚节目，由系统代为搜索；同时讨论过语音识别可能放在电视端，遥控器仅作简化。语音用于减少按钮数量并使操作更自然。"
+   ],
+   "IS1007b-I01": [
+    "双芯片无线红外遥控器架构",
+    "使用电池供电，两个可编程芯片分别承担软件功能逻辑和红外通信，FPGA负责生成发送数据，实现无线控制电视。"
+   ],
+   "IS1007b-I03": [
+    "极简按钮与电视屏幕导航结合的交互设计",
+    "仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。"
+   ],
+   "IS1007b-I04": [
+    "有限词汇语音识别控制",
+    "在遥控器中集成麦克风，采用类似手机有限词汇的语音识别（如数字、音量、亮度等命令），用于选择频道或调节设置，而不增加大量按钮。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "IS1007b-I03": "A",
+   "IS1007b-I04": "B",
+   "IS1007b-I01": "C",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": "D",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": "E"
+  },
+  "panels": {
+   "left": [
+    "E",
+    "A"
+   ],
+   "right": [
+    "D",
+    "B"
+   ]
+  }
+ },
+ {
+  "qid": "IS1007c_1350",
+  "team": "IS1007",
+  "discussion": "D: which we got from the market\nC: Yeah Yeah yeah\nD: demands So\nB: Yeah\nC: So I th I I well\nD: the other\nC: I think\nD: one\nC: we we can focus on the uh on the fancy look on the uh\nB: Yeah More on a fancy\nD: Yeah that's\nB: design\nD: fine Yeah\nC: on the speech\nD: I mean\nC: recognition\nD: that's\nC: if the technology is available but well I think\nB: Yeah\nC: L_C_D_ will uh will uh make us spend a lot of money for\nB: Mm\nC: not so big results\nB: Remember\nD: Mm-hmm\nB: we have a s budget\nA: But\nB: for the cost of producing the remote controller\nA: Yeah\nB: Yeah\nD: Uh yeah\nB: So\nD: we\nB: i\nD: have\nB: is\nD: uh\nB: so the thing is you can find out how much an L_C_D_ will cost and then we'll decide again\nD: I mean that should be found out by the Industrial Designers\nB: Uh maybe you can find out the price and tell us next time\nC: So\nB: Is i if\nC: price\nB: i\nC: of uh L_C_D_ display\nB: Yeah\nD: And it's\nC: And\nD: always good to have an voice recognition\nB: Yeah\nD: for the remote\nB: And\nD: controls\nB: also the cost for the speech recognition\nA: Mm\nC: Yeah\nB: Ask our R_\nA: It's\nB: and D_\nA: for\nB: department\nA: it's just for small vocabulary\nD: Yeah\nB: Yeah\nA: We\nD: it's o only\nA: it's\nD: for\nA: not\nD: a limited vocabulary\nB: Yeah\nA: yeah\nD: say\nB: And ho\nD: eighty commands or so\nA: Yeah\nB: Yeah\nC: Yeah okay\nB: And also\nC: And\nB: the scroller button how much will it cost\nC: Well uh compared to the to s the simpl simpler\nA: Yeah\nC: simplest\nD: Mm\nC: button\nA: Push\nD: the scroll\nA: push\nD: button from the survey we never see that people would like to have\nC: Yeah\nD: some scrolling button Because\nC: Yeah I\nD: they\nC: think\nD: they\nC: that\nD: just they're just frightened to use the scrollings\nB: Yeah\nD: or help button\nC: Yeah I I I think that uh well uh as we have seen in the",
+  "hits": 11,
+  "end": 1350,
+  "swap": 2,
+  "on": [
+   "IS1007b-I04",
+   "IS1007b-I02",
+   "IS1007b-I05"
+  ],
+  "off": [
+   "IS1007b-I04",
+   "IS1007b-I03",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+  ],
+  "cards": {
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+    "语音识别选台与节目检索接口",
+    "在遥控器中加入语音识别接口，用户直接说出想看的频道或请求列出当晚节目，由系统代为搜索；同时讨论过语音识别可能放在电视端，遥控器仅作简化。语音用于减少按钮数量并使操作更自然。"
+   ],
+   "IS1007b-I02": [
+    "带充电座的充电电池方案",
+    "在遥控器内嵌入电池，不使用时可放在小型充电器上充电，避免频繁更换电池。"
+   ],
+   "IS1007b-I03": [
+    "极简按钮与电视屏幕导航结合的交互设计",
+    "仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。"
+   ],
+   "IS1007b-I04": [
+    "有限词汇语音识别控制",
+    "在遥控器中集成麦克风，采用类似手机有限词汇的语音识别（如数字、音量、亮度等命令），用于选择频道或调节设置，而不增加大量按钮。"
+   ],
+   "IS1007b-I05": [
+    "应对未来联网电视的遥控器可扩展设计",
+    "设计遥控器时考虑未来电视可接入互联网的场景，预留简便添加互联网访问功能的方式，但不当前实现该功能。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "IS1007b-I05": "A",
+   "IS1007b-I02": "B",
+   "IS1007b-I04": "C",
+   "IS1007b-I03": "D",
+   "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": "E"
+  },
+  "panels": {
+   "left": [
+    "D",
+    "E"
+   ],
+   "right": [
+    "A",
+    "B"
+   ]
+  }
+ },
+ {
+  "qid": "IS1007d_810",
+  "team": "IS1007",
+  "discussion": "B: So when you finish watching your T_V_ and you the you t you turn off the T_V_ uh and then there's this message coming out that uh please put that back to the charger so\nD: Okay\nB: so that's the or is it that's the reminder part Yeah and um And it also use a programmable channel and vocabulary so we didn't define the vocabulary so it's up to the user to define\nD: Mm hmm hmm hmm\nB: so sorry And then uh because of the chil because children are using the device so we have also a a of T_V_ programmes by genre and this can be used by the adult or by the children So instead of choosing the channel you are choosing the T_V_ contents of the night So it's pretty powerful and that's that's why the num buttons are reduced because of this feature Yeah And and for the materials that is cheap to produce I think uh it's quite clear from yeah And also like the and the fancy designs yeah Maybe we can\nA: What\nB: improve\nA: what's\nB: more on the design\nA: Maybe yeah What's\nB: but\nA: the price to p to produce\nB: uh this is\nC: Well so the price to produce For uh the simplest one say we start from four dollars to produce",
+  "hits": 7,
+  "end": 810,
+  "swap": 2,
+  "on": [
+   "IS1007b-I03",
+   "IS1007c-I09",
+   "IS1007c-I07"
+  ],
+  "off": [
+   "IS1007b-I03",
+   "IS1007b-I01",
+   "IS1007c-I05"
+  ],
+  "cards": {
+   "IS1007b-I01": [
+    "双芯片无线红外遥控器架构",
+    "使用电池供电，两个可编程芯片分别承担软件功能逻辑和红外通信，FPGA负责生成发送数据，实现无线控制电视。"
+   ],
+   "IS1007b-I03": [
+    "极简按钮与电视屏幕导航结合的交互设计",
+    "仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。"
+   ],
+   "IS1007c-I05": [
+    "电视屏幕显示用户界面与少量按键导航",
+    "将完整、图形化的菜单界面显示在电视屏幕上，遥控器仅保留少量简单按键（如五键：上下左右加确认）进行导航和选择。"
+   ],
+   "IS1007c-I07": [
+    "儿童锁/儿童模式功能",
+    "通过代码锁定遥控器或通过电视界面选择儿童类别/按钮，限制儿童看到或切换的节目。"
+   ],
+   "IS1007c-I09": [
+    "电视屏幕画面缩略图选台",
+    "按下选台按钮后，电视屏幕分割为多个小方格显示各频道快照（如4×4矩阵），用户用方向键选择并确认进入对应频道。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "IS1007c-I05": "A",
+   "IS1007c-I09": "B",
+   "IS1007b-I03": "C",
+   "IS1007b-I01": "D",
+   "IS1007c-I07": "E"
+  },
+  "panels": {
+   "left": [
+    "B",
+    "E"
+   ],
+   "right": [
+    "A",
+    "D"
+   ]
+  }
+ },
+ {
+  "qid": "TS3010d_1170",
+  "team": "TS3010",
+  "discussion": "A: then then then then then then Then\nC: We're not gonna make it\nA: Uh no It's too expensive\nC: Yeah Wh\nA: So we\nC: What\nA: have to change\nC: what\nA: something\nC: are the costs\nA: Fifteen Euros\nC: Fifteen\nA: Yeah well uh when we lose one scroll-wheel it's okay 'Cause we can't lose the battery We can't lose the advanced chip We can't lose the double curve We have rubber\nD: We would have\nA: special\nD: uh\nA: colour\nD: n\nC: A special colour Uh\nA: Oh\nC: I don't\nA: no\nC: think\nA: we\nC: it's a very\nA: No it's\nC: special\nA: uh\nC: colour\nA: Sorry\nC: Yellow Uh is it a special colour\nD: For a remote control I've\nC: What\nD: For a remote control I think it is\nC: Yeah\nD: If we would have uh uh normal buttons instead of uh the joystick For up\nA: Um\nD: down left right\nA: then we uh lose two Euros Then we have thirteen Euros Half a Euro too much Exactly the special colours\nC: And\nA: So\nC: what if we use only one sort of um",
+  "hits": 10,
+  "end": 1170,
+  "swap": 2,
+  "on": [
+   "TS3010c-I01",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+   "TS3010b-I01"
+  ],
+  "off": [
+   "TS3010c-I01",
+   "TS3010c-I05",
+   "TS3010c-I03"
+  ],
+  "cards": {
+   "TS3010b-I01": [
+    "单电池设计以降低成本并保持长续航",
+    "只使用一节电池（而非两节），同时通过设计使遥控器更省电或长续航。"
+   ],
+   "TS3010c-I01": [
+    "手形/游戏手柄式遥控器外形",
+    "将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳；结合硬塑料内核和橡胶包边，使其可握持、防摔并区别于普通遥控器。"
+   ],
+   "TS3010c-I03": [
+    "双滚轮与单滚轮切换方案",
+    "提供一个用于音量、一个用于频道的两个滚轮方案，并保留单滚轮加切换键的备选方案；菜单按钮可作为两滚轮之间的分隔，以改善辨识和操作。"
+   ],
+   "TS3010c-I05": [
+    "摇杆替代方向键的菜单与调节交互",
+    "采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制，替代传统四方向键；滚轮继续负责频道和音量调节。"
+   ],
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": [
+    "按电视端触发的声音防丢寻遥控器",
+    "当用户丢失遥控器（如落在沙发缝隙中）时，在电视上按一个按钮，遥控器发出哔声，使用户能据此找到它。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "TS3010b-I01": "A",
+   "TS3010c-I05": "B",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": "C",
+   "TS3010c-I01": "D",
+   "TS3010c-I03": "E"
+  },
+  "panels": {
+   "left": [
+    "E",
+    "B"
+   ],
+   "right": [
+    "A",
+    "C"
+   ]
+  }
+ },
+ {
+  "qid": "TS3010c_630",
+  "team": "TS3010",
+  "discussion": "C: uh channel one you can see channel one The electrics um with a scroll push uh button we must use regular uh chips There are also uh simple chips They are uh cheaper Um but then we have just a basic uh uh remote control and I think there are a lot of those uh things and people won't buy it any more They have seen enough of it And you have also advanced um chips But that's with the L_C_D_ uh screen And the costs will increase a lot more And I think our budget is too low to use and an L_C_D_ and the chip who is more expensive And maybe it's also then uh thoughtful if we u uh use uh as um different kind of uh shapes for the for remote control that we then use the primary colours Like you get a yellow uh remote control red one blue one et cetera You have any more questions about this I think the main\nD: Yep\nC: thing is we look at the costs\nA: Hmm\nC: And not too basic not a\nD: Yeah\nC: basic remote control who\nD: But\nC: everybody\nD: thi\nC: already\nD: i uh\nC: has\nD: This is with an L_C_D_ No\nC: Not\nD: not\nC: with an L_C_D_\nA: No isn't\nC: No\nA: But the L_C_D_ is easy when you use the",
+  "hits": 8,
+  "end": 630,
+  "swap": 2,
+  "on": [
+   "TS3010b-I05",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+  ],
+  "off": [
+   "TS3010b-I05",
+   "TS3010b-I01",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01"
+  ],
+  "cards": {
+   "TS3010b-I01": [
+    "单电池设计以降低成本并保持长续航",
+    "只使用一节电池（而非两节），同时通过设计使遥控器更省电或长续航。"
+   ],
+   "TS3010b-I05": [
+    "在遥控器上集成LCD屏幕显示菜单",
+    "在遥控器上增加LCD屏幕，菜单（如静音、设置等）显示在遥控器屏幕上，而非电视屏幕上，使遥控器适用于所有电视。"
+   ],
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": [
+    "大按钮、少按钮的操作易用性设计",
+    "采用较大按键并减少按钮总数，避免大量小按钮造成用户不知道每个按钮功能的问题，以提升遥控器操作的易用性。"
+   ],
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": [
+    "按压触发的指示灯工作状态提示",
+    "在遥控器角落设置LED，按下按钮时LED亮起，用于提示按键信号已发送且遥控器仍有电并正常工作。"
+   ],
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": [
+    "按电视端触发的声音防丢寻遥控器",
+    "当用户丢失遥控器（如落在沙发缝隙中）时，在电视上按一个按钮，遥控器发出哔声，使用户能据此找到它。"
+   ]
+  },
+  "left": "on",
+  "map": {
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": "A",
+   "TS3010b-I01": "B",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": "C",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": "D",
+   "TS3010b-I05": "E"
+  },
+  "panels": {
+   "left": [
+    "D",
+    "C"
+   ],
+   "right": [
+    "B",
+    "A"
+   ]
+  }
+ },
+ {
+  "qid": "TS3010d_90",
+  "team": "TS3010",
+  "discussion": "A: Okay So now um last time Can you uh push the button One time please So I'm still the secretary Now uh I ask you to presentate the prototype One of your you two\nC: I don't care\nB: Oh this you mean\nC: Huh\nA: Yes The prototype\nB: Yes well uh this is it\nD: This\nA: Well\nD: is it\nA: thank you Uh\nB: It's\nA: now\nB: uh it's uh it's yellow And uh this is rubber And and and this too The the sides\nA: Yes\nB: And the rest is hard plastic And uh We uh we had some uh We had a new idea that that this can uh can be uh uh turned inside And then it covers the these buttons\nA: Okay\nB: until\nD: Yes\nB: here or something And then you can still use the the power button and the mute and the the joystick\nA: Mm-hmm\nB: So you can still operate uh all the things Because you don't always use the menu And then it can break",
+  "hits": 8,
+  "end": 90,
+  "swap": 2,
+  "on": [
+   "TS3010c-I01",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+   "TS3010b-I01"
+  ],
+  "off": [
+   "TS3010c-I01",
+   "TS3010c-I05",
+   "TS3010c-I02"
+  ],
+  "cards": {
+   "TS3010b-I01": [
+    "单电池设计以降低成本并保持长续航",
+    "只使用一节电池（而非两节），同时通过设计使遥控器更省电或长续航。"
+   ],
+   "TS3010c-I01": [
+    "手形/游戏手柄式遥控器外形",
+    "将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳；结合硬塑料内核和橡胶包边，使其可握持、防摔并区别于普通遥控器。"
+   ],
+   "TS3010c-I02": [
+    "耐摔橡胶包边与硬塑料内核",
+    "外壳主体使用硬塑料，外围加橡胶包边或手形橡胶握持区，使遥控器跌落时不破裂，同时保留柔软触感。"
+   ],
+   "TS3010c-I05": [
+    "摇杆替代方向键的菜单与调节交互",
+    "采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制，替代传统四方向键；滚轮继续负责频道和音量调节。"
+   ],
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": [
+    "按压触发的指示灯工作状态提示",
+    "在遥控器角落设置LED，按下按钮时LED亮起，用于提示按键信号已发送且遥控器仍有电并正常工作。"
+   ]
+  },
+  "left": "off",
+  "map": {
+   "TS3010c-I05": "A",
+   "TS3010b-I01": "B",
+   "TS3010c-I02": "C",
+   "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": "D",
+   "TS3010c-I01": "E"
+  },
+  "panels": {
+   "left": [
+    "A",
+    "C"
+   ],
+   "right": [
+    "B",
+    "D"
+   ]
+  }
+ }
+]

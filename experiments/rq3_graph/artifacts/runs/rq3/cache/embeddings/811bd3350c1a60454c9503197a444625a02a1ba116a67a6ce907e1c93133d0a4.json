@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[632.22] A: Right well done Catherine Um Gab Gabriel let's",
+    "[640.00] C: Okay",
+    "[640.09] A: uh let's hear from you on on on",
+    "[642.32] B: Do you need the border",
+    "[643.05] A: such",
+    "[643.33] C: Uh",
+    "[643.34] A: things",
+    "[643.56] C: I'm just gonna use the PowerPoint",
+    "[644.60] B: Okay",
+    "[645.36] C: uh",
+    "[668.12] B: Sorry",
+    "[668.41] C: Technical Okay",
+    "[691.65] D: Adjusting",
+    "[691.70] C: Okay so while this is warming up there it is",
+    "[693.86] D: Yeah",
+    "[694.10] C: uh So I'm doing the user interface design",
+    "[700.22] A: Mm-hmm",
+    "[701.20] C: Yeah and basically uh as far as methods I was I was looking looking at looking at uh already existing remotes trying to find some inspiration from designs that are already out there Thinking of what we can retain what we can do away with uh what we what we can"
+  ],
+  "chunks": [
+    "query: [632.22] A: Right well done Catherine Um Gab Gabriel let's\n[640.00] C: Okay\n[640.09] A: uh let's hear from you on on on\n[642.32] B: Do you need the border\n[643.05] A: such\n[643.33] C: Uh\n[643.34] A: things\n[643.56] C: I'm just gonna use the PowerPoint\n[644.60] B: Okay\n[645.36] C: uh\n[668.12] B: Sorry\n[668.41] C: Technical Okay\n[691.65] D: Adjusting\n[691.70] C: Okay so while this is warming up there it is\n[693.86] D: Yeah\n[694.10] C: uh So I'm doing the user interface design\n[700.22] A: Mm-hmm\n[701.20] C: Yeah and basically uh as far as methods I was I was looking looking at looking at uh already existing remotes trying to find some inspiration from designs that are already out there Thinking of what we can retain what we can do away with uh what we what we can"
+  ]
+}

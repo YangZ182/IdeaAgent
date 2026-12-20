@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "苹果形状待机按钮",
+    "将待机按钮设计成可识别的苹果形状（可为红色），作为唯一融入水果蔬菜时尚趋势的按钮，其余按钮保持简单圆形，避免影响数字键等功能辨识。",
+    "Um I think an apple would be a good recognisable shape . If you start getting into kinda aubergines and things , it gets a bit weird .",
+    "Okay so what what shape are we making the standby button ? A apple . Oh oh Sorry ?",
+    "We will go for the a a a apples apples .",
+    "Maybe just one button , say the standby button is quite kinda separate from all the other functions . Maybe that could be a little apple ."
+  ],
+  "chunks": [
+    "passage: 苹果形状待机按钮\n将待机按钮设计成可识别的苹果形状(可为红色),作为唯一融入水果蔬菜时尚趋势的按钮,其余按钮保持简单圆形,避免影响数字键等功能辨识。\nUm I think an apple would be a good recognisable shape. If you start getting into kinda aubergines and things, it gets a bit weird.\nOkay so what what shape are we making the standby button? A apple. Oh oh Sorry?\nWe will go for the a a a apples apples.\nMaybe just one button, say the standby button is quite kinda separate from all the other functions. Maybe that could be a little apple."
+  ]
+}

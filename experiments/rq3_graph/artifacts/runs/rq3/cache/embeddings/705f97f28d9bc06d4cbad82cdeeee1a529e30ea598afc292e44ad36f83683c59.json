@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.76] A: So now the User Interface Designer",
+    "[813.06] B: Oh That's me Uh Come on Ah",
+    "[833.72] D: Yeah",
+    "[837.59] B: Yes well uh uh I shall give a short talk about the the technical function design Um I thought the the the technical function design was uh to uh for a remote control to to to have some influence on the T_V_ set Uh both audio and vide video uh in a cordless way No cords attached And uh well it all by pushing a button on the remote That was from my own experience and uh and uh the previous meeting Uh I find some uh some interesting quotes on the web Uh well the same idea here Uh message to the television And uh and and and well basic uh operations like on and off and uh switching channels and uh and maybe uh teletext or something like that Uh well these are two uh"
+  ],
+  "chunks": [
+    "query: [810.76] A: So now the User Interface Designer\n[813.06] B: Oh That's me Uh Come on Ah\n[833.72] D: Yeah\n[837.59] B: Yes well uh uh I shall give a short talk about the the technical function design Um I thought the the the technical function design was uh to uh for a remote control to to to have some influence on the T_V_ set Uh both audio and vide video uh in a cordless way No cords attached And uh well it all by pushing a button on the remote That was from my own experience and uh and uh the previous meeting Uh I find some uh some interesting quotes on the web Uh well the same idea here Uh message to the television And uh and and and well basic uh operations like on and off and uh switching channels and uh and maybe uh teletext or something like that Uh well these are two uh"
+  ]
+}

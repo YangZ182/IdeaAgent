@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "海绵状柔性橡胶外壳与内部支撑结构",
+    "外壳采用海绵状柔性橡胶材料，提供有机触感和抗跌落性；内部设置刚性支撑框架以维持结构强度并容纳关节与电子元件。",
+    "Oh yeah , I forgot to mention that . The uh rubber material is the type of stress ball material , not just normal rubber . Forgot to say that .",
+    "sturdy , you know . For being strong and sturdy . So um if we want something strong and sturdy , I say stay with plastic or titanium , but if we go with spongy , we can stress that you can drop this as many times as you want , it doesn't matter , it's spongy material , it's not gonna break , you know . I just don't know how the L_E_D_ and the lights are gonna fit into a spongy material because it's not gonna be completely squeezable . So how do things fit it ?",
+    "Looks like we going for a double curved design . Um I don't know what cost implications there are in that . Um , looks like we're pretty much decided on some kind of flexible rubber . Though I'd have to say depending on how flexible it is , we might need to have some kind of inner frame .",
+    "I d I don't thi I don't think that it would be a a structural weakness , I mean if you have a firm s sub-structure , you can then incorporate articulation into that . If you then have a sort of outer skin of mm flexible , spongy rubber then you have something that is you know very much you know",
+    "Bu but um but the spongy idea I like . I like it a lot .",
+    "We seem to have quite a general consensus that the idea of the the r rubber could be quite"
+  ],
+  "chunks": [
+    "passage: 海绵状柔性橡胶外壳与内部支撑结构\n外壳采用海绵状柔性橡胶材料,提供有机触感和抗跌落性;内部设置刚性支撑框架以维持结构强度并容纳关节与电子元件。\nOh yeah, I forgot to mention that. The uh rubber material is the type of stress ball material, not just normal rubber. Forgot to say that.\nsturdy, you know. For being strong and sturdy. So um if we want something strong and sturdy, I say stay with plastic or titanium, but if we go with spongy, we can stress that you can drop this as many times as you want, it doesn't matter, it's spongy material, it's not gonna break, you know. I just don't know how the L_E_D_ and the lights are gonna fit into a spongy material because it's not gonna be completely squeezable. So how do things fit it?\nLooks like we going for a double curved design. Um I don't know what cost implications there are in that. Um, looks like we're pretty much decided on some kind of flexible rubber. Though I'd have to say depending on how flexible it is, we might need to have some kind of inner frame.\nI d I don't thi I don't think that it would be a a structural weakness, I mean if you have a firm s sub-structure, you can then incorporate articulation into that. If you then have a sort of outer skin of mm flexible, spongy rubber then you have something that is you know very much you know\nBu but um but the spongy idea I like. I like it a lot.\nWe seem to have quite a general consensus that the idea of the the r rubber could be quite"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.31] B: And then we'd",
+    "[450.60] A: We've",
+    "[450.70] B: have",
+    "[450.76] A: got special material rubber wood titanium et cetera and that so",
+    "[454.28] D: Mm-hmm",
+    "[454.80] A: I was originally I was thinking rubber wasn't special but according to this maybe it is",
+    "[460.48] D: Mm-hmm",
+    "[461.51] A: So And the r I mean effectively we've got sixteen buttons that we're gonna have on there",
+    "[469.29] D: Yeah I think you just do one don't you for the",
+    "[472.72] A: W I don't know is is is the sort of answer is that meant to be all sixteen buttons and therefore I mean what's the op The option was maybe not to have rubber buttons but just to have the one that was soft and spongy and therefore",
+    "[490.91] D: I think I think it's just it's just a one Else",
+    "[494.22] A: Whereas it would be the special colour would be for the So you would only have the one special button that was rubber whereas the rest would be hard plastic",
+    "[504.52] D: I thi I think I think the button supplement i is just a supplement for all the buttons made in a different material rather than per button",
+    "[511.59] A: Mm",
+    "[513.63] D: I don't know though",
+    "[515.39] A: I would Every design change is uh",
+    "[521.20] D: Hmm",
+    "[521.60] A: I dunno um Okay um if we just had all the buttons as standard except for the one red apple then that would take care of that I guess We'd have one special colour and one special button"
+  ],
+  "chunks": [
+    "query: [450.31] B: And then we'd\n[450.60] A: We've\n[450.70] B: have\n[450.76] A: got special material rubber wood titanium et cetera and that so\n[454.28] D: Mm-hmm\n[454.80] A: I was originally I was thinking rubber wasn't special but according to this maybe it is\n[460.48] D: Mm-hmm\n[461.51] A: So And the r I mean effectively we've got sixteen buttons that we're gonna have on there\n[469.29] D: Yeah I think you just do one don't you for the\n[472.72] A: W I don't know is is is the sort of answer is that meant to be all sixteen buttons and therefore I mean what's the op The option was maybe not to have rubber buttons but just to have the one that was soft and spongy and therefore\n[490.91] D: I think I think it's just it's just a one Else\n[494.22] A: Whereas it would be the special colour would be for the So you would only have the one special button that was rubber whereas the rest would be hard plastic\n[504.52] D: I thi I think I think the button supplement i is just a supplement for all the buttons made in a different material rather than per button\n[511.59] A: Mm\n[513.63] D: I don't know though\n[515.39] A: I would Every design change is uh\n[521.20] D: Hmm\n[521.60] A: I dunno um Okay um if we just had all the buttons as standard except for the one red apple then that would take care of that I guess We'd have one special colour and one special button"
+  ]
+}

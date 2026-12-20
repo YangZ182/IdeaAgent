@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "面向游戏/交互式电视的专门控制布局",
+    "为游戏和交互式电视提供专门的输入布局，包括用于上下左右的较大按键及射击按钮，以及切换视角和交互的按键；并进一步提出用类似游戏主机的小型摇杆或方向键替代部分按钮，因为用户已熟悉这类界面，便于导航。",
+    "Well, I've noticed that gaming is becoming quite popular with television.",
+    "But our remote controls get worn out really easily.",
+    "And the remote control is not a great kind of keypad for playing games.",
+    "specialized for game playing or interactive television.",
+    "And I think for gaming, you want some big buttons for up, down, left and right, and shoot.",
+    "You want to be able to change angles and interact with television, so you need buttons to change the camera angles and stuff like that.",
+    "Well, when you're talking about gaming, do you think they should have some sort of",
+    "stick on it rather than buttons.",
+    "Like, control that, you know, of games, but is that a bit ridiculous?",
+    "I don't see why not.",
+    "Almost everybody's probably used to a console by now and all of them incorporate small d-pads on them.",
+    "So it's probably an interface that most people are used to.",
+    "and that could allow easy navigation users a joystick as well."
+  ],
+  "chunks": [
+    "passage: 面向游戏/交互式电视的专门控制布局\n为游戏和交互式电视提供专门的输入布局,包括用于上下左右的较大按键及射击按钮,以及切换视角和交互的按键;并进一步提出用类似游戏主机的小型摇杆或方向键替代部分按钮,因为用户已熟悉这类界面,便于导航。\nWell, I've noticed that gaming is becoming quite popular with television.\nBut our remote controls get worn out really easily.\nAnd the remote control is not a great kind of keypad for playing games.\nspecialized for game playing or interactive television.\nAnd I think for gaming, you want some big buttons for up, down, left and right, and shoot.\nYou want to be able to change angles and interact with television, so you need buttons to change the camera angles and stuff like that.\nWell, when you're talking about gaming, do you think they should have some sort of\nstick on it rather than buttons.\nLike, control that, you know, of games, but is that a bit ridiculous?\nI don't see why not.\nAlmost everybody's probably used to a console by now and all of them incorporate small d-pads on them.\nSo it's probably an interface that most people are used to.\nand that could allow easy navigation users a joystick as well."
+  ]
+}

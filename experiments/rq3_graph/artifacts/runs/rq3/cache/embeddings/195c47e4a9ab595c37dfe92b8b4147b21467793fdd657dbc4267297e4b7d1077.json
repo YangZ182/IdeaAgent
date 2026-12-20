@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1890.61] A: Okay um let's go to the ufe user interface then we'll come back to the chip I suppose",
+    "[1896.18] B: Oh and we want a curved case yeah Or a double-curved",
+    "[1900.54] A: Well we don't really know what the difference is right",
+    "[1902.21] D: I'm thinking curved of some sort",
+    "[1903.80] A: Yeah",
+    "[1904.23] B: Yeah",
+    "[1904.45] C: Yeah",
+    "[1904.51] B: okay We don't really know what the difference",
+    "[1909.14] A: Um okay interface the type and the supplements So",
+    "[1915.79] C: Um",
+    "[1915.81] A: push or scroll right",
+    "[1918.53] C: Yep",
+    "[1918.82] A: Or both",
+    "[1919.82] C: Um And I think if we wanna keep our costs down we should just go for pushbuttons 'cause then we can have a a simple chip and it's simpler it's it's cheaper to make pushbuttons than it is a scroll button",
+    "[1933.75] B: Good point",
+    "[1934.13] C: So in terms of",
+    "[1934.72] A: Mm-hmm",
+    "[1935.24] C: uh in terms of uh economics it's probably better to have pushbuttons",
+    "[1940.94] A: And if we had a sc an on-screen um kind of thing that you could scroll through like you can use your buttons to scroll through things",
+    "[1947.69] C: Yeah yeah it's uh",
+    "[1949.11] A: I think",
+    "[1949.35] C: it's",
+    "[1949.52] A: that",
+    "[1949.84] C: it's fairly simple",
+    "[1950.66] A: yeah For channel surfing I think a scroll an actual like an iPod's kind of scroll thing would be too fast",
+    "[1956.92] B: Yeah",
+    "[1957.31] A: I dunno",
+    "[1958.93] B: I say pushbuttons at least unless we get any information but I have no idea how much more expensive a scroll wheel is than than a pushbutton but it's gotta be some more expensive so",
+    "[1969.98] C: Yeah",
+    "[1970.18] B: I think it might be better to put our money into the stuff like the kinetic battery and the cool case",
+    "[1976.33] A: Mm-hmm",
+    "[1977.01] C: Yeah",
+    "[1977.56] B: because",
+    "[1977.57] A: Is that okay",
+    "[1977.84] C: Interesting",
+    "[1978.04] A: with you How you feeling",
+    "[1978.99] D: Yeah And let's"
+  ],
+  "chunks": [
+    "query: [1890.61] A: Okay um let's go to the ufe user interface then we'll come back to the chip I suppose\n[1896.18] B: Oh and we want a curved case yeah Or a double-curved\n[1900.54] A: Well we don't really know what the difference is right\n[1902.21] D: I'm thinking curved of some sort\n[1903.80] A: Yeah\n[1904.23] B: Yeah\n[1904.45] C: Yeah\n[1904.51] B: okay We don't really know what the difference\n[1909.14] A: Um okay interface the type and the supplements So\n[1915.79] C: Um\n[1915.81] A: push or scroll right\n[1918.53] C: Yep\n[1918.82] A: Or both\n[1919.82] C: Um And I think if we wanna keep our costs down we should just go for pushbuttons 'cause then we can have a a simple chip and it's simpler it's it's cheaper to make pushbuttons than it is a scroll button\n[1933.75] B: Good point\n[1934.13] C: So in terms of\n[1934.72] A: Mm-hmm\n[1935.24] C: uh in terms of uh economics it's probably better to have pushbuttons\n[1940.94] A: And if we had a sc an on-screen um kind of thing that you could scroll through like you can use your buttons to scroll through things\n[1947.69] C: Yeah yeah it's uh\n[1949.11] A: I think\n[1949.35] C: it's\n[1949.52] A: that\n[1949.84] C: it's fairly simple\n[1950.66] A: yeah For channel surfing I think a scroll an actual like an iPod's kind of scroll thing would be too fast\n[1956.92] B: Yeah\n[1957.31] A: I dunno\n[1958.93] B: I say pushbuttons at least unless we get any information but I have no idea how much more expensive a scroll wheel is than than a pushbutton but it's gotta be some more expensive so\n[1969.98] C: Yeah",
+    "query: [1970.18] B: I think it might be better to put our money into the stuff like the kinetic battery and the cool case\n[1976.33] A: Mm-hmm\n[1977.01] C: Yeah\n[1977.56] B: because\n[1977.57] A: Is that okay\n[1977.84] C: Interesting\n[1978.04] A: with you How you feeling\n[1978.99] D: Yeah And let's"
+  ]
+}

@@ -1,0 +1,1626 @@
+{
+  "cards": [
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "遥控器按键易用性设计",
+      "description": "针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题，设计更易按压、更易识别且数量精简的按键方案，以提升操作简便性。",
+      "evidence": [
+        {
+          "chunk_index": 103,
+          "content": "Um, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 739.743,
+          "end_timestamp": 744.549,
+          "duration_seconds": 4.805999999999926,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                "created_topic": {
+                  "id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                  "name": "精简易按按键",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "updated_at": "2026-12-16T01:17:13.506090+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "14b480a8-c086-480a-962a-f6ec2b09f2d2",
+                  "type": "text",
+                  "title": "精简易按按键",
+                  "content": "结论 · 多项学术研究显示现有遥控器按键偏小、间距窄是用户主要抱怨，按键过小会延长操作时间并提高错误率，支持增大按键的方向。\n路线影响 · 证明“解决按钮太小难按”的核心主张有学术依据，增强主路线可信度。\n仍缺 · 但按键尺寸效应量在不同研究间不一致，且缺少在低单价、耐用约束下“大而好按”的成本与结构证据。\n验证 · 制作几种按键尺寸与按压力的低 fidelity 样机，在目标用户中做按压手感与误触测测，并同步初算成本。\n[ef3bb42a-ea66-4370-bb4e-60e2a596b0ee] [7e96544a-9982-4416-9a99-d3aa74ecdba7] [bc48bce2-6605-4db9-aaf2-58f1a1634472]",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "thread": {
+                    "thread_id": "14b480a8-c086-480a-962a-f6ec2b09f2d2",
+                    "topic_id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                    "insight_ids": [
+                      "14b480a8-c086-480a-962a-f6ec2b09f2d2"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "ef3bb42a-ea66-4370-bb4e-60e2a596b0ee",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jsmewes/2002.2/0/2002.2_175/_pdf#1"
+                    },
+                    {
+                      "document_id": "7e96544a-9982-4416-9a99-d3aa74ecdba7",
+                      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-50732-9_18.pdf?pdf=inline%20link#1"
+                    },
+                    {
+                      "document_id": "bc48bce2-6605-4db9-aaf2-58f1a1634472",
+                      "source_url": "https://sage.cnpereading.com/doi/10.1177/10648046221117906#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 104,
+          "content": "So maybe we can look for something where they're easy to press, but as I was the main function.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 745.229,
+          "end_timestamp": 750.335,
+          "duration_seconds": 5.1059999999999945,
+          "events": []
+        },
+        {
+          "chunk_index": 118,
+          "content": "One of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 839.743,
+          "end_timestamp": 852.471,
+          "duration_seconds": 12.727999999999952,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                "created_topic": {
+                  "id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                  "name": "精简易按按键",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "updated_at": "2026-12-16T01:17:13.506090+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "0ac12176-52a8-4491-a0db-7afd4392976c",
+                  "type": "text",
+                  "title": "精简易按按键",
+                  "content": "结论 · 研究表明减少按钮可提升易学性，但复杂性会转移到屏幕菜单，过少按键可能降低效率；功能分组与按需显示比单纯减少数量更关键。\n路线影响 · 提示“按钮少→更易用”不是自动成立，精简须配合分组、标识和屏幕提示，否则可能把困惑转到菜单。\n仍缺 · 缺少针对本项目精简按键方案与常规多键方案的直接对照实验。\n验证 · 设计精简版与常规版两组界面，在任务完成时间、错误率和主观困惑度上做小规模对照测试。\n[aac92aae-2688-4536-90b7-7115a7769792] [89b85d6b-44f1-470c-acc5-8fcd8ebc578b] [23618dc8-a715-41a1-9664-31eebd3e7da3]",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "thread": {
+                    "thread_id": "0ac12176-52a8-4491-a0db-7afd4392976c",
+                    "topic_id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                    "insight_ids": [
+                      "0ac12176-52a8-4491-a0db-7afd4392976c"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "aac92aae-2688-4536-90b7-7115a7769792",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "89b85d6b-44f1-470c-acc5-8fcd8ebc578b",
+                      "source_url": "https://dl.acm.org/doi/abs/10.1145/1809777.1809806#1"
+                    },
+                    {
+                      "document_id": "23618dc8-a715-41a1-9664-31eebd3e7da3",
+                      "source_url": "https://ieeexplore.ieee.org/document/4266943#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                "created_topic": {
+                  "id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                  "name": "配套说明改进",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc",
+                  "type": "text",
+                  "title": "配套说明改进",
+                  "content": "结论 · 图文邻近、信息分层和快速查找有设计原则支持，但实证显示说明与操作相互干扰、概念图被字面理解、简化术语仍可能不被理解。\n路线影响 · 说明形式存在可靠先例但失效模式明确，不能仅凭“写得更清楚”推断有效。\n仍缺 · 缺少针对电视遥控器说明形式（纸质卡、屏幕引导、电子说明）的效果比较数据。\n验证 · 以快速入门卡和屏幕引导为原型，在目标用户中测试信息分层与图示邻近的实际理解效果。\n[8ecfe226-6339-4470-aa4e-5dc380652c25]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc",
+                    "topic_id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                    "insight_ids": [
+                      "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "8ecfe226-6339-4470-aa4e-5dc380652c25",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3209882?download=true&__cf_chl_tk=jjUHqcdqmMs_UZuzvTrPgHJgCOXFNk4sx6KM5.v8EEE-1766337383-1.0.1.1-smo60wpGmFeV8GWsXy2ShmU5rStnIYI.LqhPEJ_XaIc#5"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                "created_topic": {
+                  "id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                  "name": "市场基线对比",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "f08957aa-81d9-4e5c-9156-5d53e5a1f333",
+                  "type": "text",
+                  "title": "市场基线对比",
+                  "content": "结论 · 市场基线显示快速入门卡、分步图示和App引导已是常规做法，部分产品以简化按键和屏幕引导替代复杂说明。\n路线影响 · “更清晰的说明”可能不是研究空白，需避免将常规做法误判为差异化机会。\n仍缺 · 缺少对纸质说明、快速入门卡和屏幕引导在实际产品中表现的横向比较。\n验证 · 选取代表性竞品，对比其说明形式与用户反馈，明确本方案相对市场基线的差异点。\n[963d9406-b267-475a-8ba7-35f5158c6fb2] [1b6d7f22-a1d4-4298-b85c-afcc6f601d4b]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "f08957aa-81d9-4e5c-9156-5d53e5a1f333",
+                    "topic_id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                    "insight_ids": [
+                      "f08957aa-81d9-4e5c-9156-5d53e5a1f333"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "963d9406-b267-475a-8ba7-35f5158c6fb2",
+                      "source_url": "https://www.bgr.com/2148312/best-universal-remotes-you-can-buy/#1"
+                    },
+                    {
+                      "document_id": "1b6d7f22-a1d4-4298-b85c-afcc6f601d4b",
+                      "source_url": "https://bestphonesforseniors.com/tv-remote-for-seniors#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 126,
+          "content": "Because you want simplicity as well.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 898.496,
+          "end_timestamp": 900.457,
+          "duration_seconds": 1.9610000000000127,
+          "events": []
+        },
+        {
+          "chunk_index": 127,
+          "content": "You want any idiot to be able to use it.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 900.537,
+          "end_timestamp": 903.96,
+          "duration_seconds": 3.423000000000002,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "idea": "遥控器按键易用性设计\n针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题，设计更易按压、更易识别且数量精简的按键方案，以提升操作简便性。\nUm, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.\nSo maybe we can look for something where they're easy to press, but as I was the main function.\nOne of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.\nBecause you want simplicity as well.\nYou want any idiot to be able to use it."
+    },
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "遥控器自主移动以靠近用户",
+      "description": "探索一种能够自行移动的遥控器，使其在用户需要时移动至用户附近，缓解遥控器不在手边的问题；发言中也提到通过语音控制电视可能是未来替代方向。",
+      "evidence": [
+        {
+          "chunk_index": 119,
+          "content": "Sometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 853.832,
+          "end_timestamp": 862.398,
+          "duration_seconds": 8.566000000000031,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                "created_topic": {
+                  "id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "a4458e35-e937-41a6-a55e-3d6e362b3537",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本调研旨在评估一款可自主移动靠近用户的电视遥控器，以解决遥控器不在手边的问题。公开资料显示已有轮式控制设备、移动茶几等先例，但技术可行性尚缺少小型化实证；同时，语音控制等替代方案已部分覆盖同一痛点，因此需要先明确差异化价值，再决定是否投入。\n学术定位 · 学术与专利文献显示，可自主移动的控制设备已有概念先例：专利描述了带轮可移动控制设备根据用户位置接近并保持距离的机制，另一专利则涉及无人机搭载移动设备靠近用户；学术研究如UWB PDOA自动跟随购物车验证了室内定位与跟随的可行性，ASTROMOBILE系统通过环境传感器定位用户并控制机器人到达。厂商材料与展会案例中，智慧移动茶几、移动马桶机器人等产品实现了召唤靠近功能，但主要面向养老场景且体积较大。语音控制方面，厂商材料与用户评测表明远场语音可覆盖换台、调音量等基础操作，但复杂设置仍依赖遥控器。上述证据多为专利、产品展示或小规模研究，缺少针对小型手持设备自主移动的长期用户接受度实证。\n可行性 · 有条件可行\n关键缺口 · 缺少小型手持遥控器自主移动的原型验证，现有先例多为轮式底盘或无人机，体积与成本约束未解决；语音控制等无遥控器替代方案已覆盖部分痛点，自主移动的差异化价值与用户付费意愿尚未确认；室内定位、避障与误移动风险在小户型家居环境中的可靠性缺少实证数据\n优先路径 · 先开展小范围用户调研，确认遥控器不在手边是否构成高频痛点及对移动遥控器的接受度；制作低成本轮式原型，在典型客厅环境中测试定位、避障与误移动边界；与语音控制方案做对比评估，明确自主移动遥控器的增量价值后再决定是否立项\n[4aa7495a-90de-4cbe-b975-712ac432817a] [1d308f7b-5e6c-4e21-9119-7516f8c08af5] [340dc6a0-c5ad-4aa6-9353-9e9fbf0cc613] [86a7e482-edf7-476f-b02f-17e9c8f61052] [e25fdc18-2b0b-4806-b992-c456e86adadb] [a23abbdf-fda2-42f0-9a8e-4a7fdb567122] [d9f960a7-6429-4d95-9d60-b5e99b259de6] [2d1b45c3-acb7-4084-b5ea-bd2d334e436d] [d2505642-e587-44c1-b79e-38e61d6ddde7] [5caf2772-1f39-47c6-b69f-9715d4ba3f34] [085c2261-7ca9-4c5c-aeff-ecabb2bc477f] [d6b20e88-d217-41f3-8214-1bcd5b98202c] [20685c68-beb0-4d19-bc6d-2ce73dc709de] [fa0c9ed4-8317-4108-ad91-19666529473f] [1060b919-e93c-4988-a0b8-0c337fc35e4d] [272f9a5d-7765-4299-a84e-7c09089d80dd] [4446bcf7-b388-4fc4-a5a6-db888e5de95b] [62cb7e19-80d6-453a-b55a-b4e6b75b8fd2] [704b4155-a1d0-4314-82b5-9077b24dc103] [3d913a1f-a73e-4e69-946a-87086f0b51ce] [fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73] [959ffd0e-0810-4087-b47e-886813696a0b] [ab975985-f1d8-4af4-812e-0ce02ffb24c9] [8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012] [473e132c-1ad2-472e-b4ba-9c04c155b17a] [328440b5-7c18-4531-985e-ccc94b59c6ab] [57258a92-4c7e-42eb-978a-e6518cc0c02f] [dd1cc3bc-06ff-4e23-bccf-e1c1a0efa418] [840135dd-0ede-43f3-9af4-288e237185af] [15871fb0-b04f-4395-9fd1-4473dc76ee9b]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "a4458e35-e937-41a6-a55e-3d6e362b3537",
+                    "topic_id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                    "insight_ids": [
+                      "a4458e35-e937-41a6-a55e-3d6e362b3537"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4aa7495a-90de-4cbe-b975-712ac432817a",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250348858A1#4"
+                    },
+                    {
+                      "document_id": "1d308f7b-5e6c-4e21-9119-7516f8c08af5",
+                      "source_url": "https://gies.hk/zh-hk/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "340dc6a0-c5ad-4aa6-9353-9e9fbf0cc613",
+                      "source_url": "https://gies.hk/zh-cn/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "86a7e482-edf7-476f-b02f-17e9c8f61052",
+                      "source_url": "https://patentimages.storage.googleapis.com/82/34/2b/b2f32376fd67d6/US10948908.pdf#12"
+                    },
+                    {
+                      "document_id": "e25fdc18-2b0b-4806-b992-c456e86adadb",
+                      "source_url": "https://eureka.patsnap.com/patent/CN122891387A#1"
+                    },
+                    {
+                      "document_id": "a23abbdf-fda2-42f0-9a8e-4a7fdb567122",
+                      "source_url": "https://patents.google.com/patent/US20240153504A1/en#4"
+                    },
+                    {
+                      "document_id": "d9f960a7-6429-4d95-9d60-b5e99b259de6",
+                      "source_url": "https://eureka.patsnap.com/patent/CN224184073U#2"
+                    },
+                    {
+                      "document_id": "2d1b45c3-acb7-4084-b5ea-bd2d334e436d",
+                      "source_url": "https://36kr.com/p/3890395178826245?f=rss#1"
+                    },
+                    {
+                      "document_id": "d2505642-e587-44c1-b79e-38e61d6ddde7",
+                      "source_url": "https://es.ejournal.org.cn/cn/article/171170609#1"
+                    },
+                    {
+                      "document_id": "5caf2772-1f39-47c6-b69f-9715d4ba3f34",
+                      "source_url": "https://www.nxtt.org.cn/tec/304/304662.html#1"
+                    },
+                    {
+                      "document_id": "085c2261-7ca9-4c5c-aeff-ecabb2bc477f",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3613653?download=true#11"
+                    },
+                    {
+                      "document_id": "d6b20e88-d217-41f3-8214-1bcd5b98202c",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3770643?download=true&__cf_chl_tk=zINljzasKPe8EmwgNH15JWjxGeMmjjgiEBeganhANGI-1786243743-1.0.1.1-gxn2lu83Y4HpzPsWMXYZrNNmVr1hm7QiUZBblGQEeBo#2"
+                    },
+                    {
+                      "document_id": "20685c68-beb0-4d19-bc6d-2ce73dc709de",
+                      "source_url": "https://etd.adm.unipi.it/theses/available/etd-05272020-103441/unrestricted/TesiDiLaureaAB.pdf#4"
+                    },
+                    {
+                      "document_id": "fa0c9ed4-8317-4108-ad91-19666529473f",
+                      "source_url": "http://course.ece.cmu.edu/~ece500/projects/s26-teame3/wp-content/uploads/sites/434/2026/04/TeamE3_poster.pdf#1"
+                    },
+                    {
+                      "document_id": "1060b919-e93c-4988-a0b8-0c337fc35e4d",
+                      "source_url": "https://www.jst.go.jp/erato/igarashi/projects/Pebbles/pebbles_wiss2012.pdf#2"
+                    },
+                    {
+                      "document_id": "272f9a5d-7765-4299-a84e-7c09089d80dd",
+                      "source_url": "https://patentimages.storage.googleapis.com/60/89/4b/a716fbd343519c/CN107659918B.pdf#2"
+                    },
+                    {
+                      "document_id": "4446bcf7-b388-4fc4-a5a6-db888e5de95b",
+                      "source_url": "http://www.wineme.uni-siegen.de/wp-content/uploads/2016/11/bachelorarbeit_johannes_hees.pdf#5"
+                    },
+                    {
+                      "document_id": "62cb7e19-80d6-453a-b55a-b4e6b75b8fd2",
+                      "source_url": "https://iris.sssup.it/retrieve/dd9e0b31-e924-709e-e053-3705fe0a83fd/astromobile_springer_ver12.pdf#2"
+                    },
+                    {
+                      "document_id": "704b4155-a1d0-4314-82b5-9077b24dc103",
+                      "source_url": "https://dl.acm.org/doi/full/10.1145/3696005?expand=all&af=R&KeywordRaw=mobility&sortBy=recency&mi=1fol0ll&content=standard&target=default#5"
+                    },
+                    {
+                      "document_id": "3d913a1f-a73e-4e69-946a-87086f0b51ce",
+                      "source_url": "http://vb.vgtu.lt/object/elaba:53615277/53615277.pdf#2"
+                    },
+                    {
+                      "document_id": "fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73",
+                      "source_url": "https://app.xinhuanet.com/news/article.html?articleId=202611050d8b27d2ec934fdbbc3f2163dfa1cc2e#1"
+                    },
+                    {
+                      "document_id": "959ffd0e-0810-4087-b47e-886813696a0b",
+                      "source_url": "https://www.gcable.com.cn/xwzx/gddt/content/mpost_108235.html#1"
+                    },
+                    {
+                      "document_id": "ab975985-f1d8-4af4-812e-0ce02ffb24c9",
+                      "source_url": "https://computerhoy.20minutos.es/dispositivos/2026-fin-control-remoto-mando-distancia-televisor-ahora-cualquiera-que-este-sentado-frente-tv-podra-cambiar-canal_6932615_0.html#1"
+                    },
+                    {
+                      "document_id": "8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012",
+                      "source_url": "https://www.pocket-lint.com/streaming-box-ai-assistants-siri-alexa-gemini/#1"
+                    },
+                    {
+                      "document_id": "473e132c-1ad2-472e-b4ba-9c04c155b17a",
+                      "source_url": "https://www.sina.cn/gc/article/nispymz0821652.html#1"
+                    },
+                    {
+                      "document_id": "328440b5-7c18-4531-985e-ccc94b59c6ab",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "57258a92-4c7e-42eb-978a-e6518cc0c02f",
+                      "source_url": "https://m.genk.vn/bam-mot-nut-hoi-gi-dap-nay-ngay-tren-man-hinh-samsung-bien-chiec-tv-phong-khach-thanh-tro-ly-ai-biet-tro-chuyen-voi-ca-nha-16526061915002262.chn#1"
+                    },
+                    {
+                      "document_id": "dd1cc3bc-06ff-4e23-bccf-e1c1a0efa418",
+                      "source_url": "https://www.eet-china.com/mp/a537182.html#1"
+                    },
+                    {
+                      "document_id": "840135dd-0ede-43f3-9af4-288e237185af",
+                      "source_url": "https://www.chinaz.com/feed/0506/1750492.shtml#1"
+                    },
+                    {
+                      "document_id": "15871fb0-b04f-4395-9fd1-4473dc76ee9b",
+                      "source_url": "https://news.qq.com/rain/a/20250717A08PTQ00#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                "created_topic": {
+                  "id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                  "name": "自主移动遥控器",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af",
+                  "type": "text",
+                  "title": "自主移动遥控器",
+                  "content": "结论 · 专利US20250348858A1已描述带轮可移动控制设备接近用户的机制，智慧移动茶几等产品实现了召唤靠近，但均非小型手持遥控器形态。\n路线影响 · 说明构想并非全新，需在体积、成本与家居适配性上找到差异化空间。\n仍缺 · 现有先例多为轮式底盘或无人机，缺少遥控器尺寸的自主移动实证。\n验证 · 梳理专利与产品形态差异，明确小型化遥控器的技术切入点。\n[4aa7495a-90de-4cbe-b975-712ac432817a] [1d308f7b-5e6c-4e21-9119-7516f8c08af5] [86a7e482-edf7-476f-b02f-17e9c8f61052]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af",
+                    "topic_id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                    "insight_ids": [
+                      "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4aa7495a-90de-4cbe-b975-712ac432817a",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250348858A1#4"
+                    },
+                    {
+                      "document_id": "1d308f7b-5e6c-4e21-9119-7516f8c08af5",
+                      "source_url": "https://gies.hk/zh-hk/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "86a7e482-edf7-476f-b02f-17e9c8f61052",
+                      "source_url": "https://patentimages.storage.googleapis.com/82/34/2b/b2f32376fd67d6/US10948908.pdf#12"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                "created_topic": {
+                  "id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                  "name": "自主移动遥控器",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "3ca5e539-b145-4542-aaa3-6583becc7403",
+                  "type": "text",
+                  "title": "自主移动遥控器",
+                  "content": "结论 · UWB PDOA跟随购物车在商超环境实现定位误差小于30厘米，ASTROMOBILE通过环境传感器辅助机器人在室内到达用户，但均依赖较大平台或预置基础设施。\n路线影响 · 技术可行性有参考，但小型手持设备在低基础设施家居环境中的可靠性仍待验证。\n仍缺 · 缺少小户型、无预置传感器条件下的定位与避障实证。\n验证 · 设计低成本原型并在典型客厅测试定位精度与误移动率。\n[62cb7e19-80d6-453a-b55a-b4e6b75b8fd2]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "3ca5e539-b145-4542-aaa3-6583becc7403",
+                    "topic_id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                    "insight_ids": [
+                      "3ca5e539-b145-4542-aaa3-6583becc7403"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "62cb7e19-80d6-453a-b55a-b4e6b75b8fd2",
+                      "source_url": "https://iris.sssup.it/retrieve/dd9e0b31-e924-709e-e053-3705fe0a83fd/astromobile_springer_ver12.pdf#2"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 120,
+          "content": "So, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 862.958,
+          "end_timestamp": 868.56,
+          "duration_seconds": 5.601999999999975,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "ef086a70-745d-4953-af86-97a954227608",
+                "created_topic": {
+                  "id": "ef086a70-745d-4953-af86-97a954227608",
+                  "name": "语音控制替代",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "305e9bfe-bb21-47ab-8302-df8200ce0d1e",
+                  "type": "text",
+                  "title": "语音控制替代",
+                  "content": "结论 · 厂商材料显示远场语音已覆盖换台、调音量等基础操作，用户评测指出复杂设置仍依赖遥控器且存在隐私与识别短板。\n路线影响 · 语音控制削弱了自主移动遥控器在基础操作场景的必要性，差异化空间收窄。\n仍缺 · 尚不清楚用户是否愿意为实体遥控器自主靠近支付溢价。\n验证 · 通过用户调研对比语音控制与移动遥控器的场景偏好与付费意愿。\n[fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73] [8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012] [473e132c-1ad2-472e-b4ba-9c04c155b17a]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "305e9bfe-bb21-47ab-8302-df8200ce0d1e",
+                    "topic_id": "ef086a70-745d-4953-af86-97a954227608",
+                    "insight_ids": [
+                      "305e9bfe-bb21-47ab-8302-df8200ce0d1e"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73",
+                      "source_url": "https://app.xinhuanet.com/news/article.html?articleId=202611050d8b27d2ec934fdbbc3f2163dfa1cc2e#1"
+                    },
+                    {
+                      "document_id": "8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012",
+                      "source_url": "https://www.pocket-lint.com/streaming-box-ai-assistants-siri-alexa-gemini/#1"
+                    },
+                    {
+                      "document_id": "473e132c-1ad2-472e-b4ba-9c04c155b17a",
+                      "source_url": "https://www.sina.cn/gc/article/nispymz0821652.html#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 121,
+          "content": "So, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 868.68,
+          "end_timestamp": 879.465,
+          "duration_seconds": 10.785000000000082,
+          "events": []
+        },
+        {
+          "chunk_index": 123,
+          "content": "That's maybe something for the future when you talk to your television.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 882.806,
+          "end_timestamp": 887.729,
+          "duration_seconds": 4.923000000000002,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "idea": "遥控器自主移动以靠近用户\n探索一种能够自行移动的遥控器，使其在用户需要时移动至用户附近，缓解遥控器不在手边的问题；发言中也提到通过语音控制电视可能是未来替代方向。\nSometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.\nSo, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.\nSo, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.\nThat's maybe something for the future when you talk to your television."
+    },
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "为遥控器设计更清晰的配套说明",
+      "description": "提出通过更好的使用说明来帮助用户理解和操作遥控器，降低使用复杂度。",
+      "evidence": [
+        {
+          "chunk_index": 132,
+          "content": "Maybe we can have better instructions with the remote.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 930.996,
+          "end_timestamp": 933.637,
+          "duration_seconds": 2.6409999999999627,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                "created_topic": {
+                  "id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                  "name": "配套说明改进",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "aca585ec-aa24-4643-8761-4b55b31c4f3b",
+                  "type": "text",
+                  "title": "配套说明改进",
+                  "content": "结论 · 学术研究表明用户通常不阅读完整说明书，遥控器可用性问题主要源于按键数量、尺寸和标签，说明改进的独立效应缺乏对照证据。\n路线影响 · 若说明改进不能独立显著改善首次使用和按键查找，则不应作为优先投入方向。\n仍缺 · 缺少说明改进与按键标签、屏幕提示、简化界面的直接对照实验。\n验证 · 设计小样本对照测试，比较纸质说明、屏幕引导和简化按键标签在首次使用与按键查找上的效果差异。\n[b543f158-629e-4be8-84f7-3ddab95bacc0] [ac1041f8-fc3c-49a9-921f-a180bbc6fb91] [af72d663-0fb0-4a8d-908c-fb90fc1b2e86]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "aca585ec-aa24-4643-8761-4b55b31c4f3b",
+                    "topic_id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                    "insight_ids": [
+                      "aca585ec-aa24-4643-8761-4b55b31c4f3b"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "b543f158-629e-4be8-84f7-3ddab95bacc0",
+                      "source_url": "http://www.ma-hsh.de/cms/upload/downloads/schriftreihen/usability.pdf#5"
+                    },
+                    {
+                      "document_id": "ac1041f8-fc3c-49a9-921f-a180bbc6fb91",
+                      "source_url": "https://eprints.qut.edu.au/1441/1/Designing_for_intuitve_use_of_products._An_investigation.pdf#2"
+                    },
+                    {
+                      "document_id": "af72d663-0fb0-4a8d-908c-fb90fc1b2e86",
+                      "source_url": "https://d-nb.info/1018330968/34#64"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 133,
+          "content": "Are we just doing the design of the remote control itself or the instructions that would come with it?",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 933.757,
+          "end_timestamp": 937.7,
+          "duration_seconds": 3.9430000000000973,
+          "events": []
+        },
+        {
+          "chunk_index": 134,
+          "content": "Better instructions.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 939.91,
+          "end_timestamp": 940.912,
+          "duration_seconds": 1.0020000000000664,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "idea": "为遥控器设计更清晰的配套说明\n提出通过更好的使用说明来帮助用户理解和操作遥控器，降低使用复杂度。\nMaybe we can have better instructions with the remote.\nAre we just doing the design of the remote control itself or the instructions that would come with it?\nBetter instructions."
+    },
+    {
+      "card_id": "ES2014b-I01",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014b",
+      "title": "正面精简按键与隐藏面板设计",
+      "description": "正面仅保留常用按钮：数字0-9、音量加/减、频道加/减、静音、电源/待机，约16个按钮；亮度、对比度、调谐等不常用功能放在滑动或隐藏面板背后，需要时再显露。",
+      "evidence": [
+        {
+          "content": "Um so my personal preference would be the right remote . So , it's got nice big buttons , it's got a very limited number of buttons . Um they're nice , kinda clearly labelled . Um I like the use of the kind of um symbols like the triangles and the squares and the arrows as well as the words on the um kind of play functions and all that . So it's very very user friendly , and it's got a little splash of colour . Could maybe do with some more colour . Um .",
+          "speaker": "C",
+          "start_timestamp": 698.85,
+          "end_timestamp": 727.36,
+          "duration_seconds": 28.50999999999999,
+          "events": [],
+          "segment_id": "ES2014b.sync.577",
+          "chunk_index": 88
+        },
+        {
+          "content": "Would you be able to get rid of the the extra buttons here , the the sort of circular section , because that seems to be for a video as well . So we could dispense with that little bit as well and just get it down to just the numbers and the volume . Possibly ?",
+          "speaker": "B",
+          "start_timestamp": 790.51,
+          "end_timestamp": 802.46,
+          "duration_seconds": 11.950000000000045,
+          "events": [],
+          "segment_id": "ES2014b.sync.324",
+          "chunk_index": 94
+        },
+        {
+          "content": "And that of all the buttons on the remote control , the sort of setting buttons for sort of the picture picture and brightness and the audio settings , um they weren't used very often at all . People concentrated on the channel buttons and the volume buttons and the power buttons . Uh we also asked them about speech recognition uh for remote control . And young people were quite receptive to this , but as soon as we got sort of over about into a thirty five to forty age forty five age group and older ,",
+          "speaker": "D",
+          "start_timestamp": 1162.92,
+          "end_timestamp": 1196.87,
+          "duration_seconds": 33.94999999999982,
+          "events": [],
+          "segment_id": "ES2014b.sync.789",
+          "chunk_index": 162
+        },
+        {
+          "content": "My personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech , basically . Um and that we should come up with fewer buttons than most of the controls on the market , and we should sort of concentrate on the channels and sort of power , and also volume and that sort of thing , as as Louisa said . Um we could maybe come up with a menu , a sort of a an L_C_D_ menu for other functions on the remote control . That's worth thinking about . Um and maybe we could think about speech recognition as well , because um sort of young people are",
+          "speaker": "D",
+          "start_timestamp": 1233.33,
+          "end_timestamp": 1275.13,
+          "duration_seconds": 41.80000000000018,
+          "events": [],
+          "segment_id": "ES2014b.sync.792",
+          "chunk_index": 164
+        },
+        {
+          "content": "Well , if we're trying to keep it slee sleek and sexy as well , have you seen those remotes where kind of um the bottom bit slides down , so there's kind of um everything else revealed ? So you don't use it that much , you don't have to see it all the time . But it's all there if you need it .",
+          "speaker": "C",
+          "start_timestamp": 1994.95,
+          "end_timestamp": 2007.43,
+          "duration_seconds": 12.480000000000018,
+          "events": [],
+          "segment_id": "ES2014b.sync.669",
+          "chunk_index": 329
+        },
+        {
+          "content": "So y Ah That's a very good idea . So you keep um Right we've got five minutes before we wind up this meeting , so I've been told . I don't know if you've got the same . Okay . So so keep um keep detailed functions um hidden at the back .",
+          "speaker": "A",
+          "start_timestamp": 2002.61,
+          "end_timestamp": 2031.57,
+          "duration_seconds": 28.960000000000036,
+          "events": [],
+          "segment_id": "ES2014b.sync.168",
+          "chunk_index": 333
+        },
+        {
+          "content": "data functions hidden at back . Can bring out when needed .",
+          "speaker": "A",
+          "start_timestamp": 2054.23,
+          "end_timestamp": 2058.68,
+          "duration_seconds": 4.449999999999818,
+          "events": [],
+          "segment_id": "ES2014b.sync.176",
+          "chunk_index": 350
+        },
+        {
+          "content": "Okay . That's sixteen buttons , you reckon . And then at the back ?",
+          "speaker": "A",
+          "start_timestamp": 2186.82,
+          "end_timestamp": 2191.62,
+          "duration_seconds": 4.799999999999727,
+          "events": [],
+          "segment_id": "ES2014b.sync.208",
+          "chunk_index": 408
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014b-I01",
+      "idea": "正面精简按键与隐藏面板设计\n正面仅保留常用按钮：数字0-9、音量加/减、频道加/减、静音、电源/待机，约16个按钮；亮度、对比度、调谐等不常用功能放在滑动或隐藏面板背后，需要时再显露。\nUm so my personal preference would be the right remote . So , it's got nice big buttons , it's got a very limited number of buttons . Um they're nice , kinda clearly labelled . Um I like the use of the kind of um symbols like the triangles and the squares and the arrows as well as the words on the um kind of play functions and all that . So it's very very user friendly , and it's got a little splash of colour . Could maybe do with some more colour . Um .\nWould you be able to get rid of the the extra buttons here , the the sort of circular section , because that seems to be for a video as well . So we could dispense with that little bit as well and just get it down to just the numbers and the volume . Possibly ?\nAnd that of all the buttons on the remote control , the sort of setting buttons for sort of the picture picture and brightness and the audio settings , um they weren't used very often at all . People concentrated on the channel buttons and the volume buttons and the power buttons . Uh we also asked them about speech recognition uh for remote control . And young people were quite receptive to this , but as soon as we got sort of over about into a thirty five to forty age forty five age group and older ,\nMy personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech , basically . Um and that we should come up with fewer buttons than most of the controls on the market , and we should sort of concentrate on the channels and sort of power , and also volume and that sort of thing , as as Louisa said . Um we could maybe come up with a menu , a sort of a an L_C_D_ menu for other functions on the remote control . That's worth thinking about . Um and maybe we could think about speech recognition as well , because um sort of young people are\nWell , if we're trying to keep it slee sleek and sexy as well , have you seen those remotes where kind of um the bottom bit slides down , so there's kind of um everything else revealed ? So you don't use it that much , you don't have to see it all the time . But it's all there if you need it .\nSo y Ah That's a very good idea . So you keep um Right we've got five minutes before we wind up this meeting , so I've been told . I don't know if you've got the same . Okay . So so keep um keep detailed functions um hidden at the back .\ndata functions hidden at back . Can bring out when needed .\nOkay . That's sixteen buttons , you reckon . And then at the back ?"
+    },
+    {
+      "card_id": "ES2014b-I02",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014b",
+      "title": "数字按键延时识别多位数频道",
+      "description": "使用0-9数字键输入频道号时，系统在按键后等待短暂延迟（如一两秒），若期间再按数字则组合成多位数频道，否则视为单个数字频道。",
+      "evidence": [
+        {
+          "content": "I suppose with nine you've got the the like the last one which makes the tenth means you uh it's like uh multiples you can put them together so you can make any number . So with that we'd kind of by-pass any problems with",
+          "speaker": "B",
+          "start_timestamp": 954.6,
+          "end_timestamp": 963.3,
+          "duration_seconds": 8.699999999999932,
+          "events": [],
+          "segment_id": "ES2014b.sync.342",
+          "chunk_index": 119
+        },
+        {
+          "content": "Well that's true , yeah , you could get fifty by five and a zero or whatever , that that makes sense .",
+          "speaker": "A",
+          "start_timestamp": 964.02,
+          "end_timestamp": 967.92,
+          "duration_seconds": 3.8999999999999773,
+          "events": [],
+          "segment_id": "ES2014b.sync.75",
+          "chunk_index": 121
+        },
+        {
+          "content": "Yeah . 'Cause that facilitates having all the numbers you could ever need .",
+          "speaker": "B",
+          "start_timestamp": 966.83,
+          "end_timestamp": 970.32,
+          "duration_seconds": 3.490000000000009,
+          "events": [],
+          "segment_id": "ES2014b.sync.346",
+          "chunk_index": 123
+        },
+        {
+          "content": "I think nowadays you can just get ones where it gives you a sort of a second or two to press another number , so you can press any two and it'll sort of put them together .",
+          "speaker": "D",
+          "start_timestamp": 1813.69,
+          "end_timestamp": 1822.97,
+          "duration_seconds": 9.279999999999973,
+          "events": [],
+          "segment_id": "ES2014b.sync.894",
+          "chunk_index": 284
+        },
+        {
+          "content": "I'll put delay to allow um multiple numbers .",
+          "speaker": "B",
+          "start_timestamp": 1827.94,
+          "end_timestamp": 1831.41,
+          "duration_seconds": 3.4700000000000273,
+          "events": [],
+          "segment_id": "ES2014b.sync.436",
+          "chunk_index": 288
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014b-I02",
+      "idea": "数字按键延时识别多位数频道\n使用0-9数字键输入频道号时，系统在按键后等待短暂延迟（如一两秒），若期间再按数字则组合成多位数频道，否则视为单个数字频道。\nI suppose with nine you've got the the like the last one which makes the tenth means you uh it's like uh multiples you can put them together so you can make any number . So with that we'd kind of by-pass any problems with\nWell that's true , yeah , you could get fifty by five and a zero or whatever , that that makes sense .\nYeah . 'Cause that facilitates having all the numbers you could ever need .\nI think nowadays you can just get ones where it gives you a sort of a second or two to press another number , so you can press any two and it'll sort of put them together .\nI'll put delay to allow um multiple numbers ."
+    },
+    {
+      "card_id": "ES2014b-I03",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014b",
+      "title": "拍手响应式遥控器寻找功能",
+      "description": "在遥控器内置声音传感器，当用户拍手（或发出尖锐声音）时，遥控器发出可听信号（如蜂鸣或回响）以帮助在房间中找到它；早期也讨论过口哨或通过附加设备发出信号，但最终倾向单一设备内实现并选择拍手触发。",
+      "evidence": [
+        {
+          "content": "people people weren't quite so keen on speech recognition . There's a lot more th there's a lot lot more older people who didn't know whether they wanted it or not as well . Um we also asked what frustrated people about remote controls and the number one frustration was that the remote was lost somewhere else in the room and that they couldn't find it . And the second second biggest frustration what that if they got a new remote control , it was difficult to learn um all the buttons and all the functions , and to find your way around it . Okay , so",
+          "speaker": "D",
+          "start_timestamp": 1197.44,
+          "end_timestamp": 1232.43,
+          "duration_seconds": 34.99000000000001,
+          "events": [],
+          "segment_id": "ES2014b.sync.790",
+          "chunk_index": 163
+        },
+        {
+          "content": "And possibly the thing about the about the remote being lost we could have You know with your mobile phone , you lose that and you can ring it . Maybe we can have some kind of sensor which is kept somewhere where you can some kind of buzzer system between the two . So you can press a button which is always kept in one place and then it maybe buzzes to somewhere else , wherever the remote actually is .",
+          "speaker": "B",
+          "start_timestamp": 1344.12,
+          "end_timestamp": 1360.83,
+          "duration_seconds": 16.710000000000036,
+          "events": [],
+          "segment_id": "ES2014b.sync.378",
+          "chunk_index": 179
+        },
+        {
+          "content": "There's key rings um that you kind of whistle at or clap at , I can't remember , and then they whistle back , or something like that . That'd probably be really simple , they're cheap .",
+          "speaker": "C",
+          "start_timestamp": 1367.88,
+          "end_timestamp": 1375.87,
+          "duration_seconds": 7.989999999999782,
+          "events": [],
+          "segment_id": "ES2014b.sync.623",
+          "chunk_index": 186
+        },
+        {
+          "content": "Maybe we should concentrate just on the whistle back function at the moment , and if something comes back",
+          "speaker": "B",
+          "start_timestamp": 1728.18,
+          "end_timestamp": 1732.21,
+          "duration_seconds": 4.029999999999973,
+          "events": [],
+          "segment_id": "ES2014b.sync.426",
+          "chunk_index": 263
+        },
+        {
+          "content": "Well , so maybe a clap rather than a whistle would be On the basis that if we've got if we're catering to the whole age range , you want something that's easy to do , now something that doesn't like whis uh Well I I I don't know . Well If you think that more people can whistle than clap then that's fine , then go for that option , but if I would have thought that more people could clap rather than whistle , so uh so clap option .",
+          "speaker": "A",
+          "start_timestamp": 1753.44,
+          "end_timestamp": 1780.19,
+          "duration_seconds": 26.75,
+          "events": [],
+          "segment_id": "ES2014b.sync.144",
+          "chunk_index": 268
+        },
+        {
+          "content": "No , clapping , I think clapping , yeah . Yeah .",
+          "speaker": "D",
+          "start_timestamp": 1773.92,
+          "end_timestamp": 1777.21,
+          "duration_seconds": 3.2899999999999636,
+          "events": [],
+          "segment_id": "ES2014b.sync.884",
+          "chunk_index": 271
+        },
+        {
+          "content": "I'd go more Yeah , f more for clap .",
+          "speaker": "B",
+          "start_timestamp": 1774.54,
+          "end_timestamp": 1776.6,
+          "duration_seconds": 2.0599999999999454,
+          "events": [],
+          "segment_id": "ES2014b.sync.430",
+          "chunk_index": 272
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014b-I03",
+      "idea": "拍手响应式遥控器寻找功能\n在遥控器内置声音传感器，当用户拍手（或发出尖锐声音）时，遥控器发出可听信号（如蜂鸣或回响）以帮助在房间中找到它；早期也讨论过口哨或通过附加设备发出信号，但最终倾向单一设备内实现并选择拍手触发。\npeople people weren't quite so keen on speech recognition . There's a lot more th there's a lot lot more older people who didn't know whether they wanted it or not as well . Um we also asked what frustrated people about remote controls and the number one frustration was that the remote was lost somewhere else in the room and that they couldn't find it . And the second second biggest frustration what that if they got a new remote control , it was difficult to learn um all the buttons and all the functions , and to find your way around it . Okay , so\nAnd possibly the thing about the about the remote being lost we could have You know with your mobile phone , you lose that and you can ring it . Maybe we can have some kind of sensor which is kept somewhere where you can some kind of buzzer system between the two . So you can press a button which is always kept in one place and then it maybe buzzes to somewhere else , wherever the remote actually is .\nThere's key rings um that you kind of whistle at or clap at , I can't remember , and then they whistle back , or something like that . That'd probably be really simple , they're cheap .\nMaybe we should concentrate just on the whistle back function at the moment , and if something comes back\nWell , so maybe a clap rather than a whistle would be On the basis that if we've got if we're catering to the whole age range , you want something that's easy to do , now something that doesn't like whis uh Well I I I don't know . Well If you think that more people can whistle than clap then that's fine , then go for that option , but if I would have thought that more people could clap rather than whistle , so uh so clap option .\nNo , clapping , I think clapping , yeah . Yeah .\nI'd go more Yeah , f more for clap ."
+    },
+    {
+      "card_id": "ES2014b-I04",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014b",
+      "title": "隐藏面板中的调谐与显示设置功能",
+      "description": "在隐藏面板或背面提供调谐（tuner up/down）、确认（enter）按钮，以及亮度、对比度等显示设置按钮，用于老式电视调台和图像调整。",
+      "evidence": [
+        {
+          "content": "if people are buying remotes , then they're probably buying it to replace another remote 'cause all most tellies come with remotes , so . I mean we're maybe talking about replacing remotes for slightly older televisions , so we maybe need to keep the the tuning function in .",
+          "speaker": "D",
+          "start_timestamp": 1911.28,
+          "end_timestamp": 1927.02,
+          "duration_seconds": 15.740000000000009,
+          "events": [],
+          "segment_id": "ES2014b.sync.916",
+          "chunk_index": 311
+        },
+        {
+          "content": "it'll have brightness , contrast , anything else ? You're also gonna have the channel tuner , as it were .",
+          "speaker": "A",
+          "start_timestamp": 2207.91,
+          "end_timestamp": 2215.49,
+          "duration_seconds": 7.579999999999927,
+          "events": [],
+          "segment_id": "ES2014b.sync.212",
+          "chunk_index": 416
+        },
+        {
+          "content": "So tuner up and down , I guess .",
+          "speaker": "B",
+          "start_timestamp": 2215.28,
+          "end_timestamp": 2217.37,
+          "duration_seconds": 2.0899999999996908,
+          "events": [],
+          "segment_id": "ES2014b.sync.512",
+          "chunk_index": 419
+        },
+        {
+          "content": "sort of s you know , saying that you want that particular thing tuned in . So you go up and down and then it pick it finds something and then you wanna press enter to select it , yeah .",
+          "speaker": "D",
+          "start_timestamp": 2232.56,
+          "end_timestamp": 2243.53,
+          "duration_seconds": 10.970000000000255,
+          "events": [],
+          "segment_id": "ES2014b.sync.990",
+          "chunk_index": 428
+        },
+        {
+          "content": "The detailed ones would be sort of brightness , uh sorta",
+          "speaker": "D",
+          "start_timestamp": 2058.63,
+          "end_timestamp": 2063.99,
+          "duration_seconds": 5.359999999999673,
+          "events": [],
+          "segment_id": "ES2014b.sync.946",
+          "chunk_index": 352
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014b-I04",
+      "idea": "隐藏面板中的调谐与显示设置功能\n在隐藏面板或背面提供调谐（tuner up/down）、确认（enter）按钮，以及亮度、对比度等显示设置按钮，用于老式电视调台和图像调整。\nif people are buying remotes , then they're probably buying it to replace another remote 'cause all most tellies come with remotes , so . I mean we're maybe talking about replacing remotes for slightly older televisions , so we maybe need to keep the the tuning function in .\nit'll have brightness , contrast , anything else ? You're also gonna have the channel tuner , as it were .\nSo tuner up and down , I guess .\nsort of s you know , saying that you want that particular thing tuned in . So you go up and down and then it pick it finds something and then you wanna press enter to select it , yeah .\nThe detailed ones would be sort of brightness , uh sorta"
+    },
+    {
+      "card_id": "ES2014c-I01",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014c",
+      "title": "语音识别用于遥控器查找（finder function）",
+      "description": "在遥控器中加入语音识别小单元，用户说出预设问题（如“遥控器在哪”）后，遥控器以语音回应，从而帮助找到遥控器。该功能不发送电视控制信号，作为独立附加单元，不影响主电路板选择。",
+      "evidence": [
+        {
+          "content": "Yeah . And I don't think you could really perform any of the remote functions with it . 'Cause the example that they've given there is good morning coffee machine , good morning Jo . It might be useful to say like where are you remote . Here I am , Jo . But I think that's maybe as far as that one could go ?",
+          "speaker": "C",
+          "start_timestamp": 780.2,
+          "end_timestamp": 796.09,
+          "duration_seconds": 15.889999999999986,
+          "events": [],
+          "segment_id": "ES2014c.sync.574",
+          "chunk_index": 99
+        },
+        {
+          "content": "I think because there's already um very good voice recognition technology out there , and because ours might not cover the same functions that the leading brands do , it might be a good idea to market it as a um finder function .",
+          "speaker": "C",
+          "start_timestamp": 1119.49,
+          "end_timestamp": 1133.01,
+          "duration_seconds": 13.519999999999982,
+          "events": [],
+          "segment_id": "ES2014c.sync.632",
+          "chunk_index": 183
+        },
+        {
+          "content": "Uh the fi Yeah , the finder function rather than as a speech function to find your remote . Okay .",
+          "speaker": "A",
+          "start_timestamp": 1133.63,
+          "end_timestamp": 1139.87,
+          "duration_seconds": 6.239999999999782,
+          "events": [],
+          "segment_id": "ES2014c.sync.137",
+          "chunk_index": 186
+        },
+        {
+          "content": "Yeah . Yeah and and the voice recognition , we can use that can't we , just to find it .",
+          "speaker": "C",
+          "start_timestamp": 2106.39,
+          "end_timestamp": 2110.96,
+          "duration_seconds": 4.570000000000164,
+          "events": [],
+          "segment_id": "ES2014c.sync.764",
+          "chunk_index": 432
+        },
+        {
+          "content": "And see we could always decide against it if something comes up that's just something to that we seemed to leave out .",
+          "speaker": "B",
+          "start_timestamp": 2113.92,
+          "end_timestamp": 2118.82,
+          "duration_seconds": 4.900000000000091,
+          "events": [],
+          "segment_id": "ES2014c.sync.527",
+          "chunk_index": 438
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014c-I01",
+      "idea": "语音识别用于遥控器查找（finder function）\n在遥控器中加入语音识别小单元，用户说出预设问题（如“遥控器在哪”）后，遥控器以语音回应，从而帮助找到遥控器。该功能不发送电视控制信号，作为独立附加单元，不影响主电路板选择。\nYeah . And I don't think you could really perform any of the remote functions with it . 'Cause the example that they've given there is good morning coffee machine , good morning Jo . It might be useful to say like where are you remote . Here I am , Jo . But I think that's maybe as far as that one could go ?\nI think because there's already um very good voice recognition technology out there , and because ours might not cover the same functions that the leading brands do , it might be a good idea to market it as a um finder function .\nUh the fi Yeah , the finder function rather than as a speech function to find your remote . Okay .\nYeah . Yeah and and the voice recognition , we can use that can't we , just to find it .\nAnd see we could always decide against it if something comes up that's just something to that we seemed to leave out ."
+    },
+    {
+      "card_id": "ES2014c-I02",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014c",
+      "title": "动能供电方案",
+      "description": "采用类似自动上链手表的动能机制（内部含滚珠等结构），通过晃动遥控器将运动转化为电能，为遥控器供电，避免更换电池。",
+      "evidence": [
+        {
+          "content": "It's um I think it works on the basis they have some kind of ball bearings inside . It's um it's some on watches which you you kind of you shake to power it up . Somehow the mechanism inside powers up through movement . So you'd you'd move the remote around a little bit and then that powers it up to use it .",
+          "speaker": "B",
+          "start_timestamp": 830.08,
+          "end_timestamp": 846.52,
+          "duration_seconds": 16.43999999999994,
+          "events": [],
+          "segment_id": "ES2014c.sync.347",
+          "chunk_index": 117
+        },
+        {
+          "content": "So did we did we decide on the kinetic power supply ? The one you move around ? Okay . Um",
+          "speaker": "B",
+          "start_timestamp": 2074.02,
+          "end_timestamp": 2080.65,
+          "duration_seconds": 6.630000000000109,
+          "events": [],
+          "segment_id": "ES2014c.sync.517",
+          "chunk_index": 422
+        },
+        {
+          "content": "Yeah I think that think that's a good idea .",
+          "speaker": "D",
+          "start_timestamp": 2077.57,
+          "end_timestamp": 2079.79,
+          "duration_seconds": 2.2199999999998,
+          "events": [],
+          "segment_id": "ES2014c.sync.1016",
+          "chunk_index": 423
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014c-I02",
+      "idea": "动能供电方案\n采用类似自动上链手表的动能机制（内部含滚珠等结构），通过晃动遥控器将运动转化为电能，为遥控器供电，避免更换电池。\nIt's um I think it works on the basis they have some kind of ball bearings inside . It's um it's some on watches which you you kind of you shake to power it up . Somehow the mechanism inside powers up through movement . So you'd you'd move the remote around a little bit and then that powers it up to use it .\nSo did we did we decide on the kinetic power supply ? The one you move around ? Okay . Um\nYeah I think that think that's a good idea ."
+    },
+    {
+      "card_id": "ES2014c-I03",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014c",
+      "title": "按钮标签与形状的防歧义设计",
+      "description": "按钮标签和形状设计需避免歧义，例如音量上下按钮不采用可能引起方向误解的三角形，而采用“volume up / down”文字或在按钮旁标注“volume”再在按钮上标上下。",
+      "evidence": [
+        {
+          "content": "Yeah . Um there was a mention just as kind of a warning about button design . Um just to avoid ambiguity . So it gave the example of say your volume buttons for up and down , they might both have a V_ on for volume ,",
+          "speaker": "C",
+          "start_timestamp": 1208.69,
+          "end_timestamp": 1225.74,
+          "duration_seconds": 17.049999999999955,
+          "events": [],
+          "segment_id": "ES2014c.sync.650",
+          "chunk_index": 212
+        },
+        {
+          "content": "So , be careful what you put on the buttons and be careful of the shape that you make them , because they might be kind of two um",
+          "speaker": "C",
+          "start_timestamp": 1272.58,
+          "end_timestamp": 1278.83,
+          "duration_seconds": 6.25,
+          "events": [],
+          "segment_id": "ES2014c.sync.664",
+          "chunk_index": 224
+        },
+        {
+          "content": "Yeah I I know what you mean . So maybe we could have volume written on the side and then up and down on the on the buttons themselves .",
+          "speaker": "B",
+          "start_timestamp": 1280.8,
+          "end_timestamp": 1286.52,
+          "duration_seconds": 5.720000000000027,
+          "events": [],
+          "segment_id": "ES2014c.sync.403",
+          "chunk_index": 229
+        },
+        {
+          "content": "Yeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain .",
+          "speaker": "C",
+          "start_timestamp": 2199.97,
+          "end_timestamp": 2206.83,
+          "duration_seconds": 6.860000000000127,
+          "events": [],
+          "segment_id": "ES2014c.sync.784",
+          "chunk_index": 471
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014c-I03",
+      "idea": "按钮标签与形状的防歧义设计\n按钮标签和形状设计需避免歧义，例如音量上下按钮不采用可能引起方向误解的三角形，而采用“volume up / down”文字或在按钮旁标注“volume”再在按钮上标上下。\nYeah . Um there was a mention just as kind of a warning about button design . Um just to avoid ambiguity . So it gave the example of say your volume buttons for up and down , they might both have a V_ on for volume ,\nSo , be careful what you put on the buttons and be careful of the shape that you make them , because they might be kind of two um\nYeah I I know what you mean . So maybe we could have volume written on the side and then up and down on the on the buttons themselves .\nYeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain ."
+    },
+    {
+      "card_id": "ES2014c-I04",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014c",
+      "title": "苹果形状待机按钮",
+      "description": "将待机按钮设计成可识别的苹果形状（可为红色），作为唯一融入水果蔬菜时尚趋势的按钮，其余按钮保持简单圆形，避免影响数字键等功能辨识。",
+      "evidence": [
+        {
+          "content": "Um I think an apple would be a good recognisable shape . If you start getting into kinda aubergines and things , it gets a bit weird .",
+          "speaker": "C",
+          "start_timestamp": 2153.56,
+          "end_timestamp": 2159.89,
+          "duration_seconds": 6.329999999999927,
+          "events": [],
+          "segment_id": "ES2014c.sync.772",
+          "chunk_index": 452
+        },
+        {
+          "content": "Okay so what what shape are we making the standby button ? A apple . Oh oh Sorry ?",
+          "speaker": "A",
+          "start_timestamp": 2161.01,
+          "end_timestamp": 2166.26,
+          "duration_seconds": 5.25,
+          "events": [],
+          "segment_id": "ES2014c.sync.244",
+          "chunk_index": 454
+        },
+        {
+          "content": "We will go for the a a a apples apples .",
+          "speaker": "B",
+          "start_timestamp": 2167.99,
+          "end_timestamp": 2170.12,
+          "duration_seconds": 2.130000000000109,
+          "events": [],
+          "segment_id": "ES2014c.sync.535",
+          "chunk_index": 460
+        },
+        {
+          "content": "Maybe just one button , say the standby button is quite kinda separate from all the other functions . Maybe that could be a little apple .",
+          "speaker": "C",
+          "start_timestamp": 1531.52,
+          "end_timestamp": 1538.14,
+          "duration_seconds": 6.620000000000118,
+          "events": [],
+          "segment_id": "ES2014c.sync.690",
+          "chunk_index": 264
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014c-I04",
+      "idea": "苹果形状待机按钮\n将待机按钮设计成可识别的苹果形状（可为红色），作为唯一融入水果蔬菜时尚趋势的按钮，其余按钮保持简单圆形，避免影响数字键等功能辨识。\nUm I think an apple would be a good recognisable shape . If you start getting into kinda aubergines and things , it gets a bit weird .\nOkay so what what shape are we making the standby button ? A apple . Oh oh Sorry ?\nWe will go for the a a a apples apples .\nMaybe just one button , say the standby button is quite kinda separate from all the other functions . Maybe that could be a little apple ."
+    },
+    {
+      "card_id": "ES2014c-I05",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014c",
+      "title": "单曲面橡胶外壳与橡胶按钮",
+      "description": "遥控器外壳采用单曲面橡胶设计，按钮采用简单圆形或朴素形状的橡胶按钮，与橡胶外壳匹配，以体现“海绵感”的时尚趋势同时保持简洁。",
+      "evidence": [
+        {
+          "content": "it seems to make sense that we we'd just maybe stick with the standard rubber case , and then have the standard rubber buttons as well .",
+          "speaker": "B",
+          "start_timestamp": 1953.28,
+          "end_timestamp": 1958.85,
+          "duration_seconds": 5.569999999999936,
+          "events": [],
+          "segment_id": "ES2014c.sync.495",
+          "chunk_index": 380
+        },
+        {
+          "content": "Shall we go for single curve , just to compromise ?",
+          "speaker": "C",
+          "start_timestamp": 2067.43,
+          "end_timestamp": 2069.42,
+          "duration_seconds": 1.9900000000002365,
+          "events": [],
+          "segment_id": "ES2014c.sync.754",
+          "chunk_index": 418
+        },
+        {
+          "content": "And the rubber push buttons , rubber case .",
+          "speaker": "C",
+          "start_timestamp": 2084.21,
+          "end_timestamp": 2086.75,
+          "duration_seconds": 2.5399999999999636,
+          "events": [],
+          "segment_id": "ES2014c.sync.760",
+          "chunk_index": 426
+        },
+        {
+          "content": "Rubber buttons and case .",
+          "speaker": "D",
+          "start_timestamp": 2088.44,
+          "end_timestamp": 2089.69,
+          "duration_seconds": 1.25,
+          "events": [],
+          "segment_id": "ES2014c.sync.1020",
+          "chunk_index": 428
+        },
+        {
+          "content": "Yeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain .",
+          "speaker": "C",
+          "start_timestamp": 2199.97,
+          "end_timestamp": 2206.83,
+          "duration_seconds": 6.860000000000127,
+          "events": [],
+          "segment_id": "ES2014c.sync.784",
+          "chunk_index": 471
+        },
+        {
+          "content": "Uh just to keep the shape of the buttons simple .",
+          "speaker": "C",
+          "start_timestamp": 2215.46,
+          "end_timestamp": 2217.77,
+          "duration_seconds": 2.3099999999999454,
+          "events": [],
+          "segment_id": "ES2014c.sync.786",
+          "chunk_index": 477
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "ES2014c-I05",
+      "idea": "单曲面橡胶外壳与橡胶按钮\n遥控器外壳采用单曲面橡胶设计，按钮采用简单圆形或朴素形状的橡胶按钮，与橡胶外壳匹配，以体现“海绵感”的时尚趋势同时保持简洁。\nit seems to make sense that we we'd just maybe stick with the standard rubber case , and then have the standard rubber buttons as well .\nShall we go for single curve , just to compromise ?\nAnd the rubber push buttons , rubber case .\nRubber buttons and case .\nYeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain .\nUh just to keep the shape of the buttons simple ."
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "relation": "refinement",
+      "base_weight": 0.62,
+      "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "ES2014b-I02",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "精简正面按键方案仅保留数字键，必须依赖延时识别机制才能在少量按键上输入多位数频道。"
+    },
+    {
+      "source_id": "ES2014b-I02",
+      "target_id": "ES2014b-I01",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "多位数频道的数字键输入方案以避免正面保留完整数字键面板为前提，依赖精简按键设计才能体现其减少按键数量的价值。"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "ES2014b-I04",
+      "relation": "refinement",
+      "base_weight": 0.82,
+      "reason": "I04具体化I01提出的隐藏面板方案，补充了其中应包含的调谐、确认和亮度对比度设置按钮，使精简正面与隐藏功能的划分更可操作。"
+    },
+    {
+      "source_id": "ES2014b-I04",
+      "target_id": "ES2014b-I01",
+      "relation": "dependency",
+      "base_weight": 0.78,
+      "reason": "I04将调谐与显示设置放入隐藏面板或背面，其前提是I01已确立正面精简、不常用功能收纳于隐藏面板的整体交互结构。"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "relation": "refinement",
+      "base_weight": 0.72,
+      "reason": "source把target的精简按键易用性目标细化为只保留约16个常用键并将不常用功能藏入滑动面板，直接回应按钮过多导致困惑的问题。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "ES2014b-I01",
+      "relation": "method_transfer",
+      "base_weight": 0.52,
+      "reason": "target的具体布局（正面精简常用键、隐藏面板）可作为target提出按键易按、易识别方案时采用的结构化设计方法。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "target_id": "ES2014b-I01",
+      "relation": "dependency",
+      "base_weight": 0.45,
+      "reason": "自主移动遥控器的动机是用户常找不到遥控器，而隐藏面板保留全部功能虽减少误触，却依赖功能可被找回或触达；若采用自主移动方案，需以精简后的正面交互和隐藏功能定位为前提来保证可发现与可用。"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "relation": "refinement",
+      "base_weight": 0.62,
+      "reason": "正面精简按键、隐藏面板的方案仍需要配套说明帮助用户发现并操作隐藏功能，因此该想法可由“更清晰的说明”进一步细化和补充。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "target_id": "ES2014b-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "讨论遥控器说明是否需要改进时，其前提是已明确遥控器本身要采用精简按键和隐藏面板等设计复杂度来源。"
+    },
+    {
+      "source_id": "ES2014b-I02",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "数字延时识别多位数频道方案是在“按键数量过多导致困惑”这一简化需求下，对少键输入多频道能力的具体实现方式。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "ES2014b-I02",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "若采用精简按键方案，需要依赖延时识别机制用少量数字键输入多位频道，否则精简按键会限制频道选择能力。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "target_id": "ES2014b-I02",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "改进遥控器说明可专门解释数字按键延时输入多位数频道的交互方式，使说明方案更具体。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "target_id": "ES2014b-I03",
+      "relation": "objection",
+      "base_weight": 0.55,
+      "reason": "若遥控器能自主移动到用户附近，就无需再通过拍手发声寻找，二者是对遥控器离手问题两种相斥方案的直接比较。"
+    },
+    {
+      "source_id": "ES2014b-I03",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "relation": "objection",
+      "base_weight": 0.55,
+      "reason": "拍手发声方案主张单一设备内实现并帮助找回丢失遥控器，与自主移动遥控器的思路相竞争，因此讨论拍手方案时需回应自主移动替代方案。"
+    },
+    {
+      "source_id": "ES2014b-I04",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "隐藏面板里的调谐与显示设置按钮较难发现和操作，其可用性以更清晰的配套说明为前提。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "target_id": "ES2014b-I04",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "更清晰的配套说明可具体补充隐藏面板中调谐和显示设置功能的操作指引，使该功能更易被用户理解。"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "ES2014c-I03",
+      "relation": "refinement",
+      "base_weight": 0.72,
+      "reason": "正面16键方案中音量上下键的符号与文字标注如何避免方向歧义，需要ES2014c-I03的防歧义标签/形状规则来具体化。"
+    },
+    {
+      "source_id": "ES2014c-I03",
+      "target_id": "ES2014b-I01",
+      "relation": "dependency",
+      "base_weight": 0.68,
+      "reason": "ES2014c-I03提出的音量键文字与上下标注方案，需以ES2014b-I01所定义的正面精简按键集合及保留音量加/减键为前提才能落地。"
+    },
+    {
+      "source_id": "ES2014c-I01",
+      "target_id": "ES2014b-I03",
+      "relation": "objection",
+      "base_weight": 0.55,
+      "reason": "前者提出语音识别查找，后者指出用户对语音识别接受度不高并最终改选拍手触发，构成对语音方案的具体异议。"
+    },
+    {
+      "source_id": "ES2014b-I03",
+      "target_id": "ES2014c-I02",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "拍手寻找功能需遥控器在待机时保持可响应，因此依赖动能供电能持续维持传感器与蜂鸣器供电。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "target_id": "ES2014c-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "自主移动遥控器的方案以先解决“找不到遥控器”为前提，I01 的语音查找功能正是该前提的一种实现方向。"
+    },
+    {
+      "source_id": "ES2014c-I02",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "relation": "dependency",
+      "base_weight": 0.45,
+      "reason": "动能供电方案要为可自主移动的遥控器提供可靠电源，其中晃动发电是否足以支撑移动与待机是待验证前提。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "target_id": "ES2014c-I02",
+      "relation": "objection",
+      "base_weight": 0.4,
+      "reason": "自主移动遥控器需要稳定持续供电，而依靠晃动发电的动能方案可能因电量不足或需频繁晃动而难以支撑移动功能。"
+    },
+    {
+      "source_id": "ES2014c-I03",
+      "target_id": "ES2014c-I05",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "I05中“按钮形状保持简单、主要用圆形或朴素形状”为I03的防歧义按钮标签与形状设计提供了具体的形状约束。"
+    },
+    {
+      "source_id": "ES2014c-I05",
+      "target_id": "ES2014c-I03",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "I05确定采用简单圆形橡胶按钮时，需要以I03提出的避免形状和标签歧义作为设计前提。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "ES2014c-I03",
+      "relation": "refinement",
+      "base_weight": 0.75,
+      "reason": "按键易用性方案聚焦按键难按和数量过多，而ES2014c-I03补充了按钮标签与形状防歧义设计，具体化了“更易识别”的按键界面要求"
+    },
+    {
+      "source_id": "ES2014c-I04",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "relation": "objection",
+      "base_weight": 0.6,
+      "reason": "苹果形状待机按钮的时尚造型主张可能加剧遥控器按键识别与简洁性设计中的用户困惑，构成针对该易用性目标的质疑。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "ES2014c-I04",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "按键易用性设计强调易按压、易识别与数量精简，可进一步约束苹果形状待机按钮的设计，使其在保持可识别性的同时不影响功能辨识。"
+    }
+  ],
+  "events": [
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "evidence": [
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "chunk_index": 116,
+          "quote": "Limit the number of buttons , user friendly ."
+        },
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "chunk_index": 88,
+          "quote": "Um so my personal preference would be the right remote . So , it's got nice big buttons , it's got a very limited number of buttons . Um they're nice , kinda clearly labelled ."
+        },
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "chunk_index": 322,
+          "quote": "we're gonna have the the individual numbers and then a menu function and maybe sort of a slightly more advanced um instruction booklet to come with it , to guide Presu uh I think it'd be quite hard just for people to grasp um just off like the menu use different buttons you maybe have to have like some better instructions of how that would actually work ."
+        }
+      ],
+      "card_ids": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03"
+      ],
+      "reason": "两者都在讨论降低遥控器使用复杂度的不同途径：I01 通过精简按键数量、让按键更大更易识别来简化操作，I03 则提出用更清晰的配套说明帮助用户理解操作，发言中在同一讨论中先谈按钮数量再谈用户指南。",
+      "meeting_id": "ES2014b"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "evidence": [
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "chunk_index": 230,
+          "quote": "Limited number of buttons . 'Cause it was sixteen buttons , wasn't it that were"
+        },
+        {
+          "card_id": "ES2014b-I01",
+          "chunk_index": 230,
+          "quote": "the idea was to have limited um it was to have sizable amount of information on it . Limited number of buttons . 'Cause it was sixteen buttons , wasn't it that were"
+        },
+        {
+          "card_id": "ES2014b-I01",
+          "chunk_index": 10,
+          "quote": "We're gonna have uh effectively two pages , a front page which had the uh features that the uh the customers most wanted , and then the uh the backup features on the second page"
+        }
+      ],
+      "card_ids": [
+        "ES2014b-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+      ],
+      "reason": "两卡都围绕遥控器按键精简与易用性，前者提出减少按钮数量并改善可按压/识别性，后者具体化为正面仅保留约16个常用按钮并将不常用功能隐藏，在本场按钮设计讨论中被并列作为同一简化按键方案来比较。",
+      "meeting_id": "ES2014c"
+    },
+    {
+      "source_id": "ES2014b-I03",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "evidence": [
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "chunk_index": 255,
+          "quote": "could be our sort of find the thing with a hand clap"
+        },
+        {
+          "card_id": "ES2014b-I03",
+          "chunk_index": 183,
+          "quote": "it might be a good idea to market it as a um finder function ."
+        },
+        {
+          "card_id": "ES2014b-I03",
+          "chunk_index": 156,
+          "quote": "one of the models da did actually have voice recognition where you could um"
+        }
+      ],
+      "card_ids": [
+        "ES2014b-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+      ],
+      "reason": "两卡都针对遥控器找不到/不在手边的问题，前者提出遥控器自主移动至用户附近并提及语音控制替代方向，后者提出通过拍手触发声音寻找遥控器；本场把语音识别与拍手寻物作为同一“帮助找到遥控器”的候选功能一起讨论。",
+      "meeting_id": "ES2014c"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "evidence": [
+        {
+          "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "chunk_index": 260,
+          "quote": "the functionality 'cause the people get cheesed off by things by having to read instructions et cetera"
+        },
+        {
+          "card_id": "ES2014b-I01",
+          "chunk_index": 11,
+          "quote": "the customers wouldn't have to look at them too often , only as and when required ."
+        },
+        {
+          "card_id": "ES2014b-I01",
+          "chunk_index": 230,
+          "quote": "Limited number of buttons . 'Cause it was sixteen buttons"
+        }
+      ],
+      "card_ids": [
+        "ES2014b-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03"
+      ],
+      "reason": "两卡都涉及降低遥控器使用复杂度：前者主张用更好的配套说明帮助理解操作，后者主张精简常用按钮、隐藏不常用功能；本场在讨论按钮简化与标识时提到用户不愿阅读说明，并将说明依赖与按钮设计简化联系起来。",
+      "meeting_id": "ES2014c"
+    },
+    {
+      "source_id": "ES2014b-I01",
+      "target_id": "ES2014b-I03",
+      "evidence": [
+        {
+          "card_id": "ES2014b-I03",
+          "chunk_index": 124,
+          "quote": "did we decide it didn't affect the circuit board , it just affected"
+        },
+        {
+          "card_id": "ES2014b-I03",
+          "chunk_index": 435,
+          "quote": "Without affecting the circuit board ."
+        },
+        {
+          "card_id": "ES2014b-I01",
+          "chunk_index": 87,
+          "quote": "we have to take all el elements into consideration . And so if there is one element that requires the more expensive one , or say the regular one , or the more advanced , then that would have to be the same for all of them ."
+        }
+      ],
+      "card_ids": [
+        "ES2014b-I01",
+        "ES2014b-I03"
+      ],
+      "reason": "两卡在本场被共同用于“寻物功能兼容精简设计”的决策：拍手寻物被作为技术卖点提出，但讨论确认其不应影响电路板和按钮/功能简化，因此作为额外功能而非替代基本按键方案。",
+      "meeting_id": "ES2014c"
+    },
+    {
+      "source_id": "ES2014b-I02",
+      "target_id": "ES2014b-I04",
+      "evidence": [
+        {
+          "card_id": "ES2014b-I02",
+          "chunk_index": 10,
+          "quote": "a front page which had the uh features that the uh the customers most wanted , and then the uh the backup features on the second page"
+        },
+        {
+          "card_id": "ES2014b-I04",
+          "chunk_index": 10,
+          "quote": "and then the uh the backup features on the second page so that it could uh"
+        },
+        {
+          "card_id": "ES2014b-I02",
+          "chunk_index": 230,
+          "quote": "the idea was to have limited um it was to have sizable amount of information on it . Limited number of buttons"
+        }
+      ],
+      "card_ids": [
+        "ES2014b-I02",
+        "ES2014b-I04"
+      ],
+      "reason": "两卡分别针对频道输入与调谐/显示调整的交互：前者用数字键延时识别多位数频道，后者把调谐与显示设置放入隐藏面板；本场在“正面常用功能、隐藏不常用技术功能”的两页式设计中，把频道选择和调谐/显示设置作为同一套频操作控制问题讨论。",
+      "meeting_id": "ES2014c"
+    }
+  ],
+  "history_meetings": [
+    "ES2014a",
+    "ES2014b",
+    "ES2014c"
+  ]
+}

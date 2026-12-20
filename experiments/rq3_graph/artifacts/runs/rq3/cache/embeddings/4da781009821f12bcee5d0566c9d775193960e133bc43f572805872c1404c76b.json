@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.24] C: the other ones with uh this thing and uh here an arrow here an arrow here an arrow here an arrow Because uh from h hundred uh remote controls ninety nine have it",
+    "[1180.58] A: But",
+    "[1180.61] B: Yeah",
+    "[1180.72] A: if we don't have a L_C_D_ we don't have a menu",
+    "[1185.16] C: Uh",
+    "[1185.41] D: Uh-uh",
+    "[1185.91] C: then we have it on the T_V_ the menu",
+    "[1188.10] A: Yeah but again maybe th How do we know the T_V_ can handle it You don't know So",
+    "[1196.72] C: I",
+    "[1196.77] A: there's",
+    "[1196.95] C: don't",
+    "[1196.97] A: no",
+    "[1197.12] C: know",
+    "[1197.13] A: menu",
+    "[1198.88] C: It's like some sort of uh teletext option but we don't have teletext",
+    "[1202.95] A: No So you can't use it",
+    "[1206.69] C: And if we put an L_C_D_ thing on it then the costs will uh be much higher",
+    "[1213.05] A: Okay we make two concepts One with L_C_D_ One without L_C_D_",
+    "[1217.40] C: 'Kay But you all like this kind of thing Uh",
+    "[1223.38] A: Good concept But",
+    "[1226.91] C: With the scroll button",
+    "[1227.51] A: That's one",
+    "[1227.90] C: And and this one",
+    "[1229.39] D: Uh-uh",
+    "[1229.52] C: has to be soft And this has to be harder because when it falls it mu mu must not burst Or some kind of rubber around it",
+    "[1240.61] B: Mm-hmm",
+    "[1246.16] A: It's one Two Number two",
+    "[1249.27] B: And you can and you can uh make the the power button as a trigger Like",
+    "[1253.33] C: Yeah",
+    "[1253.40] B: uh",
+    "[1254.20] C: Yeah Ah that's nice Here",
+    "[1258.84] A: No"
+  ],
+  "chunks": [
+    "query: [1170.24] C: the other ones with uh this thing and uh here an arrow here an arrow here an arrow here an arrow Because uh from h hundred uh remote controls ninety nine have it\n[1180.58] A: But\n[1180.61] B: Yeah\n[1180.72] A: if we don't have a L_C_D_ we don't have a menu\n[1185.16] C: Uh\n[1185.41] D: Uh-uh\n[1185.91] C: then we have it on the T_V_ the menu\n[1188.10] A: Yeah but again maybe th How do we know the T_V_ can handle it You don't know So\n[1196.72] C: I\n[1196.77] A: there's\n[1196.95] C: don't\n[1196.97] A: no\n[1197.12] C: know\n[1197.13] A: menu\n[1198.88] C: It's like some sort of uh teletext option but we don't have teletext\n[1202.95] A: No So you can't use it\n[1206.69] C: And if we put an L_C_D_ thing on it then the costs will uh be much higher\n[1213.05] A: Okay we make two concepts One with L_C_D_ One without L_C_D_\n[1217.40] C: 'Kay But you all like this kind of thing Uh\n[1223.38] A: Good concept But\n[1226.91] C: With the scroll button\n[1227.51] A: That's one\n[1227.90] C: And and this one\n[1229.39] D: Uh-uh\n[1229.52] C: has to be soft And this has to be harder because when it falls it mu mu must not burst Or some kind of rubber around it\n[1240.61] B: Mm-hmm\n[1246.16] A: It's one Two Number two\n[1249.27] B: And you can and you can uh make the the power button as a trigger Like\n[1253.33] C: Yeah\n[1253.40] B: uh\n[1254.20] C: Yeah Ah that's nice Here\n[1258.84] A: No"
+  ]
+}

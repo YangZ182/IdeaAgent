@@ -1,0 +1,1942 @@
+{
+  "query_id": "TS3010d_Q09",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "TS3010c-I01",
+        "TS3010c-I03",
+        "TS3010c-I02",
+        "TS3010c-I05",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "TS3010c-I04",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+        "TS3010b-I01",
+        "TS3010b-I05",
+        "TS3010b-I02",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+        "TS3010b-I03",
+        "TS3010b-I06",
+        "TS3010b-I04"
+      ],
+      "seeds": [
+        "TS3010c-I01",
+        "TS3010c-I03"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "TS3010c-I01",
+        "TS3010c-I03",
+        "TS3010b-I05",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "TS3010b-I01",
+        "TS3010c-I04",
+        "TS3010b-I02",
+        "TS3010c-I02",
+        "TS3010b-I06",
+        "TS3010c-I05",
+        "TS3010b-I04",
+        "TS3010b-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "seeds": [
+        "TS3010c-I01",
+        "TS3010c-I03"
+      ],
+      "scores": {
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": 0.11763265361436354,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": 0.005886856584342634,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": 0.008063832067005259,
+        "TS3010b-I01": 0.08584461732011765,
+        "TS3010b-I02": 0.0641075538099575,
+        "TS3010b-I03": 0.010364480291768266,
+        "TS3010b-I04": 0.01690983634046772,
+        "TS3010b-I05": 0.13987840268629065,
+        "TS3010b-I06": 0.058736008414094175,
+        "TS3010c-I01": 0.17007436957585162,
+        "TS3010c-I02": 0.06282207510649614,
+        "TS3010c-I03": 0.13581008372997608,
+        "TS3010c-I04": 0.08570135893952326,
+        "TS3010c-I05": 0.03816787151974531
+      },
+      "paths": {
+        "TS3010c-I01": [
+          "TS3010c-I01"
+        ],
+        "TS3010c-I03": [
+          "TS3010c-I03"
+        ],
+        "TS3010b-I05": [
+          "TS3010c-I01",
+          "TS3010b-I05"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": [
+          "TS3010c-I01",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01"
+        ],
+        "TS3010b-I01": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I01"
+        ],
+        "TS3010c-I04": [
+          "TS3010c-I01",
+          "TS3010c-I04"
+        ],
+        "TS3010b-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I02"
+        ],
+        "TS3010c-I02": [
+          "TS3010c-I01",
+          "TS3010c-I02"
+        ],
+        "TS3010b-I06": [
+          "TS3010c-I03",
+          "TS3010b-I06"
+        ],
+        "TS3010c-I05": [
+          "TS3010c-I01",
+          "TS3010c-I05"
+        ],
+        "TS3010b-I04": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04"
+        ],
+        "TS3010b-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "TS3010b-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "单电池方案的降本设计需要塑料材料选择作为具体实现，后者细化了前者的成本控制路径。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "采用塑料材料以控制成本这一结论，以单电池方案所面临的整体成本约束为待验证前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "I01以降低成本为核心，而I05明确提出即使增加成本也要加LCD屏并认为仍会畅销，直接挑战成本优先的假设。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05主张增加LCD屏而接受更高成本，其可行性需要以I01提出的单电池、少按钮等降本为前提来平衡总成本。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "用四方向键和菜单按钮实现导航的前提是接受较少按键的简化控制方案，而I01明确以少按键降低成本和省电为设计约束。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "该卡提出大按钮、少按钮的易用性设计，具体细化了另一卡中“因成本不设太多按钮”的设计意图，并同时兼顾操作体验。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD屏与更少按键的方案在成本和易用性上对塑料/单电池/少按键的低成本约束作了具体细化，且明确接受“稍贵也值”的取舍。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02以少按钮控制成本，I01进一步说明大按钮、少按钮可提升易用性，二者对“减少按钮”的动因形成细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01的少按钮设计若要在成本约束下成立，需要结合I02提出的减少按钮数等成本控制前提。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "遥控器防丢的蜂鸣定位机制可直接复用为电池低电量的蜂鸣提醒方案，属于同一发声提示手段在另一触发场景的应用。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "电池低电量蜂鸣提示的触发与发声设计可迁移到防丢场景（按键触发蜂鸣），两者共享同一蜂鸣提示机制。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按压蜂鸣防丢与按压LED提示都靠按键触发信号反馈，后者可补充遥控器是否仍有电及正常工作的状态提示。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "按压LED提示已发送信号，而按压蜂鸣可进一步用声音反馈帮助用户在找不到遥控器时定位，属于同一按键反馈思路的具体扩展。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "TS3010b-I03提出按遥控器或电视按钮使遥控器蜂鸣寻回，target将其细化为在电视端固定按钮触发声音，明确解决了丢失场景下的操作入口。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "target聚焦电视端按钮触发，而source还补充了低电量提示音等延伸功能，可作为target方案的进一步细化与扩展。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "蜂鸣提示依赖遥控器具备可操作的用户界面（如I05提出的按键与屏幕），作为低电量提醒的反馈实现基础。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I05提出用LCD菜单显示而非电视端，I04的蜂鸣提示可作为该遥控器本地反馈的补充，细化提醒方式但未形成方法转移。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "蜂鸣低电量提醒与按键亮灯均为遥控器状态提示，后者把持续电量提醒细化为按压时确认有电且工作正常。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "LED按键提示只确认有电和正常工作，蜂鸣卡进一步提供低电量时的显式更换提醒，是对电量状态反馈的补充细化。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都把哔声用于遥控器状态提示，且I04同时提出低电量提示和按按钮寻回时哔声，与I03的电视端触发寻遥控器在哔声找回机制上高度相关，可视为对哔声提示用途的补充细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03聚焦丢失遥控器时由电视端按钮触发哔声寻回，I04也描述了丢失后按按钮听到哔声并找回的场景，二者在寻回触发方式和哔声反馈上形成具体补充与细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I06",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "遥控器LCD屏幕上的菜单导航依赖于I06所述的方向键与菜单按钮交互方案才能实现。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I06的按键复用导航方法可直接用于操作I05提出的遥控器LCD菜单，以提高易用性。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "LCD菜单方案明确提出“不要太多按钮”并重复强调易用性，与少按钮、大按钮的易用性设计原则直接呼应并加以具体化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "少按钮、大按钮的易用性主张若要落地，需要LCD菜单承担被减少的按键功能；该卡是少按钮方案可行性的具体实现前提之一。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "方向键复用加菜单键的具体方案落实了少按钮、易识别按键的通用原则，并具体说明如何保持按钮总数少。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I06",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "大按钮少按钮的通用易用性原则在方向键加菜单键方案中给出了可操作的多功能复用设计，具体化了原则。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "单电池降本方案与带LCD双概念路线在成本与复杂度上存在取舍冲突，需要评估是否与其中无屏低成本方案兼容。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "无LCD/简单芯片路线的成本可行性以单电池等降本设计为前提，需参考该卡片验证能否维持低成本。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010b-I02",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "该卡提出硬塑料加橡胶包边与橡胶握持区，与I02“仅用塑料材料且不用其他材料”直接冲突，构成对成本极简材料方案的具体反对。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010c-I02",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "I02主张只用塑料以控制成本，而该卡引入橡胶包边和手形橡胶握持区，会与纯塑料降本方向直接冲突，值得召回以辨明成本与耐摔触感的取舍。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案讨论中明确质疑在已有LCD菜单和滚轮的遥控器上再加手形外形是否更优，构成对遥控器集成LCD方案的价值与取舍的反对/权衡。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "手形遥控器是否值得采用，取决于与带LCD屏幕菜单和滚轮的平面遥控器方案比较；该外形方案的取舍以LCD菜单方案作为待比较前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都在改进遥控器交互；TS3010b-I05提出LCD菜单与少按键方案，TS3010c-I03进一步给出滚轮布局与菜单键分隔，可作为其输入方式的具体细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "TS3010c-I03的滚轮方案需与菜单交互配合，而TS3010b-I05定义的LCD菜单和统一遥控操作可作为其待验证菜单操作前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "带屏遥控器能否适用于所有电视、覆盖成本并仍好卖，需要以双概念路线中带LCD方案的芯片、菜单回顾与无屏对比为前提来验证取舍。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "双概念路线把是否上LCD、是否配菜单和芯片成本拆成两套并行方案，是对带LCD遥控器及其通用菜单主张的具体产品化细化。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "摇杆导航方案的必要性以菜单能脱离电视菜单、改由遥控器LCD显示为前提；否则摇杆失去可交互的菜单对象。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD显示菜单解决了菜单载体问题，而摇杆方案进一步细化了该菜单在遥控器上的导航与选择交互方式。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I06",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "双滚轮方案提出单滚轮需切换键且辨识较差，质疑了依赖同一组按键在不同模式间复用的导航方式。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I02具体化了I01手形遥控器外壳中硬塑料内核与橡胶包边的材料方案，是对其结构细节的细化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "I02的耐摔橡胶包边方案要落实，需以I01提出的手形/手柄式三维外壳造型为前提来设计包边与握持区。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需决定按键/滚轮布局，而双滚轮或单滚轮切换方案是其控制界面设计的前提选项。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "双滚轮方案的拇指操作可行性取决于遥控器是否采用可握持的手形/游戏手柄式外壳。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需在讨论带LCD/菜单还是无LCD的路线中确定最终形态，因此其成形以I04的双概念取舍为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I04明确将手形外壳分别与带LCD/菜单、无LCD/滚动菜单组合成两条具体概念，细化了I01提出的外壳与选项搭配问题。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I05",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "手形握持外壳需要确定方向与菜单控件如何布置，而I05提出用摇杆替代方向键，为其内侧按键/控制区提供可衔接的交互方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "I05的小型摇杆可嵌入I01所述游戏手柄式外壳的握持区域，把手形外形细化为具有明确导航控件的实体布局。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "手形/游戏手柄式外形设计可与大按钮、少按钮的易用性设计结合，明确手形外壳上的按键布局如何提升握持与操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "大按钮、少按钮方案可借助手形外壳的三维曲面与橡胶包边来具体化握持人机布局和防摔结构。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "硬塑料内核加橡胶包边的耐摔结构可支撑并细化大按钮易用设计中“跌落不碎”的按键与外壳要求。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "大按钮易用方案中“橡胶或硬塑料”落到具体材料与防摔结构，需要以硬塑料内核加橡胶包边的方案为前提才能实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双滚轮/单滚轮切换方案需要结合LCD与无LCD的芯片和成本路线来取舍，因滚轮选择决定使用常规芯片还是简单芯片。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "摇杆方案明确保留滚轮负责频道和音量调节，其交互分工以双滚轮/单滚轮切换方案所确定的具体滚轮职责为前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "双滚轮/单滚轮方案是在减少按钮数量和简化操作的方向上，对“大按钮、少按钮”易用性原则的具体输入方案细化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "少按钮原则对双滚轮方案构成潜在反对：两滚轮加按压与切换会增加操作复杂度，且材料中有人明确认为双滚轮不易操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "TS3010c-I01",
+        "TS3010c-I03",
+        "TS3010b-I05",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "TS3010b-I01",
+        "TS3010c-I04",
+        "TS3010b-I02",
+        "TS3010c-I02",
+        "TS3010b-I06",
+        "TS3010c-I05",
+        "TS3010b-I04",
+        "TS3010b-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "seeds": [
+        "TS3010c-I01",
+        "TS3010c-I03"
+      ],
+      "scores": {
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": 0.11763265361436354,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": 0.005886856584342634,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": 0.008063832067005259,
+        "TS3010b-I01": 0.08584461732011765,
+        "TS3010b-I02": 0.0641075538099575,
+        "TS3010b-I03": 0.010364480291768266,
+        "TS3010b-I04": 0.01690983634046772,
+        "TS3010b-I05": 0.13987840268629065,
+        "TS3010b-I06": 0.058736008414094175,
+        "TS3010c-I01": 0.17007436957585162,
+        "TS3010c-I02": 0.06282207510649614,
+        "TS3010c-I03": 0.13581008372997608,
+        "TS3010c-I04": 0.08570135893952326,
+        "TS3010c-I05": 0.03816787151974531
+      },
+      "paths": {
+        "TS3010c-I01": [
+          "TS3010c-I01"
+        ],
+        "TS3010c-I03": [
+          "TS3010c-I03"
+        ],
+        "TS3010b-I05": [
+          "TS3010c-I01",
+          "TS3010b-I05"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": [
+          "TS3010c-I01",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01"
+        ],
+        "TS3010b-I01": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I01"
+        ],
+        "TS3010c-I04": [
+          "TS3010c-I01",
+          "TS3010c-I04"
+        ],
+        "TS3010b-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I02"
+        ],
+        "TS3010c-I02": [
+          "TS3010c-I01",
+          "TS3010c-I02"
+        ],
+        "TS3010b-I06": [
+          "TS3010c-I03",
+          "TS3010b-I06"
+        ],
+        "TS3010c-I05": [
+          "TS3010c-I01",
+          "TS3010c-I05"
+        ],
+        "TS3010b-I04": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04"
+        ],
+        "TS3010b-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "TS3010b-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "单电池方案的降本设计需要塑料材料选择作为具体实现，后者细化了前者的成本控制路径。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "采用塑料材料以控制成本这一结论，以单电池方案所面临的整体成本约束为待验证前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "I01以降低成本为核心，而I05明确提出即使增加成本也要加LCD屏并认为仍会畅销，直接挑战成本优先的假设。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05主张增加LCD屏而接受更高成本，其可行性需要以I01提出的单电池、少按钮等降本为前提来平衡总成本。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "用四方向键和菜单按钮实现导航的前提是接受较少按键的简化控制方案，而I01明确以少按键降低成本和省电为设计约束。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "该卡提出大按钮、少按钮的易用性设计，具体细化了另一卡中“因成本不设太多按钮”的设计意图，并同时兼顾操作体验。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD屏与更少按键的方案在成本和易用性上对塑料/单电池/少按键的低成本约束作了具体细化，且明确接受“稍贵也值”的取舍。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02以少按钮控制成本，I01进一步说明大按钮、少按钮可提升易用性，二者对“减少按钮”的动因形成细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01的少按钮设计若要在成本约束下成立，需要结合I02提出的减少按钮数等成本控制前提。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "遥控器防丢的蜂鸣定位机制可直接复用为电池低电量的蜂鸣提醒方案，属于同一发声提示手段在另一触发场景的应用。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "电池低电量蜂鸣提示的触发与发声设计可迁移到防丢场景（按键触发蜂鸣），两者共享同一蜂鸣提示机制。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按压蜂鸣防丢与按压LED提示都靠按键触发信号反馈，后者可补充遥控器是否仍有电及正常工作的状态提示。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "按压LED提示已发送信号，而按压蜂鸣可进一步用声音反馈帮助用户在找不到遥控器时定位，属于同一按键反馈思路的具体扩展。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "TS3010b-I03提出按遥控器或电视按钮使遥控器蜂鸣寻回，target将其细化为在电视端固定按钮触发声音，明确解决了丢失场景下的操作入口。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "target聚焦电视端按钮触发，而source还补充了低电量提示音等延伸功能，可作为target方案的进一步细化与扩展。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "蜂鸣提示依赖遥控器具备可操作的用户界面（如I05提出的按键与屏幕），作为低电量提醒的反馈实现基础。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I05提出用LCD菜单显示而非电视端，I04的蜂鸣提示可作为该遥控器本地反馈的补充，细化提醒方式但未形成方法转移。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "蜂鸣低电量提醒与按键亮灯均为遥控器状态提示，后者把持续电量提醒细化为按压时确认有电且工作正常。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "LED按键提示只确认有电和正常工作，蜂鸣卡进一步提供低电量时的显式更换提醒，是对电量状态反馈的补充细化。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都把哔声用于遥控器状态提示，且I04同时提出低电量提示和按按钮寻回时哔声，与I03的电视端触发寻遥控器在哔声找回机制上高度相关，可视为对哔声提示用途的补充细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03聚焦丢失遥控器时由电视端按钮触发哔声寻回，I04也描述了丢失后按按钮听到哔声并找回的场景，二者在寻回触发方式和哔声反馈上形成具体补充与细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I06",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "遥控器LCD屏幕上的菜单导航依赖于I06所述的方向键与菜单按钮交互方案才能实现。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I06的按键复用导航方法可直接用于操作I05提出的遥控器LCD菜单，以提高易用性。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "LCD菜单方案明确提出“不要太多按钮”并重复强调易用性，与少按钮、大按钮的易用性设计原则直接呼应并加以具体化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "少按钮、大按钮的易用性主张若要落地，需要LCD菜单承担被减少的按键功能；该卡是少按钮方案可行性的具体实现前提之一。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "方向键复用加菜单键的具体方案落实了少按钮、易识别按键的通用原则，并具体说明如何保持按钮总数少。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I06",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "大按钮少按钮的通用易用性原则在方向键加菜单键方案中给出了可操作的多功能复用设计，具体化了原则。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "单电池降本方案与带LCD双概念路线在成本与复杂度上存在取舍冲突，需要评估是否与其中无屏低成本方案兼容。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "无LCD/简单芯片路线的成本可行性以单电池等降本设计为前提，需参考该卡片验证能否维持低成本。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010b-I02",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "该卡提出硬塑料加橡胶包边与橡胶握持区，与I02“仅用塑料材料且不用其他材料”直接冲突，构成对成本极简材料方案的具体反对。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010c-I02",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "I02主张只用塑料以控制成本，而该卡引入橡胶包边和手形橡胶握持区，会与纯塑料降本方向直接冲突，值得召回以辨明成本与耐摔触感的取舍。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案讨论中明确质疑在已有LCD菜单和滚轮的遥控器上再加手形外形是否更优，构成对遥控器集成LCD方案的价值与取舍的反对/权衡。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "手形遥控器是否值得采用，取决于与带LCD屏幕菜单和滚轮的平面遥控器方案比较；该外形方案的取舍以LCD菜单方案作为待比较前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都在改进遥控器交互；TS3010b-I05提出LCD菜单与少按键方案，TS3010c-I03进一步给出滚轮布局与菜单键分隔，可作为其输入方式的具体细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "TS3010c-I03的滚轮方案需与菜单交互配合，而TS3010b-I05定义的LCD菜单和统一遥控操作可作为其待验证菜单操作前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "带屏遥控器能否适用于所有电视、覆盖成本并仍好卖，需要以双概念路线中带LCD方案的芯片、菜单回顾与无屏对比为前提来验证取舍。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "双概念路线把是否上LCD、是否配菜单和芯片成本拆成两套并行方案，是对带LCD遥控器及其通用菜单主张的具体产品化细化。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "摇杆导航方案的必要性以菜单能脱离电视菜单、改由遥控器LCD显示为前提；否则摇杆失去可交互的菜单对象。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD显示菜单解决了菜单载体问题，而摇杆方案进一步细化了该菜单在遥控器上的导航与选择交互方式。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I06",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "双滚轮方案提出单滚轮需切换键且辨识较差，质疑了依赖同一组按键在不同模式间复用的导航方式。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I02具体化了I01手形遥控器外壳中硬塑料内核与橡胶包边的材料方案，是对其结构细节的细化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "I02的耐摔橡胶包边方案要落实，需以I01提出的手形/手柄式三维外壳造型为前提来设计包边与握持区。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需决定按键/滚轮布局，而双滚轮或单滚轮切换方案是其控制界面设计的前提选项。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "双滚轮方案的拇指操作可行性取决于遥控器是否采用可握持的手形/游戏手柄式外壳。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需在讨论带LCD/菜单还是无LCD的路线中确定最终形态，因此其成形以I04的双概念取舍为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I04明确将手形外壳分别与带LCD/菜单、无LCD/滚动菜单组合成两条具体概念，细化了I01提出的外壳与选项搭配问题。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I05",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "手形握持外壳需要确定方向与菜单控件如何布置，而I05提出用摇杆替代方向键，为其内侧按键/控制区提供可衔接的交互方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "I05的小型摇杆可嵌入I01所述游戏手柄式外壳的握持区域，把手形外形细化为具有明确导航控件的实体布局。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "手形/游戏手柄式外形设计可与大按钮、少按钮的易用性设计结合，明确手形外壳上的按键布局如何提升握持与操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "大按钮、少按钮方案可借助手形外壳的三维曲面与橡胶包边来具体化握持人机布局和防摔结构。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "硬塑料内核加橡胶包边的耐摔结构可支撑并细化大按钮易用设计中“跌落不碎”的按键与外壳要求。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "大按钮易用方案中“橡胶或硬塑料”落到具体材料与防摔结构，需要以硬塑料内核加橡胶包边的方案为前提才能实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双滚轮/单滚轮切换方案需要结合LCD与无LCD的芯片和成本路线来取舍，因滚轮选择决定使用常规芯片还是简单芯片。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "摇杆方案明确保留滚轮负责频道和音量调节，其交互分工以双滚轮/单滚轮切换方案所确定的具体滚轮职责为前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "双滚轮/单滚轮方案是在减少按钮数量和简化操作的方向上，对“大按钮、少按钮”易用性原则的具体输入方案细化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "少按钮原则对双滚轮方案构成潜在反对：两滚轮加按压与切换会增加操作复杂度，且材料中有人明确认为双滚轮不易操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "TS3010c-I01",
+        "TS3010c-I03",
+        "TS3010b-I05",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "TS3010b-I01",
+        "TS3010c-I04",
+        "TS3010b-I02",
+        "TS3010b-I06",
+        "TS3010c-I02",
+        "TS3010c-I05",
+        "TS3010b-I04",
+        "TS3010b-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "seeds": [
+        "TS3010c-I01",
+        "TS3010c-I03"
+      ],
+      "scores": {
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": 0.11790083023812396,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": 0.006238096857352114,
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": 0.007981383372050642,
+        "TS3010b-I01": 0.08677983855730455,
+        "TS3010b-I02": 0.06607594584852612,
+        "TS3010b-I03": 0.01021183542190894,
+        "TS3010b-I04": 0.016651198145405624,
+        "TS3010b-I05": 0.1392056266570403,
+        "TS3010b-I06": 0.06237552206952887,
+        "TS3010c-I01": 0.16845890738520758,
+        "TS3010c-I02": 0.06167674014397127,
+        "TS3010c-I03": 0.13483760986763033,
+        "TS3010c-I04": 0.08397065093772996,
+        "TS3010c-I05": 0.037635814498219615
+      },
+      "paths": {
+        "TS3010c-I01": [
+          "TS3010c-I01"
+        ],
+        "TS3010c-I03": [
+          "TS3010c-I03"
+        ],
+        "TS3010b-I05": [
+          "TS3010c-I01",
+          "TS3010b-I05"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": [
+          "TS3010c-I01",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01"
+        ],
+        "TS3010b-I01": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I01"
+        ],
+        "TS3010c-I04": [
+          "TS3010c-I01",
+          "TS3010c-I04"
+        ],
+        "TS3010b-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I02"
+        ],
+        "TS3010b-I06": [
+          "TS3010c-I03",
+          "TS3010b-I06"
+        ],
+        "TS3010c-I02": [
+          "TS3010c-I01",
+          "TS3010c-I02"
+        ],
+        "TS3010c-I05": [
+          "TS3010c-I01",
+          "TS3010c-I05"
+        ],
+        "TS3010b-I04": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04"
+        ],
+        "TS3010b-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "TS3010b-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+        ],
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": [
+          "TS3010c-I01",
+          "TS3010b-I05",
+          "TS3010b-I04",
+          "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "单电池方案的降本设计需要塑料材料选择作为具体实现，后者细化了前者的成本控制路径。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "采用塑料材料以控制成本这一结论，以单电池方案所面临的整体成本约束为待验证前提。",
+          "weight": 0.6,
+          "reinforcement_count": 1,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "I01以降低成本为核心，而I05明确提出即使增加成本也要加LCD屏并认为仍会畅销，直接挑战成本优先的假设。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05主张增加LCD屏而接受更高成本，其可行性需要以I01提出的单电池、少按钮等降本为前提来平衡总成本。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "用四方向键和菜单按钮实现导航的前提是接受较少按键的简化控制方案，而I01明确以少按键降低成本和省电为设计约束。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "该卡提出大按钮、少按钮的易用性设计，具体细化了另一卡中“因成本不设太多按钮”的设计意图，并同时兼顾操作体验。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD屏与更少按键的方案在成本和易用性上对塑料/单电池/少按键的低成本约束作了具体细化，且明确接受“稍贵也值”的取舍。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02以少按钮控制成本，I01进一步说明大按钮、少按钮可提升易用性，二者对“减少按钮”的动因形成细化。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01的少按钮设计若要在成本约束下成立，需要结合I02提出的减少按钮数等成本控制前提。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "遥控器防丢的蜂鸣定位机制可直接复用为电池低电量的蜂鸣提醒方案，属于同一发声提示手段在另一触发场景的应用。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "电池低电量蜂鸣提示的触发与发声设计可迁移到防丢场景（按键触发蜂鸣），两者共享同一蜂鸣提示机制。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按压蜂鸣防丢与按压LED提示都靠按键触发信号反馈，后者可补充遥控器是否仍有电及正常工作的状态提示。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "按压LED提示已发送信号，而按压蜂鸣可进一步用声音反馈帮助用户在找不到遥控器时定位，属于同一按键反馈思路的具体扩展。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "TS3010b-I03提出按遥控器或电视按钮使遥控器蜂鸣寻回，target将其细化为在电视端固定按钮触发声音，明确解决了丢失场景下的操作入口。",
+          "weight": 0.85,
+          "reinforcement_count": 1,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "target聚焦电视端按钮触发，而source还补充了低电量提示音等延伸功能，可作为target方案的进一步细化与扩展。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "蜂鸣提示依赖遥控器具备可操作的用户界面（如I05提出的按键与屏幕），作为低电量提醒的反馈实现基础。",
+          "weight": 0.35,
+          "reinforcement_count": 0,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I05提出用LCD菜单显示而非电视端，I04的蜂鸣提示可作为该遥控器本地反馈的补充，细化提醒方式但未形成方法转移。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "蜂鸣低电量提醒与按键亮灯均为遥控器状态提示，后者把持续电量提醒细化为按压时确认有电且工作正常。",
+          "weight": 0.5,
+          "reinforcement_count": 1,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "LED按键提示只确认有电和正常工作，蜂鸣卡进一步提供低电量时的显式更换提醒，是对电量状态反馈的补充细化。",
+          "weight": 0.5,
+          "reinforcement_count": 1,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I04",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都把哔声用于遥控器状态提示，且I04同时提出低电量提示和按按钮寻回时哔声，与I03的电视端触发寻遥控器在哔声找回机制上高度相关，可视为对哔声提示用途的补充细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "target_id": "TS3010b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03聚焦丢失遥控器时由电视端按钮触发哔声寻回，I04也描述了丢失后按按钮听到哔声并找回的场景，二者在寻回触发方式和哔声反馈上形成具体补充与细化。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010b-I06",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "遥控器LCD屏幕上的菜单导航依赖于I06所述的方向键与菜单按钮交互方案才能实现。",
+          "weight": 0.9,
+          "reinforcement_count": 1,
+          "query_weight": 0.9
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "TS3010b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I06的按键复用导航方法可直接用于操作I05提出的遥控器LCD菜单，以提高易用性。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "LCD菜单方案明确提出“不要太多按钮”并重复强调易用性，与少按钮、大按钮的易用性设计原则直接呼应并加以具体化。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "少按钮、大按钮的易用性主张若要落地，需要LCD菜单承担被减少的按键功能；该卡是少按钮方案可行性的具体实现前提之一。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010b-I06",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "方向键复用加菜单键的具体方案落实了少按钮、易识别按键的通用原则，并具体说明如何保持按钮总数少。",
+          "weight": 0.7999999999999999,
+          "reinforcement_count": 1,
+          "query_weight": 0.7999999999999999
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010b-I06",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "大按钮少按钮的通用易用性原则在方向键加菜单键方案中给出了可操作的多功能复用设计，具体化了原则。",
+          "weight": 0.75,
+          "reinforcement_count": 1,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "TS3010b-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "单电池降本方案与带LCD双概念路线在成本与复杂度上存在取舍冲突，需要评估是否与其中无屏低成本方案兼容。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "无LCD/简单芯片路线的成本可行性以单电池等降本设计为前提，需参考该卡片验证能否维持低成本。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010b-I02",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "该卡提出硬塑料加橡胶包边与橡胶握持区，与I02“仅用塑料材料且不用其他材料”直接冲突，构成对成本极简材料方案的具体反对。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I02",
+          "target_id": "TS3010c-I02",
+          "relation": "objection",
+          "base_weight": 0.65,
+          "reason": "I02主张只用塑料以控制成本，而该卡引入橡胶包边和手形橡胶握持区，会与纯塑料降本方向直接冲突，值得召回以辨明成本与耐摔触感的取舍。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案讨论中明确质疑在已有LCD菜单和滚轮的遥控器上再加手形外形是否更优，构成对遥控器集成LCD方案的价值与取舍的反对/权衡。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "手形遥控器是否值得采用，取决于与带LCD屏幕菜单和滚轮的平面遥控器方案比较；该外形方案的取舍以LCD菜单方案作为待比较前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都在改进遥控器交互；TS3010b-I05提出LCD菜单与少按键方案，TS3010c-I03进一步给出滚轮布局与菜单键分隔，可作为其输入方式的具体细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "TS3010c-I03的滚轮方案需与菜单交互配合，而TS3010b-I05定义的LCD菜单和统一遥控操作可作为其待验证菜单操作前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "带屏遥控器能否适用于所有电视、覆盖成本并仍好卖，需要以双概念路线中带LCD方案的芯片、菜单回顾与无屏对比为前提来验证取舍。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010b-I05",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "双概念路线把是否上LCD、是否配菜单和芯片成本拆成两套并行方案，是对带LCD遥控器及其通用菜单主张的具体产品化细化。",
+          "weight": 0.75,
+          "reinforcement_count": 0,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010b-I05",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "摇杆导航方案的必要性以菜单能脱离电视菜单、改由遥控器LCD显示为前提；否则摇杆失去可交互的菜单对象。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010b-I05",
+          "target_id": "TS3010c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "LCD显示菜单解决了菜单载体问题，而摇杆方案进一步细化了该菜单在遥控器上的导航与选择交互方式。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010b-I06",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "双滚轮方案提出单滚轮需切换键且辨识较差，质疑了依赖同一组按键在不同模式间复用的导航方式。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I02具体化了I01手形遥控器外壳中硬塑料内核与橡胶包边的材料方案，是对其结构细节的细化。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "I02的耐摔橡胶包边方案要落实，需以I01提出的手形/手柄式三维外壳造型为前提来设计包边与握持区。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需决定按键/滚轮布局，而双滚轮或单滚轮切换方案是其控制界面设计的前提选项。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "双滚轮方案的拇指操作可行性取决于遥控器是否采用可握持的手形/游戏手柄式外壳。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "手形外壳方案需在讨论带LCD/菜单还是无LCD的路线中确定最终形态，因此其成形以I04的双概念取舍为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I04",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I04明确将手形外壳分别与带LCD/菜单、无LCD/滚动菜单组合成两条具体概念，细化了I01提出的外壳与选项搭配问题。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "TS3010c-I05",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "手形握持外壳需要确定方向与菜单控件如何布置，而I05提出用摇杆替代方向键，为其内侧按键/控制区提供可衔接的交互方案。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "I05的小型摇杆可嵌入I01所述游戏手柄式外壳的握持区域，把手形外形细化为具有明确导航控件的实体布局。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "TS3010c-I01",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "手形/游戏手柄式外形设计可与大按钮、少按钮的易用性设计结合，明确手形外壳上的按键布局如何提升握持与操作。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "大按钮、少按钮方案可借助手形外壳的三维曲面与橡胶包边来具体化握持人机布局和防摔结构。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I02",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "硬塑料内核加橡胶包边的耐摔结构可支撑并细化大按钮易用设计中“跌落不碎”的按键与外壳要求。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "大按钮易用方案中“橡胶或硬塑料”落到具体材料与防摔结构，需要以硬塑料内核加橡胶包边的方案为前提才能实现。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "TS3010c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双滚轮/单滚轮切换方案需要结合LCD与无LCD的芯片和成本路线来取舍，因滚轮选择决定使用常规芯片还是简单芯片。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "TS3010c-I05",
+          "target_id": "TS3010c-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "摇杆方案明确保留滚轮负责频道和音量调节，其交互分工以双滚轮/单滚轮切换方案所确定的具体滚轮职责为前提。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "TS3010c-I03",
+          "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "双滚轮/单滚轮方案是在减少按钮数量和简化操作的方向上，对“大按钮、少按钮”易用性原则的具体输入方案细化。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "target_id": "TS3010c-I03",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "少按钮原则对双滚轮方案构成潜在反对：两滚轮加按压与切换会增加操作复杂度，且材料中有人明确认为双滚轮不易操作。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": 0.8174395561218262,
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": 0.8115358352661133,
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": 0.7964534163475037,
+    "TS3010b-I01": 0.8092578649520874,
+    "TS3010b-I02": 0.803346574306488,
+    "TS3010b-I03": 0.7932319045066833,
+    "TS3010b-I04": 0.7897434234619141,
+    "TS3010b-I05": 0.8055065274238586,
+    "TS3010b-I06": 0.7916086912155151,
+    "TS3010c-I01": 0.8414371013641357,
+    "TS3010c-I02": 0.8214778900146484,
+    "TS3010c-I03": 0.8276508450508118,
+    "TS3010c-I04": 0.8165688514709473,
+    "TS3010c-I05": 0.8204066753387451
+  },
+  "intent": "neutral",
+  "graph_hash": "6d9a6d4f2318e077cfd77c11239b8021f2da0b421a51c7d615618669f80d1927",
+  "labels_hash": "17fdd46bdd6f0927a9846ede3d84428b89f8f93eae7da4f86aae9b474b5d1b33",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

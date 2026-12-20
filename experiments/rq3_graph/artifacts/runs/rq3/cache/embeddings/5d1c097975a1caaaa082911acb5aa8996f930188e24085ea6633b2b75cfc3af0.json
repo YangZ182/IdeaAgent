@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1381.94] A: Not so difficult",
+    "[1384.99] B: But",
+    "[1385.10] D: Yeah",
+    "[1385.12] B: if you put push the the menu button",
+    "[1388.08] A: Uh that's the menu",
+    "[1389.33] B: Yeah wh",
+    "[1389.74] A: There",
+    "[1389.81] B: what",
+    "[1389.97] A: for the L_C_D_ screen",
+    "[1391.54] B: Yes but you don't know which of the scroll buttons you have to choose",
+    "[1396.74] A: You have to For the menu",
+    "[1399.09] B: Yeah",
+    "[1402.26] A: Mm-hmm One that way And one that way So Then it depends on the cost S On and off",
+    "[1423.92] C: But is it easy to use When you have it on your left side and",
+    "[1428.11] A: When it's not too big Just like a a phone",
+    "[1432.96] B: Mm-hmm",
+    "[1435.14] D: M uh yeah maybe it's better if the uh scroll-wheels are um",
+    "[1438.82] C: Separate more",
+    "[1439.64] D: more"
+  ],
+  "chunks": [
+    "query: [1381.94] A: Not so difficult\n[1384.99] B: But\n[1385.10] D: Yeah\n[1385.12] B: if you put push the the menu button\n[1388.08] A: Uh that's the menu\n[1389.33] B: Yeah wh\n[1389.74] A: There\n[1389.81] B: what\n[1389.97] A: for the L_C_D_ screen\n[1391.54] B: Yes but you don't know which of the scroll buttons you have to choose\n[1396.74] A: You have to For the menu\n[1399.09] B: Yeah\n[1402.26] A: Mm-hmm One that way And one that way So Then it depends on the cost S On and off\n[1423.92] C: But is it easy to use When you have it on your left side and\n[1428.11] A: When it's not too big Just like a a phone\n[1432.96] B: Mm-hmm\n[1435.14] D: M uh yeah maybe it's better if the uh scroll-wheels are um\n[1438.82] C: Separate more\n[1439.64] D: more"
+  ]
+}

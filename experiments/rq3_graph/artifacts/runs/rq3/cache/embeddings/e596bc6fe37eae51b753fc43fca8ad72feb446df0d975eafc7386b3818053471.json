@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "亮黄色外壳配色方案",
+    "采用亮黄色作为遥控器外壳颜色，并考虑提供其他颜色选项；黄色同时呼应品牌标识颜色。",
+    "However , one interesting point is , I don't know how serious you were there , but we if we take some of the ideas why don't we make the damn thing yellow to incorporate the des the colour of the logo ?",
+    "I having it i having it sort of br bright yellow I think that's quite a good idea , though maybe we could have options for colours as well .",
+    "and again this has the advantage of being harder to lose ."
+  ],
+  "chunks": [
+    "passage: 亮黄色外壳配色方案\n采用亮黄色作为遥控器外壳颜色,并考虑提供其他颜色选项;黄色同时呼应品牌标识颜色。\nHowever, one interesting point is, I don't know how serious you were there, but we if we take some of the ideas why don't we make the damn thing yellow to incorporate the des the colour of the logo?\nI having it i having it sort of br bright yellow I think that's quite a good idea, though maybe we could have options for colours as well.\nand again this has the advantage of being harder to lose."
+  ]
+}

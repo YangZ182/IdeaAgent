@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[271.06] B: And that the menu button is okay",
+    "[272.97] A: Yeah but has to be clear that you can use the arrows",
+    "[275.90] B: Yeah okay",
+    "[276.45] D: Yes",
+    "[277.05] B: Uh so the The icons on the arrows as well you",
+    "[281.94] A: Mm-hmm",
+    "[282.04] B: mean",
+    "[282.58] A: Yes The second one",
+    "[284.12] B: Yeah Uh well that's something to uh think about",
+    "[289.27] A: Okay",
+    "[289.76] C: Uh maybe I'll have something in my uh presentation And",
+    "[293.05] B: Okay",
+    "[293.35] C: you",
+    "[293.40] D: Okay",
+    "[293.53] C: will see it",
+    "[296.90] B: Um well I don't I don't know if we have to discuss this already or in the next uh meeting But uh as we have to uh to to design the the case and the whole uh remote control in our uh our our corporate uh company uh uh colours and the logo I would uh recommend a yellow case Uh round edges The logo at the bottom And uh well maybe each each uh set of buttons uh has uh has his own colour So it's good Uh recognisable K so I think",
+    "[332.79] A: Not too much colours",
+    "[334.86] B: Uh no Not too much But uh",
+    "[336.28] A: No it's not flower power",
+    "[337.59] B: No no no But this has to be has to be trendy and uh",
+    "[340.31] A: S okay",
+    "[340.63] B: and Uh yeah so good uh good icons on the buttons and uh and big buttons is my uh personal uh opinion",
+    "[356.79] A: Okay",
+    "[357.99] B: That was that",
+    "[358.93] A: Thank you"
+  ],
+  "chunks": [
+    "query: [271.06] B: And that the menu button is okay\n[272.97] A: Yeah but has to be clear that you can use the arrows\n[275.90] B: Yeah okay\n[276.45] D: Yes\n[277.05] B: Uh so the The icons on the arrows as well you\n[281.94] A: Mm-hmm\n[282.04] B: mean\n[282.58] A: Yes The second one\n[284.12] B: Yeah Uh well that's something to uh think about\n[289.27] A: Okay\n[289.76] C: Uh maybe I'll have something in my uh presentation And\n[293.05] B: Okay\n[293.35] C: you\n[293.40] D: Okay\n[293.53] C: will see it\n[296.90] B: Um well I don't I don't know if we have to discuss this already or in the next uh meeting But uh as we have to uh to to design the the case and the whole uh remote control in our uh our our corporate uh company uh uh colours and the logo I would uh recommend a yellow case Uh round edges The logo at the bottom And uh well maybe each each uh set of buttons uh has uh has his own colour So it's good Uh recognisable K so I think\n[332.79] A: Not too much colours\n[334.86] B: Uh no Not too much But uh\n[336.28] A: No it's not flower power\n[337.59] B: No no no But this has to be has to be trendy and uh\n[340.31] A: S okay\n[340.63] B: and Uh yeah so good uh good icons on the buttons and uh and big buttons is my uh personal uh opinion\n[356.79] A: Okay\n[357.99] B: That was that\n[358.93] A: Thank you"
+  ]
+}

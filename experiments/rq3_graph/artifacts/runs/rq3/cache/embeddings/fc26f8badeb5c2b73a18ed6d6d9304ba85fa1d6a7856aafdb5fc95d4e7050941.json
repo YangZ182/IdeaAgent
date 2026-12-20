@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[91.93] A: So Right Okay so we've got uh so we've got new project requirements Um So basically we've got three things and we've got forty minutes in which to uh for this meeting to uh to discuss the various options Um Three presentations",
+    "[130.86] B: We have a I guess we have a presentation each 'cause I've got one Um",
+    "[134.08] C: Yeah",
+    "[134.20] D: Yeah I've got",
+    "[134.79] A: I",
+    "[134.80] D: one",
+    "[134.97] A: see",
+    "[134.97] D: too",
+    "[135.52] A: right That's nice to know one from each of you Um new project requirements Um so do we want to do the presentation first or do we want to um W I I got um or or three things basically um relating to the remote being only for T_V_ We discussed that last time",
+    "[158.58] B: Mm-hmm",
+    "[159.28] A: and in",
+    "[159.55] D: Mm-hmm",
+    "[159.56] A: actual fact that was pr pretty well what we came up with anyway So in",
+    "[164.08] D: Mm-hmm",
+    "[164.15] A: fact it actually f we won't be forestalled in a sense Um we've got uh teletext outdated Um did you get any information on that",
+    "[175.54] B: Uh we didn't no",
+    "[176.65] C: No",
+    "[177.69] A: Right",
+    "[177.84] B: I d I didn't",
+    "[178.46] A: and",
+    "[178.48] B: personally",
+    "[178.70] A: the corporate",
+    "[179.07] D: Hmm",
+    "[179.27] A: image was"
+  ],
+  "chunks": [
+    "query: [91.93] A: So Right Okay so we've got uh so we've got new project requirements Um So basically we've got three things and we've got forty minutes in which to uh for this meeting to uh to discuss the various options Um Three presentations\n[130.86] B: We have a I guess we have a presentation each 'cause I've got one Um\n[134.08] C: Yeah\n[134.20] D: Yeah I've got\n[134.79] A: I\n[134.80] D: one\n[134.97] A: see\n[134.97] D: too\n[135.52] A: right That's nice to know one from each of you Um new project requirements Um so do we want to do the presentation first or do we want to um W I I got um or or three things basically um relating to the remote being only for T_V_ We discussed that last time\n[158.58] B: Mm-hmm\n[159.28] A: and in\n[159.55] D: Mm-hmm\n[159.56] A: actual fact that was pr pretty well what we came up with anyway So in\n[164.08] D: Mm-hmm\n[164.15] A: fact it actually f we won't be forestalled in a sense Um we've got uh teletext outdated Um did you get any information on that\n[175.54] B: Uh we didn't no\n[176.65] C: No\n[177.69] A: Right\n[177.84] B: I d I didn't\n[178.46] A: and\n[178.48] B: personally\n[178.70] A: the corporate\n[179.07] D: Hmm\n[179.27] A: image was"
+  ]
+}

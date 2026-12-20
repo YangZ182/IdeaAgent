@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "C: Actually I don't think it really says anything about the cost but it says that it's already in the coffee machines so",
+    "D: Yeah",
+    "C: like it's already kind",
+    "B: I assume",
+    "C: of",
+    "B: it would cost extra but Maybe we maybe we'll find out how much that does cost and have to decide slightly",
+    "A: And",
+    "B: later",
+    "A: then have to change all change everything at the last minute Okay",
+    "C: Um",
+    "A: S",
+    "C: Oh that was quick Um okay so very brief presentation um From looking at the remotes that are out there at the minute none of them are particularly um sleek and sexy Um I haven't actually got the examples of the scroll button there um but there's some curved cases that you can see uh a range of sizes uh All of them have a lot of buttons there um they seem to just have the rubber buttons Does that move it",
+    "A: Sorry",
+    "C: It just seems to be skipping on without",
+    "A: Yeah",
+    "C: us doing",
+    "A: I've",
+    "C: anything",
+    "A: found that try and get it back",
+    "B: If you right click and then go onto a previous slide",
+    "C: Ah it's alright Um",
+    "B: Okay",
+    "C: There wasn't much more to say about that",
+    "B: right",
+    "C: just rambling Um some of the uh remotes that I looked at one of the models da did actually have voice recognition where you could um where it was connected to the remote control functions And uh it was quite uh a swish model where it can control uh four devices T_V_"
+  ],
+  "chunks": [
+    "query: C: Actually I don't think it really says anything about the cost but it says that it's already in the coffee machines so\nD: Yeah\nC: like it's already kind\nB: I assume\nC: of\nB: it would cost extra but Maybe we maybe we'll find out how much that does cost and have to decide slightly\nA: And\nB: later\nA: then have to change all change everything at the last minute Okay\nC: Um\nA: S\nC: Oh that was quick Um okay so very brief presentation um From looking at the remotes that are out there at the minute none of them are particularly um sleek and sexy Um I haven't actually got the examples of the scroll button there um but there's some curved cases that you can see uh a range of sizes uh All of them have a lot of buttons there um they seem to just have the rubber buttons Does that move it\nA: Sorry\nC: It just seems to be skipping on without\nA: Yeah\nC: us doing\nA: I've\nC: anything\nA: found that try and get it back\nB: If you right click and then go onto a previous slide\nC: Ah it's alright Um\nB: Okay\nC: There wasn't much more to say about that\nB: right\nC: just rambling Um some of the uh remotes that I looked at one of the models da did actually have voice recognition where you could um where it was connected to the remote control functions And uh it was quite uh a swish model where it can control uh four devices T_V_"
+  ]
+}

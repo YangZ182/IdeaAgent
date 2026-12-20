@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "黑白LCD显示遥控器状态与菜单",
+    "在遥控器上集成一块黑白LCD显示屏，用于显示当前功能映射、菜单导航及状态信息，尺寸接近手机屏幕，以控制成本。",
+    "Well literally um if you can imagine the display maybe slightly larger than um those on a a mobile phone , something where you can read an an um fair amount of information , traverse maybe quite a few menus , if we maybe used mobile phones as a good example , they usually incorporate they have the keypad , and then evr all the other functionality is usually associated inside by traversing around . That could be one possibility . Um and then we could have like say the common buttons as you say , volume control , changing channels",
+    "And I think and I think that size of uh display was about what I had in mind . Um though",
+    "I mean I w I would say that uh we could probably probably be required to um mo most of the mobile phone displays you see these days are colour but we should probably try to stick to black and white . Si si simply to keep m keep the unit cost down .",
+    "you know a small L_C_D_ , joystick , e I think it leaves you open to a a potential wide range of shapes , something that can make it stand out slightly . Um if you could look into what we've suggested so far , the feasibility of um small transmitter , um and such , maybe if an L_C_D_ screen requires too much power , or such ."
+  ],
+  "chunks": [
+    "passage: 黑白LCD显示遥控器状态与菜单\n在遥控器上集成一块黑白LCD显示屏,用于显示当前功能映射、菜单导航及状态信息,尺寸接近手机屏幕,以控制成本。\nWell literally um if you can imagine the display maybe slightly larger than um those on a a mobile phone, something where you can read an an um fair amount of information, traverse maybe quite a few menus, if we maybe used mobile phones as a good example, they usually incorporate they have the keypad, and then evr all the other functionality is usually associated inside by traversing around. That could be one possibility. Um and then we could have like say the common buttons as you say, volume control, changing channels\nAnd I think and I think that size of uh display was about what I had in mind. Um though\nI mean I w I would say that uh we could probably probably be required to um mo most of the mobile phone displays you see these days are colour but we should probably try to stick to black and white. Si si simply to keep m keep the unit cost down.\nyou know a small L_C_D_, joystick, e I think it leaves you open to a a potential wide range of shapes, something that can make it stand out slightly. Um if you could look into what we've suggested so far, the feasibility of um small transmitter, um and such, maybe if an L_C_D_ screen requires too much power, or such."
+  ]
+}

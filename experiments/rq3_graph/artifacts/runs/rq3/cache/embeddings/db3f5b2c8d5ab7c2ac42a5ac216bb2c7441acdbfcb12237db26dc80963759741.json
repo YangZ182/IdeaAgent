@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1530.02] A: Now it's",
+    "[1530.19] D: We",
+    "[1530.29] A: twelve",
+    "[1531.01] C: What was our target price again",
+    "[1532.48] B: Twelve",
+    "[1532.67] A: Twelve",
+    "[1532.71] B: point five",
+    "[1532.95] A: point five",
+    "[1533.54] B: Hey",
+    "[1533.57] C: Twelve",
+    "[1533.71] B: hey",
+    "[1533.73] C: point five So we're just",
+    "[1535.35] A: So we're",
+    "[1535.50] C: just",
+    "[1535.53] A: okay",
+    "[1535.70] C: about there",
+    "[1536.23] B: We're all",
+    "[1536.34] A: I think",
+    "[1536.41] B: set then",
+    "[1537.97] A: Yeah",
+    "[1540.37] B: Ish",
+    "[1542.55] A: Okay",
+    "[1543.01] B: Alright",
+    "[1543.22] A: we're all set Um save I saved that to our um our big shared folder so you know Um okay back to agenda Um are the are the costs under twelve fifty Euro",
+    "[1561.57] B: Yes",
+    "[1561.74] A: Yes",
+    "[1562.31] D: Yeah",
+    "[1562.32] C: Yeah",
+    "[1562.51] D: they are",
+    "[1563.21] A: Let's move on to the project evaluation Project process Satisfaction with for example the room for creativity leadership teamwork the means any new ideas found So I guess what we're gonna talk about here is just evaluating how we created this project the information we got on the news how we used it if we were able to um you know use our creativity with the information um how how well I guess I led it um the how well we worked together as a team um the digital pens the whiteboard",
+    "[1599.78] B: Well",
+    "[1600.07] A: Okay",
+    "[1603.00] B: I felt very creative I enjoyed making the prototypes",
+    "[1609.27] C: I think we've been successful in that we've achieved almost all of the design goals that we've set",
+    "[1616.35] B: Yeah",
+    "[1616.52] C: and we've come up with a finished project and we just about"
+  ],
+  "chunks": [
+    "query: [1530.02] A: Now it's\n[1530.19] D: We\n[1530.29] A: twelve\n[1531.01] C: What was our target price again\n[1532.48] B: Twelve\n[1532.67] A: Twelve\n[1532.71] B: point five\n[1532.95] A: point five\n[1533.54] B: Hey\n[1533.57] C: Twelve\n[1533.71] B: hey\n[1533.73] C: point five So we're just\n[1535.35] A: So we're\n[1535.50] C: just\n[1535.53] A: okay\n[1535.70] C: about there\n[1536.23] B: We're all\n[1536.34] A: I think\n[1536.41] B: set then\n[1537.97] A: Yeah\n[1540.37] B: Ish\n[1542.55] A: Okay\n[1543.01] B: Alright\n[1543.22] A: we're all set Um save I saved that to our um our big shared folder so you know Um okay back to agenda Um are the are the costs under twelve fifty Euro\n[1561.57] B: Yes\n[1561.74] A: Yes\n[1562.31] D: Yeah\n[1562.32] C: Yeah\n[1562.51] D: they are\n[1563.21] A: Let's move on to the project evaluation Project process Satisfaction with for example the room for creativity leadership teamwork the means any new ideas found So I guess what we're gonna talk about here is just evaluating how we created this project the information we got on the news how we used it if we were able to um you know use our creativity with the information um how how well I guess I led it um the how well we worked together as a team um the digital pens the whiteboard\n[1599.78] B: Well\n[1600.07] A: Okay\n[1603.00] B: I felt very creative I enjoyed making the prototypes\n[1609.27] C: I think we've been successful in that we've achieved almost all of the design goals that we've set\n[1616.35] B: Yeah",
+    "query: [1616.52] C: and we've come up with a finished project and we just about"
+  ]
+}

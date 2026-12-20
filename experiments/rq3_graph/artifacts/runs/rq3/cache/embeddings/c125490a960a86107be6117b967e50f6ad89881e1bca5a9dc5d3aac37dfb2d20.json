@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.10] A: them in the shared folder So",
+    "[91.75] B: Right",
+    "[92.67] A: um then I we'll talk about our general objectives and have your three presentations Um I'll talk about the new project requirements I've just received and then we have to make a decision on our remote control functions Finally we'll just close We're starting this meeting at approximately twelve thirteen and we have forty minutes So First of all the functional design objectives Uh we need to keep in mind the user requirement specification what needs and desires are to be fulfilled the functions design what effects the apparatus should have and the working design how the apparatus actually works to fulfil its function Okay three presentations um you can go in any order you choose um",
+    "[135.83] D: Mm shall we go in the order that you just did it",
+    "[138.15] A: Sure please do",
+    "[139.19] D: I dunno How do I hook my screen up",
+    "[148.13] B: I think you might have to disconnect",
+    "[149.74] A: Yes I",
+    "[150.06] B: Rose",
+    "[150.09] A: do Yeah",
+    "[168.31] C: Well there's a wee",
+    "[169.48] D: Where",
+    "[169.52] C: a",
+    "[169.57] D: does",
+    "[169.63] C: wee",
+    "[169.66] D: it go",
+    "[169.82] C: plug just",
+    "[170.18] D: Mm-hmm",
+    "[170.73] C: just that one there",
+    "[172.83] D: Hmm I'm not supposed to move this but",
+    "[177.96] C: Ah that's it yep"
+  ],
+  "chunks": [
+    "query: [90.10] A: them in the shared folder So\n[91.75] B: Right\n[92.67] A: um then I we'll talk about our general objectives and have your three presentations Um I'll talk about the new project requirements I've just received and then we have to make a decision on our remote control functions Finally we'll just close We're starting this meeting at approximately twelve thirteen and we have forty minutes So First of all the functional design objectives Uh we need to keep in mind the user requirement specification what needs and desires are to be fulfilled the functions design what effects the apparatus should have and the working design how the apparatus actually works to fulfil its function Okay three presentations um you can go in any order you choose um\n[135.83] D: Mm shall we go in the order that you just did it\n[138.15] A: Sure please do\n[139.19] D: I dunno How do I hook my screen up\n[148.13] B: I think you might have to disconnect\n[149.74] A: Yes I\n[150.06] B: Rose\n[150.09] A: do Yeah\n[168.31] C: Well there's a wee\n[169.48] D: Where\n[169.52] C: a\n[169.57] D: does\n[169.63] C: wee\n[169.66] D: it go\n[169.82] C: plug just\n[170.18] D: Mm-hmm\n[170.73] C: just that one there\n[172.83] D: Hmm I'm not supposed to move this but\n[177.96] C: Ah that's it yep"
+  ]
+}

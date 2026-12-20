@@ -1,0 +1,272 @@
+{
+  "query_id": "IS1007b_Q04",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+      ],
+      "seeds": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+      ],
+      "seeds": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.35551027457595863,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.44593977595029055,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.1985499494737508
+      },
+      "paths": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+      ],
+      "seeds": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.35551027457595863,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.44593977595029055,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.1985499494737508
+      },
+      "paths": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+      ],
+      "seeds": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.35551027457595863,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.44593977595029055,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.1985499494737508
+      },
+      "paths": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.858240008354187,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.857315719127655,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.8391870260238647,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": 0.8331377506256104
+  },
+  "intent": "neutral",
+  "graph_hash": "dfbac4c0c6f26df73903809107d683eb85918ac7b5401cc4b96d3a1ae019e746",
+  "labels_hash": "a6ba029de61baf9f286ff57c7601e2b3a2d1bce6a9726912dc7a48fc26cddb2f",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.19] A: menu",
+    "[631.08] B: Well that on the iPod for example you just every time you wanna go back you hit the menu button again and it brings you back one level",
+    "[637.17] A: But that has a menu button separate from a select button whereas if",
+    "[640.48] C: Yeah",
+    "[640.50] A: this one's both the",
+    "[641.16] B: Good",
+    "[641.21] A: menu",
+    "[641.31] B: point",
+    "[641.45] A: and the select button",
+    "[642.90] C: This is it's the up and down buttons are used for scrolling up and down for a list of choices",
+    "[648.53] A: Okay",
+    "[649.23] C: You find the choice that you want and you press uh you press the right button uh",
+    "[656.97] A: Could these",
+    "[657.72] C: Yeah",
+    "[657.84] A: be used for going to",
+    "[658.95] C: Yeah",
+    "[659.00] A: submenus",
+    "[659.18] C: so they're used",
+    "[659.67] A: or",
+    "[659.88] C: for going into and",
+    "[660.58] B: Maybe",
+    "[660.67] C: out of your submenus",
+    "[661.56] B: yeah",
+    "[661.73] C: yeah",
+    "[661.78] B: maybe it can",
+    "[662.27] A: Okay",
+    "[662.36] B: be one of those if you press down and hold for two seconds then it brings you back one level or something",
+    "[668.49] A: Mm-hmm Okay Well as long as we have that in mind as we're designing it still mm 'kay",
+    "[674.66] D: Okay so which one are we sort of roughly looking at to address whether or not it meets our s um necessities the yellowy one is that",
+    "[684.81] B: The potato Are we leaning",
+    "[685.84] C: Potato",
+    "[686.02] B: towards the potato",
+    "[686.68] A: I think so",
+    "[687.85] D: Okay well we can obviously change it after we go through each different",
+    "[690.48] B: Okay",
+    "[690.68] D: one So basically what we need to do is some of the things that we've talked about before we need to make sure that that remote actually does",
+    "[698.31] B: Okay",
+    "[698.52] D: conform to the things that we said it was going to So what we sort of wanna do is that we each need to separately rank each of the following things and then I'll tabulate an average just to make sure",
+    "[709.06] B: Okay",
+    "[709.53] D: that it does meet that So we'll just go through them one at a time and we'll just go around and each of you can tell me on a scale of one to seven with one being really extremely true"
+  ],
+  "chunks": [
+    "query: [630.19] A: menu\n[631.08] B: Well that on the iPod for example you just every time you wanna go back you hit the menu button again and it brings you back one level\n[637.17] A: But that has a menu button separate from a select button whereas if\n[640.48] C: Yeah\n[640.50] A: this one's both the\n[641.16] B: Good\n[641.21] A: menu\n[641.31] B: point\n[641.45] A: and the select button\n[642.90] C: This is it's the up and down buttons are used for scrolling up and down for a list of choices\n[648.53] A: Okay\n[649.23] C: You find the choice that you want and you press uh you press the right button uh\n[656.97] A: Could these\n[657.72] C: Yeah\n[657.84] A: be used for going to\n[658.95] C: Yeah\n[659.00] A: submenus\n[659.18] C: so they're used\n[659.67] A: or\n[659.88] C: for going into and\n[660.58] B: Maybe\n[660.67] C: out of your submenus\n[661.56] B: yeah\n[661.73] C: yeah\n[661.78] B: maybe it can\n[662.27] A: Okay\n[662.36] B: be one of those if you press down and hold for two seconds then it brings you back one level or something\n[668.49] A: Mm-hmm Okay Well as long as we have that in mind as we're designing it still mm 'kay\n[674.66] D: Okay so which one are we sort of roughly looking at to address whether or not it meets our s um necessities the yellowy one is that\n[684.81] B: The potato Are we leaning\n[685.84] C: Potato\n[686.02] B: towards the potato\n[686.68] A: I think so\n[687.85] D: Okay well we can obviously change it after we go through each different\n[690.48] B: Okay",
+    "query: [690.68] D: one So basically what we need to do is some of the things that we've talked about before we need to make sure that that remote actually does\n[698.31] B: Okay\n[698.52] D: conform to the things that we said it was going to So what we sort of wanna do is that we each need to separately rank each of the following things and then I'll tabulate an average just to make sure\n[709.06] B: Okay\n[709.53] D: that it does meet that So we'll just go through them one at a time and we'll just go around and each of you can tell me on a scale of one to seven with one being really extremely true"
+  ]
+}

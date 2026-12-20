@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.23] B: a slightly more advanced circuit board",
+    "[452.26] A: Mm-hmm",
+    "[452.49] B: than if we just had a standard um push button Um one final thing we came up with was some information on the speech recognition There's a small unit available through the company um which obviously would be an extra cost but it wouldn't affect the size of the remote too much Um and I guess that would require a more advanced circuit board so there is an extra price in that sense There is th sorry an extra cost in that sense Um going to my personal preferences um I thought possibly for power we could use kinetic um which is the idea of the watches um that you move you move the remote around to power it up And this would avoid batteries running out having to replace batteries and such like Um for the buttons I thought we'd probably get away with just having the standard um push buttons rather than the scroll wheel Um and for the circuit board again depends on which features we want in the actual in the remote So if we wanted the scroll wheel and wanted the voice recognition um then we'd have to get a a more costly circuit board And that's it",
+    "[527.33] D: 'Kay",
+    "[531.11] C: Thanks",
+    "[531.36] A: with the printed circuit boards you were going for the",
+    "[535.47] B: Um i it kind of depends um if we're gonna have the speech recognition"
+  ],
+  "chunks": [
+    "query: [450.23] B: a slightly more advanced circuit board\n[452.26] A: Mm-hmm\n[452.49] B: than if we just had a standard um push button Um one final thing we came up with was some information on the speech recognition There's a small unit available through the company um which obviously would be an extra cost but it wouldn't affect the size of the remote too much Um and I guess that would require a more advanced circuit board so there is an extra price in that sense There is th sorry an extra cost in that sense Um going to my personal preferences um I thought possibly for power we could use kinetic um which is the idea of the watches um that you move you move the remote around to power it up And this would avoid batteries running out having to replace batteries and such like Um for the buttons I thought we'd probably get away with just having the standard um push buttons rather than the scroll wheel Um and for the circuit board again depends on which features we want in the actual in the remote So if we wanted the scroll wheel and wanted the voice recognition um then we'd have to get a a more costly circuit board And that's it\n[527.33] D: 'Kay\n[531.11] C: Thanks\n[531.36] A: with the printed circuit boards you were going for the\n[535.47] B: Um i it kind of depends um if we're gonna have the speech recognition"
+  ]
+}

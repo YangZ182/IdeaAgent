@@ -1,0 +1,386 @@
+{
+  "query_id": "ES2008b_Q10",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+      ],
+      "seeds": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.21793783347275958,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.3007120956548078,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.23982691997411085,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.24152315089832155
+      },
+      "paths": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.21793783347275958,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.3007120956548078,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.23982691997411085,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.24152315089832155
+      },
+      "paths": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.21793783347275958,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.3007120956548078,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.23982691997411085,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.24152315089832155
+      },
+      "paths": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.75,
+          "reinforcement_count": 0,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.8026206493377686,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02": 0.8274462819099426,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.8501087427139282,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": 0.834830641746521,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": 0.833259105682373,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.8455284833908081,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.8433105945587158
+  },
+  "intent": "neutral",
+  "graph_hash": "1a0282e5a47de7422e520f58c910fd63d394ec07183fc343a07c01d8b2b750f9",
+  "labels_hash": "bf01fc6b5e7175aab4432d50380c29fdc7ad93138a2d81b45e3d0f30cb1d247d",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

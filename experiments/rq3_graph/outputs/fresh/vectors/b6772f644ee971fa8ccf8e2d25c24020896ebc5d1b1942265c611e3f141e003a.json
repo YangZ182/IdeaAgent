@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "红外信号强度增强以支持隔墙/跨房间操作",
+    "增强红外信号发射强度，使遥控器可在另一房间或隔墙条件下操作电视。",
+    "Yeah , but if like you're on the phone in the other room and you need turn television off or something and you don't really want to go into the put the telephone down , and go into the other room .",
+    "Well , we can make the the signal strong enough to go through walls if if you fancy it ."
+  ],
+  "chunks": [
+    "passage: 红外信号强度增强以支持隔墙/跨房间操作\n增强红外信号发射强度,使遥控器可在另一房间或隔墙条件下操作电视。\nYeah, but if like you're on the phone in the other room and you need turn television off or something and you don't really want to go into the put the telephone down, and go into the other room.\nWell, we can make the the signal strong enough to go through walls if if you fancy it."
+  ]
+}

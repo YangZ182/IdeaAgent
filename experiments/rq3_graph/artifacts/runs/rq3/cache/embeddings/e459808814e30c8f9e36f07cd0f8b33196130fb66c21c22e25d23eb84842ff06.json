@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1711.12] B: I have a little",
+    "[1711.56] D: I'm trying",
+    "[1711.64] B: R_R_",
+    "[1711.83] D: to think of a good pun that I could add there",
+    "[1714.12] A: I know let's think of it like a little jingle Um",
+    "[1718.08] D: I like the R_R_ that's gonna be etched in",
+    "[1720.14] B: Yes Hopefully not with just my fingernail at some point but um it's quite a useful little gadget All thanks to Iain for the design of that one",
+    "[1733.46] A: Okay um",
+    "[1734.07] B: Mm What did we",
+    "[1735.23] A: new",
+    "[1735.29] B: find",
+    "[1735.47] A: ideas",
+    "[1735.52] B: for new ideas",
+    "[1736.00] A: found",
+    "[1736.78] B: People should really base their remotes on fruits and vegetables",
+    "[1739.64] A: Definitely",
+    "[1740.47] C: Yeah",
+    "[1740.83] A: Or or at least be c p creative enough to think of toggle switches mm",
+    "[1746.00] B: I",
+    "[1746.41] A: etcetera",
+    "[1746.89] B: I am really into the idea of kinetic batteries now",
+    "[1749.56] A: Oh I'm",
+    "[1749.83] B: after",
+    "[1749.99] A: so",
+    "[1750.16] B: reading",
+    "[1750.20] A: excited",
+    "[1750.47] B: about them",
+    "[1752.24] D: Yeah",
+    "[1752.26] B: That",
+    "[1752.33] D: I didn't",
+    "[1752.38] B: was",
+    "[1752.72] D: even know they existed",
+    "[1754.14] B: I I knew you can get watches that had them like really quite expensive watches that just never need a battery 'cause you're always moving your wrist",
+    "[1761.57] A: Mm-hmm",
+    "[1763.11] B: But in other things I think it'd be really good",
+    "[1767.87] A: I thi yeah that's awesome Um okay closing Are the costs within the budget Is the project",
+    "[1776.47] B: Yes",
+    "[1776.73] A: evaluated Now there's the final questionnaire and meeting summary Um so this is the great product kids I think we've created something really interesting and that we have a market for it um",
+    "[1787.81] B: Yeah",
+    "[1788.33] A: especially if we can produce it at twelve point three which we hope um yeah Make sure in your questionnaire to put down criticisms of both the process and the"
+  ],
+  "chunks": [
+    "query: [1711.12] B: I have a little\n[1711.56] D: I'm trying\n[1711.64] B: R_R_\n[1711.83] D: to think of a good pun that I could add there\n[1714.12] A: I know let's think of it like a little jingle Um\n[1718.08] D: I like the R_R_ that's gonna be etched in\n[1720.14] B: Yes Hopefully not with just my fingernail at some point but um it's quite a useful little gadget All thanks to Iain for the design of that one\n[1733.46] A: Okay um\n[1734.07] B: Mm What did we\n[1735.23] A: new\n[1735.29] B: find\n[1735.47] A: ideas\n[1735.52] B: for new ideas\n[1736.00] A: found\n[1736.78] B: People should really base their remotes on fruits and vegetables\n[1739.64] A: Definitely\n[1740.47] C: Yeah\n[1740.83] A: Or or at least be c p creative enough to think of toggle switches mm\n[1746.00] B: I\n[1746.41] A: etcetera\n[1746.89] B: I am really into the idea of kinetic batteries now\n[1749.56] A: Oh I'm\n[1749.83] B: after\n[1749.99] A: so\n[1750.16] B: reading\n[1750.20] A: excited\n[1750.47] B: about them\n[1752.24] D: Yeah\n[1752.26] B: That\n[1752.33] D: I didn't\n[1752.38] B: was\n[1752.72] D: even know they existed\n[1754.14] B: I I knew you can get watches that had them like really quite expensive watches that just never need a battery 'cause you're always moving your wrist\n[1761.57] A: Mm-hmm\n[1763.11] B: But in other things I think it'd be really good\n[1767.87] A: I thi yeah that's awesome Um okay closing Are the costs within the budget Is the project\n[1776.47] B: Yes",
+    "query: [1776.73] A: evaluated Now there's the final questionnaire and meeting summary Um so this is the great product kids I think we've created something really interesting and that we have a market for it um\n[1787.81] B: Yeah\n[1788.33] A: especially if we can produce it at twelve point three which we hope um yeah Make sure in your questionnaire to put down criticisms of both the process and the"
+  ]
+}

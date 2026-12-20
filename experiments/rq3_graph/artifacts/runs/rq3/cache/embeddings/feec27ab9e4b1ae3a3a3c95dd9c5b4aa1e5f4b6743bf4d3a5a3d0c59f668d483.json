@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.54] B: the chip that we might require as well",
+    "[452.61] D: Yeah So depends where gonna spend the money if you want the f fancy L_C_D_ display",
+    "[468.42] B: Um do you have any idea so far like when we're saying that we'd need an advanced chip for an L_C_D_ does that in shoot the cost up by a drastic amount Or",
+    "[478.79] C: Need an advanced chip for the L_C_D_ Is that did I",
+    "[482.35] B: Well I think compared",
+    "[483.01] D: Yep",
+    "[483.08] B: to say just pressing buttons",
+    "[486.27] C: Advanced like",
+    "[487.25] B: if you",
+    "[487.45] C: three",
+    "[487.45] B: press",
+    "[487.64] C: eight",
+    "[487.74] B: a",
+    "[487.79] C: six",
+    "[487.82] B: button",
+    "[488.19] C: advance",
+    "[488.25] B: that sends a certain transmission through the infra-red whereas I think if we're controlling the L_C_D_ we definitely require a much more powerful chip",
+    "[497.42] C: Okay",
+    "[497.65] B: Just compared to the chip you would use for pushing buttons I think is the",
+    "[501.64] C: Okay",
+    "[502.01] B: the",
+    "[502.05] C: sure",
+    "[502.11] B: point being made",
+    "[502.54] A: Mm",
+    "[502.83] B: If I've not over-stepped Yeah",
+    "[504.57] D: Yeah i",
+    "[506.30] B: Okay um should I go on or go back",
+    "[509.21] D: Um",
+    "[512.80] C: Mm if we only have twelve Pounds fifty twelve Euros not even twelve Pounds Twelve Euros what's that like eight pounds or something like that nine Pounds",
+    "[522.30] B: Well we'd also be relying on the um the bulk buying in producement and such",
+    "[527.80] C: Okay that's",
+    "[528.34] B: I",
+    "[528.37] C: good",
+    "[528.49] B: assume",
+    "[528.51] C: point",
+    "[529.27] B: We have to look into the costs of those So sorry",
+    "[532.47] D: Uh the previous slides just explain what's in the internal components of the uh remote control If you go"
+  ],
+  "chunks": [
+    "query: [450.54] B: the chip that we might require as well\n[452.61] D: Yeah So depends where gonna spend the money if you want the f fancy L_C_D_ display\n[468.42] B: Um do you have any idea so far like when we're saying that we'd need an advanced chip for an L_C_D_ does that in shoot the cost up by a drastic amount Or\n[478.79] C: Need an advanced chip for the L_C_D_ Is that did I\n[482.35] B: Well I think compared\n[483.01] D: Yep\n[483.08] B: to say just pressing buttons\n[486.27] C: Advanced like\n[487.25] B: if you\n[487.45] C: three\n[487.45] B: press\n[487.64] C: eight\n[487.74] B: a\n[487.79] C: six\n[487.82] B: button\n[488.19] C: advance\n[488.25] B: that sends a certain transmission through the infra-red whereas I think if we're controlling the L_C_D_ we definitely require a much more powerful chip\n[497.42] C: Okay\n[497.65] B: Just compared to the chip you would use for pushing buttons I think is the\n[501.64] C: Okay\n[502.01] B: the\n[502.05] C: sure\n[502.11] B: point being made\n[502.54] A: Mm\n[502.83] B: If I've not over-stepped Yeah\n[504.57] D: Yeah i\n[506.30] B: Okay um should I go on or go back\n[509.21] D: Um\n[512.80] C: Mm if we only have twelve Pounds fifty twelve Euros not even twelve Pounds Twelve Euros what's that like eight pounds or something like that nine Pounds\n[522.30] B: Well we'd also be relying on the um the bulk buying in producement and such\n[527.80] C: Okay that's\n[528.34] B: I\n[528.37] C: good",
+    "query: [528.49] B: assume\n[528.51] C: point\n[529.27] B: We have to look into the costs of those So sorry\n[532.47] D: Uh the previous slides just explain what's in the internal components of the uh remote control If you go"
+  ]
+}

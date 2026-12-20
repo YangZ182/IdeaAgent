@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.06] C: and blue Plus red which",
+    "[272.24] A: Yeah",
+    "[272.34] C: is sort of a a fruit and vegetable uh uh",
+    "[275.76] B: There you go",
+    "[277.99] A: Yeah",
+    "[280.36] C: So that's that's our end of things wha uh That's",
+    "[283.43] A: Yeah very good yeah It's come up with what we've you know the things that's what we've what we were looking at doing hasn't",
+    "[289.67] C: Yeah",
+    "[289.82] A: it all seems to be there Well done",
+    "[295.19] D: And all the playing around is uh",
+    "[298.05] A: Um before we move on",
+    "[299.65] D: Yeah I'm just do you wanna plug in",
+    "[301.19] A: I need that cable",
+    "[302.00] D: Okay",
+    "[303.65] A: Thank you Yeah Um One thing I do need to do we need to look at is the costs",
+    "[314.28] C: The costs was that what you said",
+    "[315.59] B: Play-Doh is very cheap",
+    "[316.76] A: Well yeah",
+    "[318.05] D: Mm Play-Doh",
+    "[321.38] A: um",
+    "[321.57] D: won't last very long everybody'll go like oops it's gone",
+    "[326.80] C: But it's edible",
+    "[328.56] D: Mm-hmm Mm-hmm",
+    "[330.39] B: Chew proof",
+    "[331.97] D: Well they'll buy more of them if you eat them",
+    "[333.35] C: That was the main criteria from the last meeting it had to be chew proof",
+    "[336.42] A: Yeah Uh right Okay now I think we'll do this",
+    "[345.12] D: Yeah",
+    "[345.44] A: I could do you know I can do this",
+    "[347.22] B: Oh",
+    "[347.31] A: o",
+    "[347.43] B: ho-ho",
+    "[348.24] A: on my own or I could do it with you but it's just easy enough to go through it with you so we're going for the kinetic power",
+    "[356.21] B: Yep",
+    "[358.65] A: And the electronics"
+  ],
+  "chunks": [
+    "query: [270.06] C: and blue Plus red which\n[272.24] A: Yeah\n[272.34] C: is sort of a a fruit and vegetable uh uh\n[275.76] B: There you go\n[277.99] A: Yeah\n[280.36] C: So that's that's our end of things wha uh That's\n[283.43] A: Yeah very good yeah It's come up with what we've you know the things that's what we've what we were looking at doing hasn't\n[289.67] C: Yeah\n[289.82] A: it all seems to be there Well done\n[295.19] D: And all the playing around is uh\n[298.05] A: Um before we move on\n[299.65] D: Yeah I'm just do you wanna plug in\n[301.19] A: I need that cable\n[302.00] D: Okay\n[303.65] A: Thank you Yeah Um One thing I do need to do we need to look at is the costs\n[314.28] C: The costs was that what you said\n[315.59] B: Play-Doh is very cheap\n[316.76] A: Well yeah\n[318.05] D: Mm Play-Doh\n[321.38] A: um\n[321.57] D: won't last very long everybody'll go like oops it's gone\n[326.80] C: But it's edible\n[328.56] D: Mm-hmm Mm-hmm\n[330.39] B: Chew proof\n[331.97] D: Well they'll buy more of them if you eat them\n[333.35] C: That was the main criteria from the last meeting it had to be chew proof\n[336.42] A: Yeah Uh right Okay now I think we'll do this\n[345.12] D: Yeah\n[345.44] A: I could do you know I can do this\n[347.22] B: Oh\n[347.31] A: o\n[347.43] B: ho-ho",
+    "query: [348.24] A: on my own or I could do it with you but it's just easy enough to go through it with you so we're going for the kinetic power\n[356.21] B: Yep\n[358.65] A: And the electronics"
+  ]
+}

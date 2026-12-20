@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[813.12] A: No it's new Innovation",
+    "[817.92] D: If we looked at the latest trends for the uh younger people and they ate uh fruit and vegetables well it has a um a nice colour uh well compared to food but we didn't uh We did not paint any uh fruit and vegetable on it for something like that",
+    "[835.82] C: Oh",
+    "[836.19] D: So I would did not give this uh a one or two I We'll go for a three",
+    "[843.03] C: I go for two because uh the the shapes are still round Uh the latest trends are soft things you know like uh I said in my presentation",
+    "[854.23] D: Yes",
+    "[854.42] C: Uh But the the colours are um basic like yellow red um blue Something what also younger people want It's also a trend so I'll give it a two",
+    "[867.52] A: Okay",
+    "[869.85] B: Mm three",
+    "[872.10] A: Me too Three",
+    "[874.81] D: A three",
+    "[875.35] A: Yeah",
+    "[879.39] D: Okay So um come back to the presentation now So we find yourself there and now we have to calculate an average rating So we",
+    "[890.91] A: Effort",
+    "[891.08] D: will do",
+    "[891.34] A: is",
+    "[891.37] D: that",
+    "[891.69] A: three ten",
+    "[892.17] D: Yes",
+    "[892.32] A: and twelve Thirty forty fifty Twenty one So it's",
+    "[897.62] D: By nine",
+    "[897.77] A: uh two and three"
+  ],
+  "chunks": [
+    "query: [813.12] A: No it's new Innovation\n[817.92] D: If we looked at the latest trends for the uh younger people and they ate uh fruit and vegetables well it has a um a nice colour uh well compared to food but we didn't uh We did not paint any uh fruit and vegetable on it for something like that\n[835.82] C: Oh\n[836.19] D: So I would did not give this uh a one or two I We'll go for a three\n[843.03] C: I go for two because uh the the shapes are still round Uh the latest trends are soft things you know like uh I said in my presentation\n[854.23] D: Yes\n[854.42] C: Uh But the the colours are um basic like yellow red um blue Something what also younger people want It's also a trend so I'll give it a two\n[867.52] A: Okay\n[869.85] B: Mm three\n[872.10] A: Me too Three\n[874.81] D: A three\n[875.35] A: Yeah\n[879.39] D: Okay So um come back to the presentation now So we find yourself there and now we have to calculate an average rating So we\n[890.91] A: Effort\n[891.08] D: will do\n[891.34] A: is\n[891.37] D: that\n[891.69] A: three ten\n[892.17] D: Yes\n[892.32] A: and twelve Thirty forty fifty Twenty one So it's\n[897.62] D: By nine\n[897.77] A: uh two and three"
+  ]
+}

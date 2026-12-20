@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: a plastic solid case to keep the L_C_D_",
+    "A: Mm-hmm Um yeah I mean one thing I mean ho uh how much extra would it be to to keep I mean keep the um the articulation",
+    "B: It's hard to tell Um I would say",
+    "A: This is",
+    "B: that",
+    "A: what I'm wondering",
+    "B: you're at least gonna take double curved and even then I'm not quite sure if that's incorporating the idea of articulation",
+    "C: Yeah",
+    "A: Oh no I think I I it d that it needn't require it to be double",
+    "D: It can",
+    "A: curved",
+    "D: be s yeah it can still be single curved but",
+    "A: It's uh",
+    "D: You",
+    "A: it's",
+    "D: just",
+    "B: Single",
+    "A: just it's",
+    "B: curved with",
+    "A: just",
+    "B: articulation",
+    "A: it's just that the case would come in t would be made in two parts and then joined together with an articulation",
+    "C: Could we could we not get rid of the curvy the curvous the curvaceousness and focus on the menu being the best interface 'Cause like we do we have re restrictions on software",
+    "D: That's what we need for the joystick I think though",
+    "C: Oh but",
+    "A: Mm",
+    "C: there has to",
+    "A: Yeah",
+    "C: be",
+    "A: I mean and I mean the uh I mean if you look uh if you look closer at the uh at the prototype here the lines here along the grip are actually quite straight Um I mean yeah",
+    "B: But",
+    "A: on the",
+    "B: the curves all o over",
+    "A: on",
+    "B: hand is it",
+    "A: the L_C_D_ I mean although we've done it with a curve it could just as easily be done um without curves The curve that's really needed is up here",
+    "C: joystick",
+    "A: to put uh to keep the joystick in a good ergonomic position for it to have it rest on the top of the hand"
+  ],
+  "chunks": [
+    "query: B: a plastic solid case to keep the L_C_D_\nA: Mm-hmm Um yeah I mean one thing I mean ho uh how much extra would it be to to keep I mean keep the um the articulation\nB: It's hard to tell Um I would say\nA: This is\nB: that\nA: what I'm wondering\nB: you're at least gonna take double curved and even then I'm not quite sure if that's incorporating the idea of articulation\nC: Yeah\nA: Oh no I think I I it d that it needn't require it to be double\nD: It can\nA: curved\nD: be s yeah it can still be single curved but\nA: It's uh\nD: You\nA: it's\nD: just\nB: Single\nA: just it's\nB: curved with\nA: just\nB: articulation\nA: it's just that the case would come in t would be made in two parts and then joined together with an articulation\nC: Could we could we not get rid of the curvy the curvous the curvaceousness and focus on the menu being the best interface 'Cause like we do we have re restrictions on software\nD: That's what we need for the joystick I think though\nC: Oh but\nA: Mm\nC: there has to\nA: Yeah\nC: be\nA: I mean and I mean the uh I mean if you look uh if you look closer at the uh at the prototype here the lines here along the grip are actually quite straight Um I mean yeah\nB: But\nA: on the\nB: the curves all o over\nA: on\nB: hand is it\nA: the L_C_D_ I mean although we've done it with a curve it could just as easily be done um without curves The curve that's really needed is up here\nC: joystick\nA: to put uh to keep the joystick in a good ergonomic position for it to have it rest on the top of the hand"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2070.05] B: afford to maybe jack the price up slightly from what it is Because",
+    "[2072.75] A: Yeah",
+    "[2073.12] B: they will pay outrageous cash to",
+    "[2075.97] A: Mm I",
+    "[2076.35] B: first",
+    "[2076.39] A: mean I",
+    "[2076.64] B: on",
+    "[2076.68] A: th",
+    "[2076.70] B: the",
+    "[2076.74] A: I",
+    "[2076.78] B: market",
+    "[2077.03] A: mean I think to r retaining the s the more sort of bio-morphic form in the articulation would gain more in s uh would gain more profit in sales than it would lose in uh in added expense",
+    "[2094.79] B: Mm",
+    "[2096.37] D: And the price was like it was twice the w assembly cost And would it have to be twice that It could be like coulda had the assembly like maybe fifteen Euro",
+    "[2112.14] B: It",
+    "[2112.20] D: We'll",
+    "[2112.23] B: could",
+    "[2112.29] D: still",
+    "[2112.34] B: even",
+    "[2112.52] D: settle for twenty five",
+    "[2115.25] B: That's",
+    "[2115.31] D: Maybe",
+    "[2115.42] B: true yeah Um I suppose these are all that will have to be taken up with a at a different group at I guess As to a the costs involved But I mean we've got a a prototype",
+    "[2133.87] A: Such as it is",
+    "[2136.46] B: So I dunno I I think it's gone okay today considering the information that we've had at our disposal and um",
+    "[2143.84] C: Maybe",
+    "[2143.86] B: such",
+    "[2144.08] C: the counts wou woulda been better if we had a list or more Yeah to begin with",
+    "[2149.89] D: In the beginning yeah",
+    "[2150.68] C: Yeah",
+    "[2152.21] B: Probably would have mean we could have come up with a lot more solid",
+    "[2155.22] C: Yeah",
+    "[2155.61] B: design in the end I would have to agree It is very much a pity to"
+  ],
+  "chunks": [
+    "query: [2070.05] B: afford to maybe jack the price up slightly from what it is Because\n[2072.75] A: Yeah\n[2073.12] B: they will pay outrageous cash to\n[2075.97] A: Mm I\n[2076.35] B: first\n[2076.39] A: mean I\n[2076.64] B: on\n[2076.68] A: th\n[2076.70] B: the\n[2076.74] A: I\n[2076.78] B: market\n[2077.03] A: mean I think to r retaining the s the more sort of bio-morphic form in the articulation would gain more in s uh would gain more profit in sales than it would lose in uh in added expense\n[2094.79] B: Mm\n[2096.37] D: And the price was like it was twice the w assembly cost And would it have to be twice that It could be like coulda had the assembly like maybe fifteen Euro\n[2112.14] B: It\n[2112.20] D: We'll\n[2112.23] B: could\n[2112.29] D: still\n[2112.34] B: even\n[2112.52] D: settle for twenty five\n[2115.25] B: That's\n[2115.31] D: Maybe\n[2115.42] B: true yeah Um I suppose these are all that will have to be taken up with a at a different group at I guess As to a the costs involved But I mean we've got a a prototype\n[2133.87] A: Such as it is\n[2136.46] B: So I dunno I I think it's gone okay today considering the information that we've had at our disposal and um\n[2143.84] C: Maybe\n[2143.86] B: such\n[2144.08] C: the counts wou woulda been better if we had a list or more Yeah to begin with\n[2149.89] D: In the beginning yeah\n[2150.68] C: Yeah\n[2152.21] B: Probably would have mean we could have come up with a lot more solid\n[2155.22] C: Yeah",
+    "query: [2155.61] B: design in the end I would have to agree It is very much a pity to"
+  ]
+}

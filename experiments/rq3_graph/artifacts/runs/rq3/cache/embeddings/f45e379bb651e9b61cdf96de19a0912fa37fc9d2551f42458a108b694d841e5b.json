@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "遥控器按键易用性设计",
+    "针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题，设计更易按压、更易识别且数量精简的按键方案，以提升操作简便性。",
+    "Um, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.",
+    "So maybe we can look for something where they're easy to press, but as I was the main function.",
+    "One of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.",
+    "Because you want simplicity as well.",
+    "You want any idiot to be able to use it."
+  ],
+  "chunks": [
+    "passage: 遥控器按键易用性设计\n针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题,设计更易按压、更易识别且数量精简的按键方案,以提升操作简便性。\nUm, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.\nSo maybe we can look for something where they're easy to press, but as I was the main function.\nOne of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.\nBecause you want simplicity as well.\nYou want any idiot to be able to use it."
+  ]
+}

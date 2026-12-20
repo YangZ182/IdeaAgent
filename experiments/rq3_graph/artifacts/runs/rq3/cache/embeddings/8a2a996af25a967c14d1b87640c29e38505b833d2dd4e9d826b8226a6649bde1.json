@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "单曲面橡胶外壳与橡胶按钮",
+    "遥控器外壳采用单曲面橡胶设计，按钮采用简单圆形或朴素形状的橡胶按钮，与橡胶外壳匹配，以体现“海绵感”的时尚趋势同时保持简洁。",
+    "it seems to make sense that we we'd just maybe stick with the standard rubber case , and then have the standard rubber buttons as well .",
+    "Shall we go for single curve , just to compromise ?",
+    "And the rubber push buttons , rubber case .",
+    "Rubber buttons and case .",
+    "Yeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain .",
+    "Uh just to keep the shape of the buttons simple ."
+  ],
+  "chunks": [
+    "passage: 单曲面橡胶外壳与橡胶按钮\n遥控器外壳采用单曲面橡胶设计,按钮采用简单圆形或朴素形状的橡胶按钮,与橡胶外壳匹配,以体现“海绵感”的时尚趋势同时保持简洁。\nit seems to make sense that we we'd just maybe stick with the standard rubber case, and then have the standard rubber buttons as well.\nShall we go for single curve, just to compromise?\nAnd the rubber push buttons, rubber case.\nRubber buttons and case.\nYeah that seems pretty straight forward. 'Cause most of them will just be kind of mainly circular or like very plain.\nUh just to keep the shape of the buttons simple."
+  ]
+}

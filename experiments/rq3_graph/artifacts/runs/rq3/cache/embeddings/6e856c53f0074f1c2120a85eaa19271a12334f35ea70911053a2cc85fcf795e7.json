@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.62] D: And in the end we calculate an average So um that's why it's a negative in it Um well this one of our aims not have too much buttons So um uh did we uh do that Well uh if we go to uh this fashion I We still have caused uh a lot of uh buttons for the numbers But you can you can go for that And um that way you don't have a lot of buttons over So I would give this a two",
+    "[663.99] C: One",
+    "[667.56] A: You",
+    "[669.10] B: One",
+    "[670.02] A: Me too One",
+    "[671.24] D: One Um but where where is the",
+    "[681.27] A: Next six It",
+    "[685.84] D: So",
+    "[685.88] A: does not get lost easily",
+    "[690.43] D: Yeah did we implement uh the sound",
+    "[696.38] C: Uh",
+    "[697.74] B: Yes",
+    "[699.19] C: Just a small thing",
+    "[701.82] A: No we did not",
+    "[703.89] B: Yeah but",
+    "[704.19] A: So",
+    "[704.23] B: uh",
+    "[705.39] A: but can it get lost if it's such",
+    "[707.54] B: Yeah",
+    "[707.77] A: a thing",
+    "[708.44] C: Ah",
+    "[708.98] A: I don't think so",
+    "[709.81] C: Yellow Looks like",
+    "[711.14] A: Yes",
+    "[711.21] C: a pistol",
+    "[711.88] A: Not",
+    "[712.03] C: Uh",
+    "[712.08] A: a not a normal shapes So",
+    "[714.74] C: It won't get between uh the",
+    "[716.44] A: No",
+    "[716.53] C: pillows uh on the couch",
+    "[717.57] A: It",
+    "[717.69] D: Yeah",
+    "[717.82] A: won't get lost So",
+    "[719.55] C: Uh",
+    "[719.85] D: It"
+  ],
+  "chunks": [
+    "query: [630.62] D: And in the end we calculate an average So um that's why it's a negative in it Um well this one of our aims not have too much buttons So um uh did we uh do that Well uh if we go to uh this fashion I We still have caused uh a lot of uh buttons for the numbers But you can you can go for that And um that way you don't have a lot of buttons over So I would give this a two\n[663.99] C: One\n[667.56] A: You\n[669.10] B: One\n[670.02] A: Me too One\n[671.24] D: One Um but where where is the\n[681.27] A: Next six It\n[685.84] D: So\n[685.88] A: does not get lost easily\n[690.43] D: Yeah did we implement uh the sound\n[696.38] C: Uh\n[697.74] B: Yes\n[699.19] C: Just a small thing\n[701.82] A: No we did not\n[703.89] B: Yeah but\n[704.19] A: So\n[704.23] B: uh\n[705.39] A: but can it get lost if it's such\n[707.54] B: Yeah\n[707.77] A: a thing\n[708.44] C: Ah\n[708.98] A: I don't think so\n[709.81] C: Yellow Looks like\n[711.14] A: Yes\n[711.21] C: a pistol\n[711.88] A: Not\n[712.03] C: Uh\n[712.08] A: a not a normal shapes So\n[714.74] C: It won't get between uh the\n[716.44] A: No\n[716.53] C: pillows uh on the couch\n[717.57] A: It\n[717.69] D: Yeah\n[717.82] A: won't get lost So\n[719.55] C: Uh\n[719.85] D: It"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "大尺寸、可见且减少按键的电视遥控器按键布局",
+    "提出在遥控器上减少按键数量，只保留主要功能（开关、换台、音量），使用大而醒目的按键，避免手机大小的迷你按键，以方便老年人或手眼协调较差者操作。",
+    "And also, they tend to be a bit confusing, they've got too many buttons on them, two sort of complicates when all I really want to do is switch on and off, change the channel, change the volume.",
+    "What's important for me, I guess, is that it's easy to use and that there's not too many buttons.",
+    "They're not too small.",
+    "I see my idea of the buttons being visible and large.",
+    "If you have older people or people like me that aren't very coordinated hand-eye it's really quite important that you're not pressing a small like teeny mobile phone size buttons if we can help it."
+  ],
+  "chunks": [
+    "passage: 大尺寸、可见且减少按键的电视遥控器按键布局\n提出在遥控器上减少按键数量,只保留主要功能(开关、换台、音量),使用大而醒目的按键,避免手机大小的迷你按键,以方便老年人或手眼协调较差者操作。\nAnd also, they tend to be a bit confusing, they've got too many buttons on them, two sort of complicates when all I really want to do is switch on and off, change the channel, change the volume.\nWhat's important for me, I guess, is that it's easy to use and that there's not too many buttons.\nThey're not too small.\nI see my idea of the buttons being visible and large.\nIf you have older people or people like me that aren't very coordinated hand-eye it's really quite important that you're not pressing a small like teeny mobile phone size buttons if we can help it."
+  ]
+}

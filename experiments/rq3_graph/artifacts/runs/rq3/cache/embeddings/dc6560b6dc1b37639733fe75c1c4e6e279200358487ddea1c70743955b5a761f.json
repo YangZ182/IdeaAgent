@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2251.28] C: So do we have anything else to discuss",
+    "[2254.50] D: I don't know What's on the agenda",
+    "[2264.23] A: Right okay um What's happened here Right okay um Mm Right okay um Right So we got",
+    "[2311.13] B: We've got the",
+    "[2311.54] A: So",
+    "[2311.56] B: closing",
+    "[2311.70] A: we've done the the finance bit and the Excel project and the We've done the redesign So we're now on to project process Now satisfaction with for example room for creativity leadership teamwork means et cetera whiteboard digital pens et cetera So we're actually now uh in a sense on to the evaluation of the course rather than the evaluation of the project is",
+    "[2336.55] D: Uh-huh",
+    "[2336.66] A: m my understanding of it So what did"
+  ],
+  "chunks": [
+    "query: [2251.28] C: So do we have anything else to discuss\n[2254.50] D: I don't know What's on the agenda\n[2264.23] A: Right okay um What's happened here Right okay um Mm Right okay um Right So we got\n[2311.13] B: We've got the\n[2311.54] A: So\n[2311.56] B: closing\n[2311.70] A: we've done the the finance bit and the Excel project and the We've done the redesign So we're now on to project process Now satisfaction with for example room for creativity leadership teamwork means et cetera whiteboard digital pens et cetera So we're actually now uh in a sense on to the evaluation of the course rather than the evaluation of the project is\n[2336.55] D: Uh-huh\n[2336.66] A: m my understanding of it So what did"
+  ]
+}

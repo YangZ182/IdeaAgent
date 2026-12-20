@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.13] C: of like the ergonomic",
+    "[991.11] A: Yeah",
+    "[991.30] C: design",
+    "[991.61] A: Because",
+    "[991.86] C: I",
+    "[991.86] A: we",
+    "[992.00] C: t",
+    "[992.03] A: need",
+    "[992.58] C: I think we can make big improvements over these two that you see here I mean",
+    "[995.08] A: Yeah",
+    "[995.92] C: Uh everything",
+    "[996.74] A: Great",
+    "[997.13] C: is going t ergonomic you know there's you know mice for your computers that are very ergonomic and keyboards and that could be one of our niches p sort of uh uh in the market I guess",
+    "[1006.76] A: Okay",
+    "[1007.00] C: Um",
+    "[1007.16] A: fantastic Right",
+    "[1010.27] D: Okay",
+    "[1010.66] A: well done Gabriel Um Reissa",
+    "[1015.92] D: Where does it go",
+    "[1016.31] A: Let's",
+    "[1016.37] D: into",
+    "[1016.45] A: plug you in baby",
+    "[1018.33] D: Here",
+    "[1018.91] C: Yeah",
+    "[1019.25] D: The blue thing",
+    "[1020.19] C: Uh yeah this is getting all Mm Yeah then you just have to do function F_ eight and it should come up",
+    "[1034.91] D: Well function F_ eight No",
+    "[1040.99] A: Yeah",
+    "[1041.35] C: Yeah",
+    "[1041.40] A: w it",
+    "[1041.49] C: it just takes",
+    "[1041.81] A: it just",
+    "[1041.98] C: a second",
+    "[1042.05] D: oh",
+    "[1042.09] A: takes a wee while",
+    "[1042.74] C: uh",
+    "[1047.17] D: Come on Right Okay Okay Well for our marketing report uh we observed remote control users in a usability lab and also gave so this is research and we also gave participants um questionnaires to fill out Um total number of people tested were a hundred just so you know so that hundred people were tested and these were the"
+  ],
+  "chunks": [
+    "query: [990.13] C: of like the ergonomic\n[991.11] A: Yeah\n[991.30] C: design\n[991.61] A: Because\n[991.86] C: I\n[991.86] A: we\n[992.00] C: t\n[992.03] A: need\n[992.58] C: I think we can make big improvements over these two that you see here I mean\n[995.08] A: Yeah\n[995.92] C: Uh everything\n[996.74] A: Great\n[997.13] C: is going t ergonomic you know there's you know mice for your computers that are very ergonomic and keyboards and that could be one of our niches p sort of uh uh in the market I guess\n[1006.76] A: Okay\n[1007.00] C: Um\n[1007.16] A: fantastic Right\n[1010.27] D: Okay\n[1010.66] A: well done Gabriel Um Reissa\n[1015.92] D: Where does it go\n[1016.31] A: Let's\n[1016.37] D: into\n[1016.45] A: plug you in baby\n[1018.33] D: Here\n[1018.91] C: Yeah\n[1019.25] D: The blue thing\n[1020.19] C: Uh yeah this is getting all Mm Yeah then you just have to do function F_ eight and it should come up\n[1034.91] D: Well function F_ eight No\n[1040.99] A: Yeah\n[1041.35] C: Yeah\n[1041.40] A: w it\n[1041.49] C: it just takes\n[1041.81] A: it just\n[1041.98] C: a second\n[1042.05] D: oh\n[1042.09] A: takes a wee while\n[1042.74] C: uh\n[1047.17] D: Come on Right Okay Okay Well for our marketing report uh we observed remote control users in a usability lab and also gave so this is research and we also gave participants um questionnaires to fill out Um total number of people tested were a hundred just so you know so that hundred people were tested and these were the"
+  ]
+}

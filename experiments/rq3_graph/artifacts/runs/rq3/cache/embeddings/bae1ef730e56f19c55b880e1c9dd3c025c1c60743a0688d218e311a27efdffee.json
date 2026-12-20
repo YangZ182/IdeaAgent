@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.27] A: we have to decide Well we have to decide on the concept So we have to look at 'S next Components and user interface concept So Now we have to make some concept Maybe one of you can paint it on the board First uh user interface",
+    "[1028.34] C: Uh uh-uh How w how we how we make it Uh",
+    "[1033.28] A: Yes a concept on uh",
+    "[1037.68] C: Shouldn't",
+    "[1037.85] A: Just",
+    "[1037.94] C: we first",
+    "[1038.37] D: Yeah",
+    "[1038.46] C: discuss about like what w",
+    "[1040.63] A: Yeah but",
+    "[1040.82] C: we",
+    "[1040.90] A: maybe",
+    "[1041.08] C: all",
+    "[1041.18] A: we can paint it Uh what do we want",
+    "[1044.48] C: Yeah but if I paint with",
+    "[1046.94] A: I'll paint Okay Well",
+    "[1051.96] D: Mm",
+    "[1057.77] A: Something like this Or",
+    "[1060.55] B: Mm",
+    "[1060.77] A: Shapes",
+    "[1060.86] B: yes",
+    "[1061.32] A: or What do we need",
+    "[1067.09] D: Can make",
+    "[1067.43] B: What",
+    "[1067.47] D: several uh concepts",
+    "[1069.84] A: Yes okay",
+    "[1070.46] D: We have this and we had the idea of an um a more uh uh uh like sh in the shape of your hand",
+    "[1075.94] A: Okay",
+    "[1076.04] C: More like something",
+    "[1076.87] D: Yeah I I I uh yes",
+    "[1078.69] C: M like Yeah I can't dr"
+  ],
+  "chunks": [
+    "query: [990.27] A: we have to decide Well we have to decide on the concept So we have to look at 'S next Components and user interface concept So Now we have to make some concept Maybe one of you can paint it on the board First uh user interface\n[1028.34] C: Uh uh-uh How w how we how we make it Uh\n[1033.28] A: Yes a concept on uh\n[1037.68] C: Shouldn't\n[1037.85] A: Just\n[1037.94] C: we first\n[1038.37] D: Yeah\n[1038.46] C: discuss about like what w\n[1040.63] A: Yeah but\n[1040.82] C: we\n[1040.90] A: maybe\n[1041.08] C: all\n[1041.18] A: we can paint it Uh what do we want\n[1044.48] C: Yeah but if I paint with\n[1046.94] A: I'll paint Okay Well\n[1051.96] D: Mm\n[1057.77] A: Something like this Or\n[1060.55] B: Mm\n[1060.77] A: Shapes\n[1060.86] B: yes\n[1061.32] A: or What do we need\n[1067.09] D: Can make\n[1067.43] B: What\n[1067.47] D: several uh concepts\n[1069.84] A: Yes okay\n[1070.46] D: We have this and we had the idea of an um a more uh uh uh like sh in the shape of your hand\n[1075.94] A: Okay\n[1076.04] C: More like something\n[1076.87] D: Yeah I I I uh yes\n[1078.69] C: M like Yeah I can't dr"
+  ]
+}

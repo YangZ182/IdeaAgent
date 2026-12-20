@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.28] A: uh buttons Then you can scroll you see what number",
+    "[635.13] C: Yeah",
+    "[635.36] A: and then you push",
+    "[636.72] C: But then what I say the costs will uh get a lot higher",
+    "[641.03] A: But then it's not easy to use scroll uh wheel",
+    "[645.70] C: Th then",
+    "[646.10] A: If",
+    "[646.25] C: you'll",
+    "[646.29] A: you",
+    "[646.37] C: see",
+    "[646.46] A: don't",
+    "[646.83] C: it on the television",
+    "[648.77] A: Hmm yes But then Yeah then you go one down one up When",
+    "[653.79] C: Yeah",
+    "[653.92] A: you scroll",
+    "[654.20] C: but l when you see a menu uh on the television it's like you see uh one to twenty you go uh uh s scroll",
+    "[661.11] A: Yeah but",
+    "[661.31] C: up",
+    "[661.92] A: like",
+    "[661.96] C: and",
+    "[662.19] A: we said",
+    "[662.33] C: push",
+    "[662.55] A: before",
+    "[662.59] C: number tw",
+    "[662.95] A: it",
+    "[663.18] C: twenty",
+    "[663.21] A: has to be used on every television So you may not be uh No The television must do that",
+    "[677.43] C: Mm-hmm",
+    "[677.54] A: So",
+    "[678.39] C: Yeah I think the younger people will have newer televisions which can provide our uh",
+    "[684.40] A: Yeah",
+    "[684.42] C: remote",
+    "[684.66] A: but",
+    "[684.70] C: control",
+    "[685.57] A: young people have to have all their uh room And mostly they are smaller",
+    "[692.77] C: Yes",
+    "[693.10] A: So",
+    "[694.74] C: But that won't be a problem I think",
+    "[697.67] A: Most the times that are not advanced televisions",
+    "[702.65] C: No but then we'll get to the regular uh remote controls And I think what I said everybody has them uh has them already And they go to a uh supermarket and buy them uh for two Euros Uh and ge and get the most cheapest uh thing And I think we"
+  ],
+  "chunks": [
+    "query: [630.28] A: uh buttons Then you can scroll you see what number\n[635.13] C: Yeah\n[635.36] A: and then you push\n[636.72] C: But then what I say the costs will uh get a lot higher\n[641.03] A: But then it's not easy to use scroll uh wheel\n[645.70] C: Th then\n[646.10] A: If\n[646.25] C: you'll\n[646.29] A: you\n[646.37] C: see\n[646.46] A: don't\n[646.83] C: it on the television\n[648.77] A: Hmm yes But then Yeah then you go one down one up When\n[653.79] C: Yeah\n[653.92] A: you scroll\n[654.20] C: but l when you see a menu uh on the television it's like you see uh one to twenty you go uh uh s scroll\n[661.11] A: Yeah but\n[661.31] C: up\n[661.92] A: like\n[661.96] C: and\n[662.19] A: we said\n[662.33] C: push\n[662.55] A: before\n[662.59] C: number tw\n[662.95] A: it\n[663.18] C: twenty\n[663.21] A: has to be used on every television So you may not be uh No The television must do that\n[677.43] C: Mm-hmm\n[677.54] A: So\n[678.39] C: Yeah I think the younger people will have newer televisions which can provide our uh\n[684.40] A: Yeah\n[684.42] C: remote\n[684.66] A: but\n[684.70] C: control\n[685.57] A: young people have to have all their uh room And mostly they are smaller\n[692.77] C: Yes\n[693.10] A: So\n[694.74] C: But that won't be a problem I think\n[697.67] A: Most the times that are not advanced televisions",
+    "query: [702.65] C: No but then we'll get to the regular uh remote controls And I think what I said everybody has them uh has them already And they go to a uh supermarket and buy them uh for two Euros Uh and ge and get the most cheapest uh thing And I think we"
+  ]
+}

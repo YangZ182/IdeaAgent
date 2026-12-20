@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: Yeah like that Whereas this is two curves Um so I guess that's what they mean",
+    "B: Alright",
+    "D: by uh double curve Um which obviously it looks better than the single curve but uh you can't have it in titanium which is uh a nice material",
+    "B: Mm",
+    "D: Uh and for the buttons um it can have the scroll wheel which they use in mouses for com P_C_s Uh but um it requires a more expensive chip to use and if you wanna use L_C_D_ it's even more expensive So you have to decide there's trade-offs there Um if you want the buttons to be oh yeah if you have a double curve uh control and it's rubber then you have these rubber buttons as well But you're gonna ha I reckon you're gonna have to have uh key a number keypad anyway for the amount of channels these days You wouldn't want to just have to scroll through all the channels to get to the one you want You wanna enter just the number of it if you know it So um I reckon we're gonna have to have a number keypad anyway Do you think",
+    "B: Okay that was definitely something we can talk about Um so you've got a little bit about"
+  ],
+  "chunks": [
+    "query: D: Yeah like that Whereas this is two curves Um so I guess that's what they mean\nB: Alright\nD: by uh double curve Um which obviously it looks better than the single curve but uh you can't have it in titanium which is uh a nice material\nB: Mm\nD: Uh and for the buttons um it can have the scroll wheel which they use in mouses for com P_C_s Uh but um it requires a more expensive chip to use and if you wanna use L_C_D_ it's even more expensive So you have to decide there's trade-offs there Um if you want the buttons to be oh yeah if you have a double curve uh control and it's rubber then you have these rubber buttons as well But you're gonna ha I reckon you're gonna have to have uh key a number keypad anyway for the amount of channels these days You wouldn't want to just have to scroll through all the channels to get to the one you want You wanna enter just the number of it if you know it So um I reckon we're gonna have to have a number keypad anyway Do you think\nB: Okay that was definitely something we can talk about Um so you've got a little bit about"
+  ]
+}

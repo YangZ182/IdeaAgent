@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.49] C: just only plastic or only rubber",
+    "[1172.31] A: That's one Euro",
+    "[1175.91] C: One Euro discount",
+    "[1180.00] A: So I don't think that's good Mm I think we have to keep the L_C_D_ If",
+    "[1199.13] C: If we change the joyst uh the joystick thing into a button up button down button right button left",
+    "[1207.02] A: Yes Then it's only thirteen Euros",
+    "[1215.43] C: And then we'll lose fifty cent in what",
+    "[1219.12] A: So uh yeah Yeah Then you have Or",
+    "[1225.66] C: Uh",
+    "[1225.78] A: you have to cut",
+    "[1226.76] C: uh-uh",
+    "[1226.76] A: this off Then it's not good anymore",
+    "[1232.66] C: No",
+    "[1234.61] A: So wait Okay I'll have a look We",
+    "[1243.94] C: And if you say it's just a r uh normal colour it's a normal colour wh No one will",
+    "[1250.80] A: Yellow",
+    "[1250.93] C: see it",
+    "[1251.19] A: rubber Yeah normal",
+    "[1254.90] C: Normal colour and the the joystick away and put the button"
+  ],
+  "chunks": [
+    "query: [1170.49] C: just only plastic or only rubber\n[1172.31] A: That's one Euro\n[1175.91] C: One Euro discount\n[1180.00] A: So I don't think that's good Mm I think we have to keep the L_C_D_ If\n[1199.13] C: If we change the joyst uh the joystick thing into a button up button down button right button left\n[1207.02] A: Yes Then it's only thirteen Euros\n[1215.43] C: And then we'll lose fifty cent in what\n[1219.12] A: So uh yeah Yeah Then you have Or\n[1225.66] C: Uh\n[1225.78] A: you have to cut\n[1226.76] C: uh-uh\n[1226.76] A: this off Then it's not good anymore\n[1232.66] C: No\n[1234.61] A: So wait Okay I'll have a look We\n[1243.94] C: And if you say it's just a r uh normal colour it's a normal colour wh No one will\n[1250.80] A: Yellow\n[1250.93] C: see it\n[1251.19] A: rubber Yeah normal\n[1254.90] C: Normal colour and the the joystick away and put the button"
+  ]
+}

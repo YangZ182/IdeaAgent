@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: do you mean do you have the figures there",
+    "D: we should plug it in",
+    "A: Right",
+    "D: Do you wanna plu do you wanna plug it in into the the",
+    "A: Okay",
+    "D: back of that one",
+    "B: 'Kay Alice So",
+    "D: We could do it as",
+    "B: sh",
+    "D: we d go along the production costs looking at the prototype",
+    "A: Right",
+    "B: 'Kay this should be then",
+    "A: Okay so by the fact that we've got uh the simple chip and the uh kinetic energy source we've got a single curved case We've got a rubber uh case materials supplements So",
+    "B: Mm-hmm",
+    "A: we had decided that we're having rubber buttons and",
+    "B: Have a push button interface",
+    "A: Okay W",
+    "B: Um",
+    "A: the button supplements Well originally I thought there would just be uh one in there because it was the one red apple",
+    "B: Um",
+    "A: But So the so the real w the real question then would come in Do you make all the buttons",
+    "D: Well do we'll do it on",
+    "A: O",
+    "D: the prototype so do two see how much it is",
+    "A: Well so we've got one special button form which was the apple Everything",
+    "D: Yeah",
+    "A: else",
+    "B: Yeah",
+    "A: is gonna be a"
+  ],
+  "chunks": [
+    "query: B: do you mean do you have the figures there\nD: we should plug it in\nA: Right\nD: Do you wanna plu do you wanna plug it in into the the\nA: Okay\nD: back of that one\nB: 'Kay Alice So\nD: We could do it as\nB: sh\nD: we d go along the production costs looking at the prototype\nA: Right\nB: 'Kay this should be then\nA: Okay so by the fact that we've got uh the simple chip and the uh kinetic energy source we've got a single curved case We've got a rubber uh case materials supplements So\nB: Mm-hmm\nA: we had decided that we're having rubber buttons and\nB: Have a push button interface\nA: Okay W\nB: Um\nA: the button supplements Well originally I thought there would just be uh one in there because it was the one red apple\nB: Um\nA: But So the so the real w the real question then would come in Do you make all the buttons\nD: Well do we'll do it on\nA: O\nD: the prototype so do two see how much it is\nA: Well so we've got one special button form which was the apple Everything\nD: Yeah\nA: else\nB: Yeah\nA: is gonna be a"
+  ]
+}

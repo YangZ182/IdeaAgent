@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.04] D: no buttons If we have we have uh not a joystick but buttons we would have uh we have thirteen Euros",
+    "[1355.66] C: Yeah",
+    "[1355.94] A: Mm yes",
+    "[1356.74] D: And then uh we move the the colour What",
+    "[1359.50] C: Yeah",
+    "[1359.91] D: will that be",
+    "[1361.22] A: Then it's okay",
+    "[1362.42] C: Huh No knew that",
+    "[1363.66] D: Yeah",
+    "[1366.33] A: Okay so no joystick Oh no but we then we get push-buttons from half a Euro",
+    "[1373.02] C: Yeah then it's twelve Euro fifty then it's okay",
+    "[1377.03] A: Uh yes yes yes yes No joystick Push-buttons No special colour Twelve and a half Euros Then it's okay So we have to change that a little bit And you cannot use the red and green button Because if you",
+    "[1402.69] B: Okay All the same",
+    "[1403.29] A: give them",
+    "[1403.50] B: uh",
+    "[1403.70] A: a s uh colour you have to pay point two Euros",
+    "[1412.19] C: So all the buttons has to have to be the same colour",
+    "[1414.91] A: Yes",
+    "[1415.27] C: But then the print on it will g um change it Make it uh for everybody to see what button it is Uh l How",
+    "[1424.97] B: Mm yeah",
+    "[1425.23] C: you call it",
+    "[1427.88] B: Recognisable",
+    "[1428.55] C: Recognisable",
+    "[1428.67] B: Like",
+    "[1429.28] C: yeah",
+    "[1429.45] B: what",
+    "[1429.58] A: Yes",
+    "[1429.82] B: Yeah Mm yeah"
+  ],
+  "chunks": [
+    "query: [1350.04] D: no buttons If we have we have uh not a joystick but buttons we would have uh we have thirteen Euros\n[1355.66] C: Yeah\n[1355.94] A: Mm yes\n[1356.74] D: And then uh we move the the colour What\n[1359.50] C: Yeah\n[1359.91] D: will that be\n[1361.22] A: Then it's okay\n[1362.42] C: Huh No knew that\n[1363.66] D: Yeah\n[1366.33] A: Okay so no joystick Oh no but we then we get push-buttons from half a Euro\n[1373.02] C: Yeah then it's twelve Euro fifty then it's okay\n[1377.03] A: Uh yes yes yes yes No joystick Push-buttons No special colour Twelve and a half Euros Then it's okay So we have to change that a little bit And you cannot use the red and green button Because if you\n[1402.69] B: Okay All the same\n[1403.29] A: give them\n[1403.50] B: uh\n[1403.70] A: a s uh colour you have to pay point two Euros\n[1412.19] C: So all the buttons has to have to be the same colour\n[1414.91] A: Yes\n[1415.27] C: But then the print on it will g um change it Make it uh for everybody to see what button it is Uh l How\n[1424.97] B: Mm yeah\n[1425.23] C: you call it\n[1427.88] B: Recognisable\n[1428.55] C: Recognisable\n[1428.67] B: Like\n[1429.28] C: yeah\n[1429.45] B: what\n[1429.58] A: Yes\n[1429.82] B: Yeah Mm yeah"
+  ]
+}

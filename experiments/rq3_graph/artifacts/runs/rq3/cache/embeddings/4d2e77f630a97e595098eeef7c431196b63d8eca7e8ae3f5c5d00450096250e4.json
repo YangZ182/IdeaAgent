@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.50] A: Okay let's just save this so I can e-mail it to you Uh Save",
+    "[461.94] D: It's already",
+    "[462.10] A: it",
+    "[462.24] D: saved",
+    "[462.62] A: in",
+    "[462.70] D: I think",
+    "[463.35] A: save it in the uh my documents Splendid Okay So uh that's done with this with this um doodah so you're Gonna do",
+    "[493.49] D: Thank",
+    "[493.53] A: what you",
+    "[493.72] D: you",
+    "[493.79] A: were gonna do",
+    "[498.39] D: Mm",
+    "[499.75] A: your evaluation",
+    "[501.83] D: Oh yeah This is where we all get to I get to write on the oops on the board Right Oh 'S function",
+    "[514.13] A: F_ eight",
+    "[516.74] D: Okay",
+    "[522.43] A: I love the smell of that Play-Doh",
+    "[524.67] D: Mm",
+    "[525.28] C: Yeah have some",
+    "[525.66] A: I",
+    "[526.11] C: have some",
+    "[526.45] A: cou",
+    "[529.45] D: Okay So evaluation We're gonna do it all together so we evaluate each criteria I've got the criterias And we have to do it on a scale of one to"
+  ],
+  "chunks": [
+    "query: [450.50] A: Okay let's just save this so I can e-mail it to you Uh Save\n[461.94] D: It's already\n[462.10] A: it\n[462.24] D: saved\n[462.62] A: in\n[462.70] D: I think\n[463.35] A: save it in the uh my documents Splendid Okay So uh that's done with this with this um doodah so you're Gonna do\n[493.49] D: Thank\n[493.53] A: what you\n[493.72] D: you\n[493.79] A: were gonna do\n[498.39] D: Mm\n[499.75] A: your evaluation\n[501.83] D: Oh yeah This is where we all get to I get to write on the oops on the board Right Oh 'S function\n[514.13] A: F_ eight\n[516.74] D: Okay\n[522.43] A: I love the smell of that Play-Doh\n[524.67] D: Mm\n[525.28] C: Yeah have some\n[525.66] A: I\n[526.11] C: have some\n[526.45] A: cou\n[529.45] D: Okay So evaluation We're gonna do it all together so we evaluate each criteria I've got the criterias And we have to do it on a scale of one to"
+  ]
+}

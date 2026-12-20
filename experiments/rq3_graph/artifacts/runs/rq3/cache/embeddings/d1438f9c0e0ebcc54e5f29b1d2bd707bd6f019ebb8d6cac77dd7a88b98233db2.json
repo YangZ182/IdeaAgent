@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.36] A: very much to the to the user's hand One nice wee feature if we could if we could still do the rubber I though of was to have the uh rubber extend beyond the end of the uh of the rigid substructure So it has a wee sort of tail that you just drape over your wrist so it stays in position nicely Mm Lovely Um",
+    "[295.23] D: Yeah",
+    "[298.06] B: Okay yeah Great",
+    "[299.40] C: Right",
+    "[300.11] B: Um",
+    "[301.16] C: Yeah I've got a if you load up my evaluation",
+    "[304.20] B: Yeah okay",
+    "[304.43] C: document",
+    "[305.27] A: Okay",
+    "[306.68] B: Excellent work",
+    "[308.07] C: Mm",
+    "[312.88] B: Um",
+    "[322.12] C: Uh evaluation Basic point uh have a list of criteria that we need to rate the prototype by Um then we will it's a seven s um seven seven step kinda evaluation process So um not seven steps seven scale So after we've finished doing all the ratings for each criteria we average that and that will give us some type of uh confidence in our prototype And uh the criteria"
+  ],
+  "chunks": [
+    "query: [270.36] A: very much to the to the user's hand One nice wee feature if we could if we could still do the rubber I though of was to have the uh rubber extend beyond the end of the uh of the rigid substructure So it has a wee sort of tail that you just drape over your wrist so it stays in position nicely Mm Lovely Um\n[295.23] D: Yeah\n[298.06] B: Okay yeah Great\n[299.40] C: Right\n[300.11] B: Um\n[301.16] C: Yeah I've got a if you load up my evaluation\n[304.20] B: Yeah okay\n[304.43] C: document\n[305.27] A: Okay\n[306.68] B: Excellent work\n[308.07] C: Mm\n[312.88] B: Um\n[322.12] C: Uh evaluation Basic point uh have a list of criteria that we need to rate the prototype by Um then we will it's a seven s um seven seven step kinda evaluation process So um not seven steps seven scale So after we've finished doing all the ratings for each criteria we average that and that will give us some type of uh confidence in our prototype And uh the criteria"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1711.67] A: the only one or two numbers",
+    "[1718.33] B: Mm yes",
+    "[1720.67] A: And Hello That's ch",
+    "[1736.74] D: I think it will be um q quite easy to use to have uh uh four arrows Up-down for channel selection and",
+    "[1743.68] A: Yes",
+    "[1743.91] D: left-right uh for volume And uh a menu uh button And if you press the menu button you get into the menu and you can use the same buttons But the then to scroll through the menu and to change the options",
+    "[1758.30] A: On the L_C_D_ screen you mean",
+    "[1762.85] D: Uh well yeah that depends on if you have uh the menu on the T_V_ Or you get the menu on the L_C_D_ screen on the remote control",
+    "[1770.15] A: Think it's better to have it on the remote control 'cause it it has to work on all televisions So",
+    "[1778.29] D: Yes",
+    "[1780.25] C: But",
+    "[1780.50] A: we",
+    "[1780.58] C: then",
+    "[1780.61] A: need",
+    "[1780.74] C: we come to the costs",
+    "[1782.83] A: N Yes But if we have this",
+    "[1789.84] D: 'Kay But well if you aim at the younger market um a as they as uh s uh as we seen in the usability uh"
+  ],
+  "chunks": [
+    "query: [1711.67] A: the only one or two numbers\n[1718.33] B: Mm yes\n[1720.67] A: And Hello That's ch\n[1736.74] D: I think it will be um q quite easy to use to have uh uh four arrows Up-down for channel selection and\n[1743.68] A: Yes\n[1743.91] D: left-right uh for volume And uh a menu uh button And if you press the menu button you get into the menu and you can use the same buttons But the then to scroll through the menu and to change the options\n[1758.30] A: On the L_C_D_ screen you mean\n[1762.85] D: Uh well yeah that depends on if you have uh the menu on the T_V_ Or you get the menu on the L_C_D_ screen on the remote control\n[1770.15] A: Think it's better to have it on the remote control 'cause it it has to work on all televisions So\n[1778.29] D: Yes\n[1780.25] C: But\n[1780.50] A: we\n[1780.58] C: then\n[1780.61] A: need\n[1780.74] C: we come to the costs\n[1782.83] A: N Yes But if we have this\n[1789.84] D: 'Kay But well if you aim at the younger market um a as they as uh s uh as we seen in the usability uh"
+  ]
+}

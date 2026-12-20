@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "带锁功能的遥控器，防止误按与儿童误换台",
+    "参考手机锁键盘的方式，为遥控器增加锁定功能使其在不需要时不可用；也可用盖子/翻盖闭合来实现，用于避免坐在沙发上误触发电视，并限制儿童切换到不允许的频道。",
+    "It does have a lid or closes so you don't accidentally press a button or recall a button or something.",
+    "Like a lock function on it like you have on your telephone.",
+    "It can just have a lock function so that it's not usable when you don't want it to be usable.",
+    "And even for kids as well, it's safer for them, I guess, like they don't flick onto.",
+    "Channels are not allowed to flick onto.",
+    "No porn channel for children."
+  ],
+  "chunks": [
+    "passage: 带锁功能的遥控器,防止误按与儿童误换台\n参考手机锁键盘的方式,为遥控器增加锁定功能使其在不需要时不可用;也可用盖子/翻盖闭合来实现,用于避免坐在沙发上误触发电视,并限制儿童切换到不允许的频道。\nIt does have a lid or closes so you don't accidentally press a button or recall a button or something.\nLike a lock function on it like you have on your telephone.\nIt can just have a lock function so that it's not usable when you don't want it to be usable.\nAnd even for kids as well, it's safer for them, I guess, like they don't flick onto.\nChannels are not allowed to flick onto.\nNo porn channel for children."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.31] D: they watched them watch T_V_ and recorded the frequency that they used particular buttons and the relevance that those buttons had What they found was they analysed people's desires and needs Focusing on their desires um people specifically said that they thought remotes were ugly seventy five per cent of the a hundred subjects noted that and that they more importantly though eighty per cent said that they would be willing to pay more for a fancier looking remote I don't know anything",
+    "[307.06] B: Hmm",
+    "[307.40] D: beyond what fancy means but that's particularly of use to us I think Um also they did some questions on voice recognition and found that the desire for voice recognition was inversely related to age so younger people were more inclined to want something with voice recognition whereas the older people in the like sixty and above segment or so did not really think that they would pay more money for voice recognitions Um",
+    "[337.74] B: 'Kay",
+    "[338.26] D: people also had certain frustrations that I think that we could try to take into consideration with our design That being people k um frustrated with losing their remotes I think over fifty percent of the people mentioned that that was their biggest frustration People are also frustrated with the difficulty it is"
+  ],
+  "chunks": [
+    "query: [270.31] D: they watched them watch T_V_ and recorded the frequency that they used particular buttons and the relevance that those buttons had What they found was they analysed people's desires and needs Focusing on their desires um people specifically said that they thought remotes were ugly seventy five per cent of the a hundred subjects noted that and that they more importantly though eighty per cent said that they would be willing to pay more for a fancier looking remote I don't know anything\n[307.06] B: Hmm\n[307.40] D: beyond what fancy means but that's particularly of use to us I think Um also they did some questions on voice recognition and found that the desire for voice recognition was inversely related to age so younger people were more inclined to want something with voice recognition whereas the older people in the like sixty and above segment or so did not really think that they would pay more money for voice recognitions Um\n[337.74] B: 'Kay\n[338.26] D: people also had certain frustrations that I think that we could try to take into consideration with our design That being people k um frustrated with losing their remotes I think over fifty percent of the people mentioned that that was their biggest frustration People are also frustrated with the difficulty it is"
+  ]
+}

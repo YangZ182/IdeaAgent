@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "基于屏幕界面与导航键的频道/内容浏览",
+    "在遥控器上仅保留导航按钮和少量按键，将频道与节目列表显示在电视屏幕上供用户浏览选择，而不是在遥控器本身上显示大量数字按钮。",
+    "Yeah, we should also optimize the number of... Well, I think that just by using navigation buttons and user interface on the screen, we are able to navigate through the channel program or contents in an easy way.",
+    "So you don't have to display here, just display on the TV screen.",
+    "Display on the TV screen and just which are remote controlled, we just navigate through the",
+    "contents or channels so we have both the user can choose which one they want by content or by channel by content or by channel choose by contents or by channels so and then what did we say just now other than this"
+  ],
+  "chunks": [
+    "passage: 基于屏幕界面与导航键的频道/内容浏览\n在遥控器上仅保留导航按钮和少量按键,将频道与节目列表显示在电视屏幕上供用户浏览选择,而不是在遥控器本身上显示大量数字按钮。\nYeah, we should also optimize the number of... Well, I think that just by using navigation buttons and user interface on the screen, we are able to navigate through the channel program or contents in an easy way.\nSo you don't have to display here, just display on the TV screen.\nDisplay on the TV screen and just which are remote controlled, we just navigate through the\ncontents or channels so we have both the user can choose which one they want by content or by channel by content or by channel choose by contents or by channels so and then what did we say just now other than this"
+  ]
+}

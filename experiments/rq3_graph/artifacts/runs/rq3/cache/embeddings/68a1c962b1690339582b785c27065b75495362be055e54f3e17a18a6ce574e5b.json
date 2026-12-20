@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.22] D: on fancy look and feel according to this I don't know how much we agree with that And then the fashion watch talks about that this year's top trend for clothes shoes and furniture is fruits and vegetables and tha that there's a preference",
+    "[1186.85] A: S sweet",
+    "[1187.07] D: for spongy tight material And so that brings us to my personal preferences Who wants a spongy remote or one with fruit and vegetable padding Personally I don't really think that I want one that's gonna go out of style or go stale excuse the pun um in a year so even though this is coming from us as you know trend watch market research I don't know how much of it we necessarily wanna take away Also considering that the d research b has been carried out by Real Reaction I'm a little hesitant as to like how these questions may have been worded and if necessarily this whole fashion to technology y edas ease of use is necessarily the right ranking Personally like I might reverse it but if we're working for this company then I guess no matter what we have to stress fashion the most But it",
+    "[1243.18] B: Mm",
+    "[1243.53] D: doesn't necessarily need to be a spongy material",
+    "[1248.18] B: That there's all kinds of scope for imagination in that one though",
+    "[1251.33] D: Yeah I don't have a lot of notes to share if you want them that pretty much sums it up So yeah"
+  ],
+  "chunks": [
+    "query: [1170.22] D: on fancy look and feel according to this I don't know how much we agree with that And then the fashion watch talks about that this year's top trend for clothes shoes and furniture is fruits and vegetables and tha that there's a preference\n[1186.85] A: S sweet\n[1187.07] D: for spongy tight material And so that brings us to my personal preferences Who wants a spongy remote or one with fruit and vegetable padding Personally I don't really think that I want one that's gonna go out of style or go stale excuse the pun um in a year so even though this is coming from us as you know trend watch market research I don't know how much of it we necessarily wanna take away Also considering that the d research b has been carried out by Real Reaction I'm a little hesitant as to like how these questions may have been worded and if necessarily this whole fashion to technology y edas ease of use is necessarily the right ranking Personally like I might reverse it but if we're working for this company then I guess no matter what we have to stress fashion the most But it\n[1243.18] B: Mm\n[1243.53] D: doesn't necessarily need to be a spongy material\n[1248.18] B: That there's all kinds of scope for imagination in that one though\n[1251.33] D: Yeah I don't have a lot of notes to share if you want them that pretty much sums it up So yeah"
+  ]
+}

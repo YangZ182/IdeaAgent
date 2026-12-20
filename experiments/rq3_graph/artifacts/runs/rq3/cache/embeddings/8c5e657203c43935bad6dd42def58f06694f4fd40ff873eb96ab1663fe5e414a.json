@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.30] A: aren't you",
+    "[1173.71] D: Um so yeah um I was thinking something easy to use especially for older people Um has to look really cool flashy groovy for people to buy it And it's easy to find so I don't know whether maybe and also we asked them whether they wanted whether they'd be interested in um voice activating So voice activation So and this was what we came up with Then if you look fifteen to twenty five this is age sorry age groups So fifteen to twenty five said like ninety two ninety one per cent of them",
+    "[1215.34] A: So",
+    "[1215.55] D: said",
+    "[1215.56] A: there",
+    "[1215.75] D: yes",
+    "[1215.82] A: you go yeah",
+    "[1217.16] D: Um so basically the majority except for the forty five to fifty five year olds for some reason didn't want a voice activated one And neither did the older generation but the younger generation who we are catering for like who have most of the money nowadays do want a voice act speech recognition",
+    "[1232.12] A: Uh but do the younger",
+    "[1232.94] D: in a remote",
+    "[1233.17] A: generation have the money",
+    "[1234.53] C: No I would I",
+    "[1235.02] A: They",
+    "[1235.08] C: would",
+    "[1235.20] A: they",
+    "[1235.21] C: say the",
+    "[1235.46] A: don't",
+    "[1235.46] C: older",
+    "[1235.84] A: It's",
+    "[1235.86] C: the older",
+    "[1236.04] A: older",
+    "[1236.21] C: people",
+    "[1236.35] A: generation they're the ones",
+    "[1237.26] D: Well",
+    "[1237.40] A: that have gone",
+    "[1237.74] D: the",
+    "[1237.76] C: yeah",
+    "[1237.81] A: out",
+    "[1237.86] D: twenty",
+    "[1237.95] A: and",
+    "[1238.21] D: five to thirty five year old and thirty five and the thirty five to forty five forty five point seven per cent",
+    "[1244.81] A: People",
+    "[1244.91] D: say no so",
+    "[1245.54] A: people from the age of thirty f there's a big drop off there For people up to the age of thirty five you're kinda saying yeah they want it Um but no they're not sort of most people that have the money are"
+  ],
+  "chunks": [
+    "query: [1170.30] A: aren't you\n[1173.71] D: Um so yeah um I was thinking something easy to use especially for older people Um has to look really cool flashy groovy for people to buy it And it's easy to find so I don't know whether maybe and also we asked them whether they wanted whether they'd be interested in um voice activating So voice activation So and this was what we came up with Then if you look fifteen to twenty five this is age sorry age groups So fifteen to twenty five said like ninety two ninety one per cent of them\n[1215.34] A: So\n[1215.55] D: said\n[1215.56] A: there\n[1215.75] D: yes\n[1215.82] A: you go yeah\n[1217.16] D: Um so basically the majority except for the forty five to fifty five year olds for some reason didn't want a voice activated one And neither did the older generation but the younger generation who we are catering for like who have most of the money nowadays do want a voice act speech recognition\n[1232.12] A: Uh but do the younger\n[1232.94] D: in a remote\n[1233.17] A: generation have the money\n[1234.53] C: No I would I\n[1235.02] A: They\n[1235.08] C: would\n[1235.20] A: they\n[1235.21] C: say the\n[1235.46] A: don't\n[1235.46] C: older\n[1235.84] A: It's\n[1235.86] C: the older\n[1236.04] A: older\n[1236.21] C: people\n[1236.35] A: generation they're the ones\n[1237.26] D: Well\n[1237.40] A: that have gone\n[1237.74] D: the\n[1237.76] C: yeah\n[1237.81] A: out\n[1237.86] D: twenty\n[1237.95] A: and\n[1238.21] D: five to thirty five year old and thirty five and the thirty five to forty five forty five point seven per cent\n[1244.81] A: People\n[1244.91] D: say no so",
+    "query: [1245.54] A: people from the age of thirty f there's a big drop off there For people up to the age of thirty five you're kinda saying yeah they want it Um but no they're not sort of most people that have the money are"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2250.77] B: quickly write up a final report Um I dunno I mean we've got a product We maybe aren't as happy with it as we'd like to be but we've got something we think we can maybe stick onto the the market and sell And of course something we have been avoiding talking about 'cause of we've no information is selling them directly to the manufacturers",
+    "[2275.32] C: Yeah",
+    "[2275.56] B: There is a huge market I mean we've briefly touched on it but we've no more knowledge then there's little we can say on that",
+    "[2280.28] C: Yeah",
+    "[2281.75] A: Mm",
+    "[2286.78] B: Yeah So um unless anybody's got anything they'd like to add we can maybe round this up slightly earlier than we'd need to and then we can",
+    "[2300.47] A: And",
+    "[2300.57] B: finish",
+    "[2300.65] A: I can get",
+    "[2300.89] B: up the",
+    "[2301.01] A: my bus",
+    "[2301.14] B: writing and such Yeah",
+    "[2304.40] A: Okay",
+    "[2304.42] C: Yeah Okay let's",
+    "[2309.00] B: Uh thank you for your participation",
+    "[2310.79] C: Thank you",
+    "[2311.64] A: Thank you",
+    "[2318.76] C: I was actually kind of upset you know at the budget and that we had to cut a lot of stuff It's like man we we can't have the locator thing And s yeah that's just bad Do you think maybe the prices were were made"
+  ],
+  "chunks": [
+    "query: [2250.77] B: quickly write up a final report Um I dunno I mean we've got a product We maybe aren't as happy with it as we'd like to be but we've got something we think we can maybe stick onto the the market and sell And of course something we have been avoiding talking about 'cause of we've no information is selling them directly to the manufacturers\n[2275.32] C: Yeah\n[2275.56] B: There is a huge market I mean we've briefly touched on it but we've no more knowledge then there's little we can say on that\n[2280.28] C: Yeah\n[2281.75] A: Mm\n[2286.78] B: Yeah So um unless anybody's got anything they'd like to add we can maybe round this up slightly earlier than we'd need to and then we can\n[2300.47] A: And\n[2300.57] B: finish\n[2300.65] A: I can get\n[2300.89] B: up the\n[2301.01] A: my bus\n[2301.14] B: writing and such Yeah\n[2304.40] A: Okay\n[2304.42] C: Yeah Okay let's\n[2309.00] B: Uh thank you for your participation\n[2310.79] C: Thank you\n[2311.64] A: Thank you\n[2318.76] C: I was actually kind of upset you know at the budget and that we had to cut a lot of stuff It's like man we we can't have the locator thing And s yeah that's just bad Do you think maybe the prices were were made"
+  ]
+}

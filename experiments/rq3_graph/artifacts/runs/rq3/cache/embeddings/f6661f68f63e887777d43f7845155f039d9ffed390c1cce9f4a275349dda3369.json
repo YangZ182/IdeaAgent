@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2071.20] B: So it was a bit of both really we just kind of started out by each taking a colour of clay and just fooling around with it and I came up with that rhombus shape and he came",
+    "[2079.29] A: Mm-hmm",
+    "[2079.36] B: up with the sort of potatoey mangoey shape and then just went from there really",
+    "[2086.82] A: Cool",
+    "[2087.49] B: It was fun So well done with the management I felt well managed",
+    "[2098.73] A: Oh thanks",
+    "[2099.97] C: I think we did well in",
+    "[2101.05] A: It's kinda fun",
+    "[2101.37] C: first of all giving our meetings the time and second we actually we we did a good job of making firm decisions at the ends of the meetings",
+    "[2109.43] A: Mm",
+    "[2110.37] D: Sorry",
+    "[2110.71] C: And I",
+    "[2112.52] B: That happened to me all the time though",
+    "[2114.34] C: I know what happens sometimes is that you tend to sort of have meetings and then people sorta drift away without anything actually really being decided",
+    "[2121.92] A: Mm-hmm",
+    "[2122.16] C: But I think here we got we got clear and and decisive decisive points at the end of the meetings so that we we knew where to go on from there",
+    "[2131.41] B: Yeah I was quite worried at the end of the last meeting that we weren't getting we didn't really have enough information to make firm decisions",
+    "[2138.19] A: Mm-hmm",
+    "[2138.46] B: but we were able to do it regardless so I'm not usually a very decisive person so it helped to have people say this needs",
+    "[2147.38] A: This",
+    "[2147.51] B: to",
+    "[2147.52] A: is",
+    "[2147.53] C: Yeah",
+    "[2147.61] B: be",
+    "[2147.65] A: what",
+    "[2147.70] B: done",
+    "[2147.81] A: we'll do",
+    "[2148.69] B: in five minutes",
+    "[2152.85] A: I found that we did we could have used another five or ten minutes sometimes",
+    "[2156.85] C: Yeah for",
+    "[2157.22] B: Especially",
+    "[2157.24] C: some",
+    "[2157.39] A: in",
+    "[2157.46] C: of",
+    "[2157.49] A: the",
+    "[2157.57] C: the",
+    "[2157.58] A: meetings",
+    "[2157.65] C: meetings",
+    "[2157.82] B: last",
+    "[2158.14] C: yeah",
+    "[2158.30] B: time",
+    "[2158.77] A: Mm-hmm",
+    "[2159.08] B: yeah",
+    "[2159.79] A: Yeah I"
+  ],
+  "chunks": [
+    "query: [2071.20] B: So it was a bit of both really we just kind of started out by each taking a colour of clay and just fooling around with it and I came up with that rhombus shape and he came\n[2079.29] A: Mm-hmm\n[2079.36] B: up with the sort of potatoey mangoey shape and then just went from there really\n[2086.82] A: Cool\n[2087.49] B: It was fun So well done with the management I felt well managed\n[2098.73] A: Oh thanks\n[2099.97] C: I think we did well in\n[2101.05] A: It's kinda fun\n[2101.37] C: first of all giving our meetings the time and second we actually we we did a good job of making firm decisions at the ends of the meetings\n[2109.43] A: Mm\n[2110.37] D: Sorry\n[2110.71] C: And I\n[2112.52] B: That happened to me all the time though\n[2114.34] C: I know what happens sometimes is that you tend to sort of have meetings and then people sorta drift away without anything actually really being decided\n[2121.92] A: Mm-hmm\n[2122.16] C: But I think here we got we got clear and and decisive decisive points at the end of the meetings so that we we knew where to go on from there\n[2131.41] B: Yeah I was quite worried at the end of the last meeting that we weren't getting we didn't really have enough information to make firm decisions\n[2138.19] A: Mm-hmm\n[2138.46] B: but we were able to do it regardless so I'm not usually a very decisive person so it helped to have people say this needs\n[2147.38] A: This\n[2147.51] B: to\n[2147.52] A: is\n[2147.53] C: Yeah\n[2147.61] B: be\n[2147.65] A: what\n[2147.70] B: done\n[2147.81] A: we'll do\n[2148.69] B: in five minutes",
+    "query: [2152.85] A: I found that we did we could have used another five or ten minutes sometimes\n[2156.85] C: Yeah for\n[2157.22] B: Especially\n[2157.24] C: some\n[2157.39] A: in\n[2157.46] C: of\n[2157.49] A: the\n[2157.57] C: the\n[2157.58] A: meetings\n[2157.65] C: meetings\n[2157.82] B: last\n[2158.14] C: yeah\n[2158.30] B: time\n[2158.77] A: Mm-hmm\n[2159.08] B: yeah\n[2159.79] A: Yeah I"
+  ]
+}

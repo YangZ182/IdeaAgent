@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1352.55] D: Right um I've been looking at some trends in in sort of basically fashion on top of doing the um research into the remote control market the the one that's the one I talked about last time that we'd sort of asked people about remote controls and what what was good about them what was bad what they used And we've also been looking at sort of fa sort of fashions and what people are wanting out of consumer goods at the moment So we've had people in Paris and Milan watching the uh fashion trends",
+    "[1387.84] A: You know",
+    "[1388.00] D: So",
+    "[1388.30] A: yourself",
+    "[1391.97] D: So just to summarise the most important things which came out of the remote control market investigation The most important thing was that the thing sort of look and felt fancy rather than just functional",
+    "[1402.96] B: 'Kay",
+    "[1403.46] D: And second there should be some technological innovation And then third and l less important than the other two there should be an ease of use as well And apparently the fashion trends are that people want sort of clothes and shoes and things with a fruit and vegetables theme Um but um the feel of the material should be spongy which is contrary to last year apparently I presume it must have been not not spongy last year So we need to emphasise the fancy"
+  ],
+  "chunks": [
+    "query: [1352.55] D: Right um I've been looking at some trends in in sort of basically fashion on top of doing the um research into the remote control market the the one that's the one I talked about last time that we'd sort of asked people about remote controls and what what was good about them what was bad what they used And we've also been looking at sort of fa sort of fashions and what people are wanting out of consumer goods at the moment So we've had people in Paris and Milan watching the uh fashion trends\n[1387.84] A: You know\n[1388.00] D: So\n[1388.30] A: yourself\n[1391.97] D: So just to summarise the most important things which came out of the remote control market investigation The most important thing was that the thing sort of look and felt fancy rather than just functional\n[1402.96] B: 'Kay\n[1403.46] D: And second there should be some technological innovation And then third and l less important than the other two there should be an ease of use as well And apparently the fashion trends are that people want sort of clothes and shoes and things with a fruit and vegetables theme Um but um the feel of the material should be spongy which is contrary to last year apparently I presume it must have been not not spongy last year So we need to emphasise the fancy"
+  ]
+}

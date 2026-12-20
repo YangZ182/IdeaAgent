@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.04] B: of it stems from the use of the L_C_D_ which I think in the end accounted for about half of our expenditure because of course we required a chip as well Um the only way to get this down was either to ditch the a L_C_D_ at which point we've removed a large part of how we were gonna interface require more buttons etcetera Or what we did was that we um we as in I as I was quickly going over it was altering the actual structure Um changing it to plastic and a solid unit with a single curve design would allow us to come back into the um proposed costs and we're just scraping it in we've got point two of a Euro left over there So we're just managing it really Even then as well um there was no criteria technically defined for a joystick so I've used what I think's appropriate With any luck that won't mean that we've incurred more cost than we can actually afford to It blows a lot of our really good ideas kind of slightly to one side for example the possibility of having a U_S_B_ connection is definitely not viable now Um",
+    "[700.45] C: Different languages",
+    "[702.23] B: That should still be viable We've got an advanced chip we've got the use of the L_C_D_ So being",
+    "[706.77] C: Yeah",
+    "[706.77] B: able to communicate in multiple languages is still very much a possibility Um but what's something we need to decide on is how we're gonna go from here We do need to try and come up with an idea which could be"
+  ],
+  "chunks": [
+    "query: [630.04] B: of it stems from the use of the L_C_D_ which I think in the end accounted for about half of our expenditure because of course we required a chip as well Um the only way to get this down was either to ditch the a L_C_D_ at which point we've removed a large part of how we were gonna interface require more buttons etcetera Or what we did was that we um we as in I as I was quickly going over it was altering the actual structure Um changing it to plastic and a solid unit with a single curve design would allow us to come back into the um proposed costs and we're just scraping it in we've got point two of a Euro left over there So we're just managing it really Even then as well um there was no criteria technically defined for a joystick so I've used what I think's appropriate With any luck that won't mean that we've incurred more cost than we can actually afford to It blows a lot of our really good ideas kind of slightly to one side for example the possibility of having a U_S_B_ connection is definitely not viable now Um\n[700.45] C: Different languages\n[702.23] B: That should still be viable We've got an advanced chip we've got the use of the L_C_D_ So being\n[706.77] C: Yeah\n[706.77] B: able to communicate in multiple languages is still very much a possibility Um but what's something we need to decide on is how we're gonna go from here We do need to try and come up with an idea which could be"
+  ]
+}

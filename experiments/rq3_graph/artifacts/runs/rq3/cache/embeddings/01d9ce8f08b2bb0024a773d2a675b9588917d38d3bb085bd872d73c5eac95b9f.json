@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[632.77] A: I think we have to use it also on other televisions though",
+    "[636.31] C: Then this is an option",
+    "[637.93] A: So",
+    "[638.65] C: Maybe just a menu button to use it on our televisions And then we make it easier uh for our televisions And on the other tele televisions you can also use it but then",
+    "[649.58] A: Yeah but",
+    "[649.90] C: we",
+    "[649.98] A: I",
+    "[649.99] C: won't",
+    "[650.05] A: don't",
+    "[650.22] C: use",
+    "[650.43] A: I think",
+    "[650.69] C: the",
+    "[650.90] A: it They are two different things though We have to choose one It has to work on o uh all televisions",
+    "[659.54] B: Mm",
+    "[659.74] C: Yeah Okay Then I think uh the menu button uh will only work on the newer televisions And we will uh look forward and don't make a",
+    "[672.22] D: Hmm",
+    "[672.60] C: remote control which for the older televisions",
+    "[675.84] A: Okay",
+    "[676.98] C: And I just uh have one more idea Uh maybe it's one of your tasks But Uh to have a trendy remote control we can also um make something like the Nokia um mobile phones To change covers So if you have uh a trendy half with all red uh yellow and something And then you can put a",
+    "[698.59] D: Hmm",
+    "[698.65] C: red cover on it And also different things",
+    "[702.99] A: Yeah Good idea",
+    "[704.26] D: Will",
+    "[704.29] C: Yes",
+    "[704.41] D: this will this add to the cost",
+    "[707.43] C: Uh then it won't be uh will have just one cover on the uh original one And then you can buy the covers",
+    "[715.01] D: Yes but you have to m uh be able to change it D does it make it more difficult to design"
+  ],
+  "chunks": [
+    "query: [632.77] A: I think we have to use it also on other televisions though\n[636.31] C: Then this is an option\n[637.93] A: So\n[638.65] C: Maybe just a menu button to use it on our televisions And then we make it easier uh for our televisions And on the other tele televisions you can also use it but then\n[649.58] A: Yeah but\n[649.90] C: we\n[649.98] A: I\n[649.99] C: won't\n[650.05] A: don't\n[650.22] C: use\n[650.43] A: I think\n[650.69] C: the\n[650.90] A: it They are two different things though We have to choose one It has to work on o uh all televisions\n[659.54] B: Mm\n[659.74] C: Yeah Okay Then I think uh the menu button uh will only work on the newer televisions And we will uh look forward and don't make a\n[672.22] D: Hmm\n[672.60] C: remote control which for the older televisions\n[675.84] A: Okay\n[676.98] C: And I just uh have one more idea Uh maybe it's one of your tasks But Uh to have a trendy remote control we can also um make something like the Nokia um mobile phones To change covers So if you have uh a trendy half with all red uh yellow and something And then you can put a\n[698.59] D: Hmm\n[698.65] C: red cover on it And also different things\n[702.99] A: Yeah Good idea\n[704.26] D: Will\n[704.29] C: Yes\n[704.41] D: this will this add to the cost\n[707.43] C: Uh then it won't be uh will have just one cover on the uh original one And then you can buy the covers\n[715.01] D: Yes but you have to m uh be able to change it D does it make it more difficult to design"
+  ]
+}

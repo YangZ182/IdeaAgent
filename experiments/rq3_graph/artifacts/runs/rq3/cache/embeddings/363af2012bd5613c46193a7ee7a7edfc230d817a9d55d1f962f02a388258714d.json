@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[277.53] D: Okay yeah Yeah Um well uh we have the Word document",
+    "[287.88] A: Criteria",
+    "[289.01] D: You So we open up that blank here Um Think I can Uh what this just an example So this not very important But um if I can get a number in here Hmm",
+    "[315.74] A: No it's",
+    "[316.30] D: Well",
+    "[316.39] A: okay",
+    "[316.49] D: uh we can't",
+    "[317.75] C: I'll",
+    "[317.78] D: do that",
+    "[317.93] C: get it",
+    "[318.66] A: Oh it's okay",
+    "[319.42] D: Um so uh you have to think of it as uh the remote control is techno technologically innovative Uh and then we have to uh agree on the rating together And in the end we will c uh count an average of all rating The first uh on each item",
+    "[343.66] A: What do you think",
+    "[345.51] D: Yeah I think it's uh Uh well technologically using it's not uh it doesn't contain many new features Only the L_C_D_ So it Um I think I will give it"
+  ],
+  "chunks": [
+    "query: [277.53] D: Okay yeah Yeah Um well uh we have the Word document\n[287.88] A: Criteria\n[289.01] D: You So we open up that blank here Um Think I can Uh what this just an example So this not very important But um if I can get a number in here Hmm\n[315.74] A: No it's\n[316.30] D: Well\n[316.39] A: okay\n[316.49] D: uh we can't\n[317.75] C: I'll\n[317.78] D: do that\n[317.93] C: get it\n[318.66] A: Oh it's okay\n[319.42] D: Um so uh you have to think of it as uh the remote control is techno technologically innovative Uh and then we have to uh agree on the rating together And in the end we will c uh count an average of all rating The first uh on each item\n[343.66] A: What do you think\n[345.51] D: Yeah I think it's uh Uh well technologically using it's not uh it doesn't contain many new features Only the L_C_D_ So it Um I think I will give it"
+  ]
+}

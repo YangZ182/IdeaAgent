@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1531.43] D: The mute button",
+    "[1533.59] A: Sorry",
+    "[1534.21] D: We have two buttons missing The mute button And um the to to uh have to uh numbers",
+    "[1542.22] A: Mute And the other Yeah",
+    "[1546.80] D: Okay",
+    "[1547.50] A: Not so difficult",
+    "[1549.02] D: But uh",
+    "[1552.16] C: Personally I think two scroll buttons uh aren't easy to handle",
+    "[1558.38] A: But how do you wanna solve it",
+    "[1560.70] C: With the switch button",
+    "[1563.84] A: Yeah but on the menu that's not uh easy Then",
+    "[1566.72] C: No",
+    "[1566.88] A: you",
+    "[1566.93] C: like",
+    "[1566.98] A: go down",
+    "[1567.36] C: uh",
+    "[1567.61] A: you switch you go into the right you switch you go down",
+    "[1571.02] C: Oh you mean like that",
+    "[1572.37] A: Yeah",
+    "[1572.58] C: Uh then you can also have like uh th um",
+    "[1576.15] A: A joystick",
+    "[1577.07] C: Yeah and joystick I think",
+    "[1579.42] A: Yeah But is it uh Does that break a joystick Or a small one just like in a laptop",
+    "[1587.66] C: Yeah like in a laptop s uh s some sort of thing A little bit bigger with",
+    "[1592.58] A: Mean it's",
+    "[1592.74] C: easier",
+    "[1592.92] A: better",
+    "[1593.22] C: thi",
+    "[1593.59] A: But how expensive it is",
+    "[1597.90] C: I don't know",
+    "[1599.62] A: Oh Why do I pay you for Um well um Better ideas",
+    "[1619.23] D: Okay"
+  ],
+  "chunks": [
+    "query: [1531.43] D: The mute button\n[1533.59] A: Sorry\n[1534.21] D: We have two buttons missing The mute button And um the to to uh have to uh numbers\n[1542.22] A: Mute And the other Yeah\n[1546.80] D: Okay\n[1547.50] A: Not so difficult\n[1549.02] D: But uh\n[1552.16] C: Personally I think two scroll buttons uh aren't easy to handle\n[1558.38] A: But how do you wanna solve it\n[1560.70] C: With the switch button\n[1563.84] A: Yeah but on the menu that's not uh easy Then\n[1566.72] C: No\n[1566.88] A: you\n[1566.93] C: like\n[1566.98] A: go down\n[1567.36] C: uh\n[1567.61] A: you switch you go into the right you switch you go down\n[1571.02] C: Oh you mean like that\n[1572.37] A: Yeah\n[1572.58] C: Uh then you can also have like uh th um\n[1576.15] A: A joystick\n[1577.07] C: Yeah and joystick I think\n[1579.42] A: Yeah But is it uh Does that break a joystick Or a small one just like in a laptop\n[1587.66] C: Yeah like in a laptop s uh s some sort of thing A little bit bigger with\n[1592.58] A: Mean it's\n[1592.74] C: easier\n[1592.92] A: better\n[1593.22] C: thi\n[1593.59] A: But how expensive it is\n[1597.90] C: I don't know\n[1599.62] A: Oh Why do I pay you for Um well um Better ideas\n[1619.23] D: Okay"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "电视屏幕画面缩略图选台",
+    "按下选台按钮后，电视屏幕分割为多个小方格显示各频道快照（如4×4矩阵），用户用方向键选择并确认进入对应频道。",
+    "I I think that I have mm mm I think there's another way you can do is that uh you can uh if when the user ch press a button to choose the channel for example , then what you can do is that the you can make the T_V_ screen to split them into small little little squares of images where you you you have a snapshot of every channel , so let's say it's a four by four matrix of the images , so now what you do is f looking at the all the sixteen channels available at one time , you just use the control button uh , you just you you just choose the the option you want and then you just hit the button and then you go to that channel . So"
+  ],
+  "chunks": [
+    "passage: 电视屏幕画面缩略图选台\n按下选台按钮后,电视屏幕分割为多个小方格显示各频道快照(如4×4矩阵),用户用方向键选择并确认进入对应频道。\nI I think that I have mm mm I think there's another way you can do is that uh you can uh if when the user ch press a button to choose the channel for example, then what you can do is that the you can make the T_V_ screen to split them into small little little squares of images where you you you have a snapshot of every channel, so let's say it's a four by four matrix of the images, so now what you do is f looking at the all the sixteen channels available at one time, you just use the control button uh, you just you you just choose the the option you want and then you just hit the button and then you go to that channel. So"
+  ]
+}

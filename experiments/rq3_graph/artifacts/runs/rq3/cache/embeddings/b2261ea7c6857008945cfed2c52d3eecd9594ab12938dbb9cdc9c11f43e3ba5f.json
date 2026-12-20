@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.46] C: Uh it's",
+    "[811.47] A: Yeah",
+    "[811.71] C: it's easier to g just glance at this and see what's possible to do you're not gonna be staring at it for five minutes",
+    "[818.09] A: Great",
+    "[818.25] C: And I judging from what what we all talked about during our last meeting I kind of gathered that that's what we were going after uh or the direction we were going in at least Um So the engineering centred ones uh provide a lot of functionality but it can be a little bit overwhelming so the user centred ones just focus on ease of use Uh and this sort of overlaps with what the marketing person uh Reissa because",
+    "[846.91] D: Mm",
+    "[847.27] C: uh we we need to find out what what people want before we make firm decisions",
+    "[851.73] A: Yeah",
+    "[852.06] C: on this So uh yeah that's me",
+    "[857.20] A: Great Okay Now that's I just have a q a q question for you This w um research that you've been doing looki looking at other you know existing units stuff Um have you found that anyone else has do has looked into the locking function",
+    "[878.00] C: No that",
+    "[878.29] A: or",
+    "[878.39] C: that that seemed like a novel idea as f as far as I know I mean obviously another exists like you like you said in in mobile phones",
+    "[884.80] A: Yeah",
+    "[885.13] C: That was sort of the inspiration for it Um I've never seen that with in in all my years in in",
+    "[889.92] A: Yeah",
+    "[889.93] C: the remote business I've haven't I've never seen a locking functionality I dunno what uh do you guys have a a yea or nay on that a feeling about"
+  ],
+  "chunks": [
+    "query: [810.46] C: Uh it's\n[811.47] A: Yeah\n[811.71] C: it's easier to g just glance at this and see what's possible to do you're not gonna be staring at it for five minutes\n[818.09] A: Great\n[818.25] C: And I judging from what what we all talked about during our last meeting I kind of gathered that that's what we were going after uh or the direction we were going in at least Um So the engineering centred ones uh provide a lot of functionality but it can be a little bit overwhelming so the user centred ones just focus on ease of use Uh and this sort of overlaps with what the marketing person uh Reissa because\n[846.91] D: Mm\n[847.27] C: uh we we need to find out what what people want before we make firm decisions\n[851.73] A: Yeah\n[852.06] C: on this So uh yeah that's me\n[857.20] A: Great Okay Now that's I just have a q a q question for you This w um research that you've been doing looki looking at other you know existing units stuff Um have you found that anyone else has do has looked into the locking function\n[878.00] C: No that\n[878.29] A: or\n[878.39] C: that that seemed like a novel idea as f as far as I know I mean obviously another exists like you like you said in in mobile phones\n[884.80] A: Yeah\n[885.13] C: That was sort of the inspiration for it Um I've never seen that with in in all my years in in\n[889.92] A: Yeah\n[889.93] C: the remote business I've haven't I've never seen a locking functionality I dunno what uh do you guys have a a yea or nay on that a feeling about"
+  ]
+}

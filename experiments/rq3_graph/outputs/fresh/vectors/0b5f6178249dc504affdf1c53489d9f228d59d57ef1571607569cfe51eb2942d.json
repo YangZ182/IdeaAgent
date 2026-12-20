@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: Alright yeah crack on Okay so we'll start off with a quick overview of the minutes I think to sum up the last meeting would be to say um the requirements that we've um set out Those are we were going to go for what seemed to be a fairly minimal design based on uh a small joystick L_C_D_ and a couple of other buttons for navigation um with power being I suppose one of the main single purpose buttons Um we were also going to use novelty of being able to locate the remote control again via a small transmitter with any luck the idea to try and separate us and also because of the minimal design um looks like we'll be able to be fairly adventurous in the actual physical shape of our remote control with any luck Um that pretty much sums up the last one So we'll just crack on um like to maybe start with the Industrial Designer if it's possible",
+    "D: Uh",
+    "B: Um",
+    "D: uh okay",
+    "B: uh",
+    "D: I'll just",
+    "B: the con today is the concep today This uh meeting is the conceptual design phase and is um"
+  ],
+  "chunks": [
+    "query: B: Alright yeah crack on Okay so we'll start off with a quick overview of the minutes I think to sum up the last meeting would be to say um the requirements that we've um set out Those are we were going to go for what seemed to be a fairly minimal design based on uh a small joystick L_C_D_ and a couple of other buttons for navigation um with power being I suppose one of the main single purpose buttons Um we were also going to use novelty of being able to locate the remote control again via a small transmitter with any luck the idea to try and separate us and also because of the minimal design um looks like we'll be able to be fairly adventurous in the actual physical shape of our remote control with any luck Um that pretty much sums up the last one So we'll just crack on um like to maybe start with the Industrial Designer if it's possible\nD: Uh\nB: Um\nD: uh okay\nB: uh\nD: I'll just\nB: the con today is the concep today This uh meeting is the conceptual design phase and is um"
+  ]
+}

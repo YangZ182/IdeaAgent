@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.33] B: for for the users who who who opt for L_C_D_",
+    "[1354.36] D: I mean",
+    "[1354.55] B: we'll give them the give them the L_C_D_ we give what the customer uh wants right",
+    "[1360.05] C: Yeah",
+    "[1360.85] D: So without L_C_D_ you want to put it fi the same level of innovativeness And which do you recommend e easy to use with L_C_D_ or without L_C_D_",
+    "[1377.35] C: Well I think both are really easy to use because there are few button buttons",
+    "[1382.76] B: Yeah",
+    "[1383.33] C: and uh well t p the menu are clear",
+    "[1387.36] B: Yeah",
+    "[1387.59] C: well-organised so",
+    "[1388.95] B: Yeah",
+    "[1390.56] C: Well with little knowing of the technology you can you can easily use the product so I will give a six for the easy",
+    "[1397.35] B: Yeah",
+    "[1397.63] C: to use",
+    "[1398.34] B: I think sorry",
+    "[1400.36] A: No it's just if I I see the the f the rate I think it's better to do it without L_C_D_ Because",
+    "[1414.41] D: Yeah",
+    "[1414.54] A: that's with L_C_D_ just will increase the price and I thi i they have the same rate so",
+    "[1419.67] B: Yeah",
+    "[1420.40] A: without L_C_D_",
+    "[1420.93] D: Or we can",
+    "[1421.21] A: it",
+    "[1421.33] D: just",
+    "[1421.39] A: will be",
+    "[1421.58] D: go back to the previous slide uh where we ha we have a few updates So I mean in the product design you could just amend it to make some few changes",
+    "[1433.15] B: Yeah",
+    "[1434.03] D: according to fruit and",
+    "[1435.05] B: Yeah",
+    "[1435.14] D: vegetable or a spongy touch",
+    "[1436.97] B: Yeah",
+    "[1437.78] D: without L_C_D_ and without speech"
+  ],
+  "chunks": [
+    "query: [1350.33] B: for for the users who who who opt for L_C_D_\n[1354.36] D: I mean\n[1354.55] B: we'll give them the give them the L_C_D_ we give what the customer uh wants right\n[1360.05] C: Yeah\n[1360.85] D: So without L_C_D_ you want to put it fi the same level of innovativeness And which do you recommend e easy to use with L_C_D_ or without L_C_D_\n[1377.35] C: Well I think both are really easy to use because there are few button buttons\n[1382.76] B: Yeah\n[1383.33] C: and uh well t p the menu are clear\n[1387.36] B: Yeah\n[1387.59] C: well-organised so\n[1388.95] B: Yeah\n[1390.56] C: Well with little knowing of the technology you can you can easily use the product so I will give a six for the easy\n[1397.35] B: Yeah\n[1397.63] C: to use\n[1398.34] B: I think sorry\n[1400.36] A: No it's just if I I see the the f the rate I think it's better to do it without L_C_D_ Because\n[1414.41] D: Yeah\n[1414.54] A: that's with L_C_D_ just will increase the price and I thi i they have the same rate so\n[1419.67] B: Yeah\n[1420.40] A: without L_C_D_\n[1420.93] D: Or we can\n[1421.21] A: it\n[1421.33] D: just\n[1421.39] A: will be\n[1421.58] D: go back to the previous slide uh where we ha we have a few updates So I mean in the product design you could just amend it to make some few changes\n[1433.15] B: Yeah\n[1434.03] D: according to fruit and\n[1435.05] B: Yeah\n[1435.14] D: vegetable or a spongy touch\n[1436.97] B: Yeah\n[1437.78] D: without L_C_D_ and without speech"
+  ]
+}

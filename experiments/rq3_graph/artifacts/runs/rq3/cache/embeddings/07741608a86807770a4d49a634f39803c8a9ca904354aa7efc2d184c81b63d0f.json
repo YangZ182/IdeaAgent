@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.18] A: rubber on the right",
+    "[451.62] B: Oh I see",
+    "[451.96] A: I think",
+    "[452.29] B: Oh okay I'll get rid",
+    "[454.99] A: it's",
+    "[455.03] B: of",
+    "[455.14] A: magic",
+    "[455.16] B: the bear Okay that's great Okay so we start off with a um battery suppl Uh no a power supply which we'd probably get it's probably gonna be the battery Um we then have a particular button which may be that's obviously there's lots and lots of different buttons Um but this is how the basic system works Um that sends after you press that that sends the message to the chip which um then sends It sort of interprets which button you've pressed and then sends the appropriate message to the sender Um So that's That's the remote in itself that's the components of the remote and how they work together So this is the uh user interface Um this is the chip itself which then and that's the that's the infra-red sender And then on the separate thing we have on the"
+  ],
+  "chunks": [
+    "query: [450.18] A: rubber on the right\n[451.62] B: Oh I see\n[451.96] A: I think\n[452.29] B: Oh okay I'll get rid\n[454.99] A: it's\n[455.03] B: of\n[455.14] A: magic\n[455.16] B: the bear Okay that's great Okay so we start off with a um battery suppl Uh no a power supply which we'd probably get it's probably gonna be the battery Um we then have a particular button which may be that's obviously there's lots and lots of different buttons Um but this is how the basic system works Um that sends after you press that that sends the message to the chip which um then sends It sort of interprets which button you've pressed and then sends the appropriate message to the sender Um So that's That's the remote in itself that's the components of the remote and how they work together So this is the uh user interface Um this is the chip itself which then and that's the that's the infra-red sender And then on the separate thing we have on the"
+  ]
+}

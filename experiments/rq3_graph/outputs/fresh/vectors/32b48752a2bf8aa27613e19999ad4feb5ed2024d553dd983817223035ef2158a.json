@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "大按钮、少按钮的操作易用性设计",
+    "采用较大按键并减少按钮总数，避免大量小按钮造成用户不知道每个按钮功能的问题，以提升遥控器操作的易用性。",
+    "Big one, they are not easy to use.",
+    "And big buttons, that's easier to use.",
+    "big buttons positive all small buttons like when you have like a hundred buttons on your remote control you won't know what they're working for okay what are your experience",
+    "not much buttons bust free that when you drop it won't break like some kind of rubber on it or hard plastic buttons not too small"
+  ],
+  "chunks": [
+    "passage: 大按钮、少按钮的操作易用性设计\n采用较大按键并减少按钮总数,避免大量小按钮造成用户不知道每个按钮功能的问题,以提升遥控器操作的易用性。\nBig one, they are not easy to use.\nAnd big buttons, that's easier to use.\nbig buttons positive all small buttons like when you have like a hundred buttons on your remote control you won't know what they're working for okay what are your experience\nnot much buttons bust free that when you drop it won't break like some kind of rubber on it or hard plastic buttons not too small"
+  ]
+}

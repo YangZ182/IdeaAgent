@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "符合手形且偏生物形态的小巧时尚造型",
+    "以较常规、小型、有吸引力的不同整体形状为目标，采用偏生物形态的形态并更贴合手形，使遥控器佩戴和握持更舒适。",
+    "The very broad overview is original, trendy and user-friendly.",
+    "Maybe the other key feature that there would be a good idea of building is to make something fairly sort of ergonomic, something that fits as comfortably as possible into the hand, which of course also allows for the possibility of a more sort of slightly unconventional, attractive",
+    "the shape for it overall.",
+    "So, small, stylish, and something that's just a little bit different.",
+    "Slightly sort of biomorphic in forms, which would need to be sort of conformed to the shape of the hand more efficiently anyway.",
+    "That's definitely something that we should be able to do quite easily."
+  ],
+  "chunks": [
+    "passage: 符合手形且偏生物形态的小巧时尚造型\n以较常规、小型、有吸引力的不同整体形状为目标,采用偏生物形态的形态并更贴合手形,使遥控器佩戴和握持更舒适。\nThe very broad overview is original, trendy and user-friendly.\nMaybe the other key feature that there would be a good idea of building is to make something fairly sort of ergonomic, something that fits as comfortably as possible into the hand, which of course also allows for the possibility of a more sort of slightly unconventional, attractive\nthe shape for it overall.\nSo, small, stylish, and something that's just a little bit different.\nSlightly sort of biomorphic in forms, which would need to be sort of conformed to the shape of the hand more efficiently anyway.\nThat's definitely something that we should be able to do quite easily."
+  ]
+}

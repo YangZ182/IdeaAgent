@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "A: wheel",
+    "B: Yeah",
+    "C: If it's rubber isn't it malleable anyway it doesn't matter if it's double I mean isn't a rubber case mean it's completely flexed I mean it it flexes to whatever they want it to Mean so what's the difference between a normal rubber case and a rubble doub double rubber double curved",
+    "B: No but",
+    "A: rubble",
+    "C: case",
+    "A: double double",
+    "B: na le you see you've got okay the energy that's",
+    "A: I'll have",
+    "B: one",
+    "A: a Big",
+    "B: thing",
+    "A: Mac please",
+    "B: then you have the case is uh whether it's flat or curved And that's we don't care if it's rub rubber or not but then we've decided that we going for rubber for the case material So if we've chosen rub rubber and if now we have the choice for the case whether it's flat single curved or double curved And I'm just saying if it if we choose it to be double curved then we need to go I dunno why but we need to go for uh rubber push-buttons",
+    "C: Okay",
+    "B: So either I dunno we just need to decide on the",
+    "A: Let's have",
+    "B: on",
+    "A: rubber",
+    "B: the case",
+    "A: push buttons hey",
+    "C: Okay Go rubber Go",
+    "B: Let's",
+    "C: rubber",
+    "B: go crazy",
+    "C: the whole way",
+    "B: And then do I have a last slide Yes I do Um so the push-buttons themselves they can be just simple or they can be so that's just the electronics between the but behind the push-buttons",
+    "A: Yeah",
+    "B: Um and the price that go with it with it so the simple push-buttons are gonna be the cheapest Uh if we get a scroll-wheel that's a higher price"
+  ],
+  "chunks": [
+    "query: A: wheel\nB: Yeah\nC: If it's rubber isn't it malleable anyway it doesn't matter if it's double I mean isn't a rubber case mean it's completely flexed I mean it it flexes to whatever they want it to Mean so what's the difference between a normal rubber case and a rubble doub double rubber double curved\nB: No but\nA: rubble\nC: case\nA: double double\nB: na le you see you've got okay the energy that's\nA: I'll have\nB: one\nA: a Big\nB: thing\nA: Mac please\nB: then you have the case is uh whether it's flat or curved And that's we don't care if it's rub rubber or not but then we've decided that we going for rubber for the case material So if we've chosen rub rubber and if now we have the choice for the case whether it's flat single curved or double curved And I'm just saying if it if we choose it to be double curved then we need to go I dunno why but we need to go for uh rubber push-buttons\nC: Okay\nB: So either I dunno we just need to decide on the\nA: Let's have\nB: on\nA: rubber\nB: the case\nA: push buttons hey\nC: Okay Go rubber Go\nB: Let's\nC: rubber\nB: go crazy\nC: the whole way\nB: And then do I have a last slide Yes I do Um so the push-buttons themselves they can be just simple or they can be so that's just the electronics between the but behind the push-buttons\nA: Yeah\nB: Um and the price that go with it with it so the simple push-buttons are gonna be the cheapest Uh if we get a scroll-wheel that's a higher price"
+  ]
+}

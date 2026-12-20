@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.13] B: just because there was no actual definition for what a joystick might be that that's what I've labelled it for",
+    "[995.54] D: So",
+    "[995.74] B: the purposes of this evaluation",
+    "[998.47] D: The L_C_D_ basically is the big selling point of",
+    "[1001.46] B: If we remove the L_C_ display",
+    "[1002.62] D: the remote",
+    "[1003.34] B: we could save ourselves a fair amount Which you could",
+    "[1009.86] D: But that's what makes it uh original though isn't",
+    "[1011.54] A: Mm",
+    "[1011.65] D: it",
+    "[1011.86] C: Yeah",
+    "[1012.71] A: I think if we remove the the L_C_ display then there was absolutely no point to any of these meetings and we just we could just put our branding on any other remote control",
+    "[1022.40] C: Yeah Yeah Um Uh k",
+    "[1027.20] B: It's a shame We should possibly have If we could've increased the price we could've manufactured that and we could've got something far closer to what we were",
+    "[1036.47] C: Does this",
+    "[1036.88] B: hoping to",
+    "[1037.69] C: does this bear in mind that I mean it's a bit ridiculous that they're gonna charge us what is it like this much money for three million if we're gonna buy three million components you know",
+    "[1050.59] B: Again you'll have to argue with the accountants on that",
+    "[1052.87] C: Mm",
+    "[1053.00] B: one Um but for the purposes of this meeting I'm we're gonna have to stick with these figures",
+    "[1059.07] C: 'Kay",
+    "[1061.09] B: So I would say that it would seem like the general opinion is we're gonna keep the L_C_ display 'cause it's about what really separates us",
+    "[1068.69] C: I",
+    "[1068.78] B: despite",
+    "[1068.82] C: think so",
+    "[1069.23] B: the cost it's gonna incur Um are people maybe not happy with but are willing to go ahead with this in going"
+  ],
+  "chunks": [
+    "query: [990.13] B: just because there was no actual definition for what a joystick might be that that's what I've labelled it for\n[995.54] D: So\n[995.74] B: the purposes of this evaluation\n[998.47] D: The L_C_D_ basically is the big selling point of\n[1001.46] B: If we remove the L_C_ display\n[1002.62] D: the remote\n[1003.34] B: we could save ourselves a fair amount Which you could\n[1009.86] D: But that's what makes it uh original though isn't\n[1011.54] A: Mm\n[1011.65] D: it\n[1011.86] C: Yeah\n[1012.71] A: I think if we remove the the L_C_ display then there was absolutely no point to any of these meetings and we just we could just put our branding on any other remote control\n[1022.40] C: Yeah Yeah Um Uh k\n[1027.20] B: It's a shame We should possibly have If we could've increased the price we could've manufactured that and we could've got something far closer to what we were\n[1036.47] C: Does this\n[1036.88] B: hoping to\n[1037.69] C: does this bear in mind that I mean it's a bit ridiculous that they're gonna charge us what is it like this much money for three million if we're gonna buy three million components you know\n[1050.59] B: Again you'll have to argue with the accountants on that\n[1052.87] C: Mm\n[1053.00] B: one Um but for the purposes of this meeting I'm we're gonna have to stick with these figures\n[1059.07] C: 'Kay\n[1061.09] B: So I would say that it would seem like the general opinion is we're gonna keep the L_C_ display 'cause it's about what really separates us\n[1068.69] C: I\n[1068.78] B: despite\n[1068.82] C: think so",
+    "query: [1069.23] B: the cost it's gonna incur Um are people maybe not happy with but are willing to go ahead with this in going"
+  ]
+}

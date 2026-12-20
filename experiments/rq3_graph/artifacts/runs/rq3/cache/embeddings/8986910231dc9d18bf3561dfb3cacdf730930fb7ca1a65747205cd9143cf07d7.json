@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.40] D: picture and brightness and the audio settings um they weren't used very often at all People concentrated on the channel buttons and the volume buttons and the power buttons Uh we also asked them about speech recognition uh for remote control And young people were quite receptive to this but as soon as we got sort of over about into a thirty five to forty age forty five age group and older people people weren't quite so keen on speech recognition There's a lot more th there's a lot lot more older people who didn't know whether they wanted it or not as well Um we also asked what frustrated people about remote controls and the number one frustration was that the remote was lost somewhere else in the room and that they couldn't find it And the second second biggest frustration what that if they got a new remote control it was difficult to learn um all the buttons and all the functions and to find your way around it Okay so My personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech basically Um and that we should come up with fewer buttons than most of the controls on the market and we should sort of concentrate on the channels and sort of power and also volume and that sort of thing as as Louisa said"
+  ],
+  "chunks": [
+    "query: [1170.40] D: picture and brightness and the audio settings um they weren't used very often at all People concentrated on the channel buttons and the volume buttons and the power buttons Uh we also asked them about speech recognition uh for remote control And young people were quite receptive to this but as soon as we got sort of over about into a thirty five to forty age forty five age group and older people people weren't quite so keen on speech recognition There's a lot more th there's a lot lot more older people who didn't know whether they wanted it or not as well Um we also asked what frustrated people about remote controls and the number one frustration was that the remote was lost somewhere else in the room and that they couldn't find it And the second second biggest frustration what that if they got a new remote control it was difficult to learn um all the buttons and all the functions and to find your way around it Okay so My personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech basically Um and that we should come up with fewer buttons than most of the controls on the market and we should sort of concentrate on the channels and sort of power and also volume and that sort of thing as as Louisa said"
+  ]
+}

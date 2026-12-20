@@ -1,0 +1,34 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1890.67] A: the um the menu structure to to a considerable extent that's gonna vary according to the model of television and also any customisations that the user might wish to incorporate So um and one of the nice things about having an L_C_D_ and a menu structure is that there is that flexibility to it",
+    "[1912.06] B: Mm-hmm that's very true Um Okay Um got product evaluation as well",
+    "[1922.17] C: Yeah",
+    "[1922.23] B: Um",
+    "[1922.43] C: you see I don't some of these things kinda logically follow the others How can t product evaluation doesn't that come after actually seen a product",
+    "[1933.70] B: I",
+    "[1933.80] C: prototype",
+    "[1934.76] B: I think we'd be yeah no it'd be more a case of how do we envisage us performing the product evaluation once we have a model to test with",
+    "[1944.18] C: Oh that's the okay sure sure sure",
+    "[1945.76] B: Um so it'd be a case of do you think that just bringing users in to have them test it out uh maybe putting a certain number of products into the field in certain places",
+    "[1955.88] C: Mm-hmm",
+    "[1955.90] B: which I suppose is quite similar Or just kind of hitting the streets and you know saying this is a new remote control what do you think of the look of it",
+    "[1964.22] C: Okay sure",
+    "[1965.44] B: Um",
+    "[1967.89] C: At this stage we still have no no target audience or",
+    "[1972.36] B: I think the target audience is pretty much anybody under the age of say maybe sixty or"
+  ],
+  "chunks": [
+    "query: [1890.67] A: the um the menu structure to to a considerable extent that's gonna vary according to the model of television and also any customisations that the user might wish to incorporate So um and one of the nice things about having an L_C_D_ and a menu structure is that there is that flexibility to it\n[1912.06] B: Mm-hmm that's very true Um Okay Um got product evaluation as well\n[1922.17] C: Yeah\n[1922.23] B: Um\n[1922.43] C: you see I don't some of these things kinda logically follow the others How can t product evaluation doesn't that come after actually seen a product\n[1933.70] B: I\n[1933.80] C: prototype\n[1934.76] B: I think we'd be yeah no it'd be more a case of how do we envisage us performing the product evaluation once we have a model to test with\n[1944.18] C: Oh that's the okay sure sure sure\n[1945.76] B: Um so it'd be a case of do you think that just bringing users in to have them test it out uh maybe putting a certain number of products into the field in certain places\n[1955.88] C: Mm-hmm\n[1955.90] B: which I suppose is quite similar Or just kind of hitting the streets and you know saying this is a new remote control what do you think of the look of it\n[1964.22] C: Okay sure\n[1965.44] B: Um\n[1967.89] C: At this stage we still have no no target audience or\n[1972.36] B: I think the target audience is pretty much anybody under the age of say maybe sixty or"
+  ]
+}

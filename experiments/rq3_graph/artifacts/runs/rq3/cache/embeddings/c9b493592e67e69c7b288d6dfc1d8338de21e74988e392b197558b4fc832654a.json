@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2070.08] C: changed at all",
+    "[2071.96] D: Well but I think we said that w Because you got rid of the rubber we put an extra an extra sort of fruit um shape on one of the buttons",
+    "[2081.36] C: Alright",
+    "[2081.37] D: le lemon",
+    "[2082.05] C: Did we",
+    "[2082.15] D: sh",
+    "[2082.22] C: decide what that was which button it was",
+    "[2084.09] D: I think well",
+    "[2084.45] C: On the volume ones",
+    "[2084.98] D: we could have lemon shaped ones with the volume ones or something",
+    "[2087.99] C: Right",
+    "[2090.60] B: Uh",
+    "[2090.63] D: Or something like",
+    "[2091.08] B: That's",
+    "[2091.24] D: that",
+    "[2091.86] B: good",
+    "[2092.07] D: Yeah",
+    "[2095.24] B: Definitely lemon shaped",
+    "[2105.49] D: Did did you have to have a rubber case though for rubber buttons Or was it the other way around",
+    "[2110.67] B: You had to have rubber buttons if you had the rubber case",
+    "[2112.73] D: Right",
+    "[2113.01] A: Mm-hmm",
+    "[2113.16] D: okay",
+    "[2113.22] B: So I think we can we're",
+    "[2114.10] A: So",
+    "[2114.27] B: okay",
+    "[2114.28] A: we're okay this way around",
+    "[2115.53] D: Yeah So that so we've",
+    "[2119.48] A: Until",
+    "[2119.62] D: saved",
+    "[2119.70] A: the design team comes in and says get off But you are the design team",
+    "[2124.12] B: Then we say it's fine so it's all good",
+    "[2127.98] D: Saved two Euros on that",
+    "[2152.65] A: So what bit are we on to",
+    "[2159.46] C: Um can I"
+  ],
+  "chunks": [
+    "query: [2070.08] C: changed at all\n[2071.96] D: Well but I think we said that w Because you got rid of the rubber we put an extra an extra sort of fruit um shape on one of the buttons\n[2081.36] C: Alright\n[2081.37] D: le lemon\n[2082.05] C: Did we\n[2082.15] D: sh\n[2082.22] C: decide what that was which button it was\n[2084.09] D: I think well\n[2084.45] C: On the volume ones\n[2084.98] D: we could have lemon shaped ones with the volume ones or something\n[2087.99] C: Right\n[2090.60] B: Uh\n[2090.63] D: Or something like\n[2091.08] B: That's\n[2091.24] D: that\n[2091.86] B: good\n[2092.07] D: Yeah\n[2095.24] B: Definitely lemon shaped\n[2105.49] D: Did did you have to have a rubber case though for rubber buttons Or was it the other way around\n[2110.67] B: You had to have rubber buttons if you had the rubber case\n[2112.73] D: Right\n[2113.01] A: Mm-hmm\n[2113.16] D: okay\n[2113.22] B: So I think we can we're\n[2114.10] A: So\n[2114.27] B: okay\n[2114.28] A: we're okay this way around\n[2115.53] D: Yeah So that so we've\n[2119.48] A: Until\n[2119.62] D: saved\n[2119.70] A: the design team comes in and says get off But you are the design team\n[2124.12] B: Then we say it's fine so it's all good\n[2127.98] D: Saved two Euros on that\n[2152.65] A: So what bit are we on to\n[2159.46] C: Um can I"
+  ]
+}

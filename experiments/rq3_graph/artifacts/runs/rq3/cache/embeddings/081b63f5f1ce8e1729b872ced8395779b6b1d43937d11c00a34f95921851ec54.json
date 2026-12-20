@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.14] C: than the regular chip",
+    "[811.46] A: Yeah more expensive But how much",
+    "[814.88] C: Doesn't say",
+    "[816.47] A: Oh",
+    "[816.82] D: Huh",
+    "[816.88] B: Hmm",
+    "[819.35] A: Okay",
+    "[823.15] C: That's from my manufacturing division",
+    "[826.90] A: Okay",
+    "[827.61] D: 'Kay",
+    "[830.03] A: Well thank",
+    "[831.02] D: My",
+    "[831.12] A: you",
+    "[831.15] D: turn",
+    "[831.41] C: Yes",
+    "[831.92] A: Next",
+    "[838.30] D: Mm So So Yeah So my uh presentation is about trend-watching Uh I did some trend-watching It's very important to uh keep up with latest trends 'Cause if you don't you won't sell So well how we did do that Uh well we made an investigation of the market by Trendwatchers They uh watch in uh cities like uh Paris and Milan Of course well known for their uh trend uh trends And well uh what did you find Uh we have two groups young and trendy and the old and rich Well th and the young and trendy they uh they starting to like uh fruit and vegetables uh as a theme for n uh clothes shoes and also uh products And um material"
+  ],
+  "chunks": [
+    "query: [810.14] C: than the regular chip\n[811.46] A: Yeah more expensive But how much\n[814.88] C: Doesn't say\n[816.47] A: Oh\n[816.82] D: Huh\n[816.88] B: Hmm\n[819.35] A: Okay\n[823.15] C: That's from my manufacturing division\n[826.90] A: Okay\n[827.61] D: 'Kay\n[830.03] A: Well thank\n[831.02] D: My\n[831.12] A: you\n[831.15] D: turn\n[831.41] C: Yes\n[831.92] A: Next\n[838.30] D: Mm So So Yeah So my uh presentation is about trend-watching Uh I did some trend-watching It's very important to uh keep up with latest trends 'Cause if you don't you won't sell So well how we did do that Uh well we made an investigation of the market by Trendwatchers They uh watch in uh cities like uh Paris and Milan Of course well known for their uh trend uh trends And well uh what did you find Uh we have two groups young and trendy and the old and rich Well th and the young and trendy they uh they starting to like uh fruit and vegetables uh as a theme for n uh clothes shoes and also uh products And um material"
+  ]
+}

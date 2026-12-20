@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.07] D: simplicity and fashion so those are the next two things we're gonna look at Separate from fancy like",
+    "[1175.32] B: Right",
+    "[1175.72] D: that sort of thing Um it like wants to be simple but it's not like totally totally simple so I'm gonna give it a two",
+    "[1184.65] B: I'm give it a three I guess",
+    "[1187.81] C: I'll give it a two",
+    "[1189.73] A: Three",
+    "[1191.46] D: Alright and fashionable",
+    "[1193.78] A: It's totally fashionable",
+    "[1194.80] D: It's",
+    "[1194.98] A: I'd",
+    "[1195.04] D: hot",
+    "[1195.05] A: give it a one",
+    "[1195.42] D: I mean it's a mango come on",
+    "[1196.93] A: Mango",
+    "[1198.40] D: I mean how fashionable can you make a remote I think it's bringing technology and fashion together real really well",
+    "[1204.14] B: I dunno I don't think it's quite as fashionable as my robot remote",
+    "[1207.21] A: I do like uh the little",
+    "[1208.58] B: or",
+    "[1208.65] A: Martian",
+    "[1208.70] B: alien",
+    "[1209.08] A: one",
+    "[1209.12] B: or whatever he was",
+    "[1209.76] D: Yeah the toggle on off switch it's really appealing Number",
+    "[1215.68] B: Um two",
+    "[1219.73] C: Three",
+    "[1221.21] A: One",
+    "[1222.56] D: And does it meet our like demographic need sort of for international appeal that whole thing Just that it would se serve our audience I don't see why not",
+    "[1237.66] A: Mm-hmm I think as long if we offer in a in at least three different colour arrangements Um",
+    "[1244.32] B: Yeah",
+    "[1244.64] A: yeah",
+    "[1244.69] D: Mm-hmm",
+    "[1244.83] A: that's good So I'll give it a a two",
+    "[1249.33] B: Yeah I'll say two",
+    "[1251.97] D: Alright did anyone have any other features that they think were important that we didn't talk about",
+    "[1256.18] A: Well um we didn't we didn't address the fact that it does need to b have a"
+  ],
+  "chunks": [
+    "query: [1170.07] D: simplicity and fashion so those are the next two things we're gonna look at Separate from fancy like\n[1175.32] B: Right\n[1175.72] D: that sort of thing Um it like wants to be simple but it's not like totally totally simple so I'm gonna give it a two\n[1184.65] B: I'm give it a three I guess\n[1187.81] C: I'll give it a two\n[1189.73] A: Three\n[1191.46] D: Alright and fashionable\n[1193.78] A: It's totally fashionable\n[1194.80] D: It's\n[1194.98] A: I'd\n[1195.04] D: hot\n[1195.05] A: give it a one\n[1195.42] D: I mean it's a mango come on\n[1196.93] A: Mango\n[1198.40] D: I mean how fashionable can you make a remote I think it's bringing technology and fashion together real really well\n[1204.14] B: I dunno I don't think it's quite as fashionable as my robot remote\n[1207.21] A: I do like uh the little\n[1208.58] B: or\n[1208.65] A: Martian\n[1208.70] B: alien\n[1209.08] A: one\n[1209.12] B: or whatever he was\n[1209.76] D: Yeah the toggle on off switch it's really appealing Number\n[1215.68] B: Um two\n[1219.73] C: Three\n[1221.21] A: One\n[1222.56] D: And does it meet our like demographic need sort of for international appeal that whole thing Just that it would se serve our audience I don't see why not\n[1237.66] A: Mm-hmm I think as long if we offer in a in at least three different colour arrangements Um\n[1244.32] B: Yeah\n[1244.64] A: yeah\n[1244.69] D: Mm-hmm\n[1244.83] A: that's good So I'll give it a a two\n[1249.33] B: Yeah I'll say two",
+    "query: [1251.97] D: Alright did anyone have any other features that they think were important that we didn't talk about\n[1256.18] A: Well um we didn't we didn't address the fact that it does need to b have a"
+  ]
+}

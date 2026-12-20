@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "C: or or",
+    "A: Mm-hmm",
+    "C: a logo on it or whatever",
+    "B: We were we were thinking that normally we'd go for fruity colours but maybe we're also thinking that your sort of middle aged man for an example customer might not want a fruity coloured remote so m maybe we'd have one version that's a bit toned down",
+    "A: Mm 'kay",
+    "B: maybe with with less contrasts on it Yeah",
+    "C: Would",
+    "B: something still a little bright to make it",
+    "C: Yeah",
+    "B: hard to lose but",
+    "C: but we don't want it to look like a kids' toy",
+    "B: yeah",
+    "A: Now that was one thing that we brought up over email I don't know if you picked up your email",
+    "C: Yeah",
+    "A: but um the f the um feature that we considered for it not getting lost",
+    "B: Right Well we were we were talking about that a little bit when we got that email and we think that each of these are so distinctive that it it's not just like another piece of technology around your house It's gonna be somewhere that it can be seen",
+    "A: Mm-hmm",
+    "B: So we're we're not thinking that it's gonna be as critical",
+    "D: But if it's like under",
+    "B: to have",
+    "D: covers",
+    "B: the loss",
+    "D: or like in a couch you still",
+    "A: It's",
+    "D: can't",
+    "A: really",
+    "D: see it",
+    "A: Would it be very difficult to um just have an external device that like I dunno you tape to your to your T_V_ um that when you press it you ha a little light beep goes off Do you think that would be conceptually possible",
+    "C: I",
+    "B: I think",
+    "C: think it would be difficult technologically",
+    "A: Mm-hmm",
+    "C: because if your if your remote's lost it's probably under the settee and in that case you can't you can't send an infrared sing signal to it to",
+    "A: Mm",
+    "C: find it s so it's"
+  ],
+  "chunks": [
+    "query: C: or or\nA: Mm-hmm\nC: a logo on it or whatever\nB: We were we were thinking that normally we'd go for fruity colours but maybe we're also thinking that your sort of middle aged man for an example customer might not want a fruity coloured remote so m maybe we'd have one version that's a bit toned down\nA: Mm 'kay\nB: maybe with with less contrasts on it Yeah\nC: Would\nB: something still a little bright to make it\nC: Yeah\nB: hard to lose but\nC: but we don't want it to look like a kids' toy\nB: yeah\nA: Now that was one thing that we brought up over email I don't know if you picked up your email\nC: Yeah\nA: but um the f the um feature that we considered for it not getting lost\nB: Right Well we were we were talking about that a little bit when we got that email and we think that each of these are so distinctive that it it's not just like another piece of technology around your house It's gonna be somewhere that it can be seen\nA: Mm-hmm\nB: So we're we're not thinking that it's gonna be as critical\nD: But if it's like under\nB: to have\nD: covers\nB: the loss\nD: or like in a couch you still\nA: It's\nD: can't\nA: really\nD: see it\nA: Would it be very difficult to um just have an external device that like I dunno you tape to your to your T_V_ um that when you press it you ha a little light beep goes off Do you think that would be conceptually possible\nC: I\nB: I think\nC: think it would be difficult technologically\nA: Mm-hmm\nC: because if your if your remote's lost it's probably under the settee and in that case you can't you can't send an infrared sing signal to it to\nA: Mm\nC: find it s so it's"
+  ]
+}

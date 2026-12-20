@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "遥控器外观与企业形象识别设计",
+    "遥控器外观需符合公司品牌形象，保持可识别性；可考虑不同颜色但需保留公司图案/标志（如锁按钮附近放置公司标志或配色）。",
+    "Well , see the thing is is we've gotta keep the company image . It's gotta say people have gotta look at this remote control and instantly recognise that it's a Real Reaction i product .",
+    "Well , not necessarily . But we have to incorporate it .",
+    "Not one colour , but the pattern needs to be recognisable .",
+    "Not necessarily even if i it just has to ye but you have to look at the product and instantly know that it's one of our products as opposed to a Sony product or a , you know , a Panasonic product . It's got to so maybe , so you can have a look at our our other products and see if they all follow a s similar vein , perhaps .",
+    "But it could come in different colours and have the R_R_ colours just somewhere like just around the lock button could be the R_R_ logo or colours and"
+  ],
+  "chunks": [
+    "passage: 遥控器外观与企业形象识别设计\n遥控器外观需符合公司品牌形象,保持可识别性;可考虑不同颜色但需保留公司图案/标志(如锁按钮附近放置公司标志或配色)。\nWell, see the thing is is we've gotta keep the company image. It's gotta say people have gotta look at this remote control and instantly recognise that it's a Real Reaction i product.\nWell, not necessarily. But we have to incorporate it.\nNot one colour, but the pattern needs to be recognisable.\nNot necessarily even if i it just has to ye but you have to look at the product and instantly know that it's one of our products as opposed to a Sony product or a, you know, a Panasonic product. It's got to so maybe, so you can have a look at our our other products and see if they all follow a s similar vein, perhaps.\nBut it could come in different colours and have the R_R_ colours just somewhere like just around the lock button could be the R_R_ logo or colours and"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.33] D: obviously connected to the chip and the user interface obviously contains everything You have the switch turn it on infrared bulb uh will contact the T_V_ and will have whatever device or D_V_D_ player the bulb will turn on to say it's on Uh so do we need on the control uh different buttons to decide or different light bulbs would it be easier Um I dunno what we should decide on that",
+    "[1018.35] B: Okay Well Oh sorry I'm I'm interrupting you Are",
+    "[1021.73] D: No",
+    "[1021.83] B: you",
+    "[1021.91] D: it's finished",
+    "[1022.26] B: is it",
+    "[1022.57] D: yeah",
+    "[1022.73] B: yeah Okay Right Um right we can probably skip that for now So we've had some stuff put forward um along with the new user requirements um we've had a lot of kind of input I'd say so far Um I hear what the Marketing Expert's saying about um voice activated control However I've got a couple of worries about that The power required um and the ability",
+    "[1063.32] D: Cost",
+    "[1063.58] B: to",
+    "[1063.98] D: Mm",
+    "[1064.05] B: the cost it seems like for uh an embedded system this could cause us issues Um for example you see that there's fairly robust services on uh computers via uh via voice I_B_M_ do um drag and"
+  ],
+  "chunks": [
+    "query: [990.33] D: obviously connected to the chip and the user interface obviously contains everything You have the switch turn it on infrared bulb uh will contact the T_V_ and will have whatever device or D_V_D_ player the bulb will turn on to say it's on Uh so do we need on the control uh different buttons to decide or different light bulbs would it be easier Um I dunno what we should decide on that\n[1018.35] B: Okay Well Oh sorry I'm I'm interrupting you Are\n[1021.73] D: No\n[1021.83] B: you\n[1021.91] D: it's finished\n[1022.26] B: is it\n[1022.57] D: yeah\n[1022.73] B: yeah Okay Right Um right we can probably skip that for now So we've had some stuff put forward um along with the new user requirements um we've had a lot of kind of input I'd say so far Um I hear what the Marketing Expert's saying about um voice activated control However I've got a couple of worries about that The power required um and the ability\n[1063.32] D: Cost\n[1063.58] B: to\n[1063.98] D: Mm\n[1064.05] B: the cost it seems like for uh an embedded system this could cause us issues Um for example you see that there's fairly robust services on uh computers via uh via voice I_B_M_ do um drag and"
+  ]
+}

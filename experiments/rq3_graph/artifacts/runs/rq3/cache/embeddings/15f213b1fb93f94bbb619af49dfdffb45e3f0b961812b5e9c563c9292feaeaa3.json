@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.39] C: There's a lot of small uh electronics So it won't be um uh too expensive to build it Only twelve Euro fifty I think uh we will make it Now And here I have the top of the remote control Uh here's some kind of chip Uh on top of this there are uh the numbers Uh you have all on your remote control And uh the teletext uh button And uh here's the battery And when you push the button it will uh will be sent to the chip And the chip will um send it to all kind of sub-components That's what I said it's very difficult And after that it will be sent to the infrared And that will send it to your television That's a short h uh how it works Uh I think I can uh make it uh difficult but we all we all don't get it My preferences It's uh it won't be uh We shouldn't make it too big Uh also for the cost uh we should only put one battery on it A long-lasting battery Uh also for the cost uh use only plastic Not other materials Also because of the cost uh not too much buttons on it We can"
+  ],
+  "chunks": [
+    "query: [450.39] C: There's a lot of small uh electronics So it won't be um uh too expensive to build it Only twelve Euro fifty I think uh we will make it Now And here I have the top of the remote control Uh here's some kind of chip Uh on top of this there are uh the numbers Uh you have all on your remote control And uh the teletext uh button And uh here's the battery And when you push the button it will uh will be sent to the chip And the chip will um send it to all kind of sub-components That's what I said it's very difficult And after that it will be sent to the infrared And that will send it to your television That's a short h uh how it works Uh I think I can uh make it uh difficult but we all we all don't get it My preferences It's uh it won't be uh We shouldn't make it too big Uh also for the cost uh we should only put one battery on it A long-lasting battery Uh also for the cost uh use only plastic Not other materials Also because of the cost uh not too much buttons on it We can"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.52] C: Expensive",
+    "[991.64] A: Yeah it's the most advanced Chip-on-print We have that one",
+    "[998.92] C: Well it's the most",
+    "[999.74] A: We have",
+    "[999.81] C: advanced",
+    "[999.95] A: the simple regular and advanced",
+    "[1002.22] C: Advanced",
+    "[1002.98] A: We have the adva advanced 'Kay so uncurved or flat Nope Single curved or double curved We have double curved So Then we have plastic wood rubber we have half rubber half plastic",
+    "[1029.58] B: Mm yes",
+    "[1032.78] A: No titanium Special colour Yes",
+    "[1037.96] D: Yeah",
+    "[1037.97] C: Uh",
+    "[1038.01] A: yellow",
+    "[1038.23] C: yellow",
+    "[1039.07] B: Mm yeah",
+    "[1040.72] A: Interface push-button Scroll-wheel integrated scroll-wheel push push-button or L_C_D_ display So we have the L_C_D_ We have two scroll-wheels Or one",
+    "[1058.47] C: One",
+    "[1059.07] D: One",
+    "[1059.74] A: And it's not really",
+    "[1060.80] C: Joystick",
+    "[1061.13] A: a s",
+    "[1061.54] C: uh thing",
+    "[1062.31] A: Yeah it's this one Now uh button supplement Special colour We already Uh that's the from the for the buttons The buttons are regular colour",
+    "[1074.51] B: Mm yeah",
+    "[1077.99] A: So then"
+  ],
+  "chunks": [
+    "query: [990.52] C: Expensive\n[991.64] A: Yeah it's the most advanced Chip-on-print We have that one\n[998.92] C: Well it's the most\n[999.74] A: We have\n[999.81] C: advanced\n[999.95] A: the simple regular and advanced\n[1002.22] C: Advanced\n[1002.98] A: We have the adva advanced 'Kay so uncurved or flat Nope Single curved or double curved We have double curved So Then we have plastic wood rubber we have half rubber half plastic\n[1029.58] B: Mm yes\n[1032.78] A: No titanium Special colour Yes\n[1037.96] D: Yeah\n[1037.97] C: Uh\n[1038.01] A: yellow\n[1038.23] C: yellow\n[1039.07] B: Mm yeah\n[1040.72] A: Interface push-button Scroll-wheel integrated scroll-wheel push push-button or L_C_D_ display So we have the L_C_D_ We have two scroll-wheels Or one\n[1058.47] C: One\n[1059.07] D: One\n[1059.74] A: And it's not really\n[1060.80] C: Joystick\n[1061.13] A: a s\n[1061.54] C: uh thing\n[1062.31] A: Yeah it's this one Now uh button supplement Special colour We already Uh that's the from the for the buttons The buttons are regular colour\n[1074.51] B: Mm yeah\n[1077.99] A: So then"
+  ]
+}

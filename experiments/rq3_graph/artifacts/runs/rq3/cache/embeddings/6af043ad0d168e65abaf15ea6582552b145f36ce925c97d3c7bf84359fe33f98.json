@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "数字按键延时识别多位数频道",
+    "使用0-9数字键输入频道号时，系统在按键后等待短暂延迟（如一两秒），若期间再按数字则组合成多位数频道，否则视为单个数字频道。",
+    "I suppose with nine you've got the the like the last one which makes the tenth means you uh it's like uh multiples you can put them together so you can make any number . So with that we'd kind of by-pass any problems with",
+    "Well that's true , yeah , you could get fifty by five and a zero or whatever , that that makes sense .",
+    "Yeah . 'Cause that facilitates having all the numbers you could ever need .",
+    "I think nowadays you can just get ones where it gives you a sort of a second or two to press another number , so you can press any two and it'll sort of put them together .",
+    "I'll put delay to allow um multiple numbers ."
+  ],
+  "chunks": [
+    "passage: 数字按键延时识别多位数频道\n使用0-9数字键输入频道号时,系统在按键后等待短暂延迟(如一两秒),若期间再按数字则组合成多位数频道,否则视为单个数字频道。\nI suppose with nine you've got the the like the last one which makes the tenth means you uh it's like uh multiples you can put them together so you can make any number. So with that we'd kind of by-pass any problems with\nWell that's true, yeah, you could get fifty by five and a zero or whatever, that that makes sense.\nYeah. 'Cause that facilitates having all the numbers you could ever need.\nI think nowadays you can just get ones where it gives you a sort of a second or two to press another number, so you can press any two and it'll sort of put them together.\nI'll put delay to allow um multiple numbers."
+  ]
+}

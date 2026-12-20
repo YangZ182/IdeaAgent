@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "用滑动条设置录制时间以简化录制定时",
+    "为保持录制功能提供一种新交互：不输入具体开始时间数字，而是滑动一个条选择开始时间、滑动另一个条选择结束时间，降低使用门槛。",
+    "They recently brought out this new remote control for people to set their favorite channels to record things.",
+    "Instead of people entering in what time things start, you simply slide a bar to see what time it begins and slide another bar to see what time it ends.",
+    "It's taken out the",
+    "You don't have to be really clever to use the remote control."
+  ],
+  "chunks": [
+    "passage: 用滑动条设置录制时间以简化录制定时\n为保持录制功能提供一种新交互:不输入具体开始时间数字,而是滑动一个条选择开始时间、滑动另一个条选择结束时间,降低使用门槛。\nThey recently brought out this new remote control for people to set their favorite channels to record things.\nInstead of people entering in what time things start, you simply slide a bar to see what time it begins and slide another bar to see what time it ends.\nIt's taken out the\nYou don't have to be really clever to use the remote control."
+  ]
+}

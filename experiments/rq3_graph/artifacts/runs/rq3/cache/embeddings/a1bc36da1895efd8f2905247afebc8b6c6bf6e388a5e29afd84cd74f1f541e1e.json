@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.29] C: and if it is cool then that's a bonus doesn't have to be um people like fruit and veg We can either go down that alley or stay totally away from it People like spongy material If we're gonna use spongy material we have to think of how practical it is and how we can further promote that idea And also this was this year So things change all the time every year you know they they always talk about this year this is the new black Well next year something else is gonna be the",
+    "[1377.20] B: Mm-hmm",
+    "[1377.23] C: new black and we're stuck with last year's fruit and veg type stuff 'Kay",
+    "[1382.30] B: Okay",
+    "[1383.46] C: That's me",
+    "[1387.56] B: Well um I would say that the most you could probably hope for is gaining a year's lead on most people anyway You always have to bring out new designs so if we can get next year then that's possibly a good place to start anyway",
+    "[1400.40] A: Mm-hmm",
+    "[1400.77] B: Um Seems like a a lot of the components could be off the shelf so I don't exactly what cost would be incurred Um I can see your point about the number keypad but I've I would say that we can probably incorporate it into the menu system",
+    "[1424.10] D: Yeah",
+    "[1424.41] A: Mm-hmm",
+    "[1424.60] B: if you need to do traversal of a large number of channels My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to"
+  ],
+  "chunks": [
+    "query: [1350.29] C: and if it is cool then that's a bonus doesn't have to be um people like fruit and veg We can either go down that alley or stay totally away from it People like spongy material If we're gonna use spongy material we have to think of how practical it is and how we can further promote that idea And also this was this year So things change all the time every year you know they they always talk about this year this is the new black Well next year something else is gonna be the\n[1377.20] B: Mm-hmm\n[1377.23] C: new black and we're stuck with last year's fruit and veg type stuff 'Kay\n[1382.30] B: Okay\n[1383.46] C: That's me\n[1387.56] B: Well um I would say that the most you could probably hope for is gaining a year's lead on most people anyway You always have to bring out new designs so if we can get next year then that's possibly a good place to start anyway\n[1400.40] A: Mm-hmm\n[1400.77] B: Um Seems like a a lot of the components could be off the shelf so I don't exactly what cost would be incurred Um I can see your point about the number keypad but I've I would say that we can probably incorporate it into the menu system\n[1424.10] D: Yeah\n[1424.41] A: Mm-hmm\n[1424.60] B: if you need to do traversal of a large number of channels My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.01] B: have some kind of sensor which is kept somewhere where you can some kind of buzzer system between the two",
+    "[1354.07] D: Yeah",
+    "[1354.38] B: So you can press a button which is always kept in one place and then it",
+    "[1357.19] D: Uh-huh",
+    "[1357.52] B: maybe buzzes to",
+    "[1358.85] D: Yeah",
+    "[1359.06] B: somewhere else wherever the remote actually is",
+    "[1361.22] D: Yeah we'd have t that would mean we'd have to put two products together as well which",
+    "[1364.82] B: That is true yes",
+    "[1365.44] D: which again would probably be a bit expensive",
+    "[1367.02] B: Hmm",
+    "[1367.58] D: but",
+    "[1367.88] C: There's key rings um that you kind of whistle at or clap at I can't remember",
+    "[1371.64] D: Yeah",
+    "[1372.04] C: and then they whistle back or something like that",
+    "[1373.97] A: Sounds",
+    "[1374.10] D: Yeah",
+    "[1374.17] C: That'd",
+    "[1374.31] A: reasonable",
+    "[1374.37] C: probably be really simple they're cheap",
+    "[1375.96] D: Mm-hmm",
+    "[1376.12] A: Mm-hmm",
+    "[1378.24] B: So",
+    "[1378.24] A: Yeah",
+    "[1378.36] B: I guess it'd be something we could",
+    "[1379.05] A: So",
+    "[1379.17] B: like attach to the or like the same technology could be put inside the",
+    "[1383.67] A: Well",
+    "[1383.88] B: inside",
+    "[1383.97] A: if",
+    "[1384.20] B: the remote",
+    "[1384.53] A: you're trying to avoid having a second product 'cause obviously you could have a second product that gave you the right pitch which would set the remote off to say here I am sort of thing you know without sound recognition But if you I know Um I was gonna say a sharp noise you know a clapping of hand or whatever You'd want to try and av just have the one product that",
+    "[1409.01] B: Yeah",
+    "[1409.32] A: if",
+    "[1412.29] B: Yeah if we if we",
+    "[1412.80] D: Mm-hmm",
+    "[1412.83] B: could have it in the actual remote like everything in one",
+    "[1415.43] D: Yeah",
+    "[1415.83] B: one device",
+    "[1416.52] A: Yeah Um I dunno um talking about vo I mean obviously if you've got voice recognition then you can do it in that way because it'll recognise the voice and you can give it a command a set command whatever that happened to be",
+    "[1430.84] D: Yeah",
+    "[1431.57] A: But you've then got the point if if you're not going with uh voice recognition then",
+    "[1435.86] D: Mm-hmm",
+    "[1436.00] B: you could have an option to turn it off Or"
+  ],
+  "chunks": [
+    "query: [1350.01] B: have some kind of sensor which is kept somewhere where you can some kind of buzzer system between the two\n[1354.07] D: Yeah\n[1354.38] B: So you can press a button which is always kept in one place and then it\n[1357.19] D: Uh-huh\n[1357.52] B: maybe buzzes to\n[1358.85] D: Yeah\n[1359.06] B: somewhere else wherever the remote actually is\n[1361.22] D: Yeah we'd have t that would mean we'd have to put two products together as well which\n[1364.82] B: That is true yes\n[1365.44] D: which again would probably be a bit expensive\n[1367.02] B: Hmm\n[1367.58] D: but\n[1367.88] C: There's key rings um that you kind of whistle at or clap at I can't remember\n[1371.64] D: Yeah\n[1372.04] C: and then they whistle back or something like that\n[1373.97] A: Sounds\n[1374.10] D: Yeah\n[1374.17] C: That'd\n[1374.31] A: reasonable\n[1374.37] C: probably be really simple they're cheap\n[1375.96] D: Mm-hmm\n[1376.12] A: Mm-hmm\n[1378.24] B: So\n[1378.24] A: Yeah\n[1378.36] B: I guess it'd be something we could\n[1379.05] A: So\n[1379.17] B: like attach to the or like the same technology could be put inside the\n[1383.67] A: Well\n[1383.88] B: inside\n[1383.97] A: if\n[1384.20] B: the remote\n[1384.53] A: you're trying to avoid having a second product 'cause obviously you could have a second product that gave you the right pitch which would set the remote off to say here I am sort of thing you know without sound recognition But if you I know Um I was gonna say a sharp noise you know a clapping of hand or whatever You'd want to try and av just have the one product that\n[1409.01] B: Yeah\n[1409.32] A: if",
+    "query: [1412.29] B: Yeah if we if we\n[1412.80] D: Mm-hmm\n[1412.83] B: could have it in the actual remote like everything in one\n[1415.43] D: Yeah\n[1415.83] B: one device\n[1416.52] A: Yeah Um I dunno um talking about vo I mean obviously if you've got voice recognition then you can do it in that way because it'll recognise the voice and you can give it a command a set command whatever that happened to be\n[1430.84] D: Yeah\n[1431.57] A: But you've then got the point if if you're not going with uh voice recognition then\n[1435.86] D: Mm-hmm\n[1436.00] B: you could have an option to turn it off Or"
+  ]
+}

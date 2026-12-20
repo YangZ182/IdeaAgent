@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "面向老年用户的易用性设计",
+    "设计更易学、易操作的遥控器，尤其考虑老年用户学习新遥控器耗时的问题。",
+    "Mm . Um takes too much time to learn how to use a new remote . I think especially for uh the older generation . I know my grandmother doesn't like mobile phones , takes ages to work how to use . Anyway um and they also remotes often get lost in the room , so nobody can find them . So maybe tracking devices is a good idea . Um personal preferences .",
+    "Um so yeah um I was thinking something easy to use , especially for older people . Um has to look really cool , flashy groovy for people to buy it . And it's easy to find , so I don't know whether maybe and also we asked them whether they wanted whether they'd be interested in um voice activating ."
+  ],
+  "chunks": [
+    "passage: 面向老年用户的易用性设计\n设计更易学、易操作的遥控器,尤其考虑老年用户学习新遥控器耗时的问题。\nMm. Um takes too much time to learn how to use a new remote. I think especially for uh the older generation. I know my grandmother doesn't like mobile phones, takes ages to work how to use. Anyway um and they also remotes often get lost in the room, so nobody can find them. So maybe tracking devices is a good idea. Um personal preferences.\nUm so yeah um I was thinking something easy to use, especially for older people. Um has to look really cool, flashy groovy for people to buy it. And it's easy to find, so I don't know whether maybe and also we asked them whether they wanted whether they'd be interested in um voice activating."
+  ]
+}

@@ -1,0 +1,3023 @@
+{
+  "cards": [
+    {
+      "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007a",
+      "title": "按节目内容分类检索与分类按钮选择",
+      "description": "从网页等来源获取电视节目单数据（如XML格式），按节目类型分类，用户通过少量分类按钮选择类别，再从排序后的节目列表中挑选节目，而不是从上百个频道中逐个查找。",
+      "evidence": [
+        {
+          "chunk_index": 95,
+          "content": "maybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 465.932,
+          "end_timestamp": 492.032,
+          "duration_seconds": 26.099999999999966,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                "created_topic": {
+                  "id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "9bef448d-cefb-4676-933a-2b27b90d5173",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本构想探索用少量分类按钮加屏幕排序列表替代或补充按频道选台，以降低百频道环境下的节目发现负担。拟议路线是从公开电子节目指南获取节目名称与类型数据，归并为少量类别后供遥控器筛选；核心约束在于公开数据的覆盖、类型口径一致性、获取许可及用户实际收益尚未确认。\n学术定位 · 学术与标准文献表明，EPG 普遍以 XMLTV 等格式提供节目名称、起止时间，类型字段多为可选且编码体系存在文化区差异（ITU-T J.90、ETSI 与 DVB 主题码），节目类型筛选在既有电视界面中已有实现；用户研究显示多数人仍偏好完整列表浏览，仅在明确想看某类节目时才用类型筛选，且类型检索使用率低与界面设计缺陷有关（Ofcom 2001、韩国 EPG 研究）。公开案例方面，索尼、海信、LG 等厂商电视已提供类型筛选或节目搜索，但均依赖厂商或运营商 EPG；专利文献显示按类别过滤节目单的遥控交互早有构想（CN1592376A、CN102298828B）。关于公开 XMLTV 来源的覆盖与更新，现有材料多为厂商文档与社区指南，缺乏系统性实证。\n可行性 · 有条件可行：按内容浏览的技术机制（分类按钮加屏幕列表）已有产品与专利先例，概念可行；但公开节目单的类型完整度、跨来源口径一致性、许可边界及用户收益均未确认，需先完成数据可得性与合规性验证再评估产品价值。\n关键缺口 · 公开节目单的类型字段完整度与覆盖范围未确认，类型缺失将使分类按钮价值显著下降。；跨来源类型口径不一致，少量分类按钮的稳定归并方案缺乏验证。；公开数据的许可与商业使用限制不明确，部分来源明确禁止商业再利用。\n优先路径 · 先对小范围公开 EPG 来源做实测，统计类型字段可用率、更新频率与频道覆盖。；明确产品定位为个人或研究用途，或取得数据许可后再推进商业化。；在可用数据上验证类型归并与少量分类按钮的用户收益，再确定交互细节。\n[49034eef-3bc4-4b28-a011-e356988b5ae2] [dbc5f4b8-408e-4484-89f4-c51a6e2585c2] [55619936-4289-495e-b0e0-b81ab7bd28fd] [2df610b7-4185-438a-98ed-05d594ace32c] [acbb9011-6443-4409-aeb5-5e9321f9f1a7] [ac6884e0-c6ba-42b6-89f2-7e1fd45a34db] [ffd7511b-ecce-4601-a93e-1b442898d851] [cd28b0e0-381a-4f4c-8e83-42deaaa89280] [b202b917-35e4-41f0-9387-9ca74f4da7b1] [dc8dd519-55ff-4806-8d83-d780125dd782] [c3964305-0846-4cb8-b753-583a8f72be73] [fa557cb6-cb04-4253-9b1c-b43dba5358a2] [4dbd299b-a5dd-4568-b830-38c3eb4ff9be] [6b0dbfab-be05-4814-a713-83bdca484ad3] [b5dea3bd-ba48-48fd-b52e-6f4a92a9521c] [5acd9ddc-4eef-46ee-be9f-4becc61716cc] [eda68715-4c36-4c4b-82dd-5c7821b630b2] [67ee1302-c0a7-4cae-9b59-e4321451a03e] [970d9b92-14bb-4211-b999-99df19d0fb74] [21916951-ff2a-41ad-8959-af1d5e4a6e06] [34045d7e-70c9-4bf1-80e9-a332353fdea8] [7c196d88-9940-4925-af38-f30936571ad7] [e4e74abf-ef3d-46f3-8231-1752a0f06873] [bf761c78-4d7b-4582-92be-bd2df2676bee] [39908470-3586-4c67-8452-f02508777414] [77eb65c4-efb9-43c6-912d-b551c65f336f] [3452ca09-0a70-43a5-8409-39c185f297ca] [a71d9a17-08f7-491d-931d-1e1264d3cafc] [c6792ea9-ba26-4766-ad15-eb45dfb60a1e] [e2ea2e3c-3b56-4591-a875-8e8069dc877a] [ef4a2554-8839-41d7-aecc-f94fb8db0886] [3ad477c1-5b61-4f24-8632-392d166c150b] [dee96f03-5712-417d-ac90-8ab76c8800fa] [fbfcb1d3-7e85-436b-b89f-78fa2fd213a1] [2523ddbd-9372-48a9-a28e-e0920842ed01] [93d28d55-0d67-4c6c-8be2-46e66f087a6a] [5a65a8f9-754d-4fef-a742-3bae50b9405b] [6b7d4534-20c5-4e19-9fca-8f525934e80c] [84166085-1c44-4eb6-a249-d3780ea72608] [83a950c6-29a2-4a9a-b92f-a298898b6268] [ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9] [4c2a14e1-5553-44a4-80a8-14efb390c95f] [77d8ffc2-7a78-48a2-9fd9-04dfc9c76d52] [7caaf3d6-3247-41f3-9d9c-8068de6a885f] [122f040b-252c-45b3-9521-0567b588ed6d] [89da0ebf-220a-40be-a323-dc194a93ecfc] [db46be3e-2b56-484e-8f92-a092b8271f7e] [3395af50-3bdc-4dba-809a-b06f34dfae17] [34c7dceb-73e0-45b0-a910-904615c59dd9] [2cf5a568-8a05-4ed3-b4dd-cc5dfe682f48] [f55b7a69-d05d-4b2c-a8bd-b0b66e7c6cb3] [c69ac6e7-08cc-497a-9243-a72ff178814b] [6c276cf1-b81d-4aff-bdd2-600e79df038c] [c04fa843-c585-4fcf-b0f0-9e2efa44756b] [074c80be-3ae3-4d87-b390-8457261f359b] [b451d5ae-ff4f-40d5-a755-c9612c27d1fe] [b7e4c28b-29ac-42c2-8039-75e7626be035] [b11e5bb1-8090-41a1-9b19-df089442cf7a] [efbd0dd6-56ab-4e76-95ed-90f0e1a3a51d] [f1bbdbb9-bfa0-432c-b109-0c5e6f071fd9]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "9bef448d-cefb-4676-933a-2b27b90d5173",
+                    "topic_id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                    "insight_ids": [
+                      "9bef448d-cefb-4676-933a-2b27b90d5173"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "49034eef-3bc4-4b28-a011-e356988b5ae2",
+                      "source_url": "https://nbtc.go.th/getattachment/Services/academe/ด้านเทคโนโลยี/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื้นดินในระบบดิจิตอล-(Technical-Guidelines-for-Digital-Terrestrial-Television-Broadcasting).pdf.aspx#4"
+                    },
+                    {
+                      "document_id": "dbc5f4b8-408e-4484-89f4-c51a6e2585c2",
+                      "source_url": "https://flussonic.ru/doc/catena/catena_ru.pdf#9"
+                    },
+                    {
+                      "document_id": "55619936-4289-495e-b0e0-b81ab7bd28fd",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260217.pdf#1"
+                    },
+                    {
+                      "document_id": "2df610b7-4185-438a-98ed-05d594ace32c",
+                      "source_url": "https://virginmediauk.com/step-by-step-epg-xmltv-sync-guide-keep-your-iptv-showtimes-correct/#1"
+                    },
+                    {
+                      "document_id": "acbb9011-6443-4409-aeb5-5e9321f9f1a7",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260623.pdf#1"
+                    },
+                    {
+                      "document_id": "ac6884e0-c6ba-42b6-89f2-7e1fd45a34db",
+                      "source_url": "https://epko.gov.gr/arts/unleash-the-power-of-free-tv-a-guide-to-antenna-tv-network-schedule#1"
+                    },
+                    {
+                      "document_id": "ffd7511b-ecce-4601-a93e-1b442898d851",
+                      "source_url": "https://movielabs.com/md/epg/EPG_v1.0-DRAFT-20240501.docx#1"
+                    },
+                    {
+                      "document_id": "cd28b0e0-381a-4f4c-8e83-42deaaa89280",
+                      "source_url": "https://onetvconnect.com/blog/epg-sources-by-country#1"
+                    },
+                    {
+                      "document_id": "b202b917-35e4-41f0-9387-9ca74f4da7b1",
+                      "source_url": "https://em-lyon.hal.science/INSA-GROUPE/hal-05629246v1#1"
+                    },
+                    {
+                      "document_id": "dc8dd519-55ff-4806-8d83-d780125dd782",
+                      "source_url": "https://www.ottengine.com/blog/epg-xmltv-setup-fast-channels#1"
+                    },
+                    {
+                      "document_id": "c3964305-0846-4cb8-b753-583a8f72be73",
+                      "source_url": "https://patentimages.storage.googleapis.com/39/a9/ab/b3ebda96820d75/CN1331348C.pdf#2"
+                    },
+                    {
+                      "document_id": "fa557cb6-cb04-4253-9b1c-b43dba5358a2",
+                      "source_url": "https://patentimages.storage.googleapis.com/6b/e7/11/b719f42c0b6e3c/CN102298828A.pdf#1"
+                    },
+                    {
+                      "document_id": "4dbd299b-a5dd-4568-b830-38c3eb4ff9be",
+                      "source_url": "https://www.hisense.co.jp/tv/g50n/assets/pdf/manual.pdf#1"
+                    },
+                    {
+                      "document_id": "6b0dbfab-be05-4814-a713-83bdca484ad3",
+                      "source_url": "https://patentimages.storage.googleapis.com/df/b0/b3/c75446052fa8cb/CN1592376A.pdf#2"
+                    },
+                    {
+                      "document_id": "b5dea3bd-ba48-48fd-b52e-6f4a92a9521c",
+                      "source_url": "https://helpguide.sony.net/tv/ega2/v1/zh-tw2/print.html#2"
+                    },
+                    {
+                      "document_id": "5acd9ddc-4eef-46ee-be9f-4becc61716cc",
+                      "source_url": "https://helpguide.sony.net/tv/etw3/v1/zh-tw/print.html#2"
+                    },
+                    {
+                      "document_id": "eda68715-4c36-4c4b-82dd-5c7821b630b2",
+                      "source_url": "https://patents.google.com/patent/CN102298828B/zh#2"
+                    },
+                    {
+                      "document_id": "67ee1302-c0a7-4cae-9b59-e4321451a03e",
+                      "source_url": "http://kr.eguide.lgappstv.com/manual/w22_mr3/arib/Contents/livetv/tvguidejp_j/jpn/w22__livetv__tvguidejp_j__jpn.html#1"
+                    },
+                    {
+                      "document_id": "970d9b92-14bb-4211-b999-99df19d0fb74",
+                      "source_url": "https://cms.regza.com/b2c/tv/lineup/m550l/features/comfortable#comfortable0201#1"
+                    },
+                    {
+                      "document_id": "21916951-ff2a-41ad-8959-af1d5e4a6e06",
+                      "source_url": "https://archived.regza.com/regza/bd_dvd/lineup/br-m59/comfortable.html#1"
+                    },
+                    {
+                      "document_id": "34045d7e-70c9-4bf1-80e9-a332353fdea8",
+                      "source_url": "http://www.ofcom.org.uk/static/archive/oftel/publications/research/2001/digtv0901.pdf#4"
+                    },
+                    {
+                      "document_id": "7c196d88-9940-4925-af38-f30936571ad7",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#3"
+                    },
+                    {
+                      "document_id": "e4e74abf-ef3d-46f3-8231-1752a0f06873",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#1"
+                    },
+                    {
+                      "document_id": "bf761c78-4d7b-4582-92be-bd2df2676bee",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "39908470-3586-4c67-8452-f02508777414",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "77eb65c4-efb9-43c6-912d-b551c65f336f",
+                      "source_url": "https://m.kcc.go.kr/download.do;jsessionid=SPvgCk8JOUC3PnYUe7HGDlDTiOusd_myZs6Ru2Ou.servlet-aihgcldhome20?fileSeq=24902#2"
+                    },
+                    {
+                      "document_id": "3452ca09-0a70-43a5-8409-39c185f297ca",
+                      "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&newsearch=true&queryText=%22DOI%22:10.1109%2FTCE.2005.1468017#1"
+                    },
+                    {
+                      "document_id": "a71d9a17-08f7-491d-931d-1e1264d3cafc",
+                      "source_url": "https://business.tivo.com/content/dam/tivo/resources/tivo_tvcontentdiscovery_wp.pdf#1"
+                    },
+                    {
+                      "document_id": "c6792ea9-ba26-4766-ad15-eb45dfb60a1e",
+                      "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?matchBoolean=true&queryText=%22Index%20Terms%22:attraction%20index%20of%20TV%20programs&newsearch=true#1"
+                    },
+                    {
+                      "document_id": "e2ea2e3c-3b56-4591-a875-8e8069dc877a",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001927463#1"
+                    },
+                    {
+                      "document_id": "ef4a2554-8839-41d7-aecc-f94fb8db0886",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-E&type=items#2"
+                    },
+                    {
+                      "document_id": "3ad477c1-5b61-4f24-8632-392d166c150b",
+                      "source_url": "https://www.etsi.org/deliver/etsi_tr/101200_101299/101288/01.02.01_60/tr_101288v010201p.pdf#1"
+                    },
+                    {
+                      "document_id": "dee96f03-5712-417d-ac90-8ab76c8800fa",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-F&type=items#4"
+                    },
+                    {
+                      "document_id": "fbfcb1d3-7e85-436b-b89f-78fa2fd213a1",
+                      "source_url": "https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300707/01_20_107/ets_300707e01c.pdf#9"
+                    },
+                    {
+                      "document_id": "2523ddbd-9372-48a9-a28e-e0920842ed01",
+                      "source_url": "https://patentimages.storage.googleapis.com/e6/93/b8/66cc86d7399659/CN1539240A.pdf#1"
+                    },
+                    {
+                      "document_id": "93d28d55-0d67-4c6c-8be2-46e66f087a6a",
+                      "source_url": "https://www.jstage.jst.go.jp/article/itej1997/51/9/51_9_1345/_pdf#2"
+                    },
+                    {
+                      "document_id": "5a65a8f9-754d-4fef-a742-3bae50b9405b",
+                      "source_url": "https://patentimages.storage.googleapis.com/f6/87/88/40f372168bc6af/CN100450159C.pdf#1"
+                    },
+                    {
+                      "document_id": "6b7d4534-20c5-4e19-9fca-8f525934e80c",
+                      "source_url": "https://patentimages.storage.googleapis.com/80/66/69/71aa889570c118/JP2004538725A.pdf#5"
+                    },
+                    {
+                      "document_id": "84166085-1c44-4eb6-a249-d3780ea72608",
+                      "source_url": "https://nbtc.go.th/getattachment/News/publichearing/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%84%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%ab%e0%b9%87%e0%b8%99%e0%b8%95%e0%b9%88%e0%b8%ad%e0%b8%a3%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8-%e0%b8%81%e0%b8%aa%e0%b8%97%e0%b8%8a-%c2%a0%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87-%e0%b8%a1%e0%b8%b2/1-%e0%b8%a3%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8-%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87-%e0%b8%a1%e0%b8%b2%e0%b8%95%e0%b8%a3%e0%b8%90%e0%b8%b2%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%84%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b8%a3%e0%b8%b1%e0%b8%9aDTV_PH.pdf?lang=th-TH#3"
+                    },
+                    {
+                      "document_id": "83a950c6-29a2-4a9a-b92f-a298898b6268",
+                      "source_url": "https://patents.google.com/patent/JP2004538725A/en#4"
+                    },
+                    {
+                      "document_id": "ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9",
+                      "source_url": "https://patents.google.com/patent/US20250330684A1#10"
+                    },
+                    {
+                      "document_id": "4c2a14e1-5553-44a4-80a8-14efb390c95f",
+                      "source_url": "https://patentimages.storage.googleapis.com/1c/58/9b/d9fc6634ca1c06/CN113542830A.pdf#2"
+                    },
+                    {
+                      "document_id": "77d8ffc2-7a78-48a2-9fd9-04dfc9c76d52",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250330684A1#6"
+                    },
+                    {
+                      "document_id": "7caaf3d6-3247-41f3-9d9c-8068de6a885f",
+                      "source_url": "https://www.lg.com/gr/lg-experience/inspiration/lg-greek-lg-ai-magic-remote-and-webos-re-new-o-korifaios-texnologikos-sindiasmos-pou-apogeionei-tin-empeiria-theasis#1"
+                    },
+                    {
+                      "document_id": "122f040b-252c-45b3-9521-0567b588ed6d",
+                      "source_url": "https://www.lg.com/ma/tv-barres-de-son/lg-ai-tv-playbook/#contents#1"
+                    },
+                    {
+                      "document_id": "89da0ebf-220a-40be-a323-dc194a93ecfc",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250330684A1#10"
+                    },
+                    {
+                      "document_id": "db46be3e-2b56-484e-8f92-a092b8271f7e",
+                      "source_url": "https://www.crutchfield.com/p_68977C6H/LG-C6H-77-in.html#3"
+                    },
+                    {
+                      "document_id": "3395af50-3bdc-4dba-809a-b06f34dfae17",
+                      "source_url": "https://www.hisense.co.jp/tv/g50n/assets/pdf/manual.pdf#1"
+                    },
+                    {
+                      "document_id": "34c7dceb-73e0-45b0-a910-904615c59dd9",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250392784A1#3"
+                    },
+                    {
+                      "document_id": "2cf5a568-8a05-4ed3-b4dd-cc5dfe682f48",
+                      "source_url": "https://www.sony.com/electronics/support/res/manuals/Z016/Z016467111.PDF#1"
+                    },
+                    {
+                      "document_id": "f55b7a69-d05d-4b2c-a8bd-b0b66e7c6cb3",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-200005-I!!PDF-F&type=items#2"
+                    },
+                    {
+                      "document_id": "c69ac6e7-08cc-497a-9243-a72ff178814b",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-F&type=items#2"
+                    },
+                    {
+                      "document_id": "6c276cf1-b81d-4aff-bdd2-600e79df038c",
+                      "source_url": "https://www.microsoft.com/content/dam/microsoft/usetm/documents/windows-7/professional/retail-packaged/Windows%207_Professional_Chinese%20(Simplified).pdf#1"
+                    },
+                    {
+                      "document_id": "c04fa843-c585-4fcf-b0f0-9e2efa44756b",
+                      "source_url": "https://www.lawinsider.com:443/clause/electronic-program-guide#1"
+                    },
+                    {
+                      "document_id": "074c80be-3ae3-4d87-b390-8457261f359b",
+                      "source_url": "https://download.microsoft.com/documents/useterms/Windows%20Vista_Ultimate_Chinese%20(Simplified)_cd82e13d-873f-4e46-a71b-14b97babf96e.pdf#2"
+                    },
+                    {
+                      "document_id": "b451d5ae-ff4f-40d5-a755-c9612c27d1fe",
+                      "source_url": "https://www.lawinsider.com/dictionary/electronic-program-guide#1"
+                    },
+                    {
+                      "document_id": "b7e4c28b-29ac-42c2-8039-75e7626be035",
+                      "source_url": "https://merlin.obs.coe.int/download/4965/pdf#1"
+                    },
+                    {
+                      "document_id": "b11e5bb1-8090-41a1-9b19-df089442cf7a",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-200005-I!!PDF-S&type=items#2"
+                    },
+                    {
+                      "document_id": "efbd0dd6-56ab-4e76-95ed-90f0e1a3a51d",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260623.pdf#1"
+                    },
+                    {
+                      "document_id": "f1bbdbb9-bfa0-432c-b109-0c5e6f071fd9",
+                      "source_url": "https://www.tvguide.com/about/?channel=Organic&medium=Google+-+Search.#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "089671a8-abfb-404f-aec8-0155957a5246",
+                "created_topic": {
+                  "id": "089671a8-abfb-404f-aec8-0155957a5246",
+                  "name": "按内容分类选择",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62",
+                  "type": "text",
+                  "title": "按内容分类选择",
+                  "content": "结论 · 用户研究显示多数人偏好完整列表浏览，仅在明确想看某类节目时才用类型筛选；类型检索使用率低与界面设计缺陷相关。\n路线影响 · 按内容路径的收益可能是条件性的，而非全面替代按频道浏览。\n仍缺 · 缺少针对“少量分类按钮加排序列表”这一具体交互的用户收益证据。\n验证 · 设计小规模可用性测试，比较类型筛选与按频道浏览的任务完成时间与满意度。\n[34045d7e-70c9-4bf1-80e9-a332353fdea8] [bf761c78-4d7b-4582-92be-bd2df2676bee] [39908470-3586-4c67-8452-f02508777414] [a71d9a17-08f7-491d-931d-1e1264d3cafc]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62",
+                    "topic_id": "089671a8-abfb-404f-aec8-0155957a5246",
+                    "insight_ids": [
+                      "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "34045d7e-70c9-4bf1-80e9-a332353fdea8",
+                      "source_url": "http://www.ofcom.org.uk/static/archive/oftel/publications/research/2001/digtv0901.pdf#4"
+                    },
+                    {
+                      "document_id": "bf761c78-4d7b-4582-92be-bd2df2676bee",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "39908470-3586-4c67-8452-f02508777414",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "a71d9a17-08f7-491d-931d-1e1264d3cafc",
+                      "source_url": "https://business.tivo.com/content/dam/tivo/resources/tivo_tvcontentdiscovery_wp.pdf#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                "created_topic": {
+                  "id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "e3580dac-3693-41db-89f3-40ce259419d1",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本构想旨在评估一种以频道与节目内容双路径选择为核心、语音识别为可选交互的电视遥控方案，通过梳理现有EPG数据源、语音交互先例、学术证据与远端拾音方案，判断其技术可行性与差异化空间。约束在于节目内容信息获取与语音端部署尚未实证。\n学术定位 · 公开EPG聚合服务与开源抓取工具（如XMLTV、TVHeadend）已具备按类型检索节目信息的能力，厂商的智能语音搜索产品（如东方有线、SK宽带、三星、东芝等）表明语音选台与内容检索已有商业化先例，但多数属于端到端集成方案，独立于特定平台的遥控器级语音方案证据较少。学术研究对语音交互的易用性与接受度结论存在分歧：部分实验显示语音在任务效率上优于传统遥控，但另一些研究指出语音在自然性、控制感和隐私上不如按键式遥控，且受文化背景影响。按内容浏览方面，IPTV多维检索与内容统一化研究提出过相关界面设计，但用户调查显示用户对类型检索的偏好远低于预期，更根本的原因是现有EPG类型检索界面设计不便，而非需求缺失。综合判断，双路径与语音概念具有创新价值，但核心差异化可能不在于功能本身，而在于交互整合方式与语音部署形态的选择。\n可行性 · 有条件可行：公开EPG数据源与成熟蓝牙语音遥控方案为技术路线提供基础，但语音端部署形态、节目内容信息的实时获取稳定性以及用户接受度仍需实证验证。\n关键缺口 · 语音识别应部署于遥控器端还是电视端，两种方案在纤薄遥控器形态下的成本、功耗与拾音效果缺乏直接对比证据。；公开EPG中节目类型与内容描述的覆盖率和实时性未经验证，可能限制按内容检索的实际效果。；语音交互的用户接受度存在文化与场景差异，且按内容浏览的用户偏好证据不足，需以用户测试确认。\n优先路径 · 优先验证遥控器端近场语音方案（按压语音键+蓝牙传输），因其工程成熟度高、BOM成本可控，并在原型中对比电视端远场拾音。；选用开源的XMLTV/epg-grabber或公开聚合源搭建节目信息获取与类型检索的原型，实测覆盖范围与更新频率。；设计小规模用户测试，比较频道选择、按内容检索与传统遥控在易用性与偏好上的差异，重点关注目标用户群体（如老年用户）。\n[68e87a14-5daf-4250-95ed-bbe20deea1ed] [df58d4f2-7d52-4698-8dcd-9c6d73c1ba20] [3b427982-d9f0-4aa6-8685-4c63534c326c] [480e43c0-c930-4684-8c11-2d9979811bc8] [b90ef06a-e913-4844-848f-97ad1e1f5cbc] [34ea92be-b60f-4f13-8877-6ad0d37e09a6] [162fff1e-bc52-4a29-8e68-35179eb1447d] [c6583e04-cdee-4668-9192-8727cae9709f] [467fa524-0514-470d-b92b-8a3d505cd9ff] [d25e1b56-0ae0-49dd-8e4a-eb3cbaa98fc7] [c24a3ff6-ab4d-49c8-bdea-360dacde47a2] [c5719521-51d8-477b-b7ed-e3f34533f5cc] [cafb4fbd-180e-4442-9e75-47979d62c93b] [aab5314e-4070-497e-93b0-a665eb58a3ab] [3bc4aea2-f2da-484d-ba91-744242a5ffcc] [5317fc94-078f-49b6-8b5d-c9252493231d] [7fb5bac9-86e9-4746-8cde-f60081e8d7f7] [7ad164b2-4c3a-4862-93cf-0fef40596ced] [107fada1-63bd-47a5-a6de-aa8109998910] [68373195-12d7-4967-9dec-d5a08e0dcdef] [52ea3ad9-8f26-48a2-b93a-735630667289] [39f8e609-7c96-4c6b-91a5-0182e4a30247] [a43722d4-6517-4b93-bddd-3bf77ba79e80] [6e8a8f09-0fe1-4994-b764-1f3bc0ed4008] [6de71068-04b5-4e2a-ac4a-4ffa274ab5fd] [b369109a-28ef-4227-bd6e-e8a8f4df04a5] [eaaebc3a-73c0-4967-ad93-21a65a008257] [d68c4ff5-179e-4486-9969-ac03244c6699] [7934d0f9-3e47-499c-bb79-82103da47272] [7e345ebd-967d-46dd-81b4-4c4d51196150] [e2a1e3da-301f-471b-8e6f-e7991a49bc30] [20e442b9-bcd6-47e9-8ddc-084282ad5332] [cde857b9-a877-4887-9d8a-c3a1b1da5423] [2f3e998b-98c1-4466-9f02-1b3440f2673a] [e1b3185f-4c2e-4b38-9525-f6cb5fd2455e] [64b636b7-e6e6-41b3-80ae-73a3573aa023] [7ba7ddb0-4e2d-46f7-b05f-899a9e3db0e7] [9bc6bc63-f498-40c1-94c1-85906effca52] [75c4b2f0-2b91-45b2-b5ae-e19bfd09d5a5] [8a1ac606-13fe-4cef-ba18-180f5e9a5d10] [a4e1d1ef-b0f9-4f93-aac7-cd1f6d61364c] [30718663-b10b-4699-aedf-fb635226ba66] [0cb4f02a-97ca-4441-b585-6247af7416ef] [b772ca7a-90a2-4d88-bde8-8f6b7a913412] [483441e9-739b-4c27-83da-f5be80ea9a3a] [11ab7aea-8021-426b-b0c0-3039c3811e75] [b823c2d5-b18e-45e6-a68d-5cd7ef2204df] [e5ae71e7-2b18-466d-be35-01ab71f6bf01] [5fe98258-3ccc-4ad5-93f5-7489d5ad8907] [4fcede70-4eb9-40d1-b73f-0051795d0289]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "e3580dac-3693-41db-89f3-40ce259419d1",
+                    "topic_id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                    "insight_ids": [
+                      "e3580dac-3693-41db-89f3-40ce259419d1"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "68e87a14-5daf-4250-95ed-bbe20deea1ed",
+                      "source_url": "https://www.npmjs.com/package/epg-grabber/v/0.48.0?activeTab=code#1"
+                    },
+                    {
+                      "document_id": "df58d4f2-7d52-4698-8dcd-9c6d73c1ba20",
+                      "source_url": "https://docs.tvheadend.org/documentation/development/json-api/api-description/epg.md"
+                    },
+                    {
+                      "document_id": "3b427982-d9f0-4aa6-8685-4c63534c326c",
+                      "source_url": "https://patentimages.storage.googleapis.com/2d/7e/73/ad5db567f4b672/CN102860025A.pdf#2"
+                    },
+                    {
+                      "document_id": "480e43c0-c930-4684-8c11-2d9979811bc8",
+                      "source_url": "https://www.etsi.org/deliver/etsi_tr/102900_102999/102988/01.01.01_60/tr_102988v010101p.pdf#3"
+                    },
+                    {
+                      "document_id": "b90ef06a-e913-4844-848f-97ad1e1f5cbc",
+                      "source_url": "https://docs.tvheadend.org/documentation/configuration/electronic-program-guide.md"
+                    },
+                    {
+                      "document_id": "34ea92be-b60f-4f13-8877-6ad0d37e09a6",
+                      "source_url": "https://gladysassistant.com/docs/integrations/external/xmltv-tv-guide/"
+                    },
+                    {
+                      "document_id": "162fff1e-bc52-4a29-8e68-35179eb1447d",
+                      "source_url": "https://docs.tvheadend.org/documentation/development/json-api/api-description/epg.md#1"
+                    },
+                    {
+                      "document_id": "c6583e04-cdee-4668-9192-8727cae9709f",
+                      "source_url": "https://www.team-mediaportal.com/wiki/download/export/pdfexport-20250616-160625-1941-7/MediaPortal2-TVMosaicClientAPIDocumentation-160625-1941-8.pdf?contentType=application/pdf#2"
+                    },
+                    {
+                      "document_id": "467fa524-0514-470d-b92b-8a3d505cd9ff",
+                      "source_url": "https://gracenote.com/fr/products/streaming-and-linear-availability/#1"
+                    },
+                    {
+                      "document_id": "d25e1b56-0ae0-49dd-8e4a-eb3cbaa98fc7",
+                      "source_url": "https://www.mcpworld.com/zh/detail/f62039572dd66d0b7c1db7e05a8de83e#1"
+                    },
+                    {
+                      "document_id": "c24a3ff6-ab4d-49c8-bdea-360dacde47a2",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "c5719521-51d8-477b-b7ed-e3f34533f5cc",
+                      "source_url": "https://vv.lmtw.com/mzw/content/detail/id/256956/keyword_id/-1#1"
+                    },
+                    {
+                      "document_id": "cafb4fbd-180e-4442-9e75-47979d62c93b",
+                      "source_url": "https://www.gadgets360.com/tv/reviews/lumio-project-neo-first-impressions-11721207#1"
+                    },
+                    {
+                      "document_id": "aab5314e-4070-497e-93b0-a665eb58a3ab",
+                      "source_url": "https://www.itdaily.kr/news/articleView.html?idxno=241670#1"
+                    },
+                    {
+                      "document_id": "3bc4aea2-f2da-484d-ba91-744242a5ffcc",
+                      "source_url": "https://www.libertyglobal.com/blog/supersearch-how-we-transformed-content-discovery-with-ai/#1"
+                    },
+                    {
+                      "document_id": "5317fc94-078f-49b6-8b5d-c9252493231d",
+                      "source_url": "https://cloud.tencent.cn/developer/article/2616781?from=15425&frompage=seopage#1"
+                    },
+                    {
+                      "document_id": "7fb5bac9-86e9-4746-8cde-f60081e8d7f7",
+                      "source_url": "https://www.goodspress.jp/reports/698712/2/#1"
+                    },
+                    {
+                      "document_id": "7ad164b2-4c3a-4862-93cf-0fef40596ced",
+                      "source_url": "https://m.etnews.com/20251030000018?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D#1"
+                    },
+                    {
+                      "document_id": "107fada1-63bd-47a5-a6de-aa8109998910",
+                      "source_url": "https://www.etnews.com/20251030000018#1"
+                    },
+                    {
+                      "document_id": "68373195-12d7-4967-9dec-d5a08e0dcdef",
+                      "source_url": "http://www4.newstomato.com/ReadNews.aspx?no=1241168#1"
+                    },
+                    {
+                      "document_id": "52ea3ad9-8f26-48a2-b93a-735630667289",
+                      "source_url": "https://s-space.snu.kr/bitstream/10371/167585/1/000000160504.pdf#25"
+                    },
+                    {
+                      "document_id": "39f8e609-7c96-4c6b-91a5-0182e4a30247",
+                      "source_url": "https://hal.science/hal-03128345v1/document#2"
+                    },
+                    {
+                      "document_id": "a43722d4-6517-4b93-bddd-3bf77ba79e80",
+                      "source_url": "https://ar5iv.labs.arxiv.org/html/1905.05851#3"
+                    },
+                    {
+                      "document_id": "6e8a8f09-0fe1-4994-b764-1f3bc0ed4008",
+                      "source_url": "https://hal.science/hal-03128345v1/document#1"
+                    },
+                    {
+                      "document_id": "6de71068-04b5-4e2a-ac4a-4ffa274ab5fd",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/765891.765946?download=true&__cf_chl_tk=6eO6Hvn1MbOKhpEAmFNcuxvu99TkrFWUxjhCjSbJM2A-1777241390-1.0.1.1-iDWlTj18jq5DjZBIxhVIyNZj4ZdSnGNTXnPgLAkRbBA#1"
+                    },
+                    {
+                      "document_id": "b369109a-28ef-4227-bd6e-e8a8f4df04a5",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "eaaebc3a-73c0-4967-ad93-21a65a008257",
+                      "source_url": "https://www.gov.uk/government/publications/future-of-tv-distribution-stakeholder-forum-papers/stakeholder-forum-papers-television-usability-in-the-future-of-tv-experience#2"
+                    },
+                    {
+                      "document_id": "d68c4ff5-179e-4486-9969-ac03244c6699",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201712835102725.pdf#3"
+                    },
+                    {
+                      "document_id": "7934d0f9-3e47-499c-bb79-82103da47272",
+                      "source_url": "https://hal.sorbonne-universite.fr/IRIT-ICS/hal-03128345v1#1"
+                    },
+                    {
+                      "document_id": "7e345ebd-967d-46dd-81b4-4c4d51196150",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001837497#1"
+                    },
+                    {
+                      "document_id": "e2a1e3da-301f-471b-8e6f-e7991a49bc30",
+                      "source_url": "https://patentimages.storage.googleapis.com/cb/f0/cd/ecde7f7b15f914/CN115484480A.pdf#2"
+                    },
+                    {
+                      "document_id": "20e442b9-bcd6-47e9-8ddc-084282ad5332",
+                      "source_url": "https://patentimages.storage.googleapis.com/42/4c/33/11763804df0fce/EP3429215B1.pdf#4"
+                    },
+                    {
+                      "document_id": "cde857b9-a877-4887-9d8a-c3a1b1da5423",
+                      "source_url": "https://patentimages.storage.googleapis.com/2f/b1/29/aebe7e89ac321a/CN109215656A.pdf#2"
+                    },
+                    {
+                      "document_id": "2f3e998b-98c1-4466-9f02-1b3440f2673a",
+                      "source_url": "https://www.iczoom.com/t-solution/75923-scheme.html#1"
+                    },
+                    {
+                      "document_id": "e1b3185f-4c2e-4b38-9525-f6cb5fd2455e",
+                      "source_url": "https://www.silabs.com/whitepapers/add-voice-to-your-remote-control#1"
+                    },
+                    {
+                      "document_id": "64b636b7-e6e6-41b3-80ae-73a3573aa023",
+                      "source_url": "https://www.wch.cn/application/474.html#1"
+                    },
+                    {
+                      "document_id": "7ba7ddb0-4e2d-46f7-b05f-899a9e3db0e7",
+                      "source_url": "https://ambiq.com/cn/blog/with-smart-devices-everywhere-why-are-our-remote-controls-so-dumb/#1"
+                    },
+                    {
+                      "document_id": "9bc6bc63-f498-40c1-94c1-85906effca52",
+                      "source_url": "https://be.espacenet.com/publicationDetails/description?CC=WO&NR=9621990A2&KC=A2&FT=D&ND=5&date=19960718&DB=ep.espacenet.com&locale=fr_BE#4"
+                    },
+                    {
+                      "document_id": "75c4b2f0-2b91-45b2-b5ae-e19bfd09d5a5",
+                      "source_url": "https://www.red-dot.org/zh/project/leaf-4-10522#1"
+                    },
+                    {
+                      "document_id": "8a1ac606-13fe-4cef-ba18-180f5e9a5d10",
+                      "source_url": "https://www.me.hoperf.com/news/Product_Launch/1364.html#1"
+                    },
+                    {
+                      "document_id": "a4e1d1ef-b0f9-4f93-aac7-cd1f6d61364c",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "30718663-b10b-4699-aedf-fb635226ba66",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#1"
+                    },
+                    {
+                      "document_id": "0cb4f02a-97ca-4441-b585-6247af7416ef",
+                      "source_url": "https://hal.science/hal-00641430v1/document#4"
+                    },
+                    {
+                      "document_id": "b772ca7a-90a2-4d88-bde8-8f6b7a913412",
+                      "source_url": "http://dcollection.ewha.ac.kr/jsp/common/DcLoOrgPer.jsp?sItemId=000000072049#9"
+                    },
+                    {
+                      "document_id": "483441e9-739b-4c27-83da-f5be80ea9a3a",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#3"
+                    },
+                    {
+                      "document_id": "11ab7aea-8021-426b-b0c0-3039c3811e75",
+                      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-99426-0_32.pdf#1"
+                    },
+                    {
+                      "document_id": "b823c2d5-b18e-45e6-a68d-5cd7ef2204df",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "e5ae71e7-2b18-466d-be35-01ab71f6bf01",
+                      "source_url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/3eaba1db-1337-406c-829f-9cb5dec6e19d/content#9"
+                    },
+                    {
+                      "document_id": "5fe98258-3ccc-4ad5-93f5-7489d5ad8907",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#3"
+                    },
+                    {
+                      "document_id": "4fcede70-4eb9-40d1-b73f-0051795d0289",
+                      "source_url": "https://ria.ua.pt/bitstream/10773/26229/1/Procedings_jAUTI2017-compactado.pdf#11"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                "created_topic": {
+                  "id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                  "name": "语音选台",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "0c5414fb-1473-4bde-bcf7-10f5feb00893",
+                  "type": "text",
+                  "title": "语音选台",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[c24a3ff6-ab4d-49c8-bdea-360dacde47a2] [c5719521-51d8-477b-b7ed-e3f34533f5cc] [cafb4fbd-180e-4442-9e75-47979d62c93b] [aab5314e-4070-497e-93b0-a665eb58a3ab] [3bc4aea2-f2da-484d-ba91-744242a5ffcc] [5317fc94-078f-49b6-8b5d-c9252493231d] [7fb5bac9-86e9-4746-8cde-f60081e8d7f7] [7ad164b2-4c3a-4862-93cf-0fef40596ced] [107fada1-63bd-47a5-a6de-aa8109998910] [68373195-12d7-4967-9dec-d5a08e0dcdef]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "0c5414fb-1473-4bde-bcf7-10f5feb00893",
+                    "topic_id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                    "insight_ids": [
+                      "0c5414fb-1473-4bde-bcf7-10f5feb00893"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "c24a3ff6-ab4d-49c8-bdea-360dacde47a2",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "c5719521-51d8-477b-b7ed-e3f34533f5cc",
+                      "source_url": "https://vv.lmtw.com/mzw/content/detail/id/256956/keyword_id/-1#1"
+                    },
+                    {
+                      "document_id": "cafb4fbd-180e-4442-9e75-47979d62c93b",
+                      "source_url": "https://www.gadgets360.com/tv/reviews/lumio-project-neo-first-impressions-11721207#1"
+                    },
+                    {
+                      "document_id": "aab5314e-4070-497e-93b0-a665eb58a3ab",
+                      "source_url": "https://www.itdaily.kr/news/articleView.html?idxno=241670#1"
+                    },
+                    {
+                      "document_id": "3bc4aea2-f2da-484d-ba91-744242a5ffcc",
+                      "source_url": "https://www.libertyglobal.com/blog/supersearch-how-we-transformed-content-discovery-with-ai/#1"
+                    },
+                    {
+                      "document_id": "5317fc94-078f-49b6-8b5d-c9252493231d",
+                      "source_url": "https://cloud.tencent.cn/developer/article/2616781?from=15425&frompage=seopage#1"
+                    },
+                    {
+                      "document_id": "7fb5bac9-86e9-4746-8cde-f60081e8d7f7",
+                      "source_url": "https://www.goodspress.jp/reports/698712/2/#1"
+                    },
+                    {
+                      "document_id": "7ad164b2-4c3a-4862-93cf-0fef40596ced",
+                      "source_url": "https://m.etnews.com/20251030000018?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D#1"
+                    },
+                    {
+                      "document_id": "107fada1-63bd-47a5-a6de-aa8109998910",
+                      "source_url": "https://www.etnews.com/20251030000018#1"
+                    },
+                    {
+                      "document_id": "68373195-12d7-4967-9dec-d5a08e0dcdef",
+                      "source_url": "http://www4.newstomato.com/ReadNews.aspx?no=1241168#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                "created_topic": {
+                  "id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                  "name": "语音交互",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "6ebd56c4-409a-4532-bc37-9aebf021f612",
+                  "type": "text",
+                  "title": "语音交互",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[52ea3ad9-8f26-48a2-b93a-735630667289] [39f8e609-7c96-4c6b-91a5-0182e4a30247] [a43722d4-6517-4b93-bddd-3bf77ba79e80] [6e8a8f09-0fe1-4994-b764-1f3bc0ed4008] [6de71068-04b5-4e2a-ac4a-4ffa274ab5fd] [b369109a-28ef-4227-bd6e-e8a8f4df04a5] [eaaebc3a-73c0-4967-ad93-21a65a008257] [d68c4ff5-179e-4486-9969-ac03244c6699] [7934d0f9-3e47-499c-bb79-82103da47272] [7e345ebd-967d-46dd-81b4-4c4d51196150]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "6ebd56c4-409a-4532-bc37-9aebf021f612",
+                    "topic_id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                    "insight_ids": [
+                      "6ebd56c4-409a-4532-bc37-9aebf021f612"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "52ea3ad9-8f26-48a2-b93a-735630667289",
+                      "source_url": "https://s-space.snu.kr/bitstream/10371/167585/1/000000160504.pdf#25"
+                    },
+                    {
+                      "document_id": "39f8e609-7c96-4c6b-91a5-0182e4a30247",
+                      "source_url": "https://hal.science/hal-03128345v1/document#2"
+                    },
+                    {
+                      "document_id": "a43722d4-6517-4b93-bddd-3bf77ba79e80",
+                      "source_url": "https://ar5iv.labs.arxiv.org/html/1905.05851#3"
+                    },
+                    {
+                      "document_id": "6e8a8f09-0fe1-4994-b764-1f3bc0ed4008",
+                      "source_url": "https://hal.science/hal-03128345v1/document#1"
+                    },
+                    {
+                      "document_id": "6de71068-04b5-4e2a-ac4a-4ffa274ab5fd",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/765891.765946?download=true&__cf_chl_tk=6eO6Hvn1MbOKhpEAmFNcuxvu99TkrFWUxjhCjSbJM2A-1777241390-1.0.1.1-iDWlTj18jq5DjZBIxhVIyNZj4ZdSnGNTXnPgLAkRbBA#1"
+                    },
+                    {
+                      "document_id": "b369109a-28ef-4227-bd6e-e8a8f4df04a5",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "eaaebc3a-73c0-4967-ad93-21a65a008257",
+                      "source_url": "https://www.gov.uk/government/publications/future-of-tv-distribution-stakeholder-forum-papers/stakeholder-forum-papers-television-usability-in-the-future-of-tv-experience#2"
+                    },
+                    {
+                      "document_id": "d68c4ff5-179e-4486-9969-ac03244c6699",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201712835102725.pdf#3"
+                    },
+                    {
+                      "document_id": "7934d0f9-3e47-499c-bb79-82103da47272",
+                      "source_url": "https://hal.sorbonne-universite.fr/IRIT-ICS/hal-03128345v1#1"
+                    },
+                    {
+                      "document_id": "7e345ebd-967d-46dd-81b4-4c4d51196150",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001837497#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 99,
+          "content": "So instead of pressing the channel number, I'm choosing the programs directly.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 504.776,
+          "end_timestamp": 508.217,
+          "duration_seconds": 3.440999999999974,
+          "events": []
+        },
+        {
+          "chunk_index": 124,
+          "content": "We just want to retrieve the content and then class it, sort them by the types of programs.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 614.447,
+          "end_timestamp": 619.549,
+          "duration_seconds": 5.101999999999975,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "23452a48-5b44-42e2-b5db-619e8ebcdce0",
+                "created_topic": {
+                  "id": "23452a48-5b44-42e2-b5db-619e8ebcdce0",
+                  "name": "公开节目单获取",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "e7166bbc-41e5-4f34-a1fb-68051d1316fd",
+                  "type": "text",
+                  "title": "公开节目单获取",
+                  "content": "结论 · ITU-T 与 DVB 的类型编码存在文化区差异与用户自定义码，跨来源类型口径难以直接统一。\n路线影响 · 类型口径不一致将影响少量分类按钮的归并稳定性与覆盖可靠性。\n仍缺 · 缺少对目标公开来源类型标签的抽样比对与映射表验证。\n验证 · 抽样比对多个来源的类型标签，建立到六至七类的映射规则并评估未分类比例。\n[ef4a2554-8839-41d7-aecc-f94fb8db0886] [fbfcb1d3-7e85-436b-b89f-78fa2fd213a1] [2523ddbd-9372-48a9-a28e-e0920842ed01] [5a65a8f9-754d-4fef-a742-3bae50b9405b]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "e7166bbc-41e5-4f34-a1fb-68051d1316fd",
+                    "topic_id": "23452a48-5b44-42e2-b5db-619e8ebcdce0",
+                    "insight_ids": [
+                      "e7166bbc-41e5-4f34-a1fb-68051d1316fd"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "ef4a2554-8839-41d7-aecc-f94fb8db0886",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-E&type=items#2"
+                    },
+                    {
+                      "document_id": "fbfcb1d3-7e85-436b-b89f-78fa2fd213a1",
+                      "source_url": "https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300707/01_20_107/ets_300707e01c.pdf#9"
+                    },
+                    {
+                      "document_id": "2523ddbd-9372-48a9-a28e-e0920842ed01",
+                      "source_url": "https://patentimages.storage.googleapis.com/e6/93/b8/66cc86d7399659/CN1539240A.pdf#1"
+                    },
+                    {
+                      "document_id": "5a65a8f9-754d-4fef-a742-3bae50b9405b",
+                      "source_url": "https://patentimages.storage.googleapis.com/f6/87/88/40f372168bc6af/CN100450159C.pdf#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 127,
+          "content": "And then there are only six buttons for six categories, or the most, there are only seven buttons.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 629.654,
+          "end_timestamp": 635.497,
+          "duration_seconds": 5.842999999999961,
+          "events": []
+        },
+        {
+          "chunk_index": 128,
+          "content": "So I just choose the category you want and you reuse the same button, for example, to choose among the sorted list, the program you want.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 636.117,
+          "end_timestamp": 645.464,
+          "duration_seconds": 9.347000000000094,
+          "events": []
+        },
+        {
+          "chunk_index": 129,
+          "content": "So you don't have to choose among 100 channels.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 645.484,
+          "end_timestamp": 648.926,
+          "duration_seconds": 3.4420000000000073,
+          "events": []
+        },
+        {
+          "chunk_index": 130,
+          "content": "If you have 100 channels, you just have six buttons, seven buttons.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 649.066,
+          "end_timestamp": 652.108,
+          "duration_seconds": 3.0419999999999163,
+          "events": []
+        },
+        {
+          "chunk_index": 159,
+          "content": "So technically, how the problems, how to do it is to how to get the content.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 844.752,
+          "end_timestamp": 852.938,
+          "duration_seconds": 8.186000000000035,
+          "events": []
+        },
+        {
+          "chunk_index": 168,
+          "content": "I think that's the main thing to do and to reflect about it and discuss it in the next meeting.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 874.105,
+          "end_timestamp": 882.691,
+          "duration_seconds": 8.586000000000013,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "fd923b1b1d4d2b3c8de1a4ff0d5a7df6fcb91cfba0432bd59897dc2e05b9a6dd",
+      "idea_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "idea": "按节目内容分类检索与分类按钮选择\n从网页等来源获取电视节目单数据（如XML格式），按节目类型分类，用户通过少量分类按钮选择类别，再从排序后的节目列表中挑选节目，而不是从上百个频道中逐个查找。\nmaybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say\nSo instead of pressing the channel number, I'm choosing the programs directly.\nWe just want to retrieve the content and then class it, sort them by the types of programs.\nAnd then there are only six buttons for six categories, or the most, there are only seven buttons.\nSo I just choose the category you want and you reuse the same button, for example, to choose among the sorted list, the program you want.\nSo you don't have to choose among 100 channels.\nIf you have 100 channels, you just have six buttons, seven buttons.\nSo technically, how the problems, how to do it is to how to get the content.\nI think that's the main thing to do and to reflect about it and discuss it in the next meeting."
+    },
+    {
+      "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007a",
+      "title": "语音识别选台与节目检索接口",
+      "description": "在遥控器中加入语音识别接口，用户直接说出想看的频道或请求列出当晚节目，由系统代为搜索；同时讨论过语音识别可能放在电视端，遥控器仅作简化。语音用于减少按钮数量并使操作更自然。",
+      "evidence": [
+        {
+          "chunk_index": 95,
+          "content": "maybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 465.932,
+          "end_timestamp": 492.032,
+          "duration_seconds": 26.099999999999966,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                "created_topic": {
+                  "id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "9bef448d-cefb-4676-933a-2b27b90d5173",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本构想探索用少量分类按钮加屏幕排序列表替代或补充按频道选台，以降低百频道环境下的节目发现负担。拟议路线是从公开电子节目指南获取节目名称与类型数据，归并为少量类别后供遥控器筛选；核心约束在于公开数据的覆盖、类型口径一致性、获取许可及用户实际收益尚未确认。\n学术定位 · 学术与标准文献表明，EPG 普遍以 XMLTV 等格式提供节目名称、起止时间，类型字段多为可选且编码体系存在文化区差异（ITU-T J.90、ETSI 与 DVB 主题码），节目类型筛选在既有电视界面中已有实现；用户研究显示多数人仍偏好完整列表浏览，仅在明确想看某类节目时才用类型筛选，且类型检索使用率低与界面设计缺陷有关（Ofcom 2001、韩国 EPG 研究）。公开案例方面，索尼、海信、LG 等厂商电视已提供类型筛选或节目搜索，但均依赖厂商或运营商 EPG；专利文献显示按类别过滤节目单的遥控交互早有构想（CN1592376A、CN102298828B）。关于公开 XMLTV 来源的覆盖与更新，现有材料多为厂商文档与社区指南，缺乏系统性实证。\n可行性 · 有条件可行：按内容浏览的技术机制（分类按钮加屏幕列表）已有产品与专利先例，概念可行；但公开节目单的类型完整度、跨来源口径一致性、许可边界及用户收益均未确认，需先完成数据可得性与合规性验证再评估产品价值。\n关键缺口 · 公开节目单的类型字段完整度与覆盖范围未确认，类型缺失将使分类按钮价值显著下降。；跨来源类型口径不一致，少量分类按钮的稳定归并方案缺乏验证。；公开数据的许可与商业使用限制不明确，部分来源明确禁止商业再利用。\n优先路径 · 先对小范围公开 EPG 来源做实测，统计类型字段可用率、更新频率与频道覆盖。；明确产品定位为个人或研究用途，或取得数据许可后再推进商业化。；在可用数据上验证类型归并与少量分类按钮的用户收益，再确定交互细节。\n[49034eef-3bc4-4b28-a011-e356988b5ae2] [dbc5f4b8-408e-4484-89f4-c51a6e2585c2] [55619936-4289-495e-b0e0-b81ab7bd28fd] [2df610b7-4185-438a-98ed-05d594ace32c] [acbb9011-6443-4409-aeb5-5e9321f9f1a7] [ac6884e0-c6ba-42b6-89f2-7e1fd45a34db] [ffd7511b-ecce-4601-a93e-1b442898d851] [cd28b0e0-381a-4f4c-8e83-42deaaa89280] [b202b917-35e4-41f0-9387-9ca74f4da7b1] [dc8dd519-55ff-4806-8d83-d780125dd782] [c3964305-0846-4cb8-b753-583a8f72be73] [fa557cb6-cb04-4253-9b1c-b43dba5358a2] [4dbd299b-a5dd-4568-b830-38c3eb4ff9be] [6b0dbfab-be05-4814-a713-83bdca484ad3] [b5dea3bd-ba48-48fd-b52e-6f4a92a9521c] [5acd9ddc-4eef-46ee-be9f-4becc61716cc] [eda68715-4c36-4c4b-82dd-5c7821b630b2] [67ee1302-c0a7-4cae-9b59-e4321451a03e] [970d9b92-14bb-4211-b999-99df19d0fb74] [21916951-ff2a-41ad-8959-af1d5e4a6e06] [34045d7e-70c9-4bf1-80e9-a332353fdea8] [7c196d88-9940-4925-af38-f30936571ad7] [e4e74abf-ef3d-46f3-8231-1752a0f06873] [bf761c78-4d7b-4582-92be-bd2df2676bee] [39908470-3586-4c67-8452-f02508777414] [77eb65c4-efb9-43c6-912d-b551c65f336f] [3452ca09-0a70-43a5-8409-39c185f297ca] [a71d9a17-08f7-491d-931d-1e1264d3cafc] [c6792ea9-ba26-4766-ad15-eb45dfb60a1e] [e2ea2e3c-3b56-4591-a875-8e8069dc877a] [ef4a2554-8839-41d7-aecc-f94fb8db0886] [3ad477c1-5b61-4f24-8632-392d166c150b] [dee96f03-5712-417d-ac90-8ab76c8800fa] [fbfcb1d3-7e85-436b-b89f-78fa2fd213a1] [2523ddbd-9372-48a9-a28e-e0920842ed01] [93d28d55-0d67-4c6c-8be2-46e66f087a6a] [5a65a8f9-754d-4fef-a742-3bae50b9405b] [6b7d4534-20c5-4e19-9fca-8f525934e80c] [84166085-1c44-4eb6-a249-d3780ea72608] [83a950c6-29a2-4a9a-b92f-a298898b6268] [ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9] [4c2a14e1-5553-44a4-80a8-14efb390c95f] [77d8ffc2-7a78-48a2-9fd9-04dfc9c76d52] [7caaf3d6-3247-41f3-9d9c-8068de6a885f] [122f040b-252c-45b3-9521-0567b588ed6d] [89da0ebf-220a-40be-a323-dc194a93ecfc] [db46be3e-2b56-484e-8f92-a092b8271f7e] [3395af50-3bdc-4dba-809a-b06f34dfae17] [34c7dceb-73e0-45b0-a910-904615c59dd9] [2cf5a568-8a05-4ed3-b4dd-cc5dfe682f48] [f55b7a69-d05d-4b2c-a8bd-b0b66e7c6cb3] [c69ac6e7-08cc-497a-9243-a72ff178814b] [6c276cf1-b81d-4aff-bdd2-600e79df038c] [c04fa843-c585-4fcf-b0f0-9e2efa44756b] [074c80be-3ae3-4d87-b390-8457261f359b] [b451d5ae-ff4f-40d5-a755-c9612c27d1fe] [b7e4c28b-29ac-42c2-8039-75e7626be035] [b11e5bb1-8090-41a1-9b19-df089442cf7a] [efbd0dd6-56ab-4e76-95ed-90f0e1a3a51d] [f1bbdbb9-bfa0-432c-b109-0c5e6f071fd9]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "9bef448d-cefb-4676-933a-2b27b90d5173",
+                    "topic_id": "b4e1e684-b49d-4df9-92b4-899fadd3d757",
+                    "insight_ids": [
+                      "9bef448d-cefb-4676-933a-2b27b90d5173"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "49034eef-3bc4-4b28-a011-e356988b5ae2",
+                      "source_url": "https://nbtc.go.th/getattachment/Services/academe/ด้านเทคโนโลยี/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื้นดินในระบบดิจิตอล-(Technical-Guidelines-for-Digital-Terrestrial-Television-Broadcasting).pdf.aspx#4"
+                    },
+                    {
+                      "document_id": "dbc5f4b8-408e-4484-89f4-c51a6e2585c2",
+                      "source_url": "https://flussonic.ru/doc/catena/catena_ru.pdf#9"
+                    },
+                    {
+                      "document_id": "55619936-4289-495e-b0e0-b81ab7bd28fd",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260217.pdf#1"
+                    },
+                    {
+                      "document_id": "2df610b7-4185-438a-98ed-05d594ace32c",
+                      "source_url": "https://virginmediauk.com/step-by-step-epg-xmltv-sync-guide-keep-your-iptv-showtimes-correct/#1"
+                    },
+                    {
+                      "document_id": "acbb9011-6443-4409-aeb5-5e9321f9f1a7",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260623.pdf#1"
+                    },
+                    {
+                      "document_id": "ac6884e0-c6ba-42b6-89f2-7e1fd45a34db",
+                      "source_url": "https://epko.gov.gr/arts/unleash-the-power-of-free-tv-a-guide-to-antenna-tv-network-schedule#1"
+                    },
+                    {
+                      "document_id": "ffd7511b-ecce-4601-a93e-1b442898d851",
+                      "source_url": "https://movielabs.com/md/epg/EPG_v1.0-DRAFT-20240501.docx#1"
+                    },
+                    {
+                      "document_id": "cd28b0e0-381a-4f4c-8e83-42deaaa89280",
+                      "source_url": "https://onetvconnect.com/blog/epg-sources-by-country#1"
+                    },
+                    {
+                      "document_id": "b202b917-35e4-41f0-9387-9ca74f4da7b1",
+                      "source_url": "https://em-lyon.hal.science/INSA-GROUPE/hal-05629246v1#1"
+                    },
+                    {
+                      "document_id": "dc8dd519-55ff-4806-8d83-d780125dd782",
+                      "source_url": "https://www.ottengine.com/blog/epg-xmltv-setup-fast-channels#1"
+                    },
+                    {
+                      "document_id": "c3964305-0846-4cb8-b753-583a8f72be73",
+                      "source_url": "https://patentimages.storage.googleapis.com/39/a9/ab/b3ebda96820d75/CN1331348C.pdf#2"
+                    },
+                    {
+                      "document_id": "fa557cb6-cb04-4253-9b1c-b43dba5358a2",
+                      "source_url": "https://patentimages.storage.googleapis.com/6b/e7/11/b719f42c0b6e3c/CN102298828A.pdf#1"
+                    },
+                    {
+                      "document_id": "4dbd299b-a5dd-4568-b830-38c3eb4ff9be",
+                      "source_url": "https://www.hisense.co.jp/tv/g50n/assets/pdf/manual.pdf#1"
+                    },
+                    {
+                      "document_id": "6b0dbfab-be05-4814-a713-83bdca484ad3",
+                      "source_url": "https://patentimages.storage.googleapis.com/df/b0/b3/c75446052fa8cb/CN1592376A.pdf#2"
+                    },
+                    {
+                      "document_id": "b5dea3bd-ba48-48fd-b52e-6f4a92a9521c",
+                      "source_url": "https://helpguide.sony.net/tv/ega2/v1/zh-tw2/print.html#2"
+                    },
+                    {
+                      "document_id": "5acd9ddc-4eef-46ee-be9f-4becc61716cc",
+                      "source_url": "https://helpguide.sony.net/tv/etw3/v1/zh-tw/print.html#2"
+                    },
+                    {
+                      "document_id": "eda68715-4c36-4c4b-82dd-5c7821b630b2",
+                      "source_url": "https://patents.google.com/patent/CN102298828B/zh#2"
+                    },
+                    {
+                      "document_id": "67ee1302-c0a7-4cae-9b59-e4321451a03e",
+                      "source_url": "http://kr.eguide.lgappstv.com/manual/w22_mr3/arib/Contents/livetv/tvguidejp_j/jpn/w22__livetv__tvguidejp_j__jpn.html#1"
+                    },
+                    {
+                      "document_id": "970d9b92-14bb-4211-b999-99df19d0fb74",
+                      "source_url": "https://cms.regza.com/b2c/tv/lineup/m550l/features/comfortable#comfortable0201#1"
+                    },
+                    {
+                      "document_id": "21916951-ff2a-41ad-8959-af1d5e4a6e06",
+                      "source_url": "https://archived.regza.com/regza/bd_dvd/lineup/br-m59/comfortable.html#1"
+                    },
+                    {
+                      "document_id": "34045d7e-70c9-4bf1-80e9-a332353fdea8",
+                      "source_url": "http://www.ofcom.org.uk/static/archive/oftel/publications/research/2001/digtv0901.pdf#4"
+                    },
+                    {
+                      "document_id": "7c196d88-9940-4925-af38-f30936571ad7",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#3"
+                    },
+                    {
+                      "document_id": "e4e74abf-ef3d-46f3-8231-1752a0f06873",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#1"
+                    },
+                    {
+                      "document_id": "bf761c78-4d7b-4582-92be-bd2df2676bee",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "39908470-3586-4c67-8452-f02508777414",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "77eb65c4-efb9-43c6-912d-b551c65f336f",
+                      "source_url": "https://m.kcc.go.kr/download.do;jsessionid=SPvgCk8JOUC3PnYUe7HGDlDTiOusd_myZs6Ru2Ou.servlet-aihgcldhome20?fileSeq=24902#2"
+                    },
+                    {
+                      "document_id": "3452ca09-0a70-43a5-8409-39c185f297ca",
+                      "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?action=search&newsearch=true&queryText=%22DOI%22:10.1109%2FTCE.2005.1468017#1"
+                    },
+                    {
+                      "document_id": "a71d9a17-08f7-491d-931d-1e1264d3cafc",
+                      "source_url": "https://business.tivo.com/content/dam/tivo/resources/tivo_tvcontentdiscovery_wp.pdf#1"
+                    },
+                    {
+                      "document_id": "c6792ea9-ba26-4766-ad15-eb45dfb60a1e",
+                      "source_url": "https://ieeexplore.ieee.org/search/searchresult.jsp?matchBoolean=true&queryText=%22Index%20Terms%22:attraction%20index%20of%20TV%20programs&newsearch=true#1"
+                    },
+                    {
+                      "document_id": "e2ea2e3c-3b56-4591-a875-8e8069dc877a",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001927463#1"
+                    },
+                    {
+                      "document_id": "ef4a2554-8839-41d7-aecc-f94fb8db0886",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-E&type=items#2"
+                    },
+                    {
+                      "document_id": "3ad477c1-5b61-4f24-8632-392d166c150b",
+                      "source_url": "https://www.etsi.org/deliver/etsi_tr/101200_101299/101288/01.02.01_60/tr_101288v010201p.pdf#1"
+                    },
+                    {
+                      "document_id": "dee96f03-5712-417d-ac90-8ab76c8800fa",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-F&type=items#4"
+                    },
+                    {
+                      "document_id": "fbfcb1d3-7e85-436b-b89f-78fa2fd213a1",
+                      "source_url": "https://www.etsi.org/deliver/etsi_i_ets/300700_300799/300707/01_20_107/ets_300707e01c.pdf#9"
+                    },
+                    {
+                      "document_id": "2523ddbd-9372-48a9-a28e-e0920842ed01",
+                      "source_url": "https://patentimages.storage.googleapis.com/e6/93/b8/66cc86d7399659/CN1539240A.pdf#1"
+                    },
+                    {
+                      "document_id": "93d28d55-0d67-4c6c-8be2-46e66f087a6a",
+                      "source_url": "https://www.jstage.jst.go.jp/article/itej1997/51/9/51_9_1345/_pdf#2"
+                    },
+                    {
+                      "document_id": "5a65a8f9-754d-4fef-a742-3bae50b9405b",
+                      "source_url": "https://patentimages.storage.googleapis.com/f6/87/88/40f372168bc6af/CN100450159C.pdf#1"
+                    },
+                    {
+                      "document_id": "6b7d4534-20c5-4e19-9fca-8f525934e80c",
+                      "source_url": "https://patentimages.storage.googleapis.com/80/66/69/71aa889570c118/JP2004538725A.pdf#5"
+                    },
+                    {
+                      "document_id": "84166085-1c44-4eb6-a249-d3780ea72608",
+                      "source_url": "https://nbtc.go.th/getattachment/News/publichearing/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%84%e0%b8%b4%e0%b8%94%e0%b9%80%e0%b8%ab%e0%b9%87%e0%b8%99%e0%b8%95%e0%b9%88%e0%b8%ad%e0%b8%a3%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8-%e0%b8%81%e0%b8%aa%e0%b8%97%e0%b8%8a-%c2%a0%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87-%e0%b8%a1%e0%b8%b2/1-%e0%b8%a3%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8-%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87-%e0%b8%a1%e0%b8%b2%e0%b8%95%e0%b8%a3%e0%b8%90%e0%b8%b2%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%84%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b8%a3%e0%b8%b1%e0%b8%9aDTV_PH.pdf?lang=th-TH#3"
+                    },
+                    {
+                      "document_id": "83a950c6-29a2-4a9a-b92f-a298898b6268",
+                      "source_url": "https://patents.google.com/patent/JP2004538725A/en#4"
+                    },
+                    {
+                      "document_id": "ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9",
+                      "source_url": "https://patents.google.com/patent/US20250330684A1#10"
+                    },
+                    {
+                      "document_id": "4c2a14e1-5553-44a4-80a8-14efb390c95f",
+                      "source_url": "https://patentimages.storage.googleapis.com/1c/58/9b/d9fc6634ca1c06/CN113542830A.pdf#2"
+                    },
+                    {
+                      "document_id": "77d8ffc2-7a78-48a2-9fd9-04dfc9c76d52",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250330684A1#6"
+                    },
+                    {
+                      "document_id": "7caaf3d6-3247-41f3-9d9c-8068de6a885f",
+                      "source_url": "https://www.lg.com/gr/lg-experience/inspiration/lg-greek-lg-ai-magic-remote-and-webos-re-new-o-korifaios-texnologikos-sindiasmos-pou-apogeionei-tin-empeiria-theasis#1"
+                    },
+                    {
+                      "document_id": "122f040b-252c-45b3-9521-0567b588ed6d",
+                      "source_url": "https://www.lg.com/ma/tv-barres-de-son/lg-ai-tv-playbook/#contents#1"
+                    },
+                    {
+                      "document_id": "89da0ebf-220a-40be-a323-dc194a93ecfc",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250330684A1#10"
+                    },
+                    {
+                      "document_id": "db46be3e-2b56-484e-8f92-a092b8271f7e",
+                      "source_url": "https://www.crutchfield.com/p_68977C6H/LG-C6H-77-in.html#3"
+                    },
+                    {
+                      "document_id": "3395af50-3bdc-4dba-809a-b06f34dfae17",
+                      "source_url": "https://www.hisense.co.jp/tv/g50n/assets/pdf/manual.pdf#1"
+                    },
+                    {
+                      "document_id": "34c7dceb-73e0-45b0-a910-904615c59dd9",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250392784A1#3"
+                    },
+                    {
+                      "document_id": "2cf5a568-8a05-4ed3-b4dd-cc5dfe682f48",
+                      "source_url": "https://www.sony.com/electronics/support/res/manuals/Z016/Z016467111.PDF#1"
+                    },
+                    {
+                      "document_id": "f55b7a69-d05d-4b2c-a8bd-b0b66e7c6cb3",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-200005-I!!PDF-F&type=items#2"
+                    },
+                    {
+                      "document_id": "c69ac6e7-08cc-497a-9243-a72ff178814b",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-F&type=items#2"
+                    },
+                    {
+                      "document_id": "6c276cf1-b81d-4aff-bdd2-600e79df038c",
+                      "source_url": "https://www.microsoft.com/content/dam/microsoft/usetm/documents/windows-7/professional/retail-packaged/Windows%207_Professional_Chinese%20(Simplified).pdf#1"
+                    },
+                    {
+                      "document_id": "c04fa843-c585-4fcf-b0f0-9e2efa44756b",
+                      "source_url": "https://www.lawinsider.com:443/clause/electronic-program-guide#1"
+                    },
+                    {
+                      "document_id": "074c80be-3ae3-4d87-b390-8457261f359b",
+                      "source_url": "https://download.microsoft.com/documents/useterms/Windows%20Vista_Ultimate_Chinese%20(Simplified)_cd82e13d-873f-4e46-a71b-14b97babf96e.pdf#2"
+                    },
+                    {
+                      "document_id": "b451d5ae-ff4f-40d5-a755-c9612c27d1fe",
+                      "source_url": "https://www.lawinsider.com/dictionary/electronic-program-guide#1"
+                    },
+                    {
+                      "document_id": "b7e4c28b-29ac-42c2-8039-75e7626be035",
+                      "source_url": "https://merlin.obs.coe.int/download/4965/pdf#1"
+                    },
+                    {
+                      "document_id": "b11e5bb1-8090-41a1-9b19-df089442cf7a",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-200005-I!!PDF-S&type=items#2"
+                    },
+                    {
+                      "document_id": "efbd0dd6-56ab-4e76-95ed-90f0e1a3a51d",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260623.pdf#1"
+                    },
+                    {
+                      "document_id": "f1bbdbb9-bfa0-432c-b109-0c5e6f071fd9",
+                      "source_url": "https://www.tvguide.com/about/?channel=Organic&medium=Google+-+Search.#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "089671a8-abfb-404f-aec8-0155957a5246",
+                "created_topic": {
+                  "id": "089671a8-abfb-404f-aec8-0155957a5246",
+                  "name": "按内容分类选择",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62",
+                  "type": "text",
+                  "title": "按内容分类选择",
+                  "content": "结论 · 用户研究显示多数人偏好完整列表浏览，仅在明确想看某类节目时才用类型筛选；类型检索使用率低与界面设计缺陷相关。\n路线影响 · 按内容路径的收益可能是条件性的，而非全面替代按频道浏览。\n仍缺 · 缺少针对“少量分类按钮加排序列表”这一具体交互的用户收益证据。\n验证 · 设计小规模可用性测试，比较类型筛选与按频道浏览的任务完成时间与满意度。\n[34045d7e-70c9-4bf1-80e9-a332353fdea8] [bf761c78-4d7b-4582-92be-bd2df2676bee] [39908470-3586-4c67-8452-f02508777414] [a71d9a17-08f7-491d-931d-1e1264d3cafc]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62",
+                    "topic_id": "089671a8-abfb-404f-aec8-0155957a5246",
+                    "insight_ids": [
+                      "b80c0f8a-57c1-47bc-ba8e-5d0eda905e62"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "34045d7e-70c9-4bf1-80e9-a332353fdea8",
+                      "source_url": "http://www.ofcom.org.uk/static/archive/oftel/publications/research/2001/digtv0901.pdf#4"
+                    },
+                    {
+                      "document_id": "bf761c78-4d7b-4582-92be-bd2df2676bee",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "39908470-3586-4c67-8452-f02508777414",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "a71d9a17-08f7-491d-931d-1e1264d3cafc",
+                      "source_url": "https://business.tivo.com/content/dam/tivo/resources/tivo_tvcontentdiscovery_wp.pdf#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                "created_topic": {
+                  "id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "e3580dac-3693-41db-89f3-40ce259419d1",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本构想旨在评估一种以频道与节目内容双路径选择为核心、语音识别为可选交互的电视遥控方案，通过梳理现有EPG数据源、语音交互先例、学术证据与远端拾音方案，判断其技术可行性与差异化空间。约束在于节目内容信息获取与语音端部署尚未实证。\n学术定位 · 公开EPG聚合服务与开源抓取工具（如XMLTV、TVHeadend）已具备按类型检索节目信息的能力，厂商的智能语音搜索产品（如东方有线、SK宽带、三星、东芝等）表明语音选台与内容检索已有商业化先例，但多数属于端到端集成方案，独立于特定平台的遥控器级语音方案证据较少。学术研究对语音交互的易用性与接受度结论存在分歧：部分实验显示语音在任务效率上优于传统遥控，但另一些研究指出语音在自然性、控制感和隐私上不如按键式遥控，且受文化背景影响。按内容浏览方面，IPTV多维检索与内容统一化研究提出过相关界面设计，但用户调查显示用户对类型检索的偏好远低于预期，更根本的原因是现有EPG类型检索界面设计不便，而非需求缺失。综合判断，双路径与语音概念具有创新价值，但核心差异化可能不在于功能本身，而在于交互整合方式与语音部署形态的选择。\n可行性 · 有条件可行：公开EPG数据源与成熟蓝牙语音遥控方案为技术路线提供基础，但语音端部署形态、节目内容信息的实时获取稳定性以及用户接受度仍需实证验证。\n关键缺口 · 语音识别应部署于遥控器端还是电视端，两种方案在纤薄遥控器形态下的成本、功耗与拾音效果缺乏直接对比证据。；公开EPG中节目类型与内容描述的覆盖率和实时性未经验证，可能限制按内容检索的实际效果。；语音交互的用户接受度存在文化与场景差异，且按内容浏览的用户偏好证据不足，需以用户测试确认。\n优先路径 · 优先验证遥控器端近场语音方案（按压语音键+蓝牙传输），因其工程成熟度高、BOM成本可控，并在原型中对比电视端远场拾音。；选用开源的XMLTV/epg-grabber或公开聚合源搭建节目信息获取与类型检索的原型，实测覆盖范围与更新频率。；设计小规模用户测试，比较频道选择、按内容检索与传统遥控在易用性与偏好上的差异，重点关注目标用户群体（如老年用户）。\n[68e87a14-5daf-4250-95ed-bbe20deea1ed] [df58d4f2-7d52-4698-8dcd-9c6d73c1ba20] [3b427982-d9f0-4aa6-8685-4c63534c326c] [480e43c0-c930-4684-8c11-2d9979811bc8] [b90ef06a-e913-4844-848f-97ad1e1f5cbc] [34ea92be-b60f-4f13-8877-6ad0d37e09a6] [162fff1e-bc52-4a29-8e68-35179eb1447d] [c6583e04-cdee-4668-9192-8727cae9709f] [467fa524-0514-470d-b92b-8a3d505cd9ff] [d25e1b56-0ae0-49dd-8e4a-eb3cbaa98fc7] [c24a3ff6-ab4d-49c8-bdea-360dacde47a2] [c5719521-51d8-477b-b7ed-e3f34533f5cc] [cafb4fbd-180e-4442-9e75-47979d62c93b] [aab5314e-4070-497e-93b0-a665eb58a3ab] [3bc4aea2-f2da-484d-ba91-744242a5ffcc] [5317fc94-078f-49b6-8b5d-c9252493231d] [7fb5bac9-86e9-4746-8cde-f60081e8d7f7] [7ad164b2-4c3a-4862-93cf-0fef40596ced] [107fada1-63bd-47a5-a6de-aa8109998910] [68373195-12d7-4967-9dec-d5a08e0dcdef] [52ea3ad9-8f26-48a2-b93a-735630667289] [39f8e609-7c96-4c6b-91a5-0182e4a30247] [a43722d4-6517-4b93-bddd-3bf77ba79e80] [6e8a8f09-0fe1-4994-b764-1f3bc0ed4008] [6de71068-04b5-4e2a-ac4a-4ffa274ab5fd] [b369109a-28ef-4227-bd6e-e8a8f4df04a5] [eaaebc3a-73c0-4967-ad93-21a65a008257] [d68c4ff5-179e-4486-9969-ac03244c6699] [7934d0f9-3e47-499c-bb79-82103da47272] [7e345ebd-967d-46dd-81b4-4c4d51196150] [e2a1e3da-301f-471b-8e6f-e7991a49bc30] [20e442b9-bcd6-47e9-8ddc-084282ad5332] [cde857b9-a877-4887-9d8a-c3a1b1da5423] [2f3e998b-98c1-4466-9f02-1b3440f2673a] [e1b3185f-4c2e-4b38-9525-f6cb5fd2455e] [64b636b7-e6e6-41b3-80ae-73a3573aa023] [7ba7ddb0-4e2d-46f7-b05f-899a9e3db0e7] [9bc6bc63-f498-40c1-94c1-85906effca52] [75c4b2f0-2b91-45b2-b5ae-e19bfd09d5a5] [8a1ac606-13fe-4cef-ba18-180f5e9a5d10] [a4e1d1ef-b0f9-4f93-aac7-cd1f6d61364c] [30718663-b10b-4699-aedf-fb635226ba66] [0cb4f02a-97ca-4441-b585-6247af7416ef] [b772ca7a-90a2-4d88-bde8-8f6b7a913412] [483441e9-739b-4c27-83da-f5be80ea9a3a] [11ab7aea-8021-426b-b0c0-3039c3811e75] [b823c2d5-b18e-45e6-a68d-5cd7ef2204df] [e5ae71e7-2b18-466d-be35-01ab71f6bf01] [5fe98258-3ccc-4ad5-93f5-7489d5ad8907] [4fcede70-4eb9-40d1-b73f-0051795d0289]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "e3580dac-3693-41db-89f3-40ce259419d1",
+                    "topic_id": "f769f247-6242-4f6f-aac9-01c2529e017c",
+                    "insight_ids": [
+                      "e3580dac-3693-41db-89f3-40ce259419d1"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "68e87a14-5daf-4250-95ed-bbe20deea1ed",
+                      "source_url": "https://www.npmjs.com/package/epg-grabber/v/0.48.0?activeTab=code#1"
+                    },
+                    {
+                      "document_id": "df58d4f2-7d52-4698-8dcd-9c6d73c1ba20",
+                      "source_url": "https://docs.tvheadend.org/documentation/development/json-api/api-description/epg.md"
+                    },
+                    {
+                      "document_id": "3b427982-d9f0-4aa6-8685-4c63534c326c",
+                      "source_url": "https://patentimages.storage.googleapis.com/2d/7e/73/ad5db567f4b672/CN102860025A.pdf#2"
+                    },
+                    {
+                      "document_id": "480e43c0-c930-4684-8c11-2d9979811bc8",
+                      "source_url": "https://www.etsi.org/deliver/etsi_tr/102900_102999/102988/01.01.01_60/tr_102988v010101p.pdf#3"
+                    },
+                    {
+                      "document_id": "b90ef06a-e913-4844-848f-97ad1e1f5cbc",
+                      "source_url": "https://docs.tvheadend.org/documentation/configuration/electronic-program-guide.md"
+                    },
+                    {
+                      "document_id": "34ea92be-b60f-4f13-8877-6ad0d37e09a6",
+                      "source_url": "https://gladysassistant.com/docs/integrations/external/xmltv-tv-guide/"
+                    },
+                    {
+                      "document_id": "162fff1e-bc52-4a29-8e68-35179eb1447d",
+                      "source_url": "https://docs.tvheadend.org/documentation/development/json-api/api-description/epg.md#1"
+                    },
+                    {
+                      "document_id": "c6583e04-cdee-4668-9192-8727cae9709f",
+                      "source_url": "https://www.team-mediaportal.com/wiki/download/export/pdfexport-20250616-160625-1941-7/MediaPortal2-TVMosaicClientAPIDocumentation-160625-1941-8.pdf?contentType=application/pdf#2"
+                    },
+                    {
+                      "document_id": "467fa524-0514-470d-b92b-8a3d505cd9ff",
+                      "source_url": "https://gracenote.com/fr/products/streaming-and-linear-availability/#1"
+                    },
+                    {
+                      "document_id": "d25e1b56-0ae0-49dd-8e4a-eb3cbaa98fc7",
+                      "source_url": "https://www.mcpworld.com/zh/detail/f62039572dd66d0b7c1db7e05a8de83e#1"
+                    },
+                    {
+                      "document_id": "c24a3ff6-ab4d-49c8-bdea-360dacde47a2",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "c5719521-51d8-477b-b7ed-e3f34533f5cc",
+                      "source_url": "https://vv.lmtw.com/mzw/content/detail/id/256956/keyword_id/-1#1"
+                    },
+                    {
+                      "document_id": "cafb4fbd-180e-4442-9e75-47979d62c93b",
+                      "source_url": "https://www.gadgets360.com/tv/reviews/lumio-project-neo-first-impressions-11721207#1"
+                    },
+                    {
+                      "document_id": "aab5314e-4070-497e-93b0-a665eb58a3ab",
+                      "source_url": "https://www.itdaily.kr/news/articleView.html?idxno=241670#1"
+                    },
+                    {
+                      "document_id": "3bc4aea2-f2da-484d-ba91-744242a5ffcc",
+                      "source_url": "https://www.libertyglobal.com/blog/supersearch-how-we-transformed-content-discovery-with-ai/#1"
+                    },
+                    {
+                      "document_id": "5317fc94-078f-49b6-8b5d-c9252493231d",
+                      "source_url": "https://cloud.tencent.cn/developer/article/2616781?from=15425&frompage=seopage#1"
+                    },
+                    {
+                      "document_id": "7fb5bac9-86e9-4746-8cde-f60081e8d7f7",
+                      "source_url": "https://www.goodspress.jp/reports/698712/2/#1"
+                    },
+                    {
+                      "document_id": "7ad164b2-4c3a-4862-93cf-0fef40596ced",
+                      "source_url": "https://m.etnews.com/20251030000018?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D#1"
+                    },
+                    {
+                      "document_id": "107fada1-63bd-47a5-a6de-aa8109998910",
+                      "source_url": "https://www.etnews.com/20251030000018#1"
+                    },
+                    {
+                      "document_id": "68373195-12d7-4967-9dec-d5a08e0dcdef",
+                      "source_url": "http://www4.newstomato.com/ReadNews.aspx?no=1241168#1"
+                    },
+                    {
+                      "document_id": "52ea3ad9-8f26-48a2-b93a-735630667289",
+                      "source_url": "https://s-space.snu.kr/bitstream/10371/167585/1/000000160504.pdf#25"
+                    },
+                    {
+                      "document_id": "39f8e609-7c96-4c6b-91a5-0182e4a30247",
+                      "source_url": "https://hal.science/hal-03128345v1/document#2"
+                    },
+                    {
+                      "document_id": "a43722d4-6517-4b93-bddd-3bf77ba79e80",
+                      "source_url": "https://ar5iv.labs.arxiv.org/html/1905.05851#3"
+                    },
+                    {
+                      "document_id": "6e8a8f09-0fe1-4994-b764-1f3bc0ed4008",
+                      "source_url": "https://hal.science/hal-03128345v1/document#1"
+                    },
+                    {
+                      "document_id": "6de71068-04b5-4e2a-ac4a-4ffa274ab5fd",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/765891.765946?download=true&__cf_chl_tk=6eO6Hvn1MbOKhpEAmFNcuxvu99TkrFWUxjhCjSbJM2A-1777241390-1.0.1.1-iDWlTj18jq5DjZBIxhVIyNZj4ZdSnGNTXnPgLAkRbBA#1"
+                    },
+                    {
+                      "document_id": "b369109a-28ef-4227-bd6e-e8a8f4df04a5",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "eaaebc3a-73c0-4967-ad93-21a65a008257",
+                      "source_url": "https://www.gov.uk/government/publications/future-of-tv-distribution-stakeholder-forum-papers/stakeholder-forum-papers-television-usability-in-the-future-of-tv-experience#2"
+                    },
+                    {
+                      "document_id": "d68c4ff5-179e-4486-9969-ac03244c6699",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201712835102725.pdf#3"
+                    },
+                    {
+                      "document_id": "7934d0f9-3e47-499c-bb79-82103da47272",
+                      "source_url": "https://hal.sorbonne-universite.fr/IRIT-ICS/hal-03128345v1#1"
+                    },
+                    {
+                      "document_id": "7e345ebd-967d-46dd-81b4-4c4d51196150",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001837497#1"
+                    },
+                    {
+                      "document_id": "e2a1e3da-301f-471b-8e6f-e7991a49bc30",
+                      "source_url": "https://patentimages.storage.googleapis.com/cb/f0/cd/ecde7f7b15f914/CN115484480A.pdf#2"
+                    },
+                    {
+                      "document_id": "20e442b9-bcd6-47e9-8ddc-084282ad5332",
+                      "source_url": "https://patentimages.storage.googleapis.com/42/4c/33/11763804df0fce/EP3429215B1.pdf#4"
+                    },
+                    {
+                      "document_id": "cde857b9-a877-4887-9d8a-c3a1b1da5423",
+                      "source_url": "https://patentimages.storage.googleapis.com/2f/b1/29/aebe7e89ac321a/CN109215656A.pdf#2"
+                    },
+                    {
+                      "document_id": "2f3e998b-98c1-4466-9f02-1b3440f2673a",
+                      "source_url": "https://www.iczoom.com/t-solution/75923-scheme.html#1"
+                    },
+                    {
+                      "document_id": "e1b3185f-4c2e-4b38-9525-f6cb5fd2455e",
+                      "source_url": "https://www.silabs.com/whitepapers/add-voice-to-your-remote-control#1"
+                    },
+                    {
+                      "document_id": "64b636b7-e6e6-41b3-80ae-73a3573aa023",
+                      "source_url": "https://www.wch.cn/application/474.html#1"
+                    },
+                    {
+                      "document_id": "7ba7ddb0-4e2d-46f7-b05f-899a9e3db0e7",
+                      "source_url": "https://ambiq.com/cn/blog/with-smart-devices-everywhere-why-are-our-remote-controls-so-dumb/#1"
+                    },
+                    {
+                      "document_id": "9bc6bc63-f498-40c1-94c1-85906effca52",
+                      "source_url": "https://be.espacenet.com/publicationDetails/description?CC=WO&NR=9621990A2&KC=A2&FT=D&ND=5&date=19960718&DB=ep.espacenet.com&locale=fr_BE#4"
+                    },
+                    {
+                      "document_id": "75c4b2f0-2b91-45b2-b5ae-e19bfd09d5a5",
+                      "source_url": "https://www.red-dot.org/zh/project/leaf-4-10522#1"
+                    },
+                    {
+                      "document_id": "8a1ac606-13fe-4cef-ba18-180f5e9a5d10",
+                      "source_url": "https://www.me.hoperf.com/news/Product_Launch/1364.html#1"
+                    },
+                    {
+                      "document_id": "a4e1d1ef-b0f9-4f93-aac7-cd1f6d61364c",
+                      "source_url": "https://koreascience.or.kr/article/JAKO200415875828307.pdf#5"
+                    },
+                    {
+                      "document_id": "30718663-b10b-4699-aedf-fb635226ba66",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#1"
+                    },
+                    {
+                      "document_id": "0cb4f02a-97ca-4441-b585-6247af7416ef",
+                      "source_url": "https://hal.science/hal-00641430v1/document#4"
+                    },
+                    {
+                      "document_id": "b772ca7a-90a2-4d88-bde8-8f6b7a913412",
+                      "source_url": "http://dcollection.ewha.ac.kr/jsp/common/DcLoOrgPer.jsp?sItemId=000000072049#9"
+                    },
+                    {
+                      "document_id": "483441e9-739b-4c27-83da-f5be80ea9a3a",
+                      "source_url": "https://www.koreascience.kr/article/JAKO201032755114501.pdf#3"
+                    },
+                    {
+                      "document_id": "11ab7aea-8021-426b-b0c0-3039c3811e75",
+                      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-99426-0_32.pdf#1"
+                    },
+                    {
+                      "document_id": "b823c2d5-b18e-45e6-a68d-5cd7ef2204df",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#2"
+                    },
+                    {
+                      "document_id": "e5ae71e7-2b18-466d-be35-01ab71f6bf01",
+                      "source_url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/3eaba1db-1337-406c-829f-9cb5dec6e19d/content#9"
+                    },
+                    {
+                      "document_id": "5fe98258-3ccc-4ad5-93f5-7489d5ad8907",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#3"
+                    },
+                    {
+                      "document_id": "4fcede70-4eb9-40d1-b73f-0051795d0289",
+                      "source_url": "https://ria.ua.pt/bitstream/10773/26229/1/Procedings_jAUTI2017-compactado.pdf#11"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                "created_topic": {
+                  "id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                  "name": "语音选台",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "0c5414fb-1473-4bde-bcf7-10f5feb00893",
+                  "type": "text",
+                  "title": "语音选台",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[c24a3ff6-ab4d-49c8-bdea-360dacde47a2] [c5719521-51d8-477b-b7ed-e3f34533f5cc] [cafb4fbd-180e-4442-9e75-47979d62c93b] [aab5314e-4070-497e-93b0-a665eb58a3ab] [3bc4aea2-f2da-484d-ba91-744242a5ffcc] [5317fc94-078f-49b6-8b5d-c9252493231d] [7fb5bac9-86e9-4746-8cde-f60081e8d7f7] [7ad164b2-4c3a-4862-93cf-0fef40596ced] [107fada1-63bd-47a5-a6de-aa8109998910] [68373195-12d7-4967-9dec-d5a08e0dcdef]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "0c5414fb-1473-4bde-bcf7-10f5feb00893",
+                    "topic_id": "07c895a1-ab88-453e-a035-ec8b447cc002",
+                    "insight_ids": [
+                      "0c5414fb-1473-4bde-bcf7-10f5feb00893"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "c24a3ff6-ab4d-49c8-bdea-360dacde47a2",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "c5719521-51d8-477b-b7ed-e3f34533f5cc",
+                      "source_url": "https://vv.lmtw.com/mzw/content/detail/id/256956/keyword_id/-1#1"
+                    },
+                    {
+                      "document_id": "cafb4fbd-180e-4442-9e75-47979d62c93b",
+                      "source_url": "https://www.gadgets360.com/tv/reviews/lumio-project-neo-first-impressions-11721207#1"
+                    },
+                    {
+                      "document_id": "aab5314e-4070-497e-93b0-a665eb58a3ab",
+                      "source_url": "https://www.itdaily.kr/news/articleView.html?idxno=241670#1"
+                    },
+                    {
+                      "document_id": "3bc4aea2-f2da-484d-ba91-744242a5ffcc",
+                      "source_url": "https://www.libertyglobal.com/blog/supersearch-how-we-transformed-content-discovery-with-ai/#1"
+                    },
+                    {
+                      "document_id": "5317fc94-078f-49b6-8b5d-c9252493231d",
+                      "source_url": "https://cloud.tencent.cn/developer/article/2616781?from=15425&frompage=seopage#1"
+                    },
+                    {
+                      "document_id": "7fb5bac9-86e9-4746-8cde-f60081e8d7f7",
+                      "source_url": "https://www.goodspress.jp/reports/698712/2/#1"
+                    },
+                    {
+                      "document_id": "7ad164b2-4c3a-4862-93cf-0fef40596ced",
+                      "source_url": "https://m.etnews.com/20251030000018?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D#1"
+                    },
+                    {
+                      "document_id": "107fada1-63bd-47a5-a6de-aa8109998910",
+                      "source_url": "https://www.etnews.com/20251030000018#1"
+                    },
+                    {
+                      "document_id": "68373195-12d7-4967-9dec-d5a08e0dcdef",
+                      "source_url": "http://www4.newstomato.com/ReadNews.aspx?no=1241168#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                "created_topic": {
+                  "id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                  "name": "语音交互",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "updated_at": "2026-12-15T10:07:21.796170+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "6ebd56c4-409a-4532-bc37-9aebf021f612",
+                  "type": "text",
+                  "title": "语音交互",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[52ea3ad9-8f26-48a2-b93a-735630667289] [39f8e609-7c96-4c6b-91a5-0182e4a30247] [a43722d4-6517-4b93-bddd-3bf77ba79e80] [6e8a8f09-0fe1-4994-b764-1f3bc0ed4008] [6de71068-04b5-4e2a-ac4a-4ffa274ab5fd] [b369109a-28ef-4227-bd6e-e8a8f4df04a5] [eaaebc3a-73c0-4967-ad93-21a65a008257] [d68c4ff5-179e-4486-9969-ac03244c6699] [7934d0f9-3e47-499c-bb79-82103da47272] [7e345ebd-967d-46dd-81b4-4c4d51196150]",
+                  "created_at": "2026-12-15T10:07:21.796170+00:00",
+                  "thread": {
+                    "thread_id": "6ebd56c4-409a-4532-bc37-9aebf021f612",
+                    "topic_id": "73b90b91-ae33-490a-a942-7e18a030601f",
+                    "insight_ids": [
+                      "6ebd56c4-409a-4532-bc37-9aebf021f612"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "52ea3ad9-8f26-48a2-b93a-735630667289",
+                      "source_url": "https://s-space.snu.kr/bitstream/10371/167585/1/000000160504.pdf#25"
+                    },
+                    {
+                      "document_id": "39f8e609-7c96-4c6b-91a5-0182e4a30247",
+                      "source_url": "https://hal.science/hal-03128345v1/document#2"
+                    },
+                    {
+                      "document_id": "a43722d4-6517-4b93-bddd-3bf77ba79e80",
+                      "source_url": "https://ar5iv.labs.arxiv.org/html/1905.05851#3"
+                    },
+                    {
+                      "document_id": "6e8a8f09-0fe1-4994-b764-1f3bc0ed4008",
+                      "source_url": "https://hal.science/hal-03128345v1/document#1"
+                    },
+                    {
+                      "document_id": "6de71068-04b5-4e2a-ac4a-4ffa274ab5fd",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/765891.765946?download=true&__cf_chl_tk=6eO6Hvn1MbOKhpEAmFNcuxvu99TkrFWUxjhCjSbJM2A-1777241390-1.0.1.1-iDWlTj18jq5DjZBIxhVIyNZj4ZdSnGNTXnPgLAkRbBA#1"
+                    },
+                    {
+                      "document_id": "b369109a-28ef-4227-bd6e-e8a8f4df04a5",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "eaaebc3a-73c0-4967-ad93-21a65a008257",
+                      "source_url": "https://www.gov.uk/government/publications/future-of-tv-distribution-stakeholder-forum-papers/stakeholder-forum-papers-television-usability-in-the-future-of-tv-experience#2"
+                    },
+                    {
+                      "document_id": "d68c4ff5-179e-4486-9969-ac03244c6699",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201712835102725.pdf#3"
+                    },
+                    {
+                      "document_id": "7934d0f9-3e47-499c-bb79-82103da47272",
+                      "source_url": "https://hal.sorbonne-universite.fr/IRIT-ICS/hal-03128345v1#1"
+                    },
+                    {
+                      "document_id": "7e345ebd-967d-46dd-81b4-4c4d51196150",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001837497#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 104,
+          "content": "For example, you can get... Like you say we can use speech.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 521.591,
+          "end_timestamp": 526.617,
+          "duration_seconds": 5.025999999999954,
+          "events": []
+        },
+        {
+          "chunk_index": 106,
+          "content": "The idea of using speech is to reduce the button and it's more natural.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 531.39,
+          "end_timestamp": 536.754,
+          "duration_seconds": 5.364000000000033,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "54dd7f42-b8d4-4114-bc22-a263028a5a89",
+                "created_topic": {
+                  "id": "54dd7f42-b8d4-4114-bc22-a263028a5a89",
+                  "name": "少量分类按钮",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "updated_at": "2026-12-15T10:07:00.378204+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "1700cce8-b5e5-4970-8e53-a054943f687b",
+                  "type": "text",
+                  "title": "少量分类按钮",
+                  "content": "结论 · 遥控器加屏幕导航的交互形态已有多类产品与专利先例，包括触控板、动态热键与屏幕过滤栏。\n路线影响 · 少量分类按钮加电视屏幕列表的形态在遥控器约束下可行。\n仍缺 · 上述先例的内容来源多为平台或服务方数据，未涉及公开 EPG 的适配。\n验证 · 以现有交互先例为参照，细化分类按钮与列表排序的交互原型。\n[ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9] [4c2a14e1-5553-44a4-80a8-14efb390c95f] [34c7dceb-73e0-45b0-a910-904615c59dd9]",
+                  "created_at": "2026-12-15T10:07:00.378204+00:00",
+                  "thread": {
+                    "thread_id": "1700cce8-b5e5-4970-8e53-a054943f687b",
+                    "topic_id": "54dd7f42-b8d4-4114-bc22-a263028a5a89",
+                    "insight_ids": [
+                      "1700cce8-b5e5-4970-8e53-a054943f687b"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "ffb3b32c-6b83-4b96-b2bb-f2d0e0520dc9",
+                      "source_url": "https://patents.google.com/patent/US20250330684A1#10"
+                    },
+                    {
+                      "document_id": "4c2a14e1-5553-44a4-80a8-14efb390c95f",
+                      "source_url": "https://patentimages.storage.googleapis.com/1c/58/9b/d9fc6634ca1c06/CN113542830A.pdf#2"
+                    },
+                    {
+                      "document_id": "34c7dceb-73e0-45b0-a910-904615c59dd9",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250392784A1#3"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 109,
+          "content": "If you are going to add a speech interface, I'm not sure with the trendy slim size of the remote control, it would be able to put a speech recognition.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 553.104,
+          "end_timestamp": 561.648,
+          "duration_seconds": 8.543999999999983,
+          "events": []
+        },
+        {
+          "chunk_index": 110,
+          "content": "If you want to put a speech recognition system interface for that, I think the TV itself could have it.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 561.988,
+          "end_timestamp": 566.99,
+          "duration_seconds": 5.001999999999953,
+          "events": []
+        },
+        {
+          "chunk_index": 111,
+          "content": "And I could talk to the TV, the television itself.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 568.311,
+          "end_timestamp": 570.132,
+          "duration_seconds": 1.8209999999999127,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "fd923b1b1d4d2b3c8de1a4ff0d5a7df6fcb91cfba0432bd59897dc2e05b9a6dd",
+      "idea_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "idea": "语音识别选台与节目检索接口\n在遥控器中加入语音识别接口，用户直接说出想看的频道或请求列出当晚节目，由系统代为搜索；同时讨论过语音识别可能放在电视端，遥控器仅作简化。语音用于减少按钮数量并使操作更自然。\nmaybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say\nFor example, you can get... Like you say we can use speech.\nThe idea of using speech is to reduce the button and it's more natural.\nIf you are going to add a speech interface, I'm not sure with the trendy slim size of the remote control, it would be able to put a speech recognition.\nIf you want to put a speech recognition system interface for that, I think the TV itself could have it.\nAnd I could talk to the TV, the television itself."
+    },
+    {
+      "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007a",
+      "title": "基于屏幕界面与导航键的频道/内容浏览",
+      "description": "在遥控器上仅保留导航按钮和少量按键，将频道与节目列表显示在电视屏幕上供用户浏览选择，而不是在遥控器本身上显示大量数字按钮。",
+      "evidence": [
+        {
+          "chunk_index": 131,
+          "content": "Yeah, we should also optimize the number of... Well, I think that just by using navigation buttons and user interface on the screen, we are able to navigate through the channel program or contents in an easy way.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 652.188,
+          "end_timestamp": 672.075,
+          "duration_seconds": 19.887000000000057,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "fbfdeea0-5650-4936-81a2-06783b3d8f2b",
+                "created_topic": {
+                  "id": "fbfdeea0-5650-4936-81a2-06783b3d8f2b",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:41.031929+00:00",
+                  "updated_at": "2026-12-15T10:07:41.031929+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "19b3f5e8-f7bc-4834-9bed-a17a101be8c5",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本研究旨在设计一种仅保留少量导航键、将频道与节目列表显示于电视屏幕供用户浏览选择的简化遥控器，并探索按节目内容或类型（而非频道号）浏览的可行性。拟议路线依赖公开的电视节目单或电子节目指南（EPG）服务获取节目类型、简介与播出时间等元数据，以支撑内容分类与列表呈现。主要约束在于公开EPG元数据的覆盖范围、更新频率与分类粒度是否足以支撑按内容浏览，以及该交互方式相对频道号直接选择的效率与满意度优势尚缺直接对照证据。\n学术定位 · 学术与标准文献表明，EPG在数字电视中已形成较成熟的元数据体系。ITU-T J.90（1997）规定了节目类别、简介、播出时间等基本内容描述项，并指出不同信息项需采用不同刷新频率（当前节目与频道标识约1至2秒，当日节目表约10秒，多日完整节目表约1小时或更长），同时指出类别数量上限可能不足以精确满足用户需求。DVB/ETSI EN 300 707及泰国NBTC技术指南显示，EIT表通常承载当日及未来7至8天的节目单，字段包含开始时间、时长、简介（约100字符）及一、二级内容类别（content_nibble_level_1/2），刷新周期从2秒到数百秒不等。MovieLabs的EPG数据规范（草案）进一步将节目、频道、排期与策略分离建模，并提及FAST场景。以上均为标准与厂商材料，说明EPG在结构上可提供按类型浏览所需字段，但实际公开服务的覆盖范围与更新质量需逐项核实。\n可行性 · 有条件可行。标准与规范证据支持EPG元数据在结构上可承载节目类型、简介与播出时间，按内容浏览具备技术基础；但公开EPG服务的实际覆盖范围、更新频率与分类粒度尚未核实，且按内容浏览相对频道号选择的效率与满意度优势尚缺直接对照研究。已有交互研究显示离散导航键在内容选择任务中表现较好，但多为小样本或特定设备条件，需在目标用户与真实节目数据下验证。\n关键缺口 · 公开EPG服务的实际覆盖范围、更新频率与内容分类粒度未核实，直接决定按内容浏览能否落地。；按内容浏览与传统频道号直接选择在查找效率和满意度上的直接对照证据不足。；少量导航键配合屏幕列表的交互方案虽有个案先例，但缺少针对目标用户群体的系统验证。\n优先路径 · 先选取目标市场的一至两个公开EPG数据源，实测其节目类型、简介、播出时间字段的覆盖率与更新延迟。；在确认数据可用后，开展小规模对照实验，比较按内容列表浏览与频道号直接选择的查找时间、错误率与满意度。；依据实测数据与用户研究结果，确定内容分类粒度与列表呈现方案，再进入界面原型迭代。\n[52938a23-d615-4d39-86c2-7dadeb35c317] [b395431c-46b6-4b91-9c29-45937f3f738d] [7ccad933-92bb-4cac-bfcf-de8fd17806a0] [eaed2a0b-21b2-47f2-89a9-47cde4efcfe2] [6795e293-1bd2-4b6f-8909-56628ffc6b3e] [1dbe3ce1-abeb-430a-8de9-4e4703c84cf5] [c0c78adf-0a0e-4157-80c0-20e2be691c74] [f9884f51-5fd4-4cb7-9259-f92f4b79175e] [2249cba2-6dce-4160-88d6-dc8f74c6f344] [39b4478f-723c-4375-b654-04574b8e8d60] [ce88828b-e452-491e-8e4f-4b27dd3f81ea] [864d10b2-4579-4b9d-aac0-4353f9fdfc4e] [8413ab04-473b-4624-a7b8-f7823a7bd218] [fe89e795-9a50-4a64-8279-20a92135f9e8] [33878644-d205-4471-907b-335f95c021be] [b16dcc85-dbf5-4c65-96f1-ce99b1292c15] [0f8fd8aa-5e2e-43f0-bf6c-6ecd2f4071dc] [52f17db3-1c46-4902-abf4-781a44f5e19f] [65559ad7-6a9d-441a-8334-5cbba55922fc] [f5162e70-8254-4111-97e0-131c95cd17d6] [046f59e7-56ea-4c0d-ad20-c0cbaf763b7b] [dfd68dde-ec4b-416c-a6f1-efc490d3354d] [eb0b1fe8-f1e5-4d9f-966f-b84737f04b48] [ccf4ab5d-b934-412b-b42e-5d4b6ae1d219] [70da41a3-1858-4796-a5c0-a4b2ad2f821d] [725a871b-cadf-4dd8-93f1-b79bf185087a] [045b6ef9-28f9-4428-93a6-d0d79cec3a41] [f26c67e2-b8d3-46a8-a3d1-404e484cb235] [cf609f3d-73fa-46a2-a28a-afd10a01a970] [5e53485a-cbd2-4426-9ca6-e832faab9784]",
+                  "created_at": "2026-12-15T10:07:41.031929+00:00",
+                  "thread": {
+                    "thread_id": "19b3f5e8-f7bc-4834-9bed-a17a101be8c5",
+                    "topic_id": "fbfdeea0-5650-4936-81a2-06783b3d8f2b",
+                    "insight_ids": [
+                      "19b3f5e8-f7bc-4834-9bed-a17a101be8c5"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "52938a23-d615-4d39-86c2-7dadeb35c317",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-F&type=items#2"
+                    },
+                    {
+                      "document_id": "b395431c-46b6-4b91-9c29-45937f3f738d",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-199704-S!!PDF-E&type=items#1"
+                    },
+                    {
+                      "document_id": "7ccad933-92bb-4cac-bfcf-de8fd17806a0",
+                      "source_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.90-200005-I!!PDF-S&type=items#2"
+                    },
+                    {
+                      "document_id": "eaed2a0b-21b2-47f2-89a9-47cde4efcfe2",
+                      "source_url": "https://nbtc.go.th/getattachment/Services/academe/ด้านเทคโนโลยี/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื/แนวปฏิบัติทางเทคนิคสำหรับการให้บริการโทรทัศน์ภาคพื้นดินในระบบดิจิตอล-(Technical-Guidelines-for-Digital-Terrestrial-Television-Broadcasting).pdf.aspx#4"
+                    },
+                    {
+                      "document_id": "6795e293-1bd2-4b6f-8909-56628ffc6b3e",
+                      "source_url": "https://broadcast.nbtc.go.th/data/academic/file/610200000001.pdf#4"
+                    },
+                    {
+                      "document_id": "1dbe3ce1-abeb-430a-8de9-4e4703c84cf5",
+                      "source_url": "https://movielabs.com/md/epg/v1.0-DRAFT/EPG_v1.0-DRAFT-Committee%20Discussion%2020260217.pdf#1"
+                    },
+                    {
+                      "document_id": "c0c78adf-0a0e-4157-80c0-20e2be691c74",
+                      "source_url": "https://www.etsi.org/deliver/etsi_en/300700_300799/300707/01.02.01_40/en_300707v010201o.pdf#4"
+                    },
+                    {
+                      "document_id": "f9884f51-5fd4-4cb7-9259-f92f4b79175e",
+                      "source_url": "https://www.movielabs.com/md/epg/EPG_v1.0-DRAFT-20240501.pdf#1"
+                    },
+                    {
+                      "document_id": "2249cba2-6dce-4160-88d6-dc8f74c6f344",
+                      "source_url": "https://www.etsi.org/deliver/etsi_etr/200_299/288/01_60/etr_288e01p.pdf#2"
+                    },
+                    {
+                      "document_id": "39b4478f-723c-4375-b654-04574b8e8d60",
+                      "source_url": "https://movielabs.com/md/epg/EPG_v1.0-DRAFT-20240501.docx#1"
+                    },
+                    {
+                      "document_id": "ce88828b-e452-491e-8e4f-4b27dd3f81ea",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "864d10b2-4579-4b9d-aac0-4353f9fdfc4e",
+                      "source_url": "https://koreascience.kr/article/CFKO200925752344742.pdf#2"
+                    },
+                    {
+                      "document_id": "8413ab04-473b-4624-a7b8-f7823a7bd218",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jje1965/43/2Supplement/43_2Supplement_36/_pdf/-char/ja#1"
+                    },
+                    {
+                      "document_id": "fe89e795-9a50-4a64-8279-20a92135f9e8",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "33878644-d205-4471-907b-335f95c021be",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#3"
+                    },
+                    {
+                      "document_id": "b16dcc85-dbf5-4c65-96f1-ce99b1292c15",
+                      "source_url": "https://www.agf.de/en/services/press/press-release/agf-plattformstudie-2026-i-wie-zuschauer-heute-zu-bewegtbildangeboten-finden-238#1"
+                    },
+                    {
+                      "document_id": "0f8fd8aa-5e2e-43f0-bf6c-6ecd2f4071dc",
+                      "source_url": "https://conference.hcikorea.org/pds/2024/HCI2024%20Proceedings.pdf#276"
+                    },
+                    {
+                      "document_id": "52f17db3-1c46-4902-abf4-781a44f5e19f",
+                      "source_url": "https://www.jstage.jst.go.jp/article/iteac/2012/0/2012_18-1-1/_pdf/-char/ja#1"
+                    },
+                    {
+                      "document_id": "65559ad7-6a9d-441a-8334-5cbba55922fc",
+                      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22098TTU05038086%22.&searchmode=basic#1"
+                    },
+                    {
+                      "document_id": "f5162e70-8254-4111-97e0-131c95cd17d6",
+                      "source_url": "https://www.fujipress.jp/main/wp-content/themes/Fujipress/phyosetsu.php?ppno=JACII000800050012#1"
+                    },
+                    {
+                      "document_id": "046f59e7-56ea-4c0d-ad20-c0cbaf763b7b",
+                      "source_url": "https://www.jstage.jst.go.jp/article/iteac/2012/0/2012_18-1-1/_pdf/-char/ja#1"
+                    },
+                    {
+                      "document_id": "dfd68dde-ec4b-416c-a6f1-efc490d3354d",
+                      "source_url": "https://koreascience.kr/article/CFKO200925752344742.pdf#2"
+                    },
+                    {
+                      "document_id": "eb0b1fe8-f1e5-4d9f-966f-b84737f04b48",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "ccf4ab5d-b934-412b-b42e-5d4b6ae1d219",
+                      "source_url": "https://www.koreascience.kr/article/JAKO200503018468928.pdf#3"
+                    },
+                    {
+                      "document_id": "70da41a3-1858-4796-a5c0-a4b2ad2f821d",
+                      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22098TTU05038086%22.&searchmode=basic#1"
+                    },
+                    {
+                      "document_id": "725a871b-cadf-4dd8-93f1-b79bf185087a",
+                      "source_url": "https://www.koreascience.kr/article/CFKO200625752346088.pdf#2"
+                    },
+                    {
+                      "document_id": "045b6ef9-28f9-4428-93a6-d0d79cec3a41",
+                      "source_url": "https://www.gov.uk/government/publications/future-of-tv-distribution-stakeholder-forum-papers/stakeholder-forum-papers-television-usability-in-the-future-of-tv-experience#2"
+                    },
+                    {
+                      "document_id": "f26c67e2-b8d3-46a8-a3d1-404e484cb235",
+                      "source_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001754284#1"
+                    },
+                    {
+                      "document_id": "cf609f3d-73fa-46a2-a28a-afd10a01a970",
+                      "source_url": "http://koreascience.or.kr/article/CFKO200725752349001.pdf#1"
+                    },
+                    {
+                      "document_id": "5e53485a-cbd2-4426-9ca6-e832faab9784",
+                      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=au=%22%E8%B3%B4%E5%81%89%E6%88%90%22%20and%20ti=%22%E4%BD%BF%E7%94%A8%E8%A7%B8%E6%8E%A7%E6%9D%BF%E4%B9%8B%E9%81%99%E6%8E%A7%E5%99%A8%E6%96%BC%E9%9B%BB%E8%A6%96%E8%9E%A2%E5%B9%95%E5%8A%9F%E8%83%BD%E4%BB%8B%E9%9D%A2%E4%BD%BF%E7%94%A8%E6%80%A7%E8%A9%95%E4%BC%B0%22.&searchmode=basic&searchsymbol=hyLibCore.webpac.search.common_symbol#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "57594ecd-6890-4229-9b42-2df14582992c",
+                "created_topic": {
+                  "id": "57594ecd-6890-4229-9b42-2df14582992c",
+                  "name": "按内容浏览",
+                  "description": "",
+                  "created_at": "2026-12-15T10:07:41.031929+00:00",
+                  "updated_at": "2026-12-15T10:07:41.031929+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "bfcbde50-8754-4ddc-97aa-923733376f8b",
+                  "type": "text",
+                  "title": "按内容浏览",
+                  "content": "结论 · 已有研究出现过用少量导航键配合屏幕菜单按节目类型（genre tree）选择的方案，并在学生与老年群体中做过初步测试；离散控制器在内容选择任务中表现优于连续控制器。\n路线影响 · 该交互方向并非全新空白，存在可借鉴的分类树与菜单设计先例，但样本量小、设备条件各异，不能直接推断在本项目场景下同样有效。\n仍缺 · 缺乏针对目标用户群体与真实节目数据、仅用少量导航键完成内容浏览的系统性验证。\n验证 · 梳理先例中的分类树层级与菜单项数量设计，结合本项目遥控器按键方案设计可测试原型。\n[ce88828b-e452-491e-8e4f-4b27dd3f81ea] [33878644-d205-4471-907b-335f95c021be] [f5162e70-8254-4111-97e0-131c95cd17d6]",
+                  "created_at": "2026-12-15T10:07:41.031929+00:00",
+                  "thread": {
+                    "thread_id": "bfcbde50-8754-4ddc-97aa-923733376f8b",
+                    "topic_id": "57594ecd-6890-4229-9b42-2df14582992c",
+                    "insight_ids": [
+                      "bfcbde50-8754-4ddc-97aa-923733376f8b"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "ce88828b-e452-491e-8e4f-4b27dd3f81ea",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "33878644-d205-4471-907b-335f95c021be",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jssdj/48/4/48_KJ00001647677/_pdf/-char/en#3"
+                    },
+                    {
+                      "document_id": "f5162e70-8254-4111-97e0-131c95cd17d6",
+                      "source_url": "https://www.fujipress.jp/main/wp-content/themes/Fujipress/phyosetsu.php?ppno=JACII000800050012#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 132,
+          "content": "So you don't have to display here, just display on the TV screen.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 672.195,
+          "end_timestamp": 675.056,
+          "duration_seconds": 2.86099999999999,
+          "events": []
+        },
+        {
+          "chunk_index": 134,
+          "content": "Display on the TV screen and just which are remote controlled, we just navigate through the",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 676.096,
+          "end_timestamp": 681.038,
+          "duration_seconds": 4.942000000000007,
+          "events": []
+        },
+        {
+          "chunk_index": 157,
+          "content": "contents or channels so we have both the user can choose which one they want by content or by channel by content or by channel choose by contents or by channels so and then what did we say just now other than this",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 814.051,
+          "end_timestamp": 839.445,
+          "duration_seconds": 25.394000000000005,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "fd923b1b1d4d2b3c8de1a4ff0d5a7df6fcb91cfba0432bd59897dc2e05b9a6dd",
+      "idea_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "idea": "基于屏幕界面与导航键的频道/内容浏览\n在遥控器上仅保留导航按钮和少量按键，将频道与节目列表显示在电视屏幕上供用户浏览选择，而不是在遥控器本身上显示大量数字按钮。\nYeah, we should also optimize the number of... Well, I think that just by using navigation buttons and user interface on the screen, we are able to navigate through the channel program or contents in an easy way.\nSo you don't have to display here, just display on the TV screen.\nDisplay on the TV screen and just which are remote controlled, we just navigate through the\ncontents or channels so we have both the user can choose which one they want by content or by channel by content or by channel choose by contents or by channels so and then what did we say just now other than this"
+    },
+    {
+      "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007a",
+      "title": "随画面变化的自适应灯光功能",
+      "description": "在遥控器中提供一个可选按钮，开启后灯光系统根据电视画面内容自动调整，例如电影出现暗场景时房间灯光随之变化。",
+      "evidence": [
+        {
+          "chunk_index": 139,
+          "content": "Another interesting idea for this would be to have a light adaptation system depending upon the picture.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 718.936,
+          "end_timestamp": 724.779,
+          "duration_seconds": 5.842999999999961,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f2016fd5-f4a9-4724-8e2c-843426f7ad90",
+                "created_topic": {
+                  "id": "f2016fd5-f4a9-4724-8e2c-843426f7ad90",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "updated_at": "2026-12-15T10:08:03.560440+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "bc1bd763-dd46-48f6-af78-270b6b20f190",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本调研评估在遥控器上增加可选按钮、开启后房间灯光随电视画面明暗自动调整这一设想的先例、效果证据与家庭可行性。公开产品显示画面联动调光已有多种成熟路线（内置Ambiance、HDMI同步盒、摄像头/应用采样），但学术研究多聚焦环境光对屏幕的影响，直接测量“画面驱动灯光”对沉浸感与疲劳的用户研究证据零散，且该功能依赖智能灯生态，普及门槛较高。当前为概念探索阶段，尚未明确其定位是概念演示还是真实联动，且是否保留未定，以下判断为条件性综合。\n学术定位 · 学术证据方面，关于环境光与观看体验的研究较多：多项主观评价实验表明，调节屏幕周边及天花板照明可提升“活动性”“评价”等心理感受并维持舒适感；关于动态画面平均亮度变化的主观评价研究提示，亮度急剧变化会引发眩光不适，需限制变化速率；视觉适应模型与被引专利进一步指出，快速明暗切换与高动态范围场景易造成不适或频闪，环境光会改变观看者的视觉适应状态。但上述研究多研究“环境光如何影响屏幕观看”，罕见直接以“房间灯光跟随画面明暗自动调节”为自变量、测量沉浸感/舒适度/疲劳的用户研究，尚缺少负面体验与适用边界的直接实证。公开案例方面，厂商材料显示LG画框电视、三星QLED、东芝REGZA等已通过环境光传感器自动调校屏幕（而非反向控制灯光），属于“感知环境调屏幕”；飞利浦Ambilight、AmbiScape、Hue Sync TV App/HDMI Sync Box/Play Screen Sync及Yeelight、Govee等则实现画面到灯光的联动，其中HDMI盒延迟最低但仅覆盖外部源，摄像头方案覆盖全部源但存在约100毫秒级延迟、受反光影响且对尺寸/曲面有限制，原生应用方案无额外硬件但依赖特定电视与灯具生态。专利方面，CN106878787B描述了依据帧平均亮度与变化速率向灯光控制系统发送调光指令的“跟随画面调光”方法，Roku专利提出以音画监测补偿灯光延迟，均属方法性公开，不等于已普及产品。综合推断：作为参考功能有先例，但面向普通家庭的稳定、低门槛实现仍受生态与延迟约束。\n可行性 · 证据不足。概念价值与先例存在，且大厂已有多条技术路线验证可行；但面向普通家庭的直接用户效果证据（沉浸感、舒适度、疲劳）尚未确认，生态门槛（需智能调光灯、网关或摄像头/同步盒、品牌与源兼容）较高，且遥控器独立按钮会引入用户可预期性、误触发与延迟≥2秒体验等问题。是否保留、定位是概念演示还是真实联动、覆盖何种内容与硬件均未确定，故只能给出条件性判断。\n关键缺口 · 缺少直接测量“画面驱动房间灯光”对沉浸感、舒适度与疲劳影响的用户研究或公开评测。；普通家庭普及依赖智能灯生态与跨源兼容，摄像头/同步盒存在延迟、反光与尺寸限制，原生方案依赖特定品牌。；功能定位（概念演示还是真实联动）、遥控器按钮的开关语意与覆盖内容/硬件尚未明确，影响可行性边界。\n优先路径 · 先明确功能定位与最小范围（是否仅概念演示、是否限定高对比影片场景、是否仅支持特定灯具体系），再决定保留或舍弃。；优先复用已验证的低延迟路线（HDMI同步盒或TV原生应用）做小规模原型，摄像头路线作为兼容补充并记录延迟与反光问题。；设计小样本受试者测试，对比固定灯光与画面联动灯光下的沉浸感、舒适度、疲劳与误触发/用户控制感，作为去留依据。\n[7e6d70e1-c429-4673-8660-c126e1c28548] [c510fe4f-1512-4c85-8846-d8e8f8c318f0] [64446932-4685-4909-ad11-94e91e1b43e5] [cb5f1c94-327f-44f7-a872-c23c9b5a3535] [e735e99f-17f0-4c35-9704-ed4c0a9552c6] [9912c5f0-f149-4181-97b4-a2f506833d3c] [90ac5a2d-36f9-4b89-b4f7-d589e6732661] [5d6e5965-6cee-4ad7-996b-bc452cf1284f] [65466627-4aa6-4b43-b868-2a0f4956f30f] [db824ddf-084c-4512-8134-389b689be4a1] [e2f3e5ca-ec3a-4c68-ae84-04122d81fa51] [7e7587d6-f253-4c23-a8b1-60ef32f1293d] [041b15d9-07e0-4fc3-9b1d-daf98a1e4368] [f573c8e0-715a-40bb-8672-6ee0ae711534] [39498268-6104-42fc-ba00-490773cefeff] [8cb84d59-b192-43ff-bfc3-d8bc7b0cf849] [c34b4abb-3dec-45df-8ab9-0f3dcd557924] [720e28a4-b81d-48bb-bcc3-082235136a96] [883c41aa-486a-4a24-89db-1251a745e9cb] [00362f01-b645-4926-825d-e435b4f53e65] [b27c7f0e-4992-495f-b8cf-1f0885b8f4af] [60b16e9c-807d-4e11-a342-0cd9b2f28563] [a7e2e598-d079-4c8e-b373-2e10ba6b75cf] [c981fcbc-6a7d-475e-8507-43845c1c8d89] [78cc22a3-7db1-40bc-a837-13ea31eec4bb] [4ada918f-60bf-4a50-b6ff-e1f64647886c] [949466e7-49ad-4290-a430-ff3f2944dfc1] [3f09e2f7-b06c-47b3-83e4-11851c781bdb] [6f93129a-3403-4e31-ad8c-401178e25a5b] [6adc5be2-779f-45bf-8be0-9cbf86050ef7] [1e7bceda-7cb7-43d7-a453-157299d969ab] [97a217a3-d7b8-4dd4-bd36-5a221198e4e7] [9ddd9ea6-516d-464c-bd0b-0a15d0017c31] [76d580c2-174a-4f3c-adeb-aa9c90743320] [f1e24b6d-e388-4dc2-a41d-f8fd63e3ed5a] [8a831ebd-cfcf-4d61-96b9-7330ed95768b] [021174c9-e0cc-4d0a-b889-733787120443] [9d3aea8b-bf91-45ff-b48a-d6c0c30c151e] [07fdd6cb-e728-44bf-a525-1a0e42cd71eb] [e190e537-5feb-45db-a3cf-c195747fb7dd]",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "thread": {
+                    "thread_id": "bc1bd763-dd46-48f6-af78-270b6b20f190",
+                    "topic_id": "f2016fd5-f4a9-4724-8e2c-843426f7ad90",
+                    "insight_ids": [
+                      "bc1bd763-dd46-48f6-af78-270b6b20f190"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "7e6d70e1-c429-4673-8660-c126e1c28548",
+                      "source_url": "https://www.tandfonline.com/doi/pdf/10.1080/15980316.2023.2206026?__cf_chl_tk=E70sn5y89O0CCz3vuQU6Ns0aIGRt1se1wmob5.LeZoQ-1779145736-1.0.1.1-hYArHz9yvp9GO0vgFKF84VY0eNF5rOTDI9Fq7I34ifU&_x_output_type_b6db407c4_=embedded_pdf#2"
+                    },
+                    {
+                      "document_id": "c510fe4f-1512-4c85-8846-d8e8f8c318f0",
+                      "source_url": "https://patentimages.storage.googleapis.com/99/6a/ed/9efecfe5ad83f8/US20200105226A1.pdf#2"
+                    },
+                    {
+                      "document_id": "64446932-4685-4909-ad11-94e91e1b43e5",
+                      "source_url": "https://www.jstage.jst.go.jp/article/itej/64/1/64_1_42/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "cb5f1c94-327f-44f7-a872-c23c9b5a3535",
+                      "source_url": "https://ko.global.ieice.org/en_transactions/Keyword/keyword=display%20device#1"
+                    },
+                    {
+                      "document_id": "e735e99f-17f0-4c35-9704-ed4c0a9552c6",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_80/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "9912c5f0-f149-4181-97b4-a2f506833d3c",
+                      "source_url": "https://patentimages.storage.googleapis.com/d9/c0/b1/2b50ffacaa8b6a/US11211030.pdf#3"
+                    },
+                    {
+                      "document_id": "90ac5a2d-36f9-4b89-b4f7-d589e6732661",
+                      "source_url": "https://patentimages.storage.googleapis.com/54/15/0e/48211c088d3d7a/CN110958738B.pdf#3"
+                    },
+                    {
+                      "document_id": "5d6e5965-6cee-4ad7-996b-bc452cf1284f",
+                      "source_url": "https://patents.google.com/patent/US12293498B2/en#2"
+                    },
+                    {
+                      "document_id": "65466627-4aa6-4b43-b868-2a0f4956f30f",
+                      "source_url": "https://ko.global.ieice.org/en_transactions/Author/a_name=Keita%20HIRAI#1"
+                    },
+                    {
+                      "document_id": "db824ddf-084c-4512-8134-389b689be4a1",
+                      "source_url": "https://patents.google.com/patent/US12300193B2/en#2"
+                    },
+                    {
+                      "document_id": "e2f3e5ca-ec3a-4c68-ae84-04122d81fa51",
+                      "source_url": "https://acc.philips-hue.com/en-us/explore-hue/blog/sync-with-tv#1"
+                    },
+                    {
+                      "document_id": "7e7587d6-f253-4c23-a8b1-60ef32f1293d",
+                      "source_url": "https://eureka.patsnap.com/patent/CN122421133A#1"
+                    },
+                    {
+                      "document_id": "041b15d9-07e0-4fc3-9b1d-daf98a1e4368",
+                      "source_url": "https://m-en.yna.co.kr/view/RPR20250516007400353#1"
+                    },
+                    {
+                      "document_id": "f573c8e0-715a-40bb-8672-6ee0ae711534",
+                      "source_url": "https://www.lydogbillede.dk/nyheter/smart-home/ifa-2026-nyt-hue-kamera-synkroniserer-lyset-bag-tvet-med-netflix/#1"
+                    },
+                    {
+                      "document_id": "39498268-6104-42fc-ba00-490773cefeff",
+                      "source_url": "https://www.freepatentsonline.com/y2024/0155174.html#3"
+                    },
+                    {
+                      "document_id": "8cb84d59-b192-43ff-bfc3-d8bc7b0cf849",
+                      "source_url": "https://www.xatakahome.com/televisores/teles-samsung-tendran-su-propio-ambilight-asi-funciona-sistema-yeelight-camaras-suscripcion#1"
+                    },
+                    {
+                      "document_id": "c34b4abb-3dec-45df-8ab9-0f3dcd557924",
+                      "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-28082-4_24#1"
+                    },
+                    {
+                      "document_id": "720e28a4-b81d-48bb-bcc3-082235136a96",
+                      "source_url": "https://www.afdigitale.it/philips-hue-porta-lambilight-su-qualsiasi-tv-arriva-play-screen-sync-con-videocamera-e-ia/#1"
+                    },
+                    {
+                      "document_id": "883c41aa-486a-4a24-89db-1251a745e9cb",
+                      "source_url": "https://www.philips.it/c-e/guida-all-acquisto-della-tv/tv-101/intelligenza-artificiale-nelle-tv-ambilight#1"
+                    },
+                    {
+                      "document_id": "00362f01-b645-4926-825d-e435b4f53e65",
+                      "source_url": "https://skleprtv.philips/pl/blog/16#cookies-settings#1"
+                    },
+                    {
+                      "document_id": "b27c7f0e-4992-495f-b8cf-1f0885b8f4af",
+                      "source_url": "https://finance.sina.com.cn/roll/2025-12-30/doc-inhepxiq7234533.shtml#1"
+                    },
+                    {
+                      "document_id": "60b16e9c-807d-4e11-a342-0cd9b2f28563",
+                      "source_url": "https://baike.baidu.com/item/REGZA%20Intelligence/67551134?bst=1796952631.d79c27400a7fc73f#1"
+                    },
+                    {
+                      "document_id": "a7e2e598-d079-4c8e-b373-2e10ba6b75cf",
+                      "source_url": "https://www.samsung.com/hk/support/tv-audio-video/how-to-use-the-intelligent-mode-of-samsung-qled-tvs/?srsltid=AfmBOor9_F_Ieui50cai_rdvVjDxJCHCS1DbHQRXXZohYI6Smbgn7HKt#1"
+                    },
+                    {
+                      "document_id": "c981fcbc-6a7d-475e-8507-43845c1c8d89",
+                      "source_url": "https://toshibatv.com.cn/product-detail/6353.html#1"
+                    },
+                    {
+                      "document_id": "78cc22a3-7db1-40bc-a837-13ea31eec4bb",
+                      "source_url": "https://timesofindia.indiatimes.com/technology/tv-television/lg-to-launch-art-inspired-gallery-tv-lineup-on-ces-2026-all-details/articleshow/126257980.cms?utm_source=chatgpt.com#1"
+                    },
+                    {
+                      "document_id": "4ada918f-60bf-4a50-b6ff-e1f64647886c",
+                      "source_url": "https://www.samsung.com/latin/support/tv-audio-video/how-to-use-the-intelligent-mode-of-samsung-qled-tvs/#1"
+                    },
+                    {
+                      "document_id": "949466e7-49ad-4290-a430-ff3f2944dfc1",
+                      "source_url": "https://www.samsung.com//de/support/tv-audio-video/smart-tv-intelligenter-modus/#1"
+                    },
+                    {
+                      "document_id": "3f09e2f7-b06c-47b3-83e4-11851c781bdb",
+                      "source_url": "https://www.popularmechanics.com/technology/gear/a71434763/dolby-vision-2-explained/#follow#1"
+                    },
+                    {
+                      "document_id": "6f93129a-3403-4e31-ad8c-401178e25a5b",
+                      "source_url": "https://patentimages.storage.googleapis.com/e4/67/b4/00635b87c19e07/CN106878787B.pdf#3"
+                    },
+                    {
+                      "document_id": "6adc5be2-779f-45bf-8be0-9cbf86050ef7",
+                      "source_url": "https://www.philips.sk/c-e/sprievodca-nakupom-televizora/tv-101/ai-v-televizoroch-ambilight#1"
+                    },
+                    {
+                      "document_id": "1e7bceda-7cb7-43d7-a453-157299d969ab",
+                      "source_url": "https://tech.yahoo.com/home/articles/philips-hue-founder-bigger-ambitions-103123349.html#1"
+                    },
+                    {
+                      "document_id": "97a217a3-d7b8-4dd4-bd36-5a221198e4e7",
+                      "source_url": "https://survey.cu-market.com.cn/yjywz/scdy3/48013.html#1"
+                    },
+                    {
+                      "document_id": "9ddd9ea6-516d-464c-bd0b-0a15d0017c31",
+                      "source_url": "https://post.smzdm.com/p/axkv3ek4/#1"
+                    },
+                    {
+                      "document_id": "76d580c2-174a-4f3c-adeb-aa9c90743320",
+                      "source_url": "https://www.giga.de/tech/philips-hue-diese-tipps-sollten-einsteiger-vor-dem-kauf-beachten--01M3VQ8J42TN3PMAE5AQ1PVTE6#1"
+                    },
+                    {
+                      "document_id": "f1e24b6d-e388-4dc2-a41d-f8fd63e3ed5a",
+                      "source_url": "https://www.shfund.net/tech/3724.html#1"
+                    },
+                    {
+                      "document_id": "8a831ebd-cfcf-4d61-96b9-7330ed95768b",
+                      "source_url": "https://www.tink.de/blog/philips-ambiscape-das-neue-ambilight-fuer-deinen-ganzen-raum/#1"
+                    },
+                    {
+                      "document_id": "021174c9-e0cc-4d0a-b889-733787120443",
+                      "source_url": "https://www.hyccpc360.com/industryFreeDetail/29379.html#1"
+                    },
+                    {
+                      "document_id": "9d3aea8b-bf91-45ff-b48a-d6c0c30c151e",
+                      "source_url": "https://m.toutiao.com/article/7628715115713413682/?upstream_biz=VolcEngine&upstream_biz=toutiao_pc#1"
+                    },
+                    {
+                      "document_id": "07fdd6cb-e728-44bf-a525-1a0e42cd71eb",
+                      "source_url": "https://www.hyccpc360.com/industryNewsDetail/28809.html#1"
+                    },
+                    {
+                      "document_id": "e190e537-5feb-45db-a3cf-c195747fb7dd",
+                      "source_url": "https://tlbssj.com/wiki/villa-smart-home/villa-smart-lighting-vs-ordinary-light-difference.html#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "ed5d726e-23c7-42fd-a37b-645fd73d0d61",
+                "created_topic": {
+                  "id": "ed5d726e-23c7-42fd-a37b-645fd73d0d61",
+                  "name": "跟随画面调光",
+                  "description": "",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "updated_at": "2026-12-15T10:08:03.560440+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "12cf6c5c-c3e3-4e0c-9f8f-59873f52fa86",
+                  "type": "text",
+                  "title": "跟随画面调光",
+                  "content": "结论 · 公开产品确有先例，但多为传感器调屏幕而非画面驱动灯光；画面到灯光联动主要见于Ambilight/AmbiScape、Hue Sync与Yeelight等生态方案。\n路线影响 · 说明“画面联动调光”并非空白，但直接以房间灯光随画面变化的消费级产品仍以氛围灯生态为主，遥控器独立按钮模式少见。\n仍缺 · 缺少对消费级产品用户反馈与使用限制的系统梳理，尤其是误触发、延迟与关闭率。\n验证 · 整理现有产品的用户评价与限制条件，区分“传感器调屏幕”与“画面调灯光”两类先例。\n[b27c7f0e-4992-495f-b8cf-1f0885b8f4af] [60b16e9c-807d-4e11-a342-0cd9b2f28563] [a7e2e598-d079-4c8e-b373-2e10ba6b75cf] [6adc5be2-779f-45bf-8be0-9cbf86050ef7]",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "thread": {
+                    "thread_id": "12cf6c5c-c3e3-4e0c-9f8f-59873f52fa86",
+                    "topic_id": "ed5d726e-23c7-42fd-a37b-645fd73d0d61",
+                    "insight_ids": [
+                      "12cf6c5c-c3e3-4e0c-9f8f-59873f52fa86"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "b27c7f0e-4992-495f-b8cf-1f0885b8f4af",
+                      "source_url": "https://finance.sina.com.cn/roll/2025-12-30/doc-inhepxiq7234533.shtml#1"
+                    },
+                    {
+                      "document_id": "60b16e9c-807d-4e11-a342-0cd9b2f28563",
+                      "source_url": "https://baike.baidu.com/item/REGZA%20Intelligence/67551134?bst=1796952631.d79c27400a7fc73f#1"
+                    },
+                    {
+                      "document_id": "a7e2e598-d079-4c8e-b373-2e10ba6b75cf",
+                      "source_url": "https://www.samsung.com/hk/support/tv-audio-video/how-to-use-the-intelligent-mode-of-samsung-qled-tvs/?srsltid=AfmBOor9_F_Ieui50cai_rdvVjDxJCHCS1DbHQRXXZohYI6Smbgn7HKt#1"
+                    },
+                    {
+                      "document_id": "6adc5be2-779f-45bf-8be0-9cbf86050ef7",
+                      "source_url": "https://www.philips.sk/c-e/sprievodca-nakupom-televizora/tv-101/ai-v-televizoroch-ambilight#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "7e876dc8-db19-4317-9008-e7154e5926da",
+                "created_topic": {
+                  "id": "7e876dc8-db19-4317-9008-e7154e5926da",
+                  "name": "跟随画面调光",
+                  "description": "",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "updated_at": "2026-12-15T10:08:03.560440+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "e410da8a-b82f-4e5f-97a0-72915eac32f7",
+                  "type": "text",
+                  "title": "跟随画面调光",
+                  "content": "结论 · 家庭环境可行性受采集方式、延迟与反光约束：HDMI同步延迟最低但仅覆盖外部源，摄像头方案覆盖全源但约100毫秒延迟且受反光影响，原生应用依赖特定电视。\n路线影响 · 一般家庭难以零改造获得稳定联动，且遥控器按钮的开启/关闭语意需与源切换、反光等现实条件匹配。\n仍缺 · 尚不清楚普通家庭的硬件现状与对约100毫秒级延迟的感知阈值。\n验证 · 以最小原型验证不同采集路线的端到端延迟与抗反光表现，并界定支持的屏幕与内容范围。\n[e2f3e5ca-ec3a-4c68-ae84-04122d81fa51] [7e7587d6-f253-4c23-a8b1-60ef32f1293d] [f573c8e0-715a-40bb-8672-6ee0ae711534] [39498268-6104-42fc-ba00-490773cefeff] [720e28a4-b81d-48bb-bcc3-082235136a96]",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "thread": {
+                    "thread_id": "e410da8a-b82f-4e5f-97a0-72915eac32f7",
+                    "topic_id": "7e876dc8-db19-4317-9008-e7154e5926da",
+                    "insight_ids": [
+                      "e410da8a-b82f-4e5f-97a0-72915eac32f7"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "e2f3e5ca-ec3a-4c68-ae84-04122d81fa51",
+                      "source_url": "https://acc.philips-hue.com/en-us/explore-hue/blog/sync-with-tv#1"
+                    },
+                    {
+                      "document_id": "7e7587d6-f253-4c23-a8b1-60ef32f1293d",
+                      "source_url": "https://eureka.patsnap.com/patent/CN122421133A#1"
+                    },
+                    {
+                      "document_id": "f573c8e0-715a-40bb-8672-6ee0ae711534",
+                      "source_url": "https://www.lydogbillede.dk/nyheter/smart-home/ifa-2026-nyt-hue-kamera-synkroniserer-lyset-bag-tvet-med-netflix/#1"
+                    },
+                    {
+                      "document_id": "39498268-6104-42fc-ba00-490773cefeff",
+                      "source_url": "https://www.freepatentsonline.com/y2024/0155174.html#3"
+                    },
+                    {
+                      "document_id": "720e28a4-b81d-48bb-bcc3-082235136a96",
+                      "source_url": "https://www.afdigitale.it/philips-hue-porta-lambilight-su-qualsiasi-tv-arriva-play-screen-sync-con-videocamera-e-ia/#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 141,
+          "content": "So, I mean, if you're watching a movie and suddenly there's a dark, some dark scene, the lights that have themself, the lighting in the room changes.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 726.785,
+          "end_timestamp": 736.408,
+          "duration_seconds": 9.623000000000047,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "dcc79b83-59e3-4152-9c4c-d88a6adb6366",
+                "created_topic": {
+                  "id": "dcc79b83-59e3-4152-9c4c-d88a6adb6366",
+                  "name": "跟随画面调光",
+                  "description": "",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "updated_at": "2026-12-15T10:08:03.560440+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "478976db-835c-41c3-b060-743be7f92d04",
+                  "type": "text",
+                  "title": "跟随画面调光",
+                  "content": "结论 · 环境光与观看体验的主观评价研究支持调光可提升评价与舒适，但直接研究“画面驱动灯光”对沉浸感与疲劳的证据零散。\n路线影响 · “提升沉浸感”的预期价值尚缺直接实证，且快速明暗切换存在不适与疲劳风险。\n仍缺 · 缺少以画面驱动房间灯光为自变量、测量沉浸感/舒适度/疲劳的用户实验。\n验证 · 设计小样本对照实验，比较固定灯光与画面联动灯光在强度变化场景下的主观与生理指标。\n[7e6d70e1-c429-4673-8660-c126e1c28548] [64446932-4685-4909-ad11-94e91e1b43e5] [cb5f1c94-327f-44f7-a872-c23c9b5a3535] [e735e99f-17f0-4c35-9704-ed4c0a9552c6] [5d6e5965-6cee-4ad7-996b-bc452cf1284f]",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "thread": {
+                    "thread_id": "478976db-835c-41c3-b060-743be7f92d04",
+                    "topic_id": "dcc79b83-59e3-4152-9c4c-d88a6adb6366",
+                    "insight_ids": [
+                      "478976db-835c-41c3-b060-743be7f92d04"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "7e6d70e1-c429-4673-8660-c126e1c28548",
+                      "source_url": "https://www.tandfonline.com/doi/pdf/10.1080/15980316.2023.2206026?__cf_chl_tk=E70sn5y89O0CCz3vuQU6Ns0aIGRt1se1wmob5.LeZoQ-1779145736-1.0.1.1-hYArHz9yvp9GO0vgFKF84VY0eNF5rOTDI9Fq7I34ifU&_x_output_type_b6db407c4_=embedded_pdf#2"
+                    },
+                    {
+                      "document_id": "64446932-4685-4909-ad11-94e91e1b43e5",
+                      "source_url": "https://www.jstage.jst.go.jp/article/itej/64/1/64_1_42/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "cb5f1c94-327f-44f7-a872-c23c9b5a3535",
+                      "source_url": "https://ko.global.ieice.org/en_transactions/Keyword/keyword=display%20device#1"
+                    },
+                    {
+                      "document_id": "e735e99f-17f0-4c35-9704-ed4c0a9552c6",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jergo/44spl/0/44spl_0_80/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "5d6e5965-6cee-4ad7-996b-bc452cf1284f",
+                      "source_url": "https://patents.google.com/patent/US12293498B2/en#2"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "bb6e5a8a-8fcb-49e9-bc14-310b5bad3507",
+                "created_topic": {
+                  "id": "bb6e5a8a-8fcb-49e9-bc14-310b5bad3507",
+                  "name": "跟随画面调光",
+                  "description": "",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "updated_at": "2026-12-15T10:08:03.560440+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "c6602a2d-40b0-4b90-a889-51127c81b090",
+                  "type": "text",
+                  "title": "跟随画面调光",
+                  "content": "结论 · 画面联动灯光依赖智能灯生态，普及门槛高：需桥接器、智能灯/灯带或同步设备，跨生态兼容与安装调试体验是主要门槛。\n路线影响 · 该功能难以作为“通用遥控器按钮”普遍适用，更接近特定生态内的可选氛围功能。\n仍缺 · 缺少对目标用户现有灯具与生态的假设确认，无法判断功能覆盖面。\n验证 · 确认目标用户是否具备可调光智能灯及桥接条件，再决定按钮是生态内选项还是概念演示。\n[1e7bceda-7cb7-43d7-a453-157299d969ab] [97a217a3-d7b8-4dd4-bd36-5a221198e4e7] [9ddd9ea6-516d-464c-bd0b-0a15d0017c31] [76d580c2-174a-4f3c-adeb-aa9c90743320] [021174c9-e0cc-4d0a-b889-733787120443]",
+                  "created_at": "2026-12-15T10:08:03.560440+00:00",
+                  "thread": {
+                    "thread_id": "c6602a2d-40b0-4b90-a889-51127c81b090",
+                    "topic_id": "bb6e5a8a-8fcb-49e9-bc14-310b5bad3507",
+                    "insight_ids": [
+                      "c6602a2d-40b0-4b90-a889-51127c81b090"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "1e7bceda-7cb7-43d7-a453-157299d969ab",
+                      "source_url": "https://tech.yahoo.com/home/articles/philips-hue-founder-bigger-ambitions-103123349.html#1"
+                    },
+                    {
+                      "document_id": "97a217a3-d7b8-4dd4-bd36-5a221198e4e7",
+                      "source_url": "https://survey.cu-market.com.cn/yjywz/scdy3/48013.html#1"
+                    },
+                    {
+                      "document_id": "9ddd9ea6-516d-464c-bd0b-0a15d0017c31",
+                      "source_url": "https://post.smzdm.com/p/axkv3ek4/#1"
+                    },
+                    {
+                      "document_id": "76d580c2-174a-4f3c-adeb-aa9c90743320",
+                      "source_url": "https://www.giga.de/tech/philips-hue-diese-tipps-sollten-einsteiger-vor-dem-kauf-beachten--01M3VQ8J42TN3PMAE5AQ1PVTE6#1"
+                    },
+                    {
+                      "document_id": "021174c9-e0cc-4d0a-b889-733787120443",
+                      "source_url": "https://www.hyccpc360.com/industryFreeDetail/29379.html#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 143,
+          "content": "I mean, you have an option in the remote control.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 738.668,
+          "end_timestamp": 740.549,
+          "duration_seconds": 1.8809999999999718,
+          "events": []
+        },
+        {
+          "chunk_index": 144,
+          "content": "If you want to have that option, you press that button in the remote.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 740.569,
+          "end_timestamp": 744.31,
+          "duration_seconds": 3.7409999999999854,
+          "events": []
+        },
+        {
+          "chunk_index": 146,
+          "content": "Do you want to have a conceptual remote control there or you just want to put the function in?",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 745.13,
+          "end_timestamp": 749.371,
+          "duration_seconds": 4.2409999999999854,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "fd923b1b1d4d2b3c8de1a4ff0d5a7df6fcb91cfba0432bd59897dc2e05b9a6dd",
+      "idea_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "idea": "随画面变化的自适应灯光功能\n在遥控器中提供一个可选按钮，开启后灯光系统根据电视画面内容自动调整，例如电影出现暗场景时房间灯光随之变化。\nAnother interesting idea for this would be to have a light adaptation system depending upon the picture.\nSo, I mean, if you're watching a movie and suddenly there's a dark, some dark scene, the lights that have themself, the lighting in the room changes.\nI mean, you have an option in the remote control.\nIf you want to have that option, you press that button in the remote.\nDo you want to have a conceptual remote control there or you just want to put the function in?"
+    },
+    {
+      "card_id": "IS1007b-I01",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007b",
+      "title": "双芯片无线红外遥控器架构",
+      "description": "使用电池供电，两个可编程芯片分别承担软件功能逻辑和红外通信，FPGA负责生成发送数据，实现无线控制电视。",
+      "evidence": [
+        {
+          "content": "Then uh I will try with the technical team to to build a prototype and to see uh with uh h how this little box would uh look look like . And how an and we can uh start troubleshooting first uh com communication problems or things like that . And when we are ready with this first prototype I I think we can add some software functionalities on a programmable chip like browsing by content or um things like that . Okay so can you go down uh",
+          "speaker": "C",
+          "start_timestamp": 206.89,
+          "end_timestamp": 242.07,
+          "duration_seconds": 35.18000000000001,
+          "events": [],
+          "segment_id": "IS1007b.sync.474",
+          "chunk_index": 40
+        },
+        {
+          "content": "So , wha what I think for now is we don't want to have a remote control w which is wired so uh I think we u we can use a battery for the . Then two programmable chips for both software functionalities and communication . And the communication with the T_V_ set is uh made through uh infrared communication",
+          "speaker": "C",
+          "start_timestamp": 243.04,
+          "end_timestamp": 271.2,
+          "duration_seconds": 28.159999999999997,
+          "events": [],
+          "segment_id": "IS1007b.sync.476",
+          "chunk_index": 41
+        },
+        {
+          "content": "So uh this is the the schema of the o of the future uh remote controls so uh you can you can see the components , uh battery and uh the two chips goes to the infrared uh connection to the T_V_ set .",
+          "speaker": "C",
+          "start_timestamp": 274.31,
+          "end_timestamp": 294.0,
+          "duration_seconds": 19.689999999999998,
+          "events": [],
+          "segment_id": "IS1007b.sync.478",
+          "chunk_index": 42
+        },
+        {
+          "content": "The one on top is for the um well the functionali the functionalities and the the th red um sorry the green one is is to well , putting things together , um f transform the data into uh qu into the format to to uh to communicate with the T_V_ set .",
+          "speaker": "C",
+          "start_timestamp": 296.24,
+          "end_timestamp": 317.48,
+          "duration_seconds": 21.24000000000001,
+          "events": [],
+          "segment_id": "IS1007b.sync.480",
+          "chunk_index": 47
+        },
+        {
+          "content": "And , that's it . I think we should use a F_P_G_A_ for for the functionalities which is easy to to t",
+          "speaker": "C",
+          "start_timestamp": 319.06,
+          "end_timestamp": 328.82,
+          "duration_seconds": 9.759999999999991,
+          "events": [],
+          "segment_id": "IS1007b.sync.482",
+          "chunk_index": 52
+        },
+        {
+          "content": "No . Well , th the F_P_G_A_ will produce the the data to send .",
+          "speaker": "C",
+          "start_timestamp": 359.35,
+          "end_timestamp": 364.18,
+          "duration_seconds": 4.829999999999984,
+          "events": [],
+          "segment_id": "IS1007b.sync.488",
+          "chunk_index": 65
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "IS1007b-I01",
+      "idea": "双芯片无线红外遥控器架构\n使用电池供电，两个可编程芯片分别承担软件功能逻辑和红外通信，FPGA负责生成发送数据，实现无线控制电视。\nThen uh I will try with the technical team to to build a prototype and to see uh with uh h how this little box would uh look look like . And how an and we can uh start troubleshooting first uh com communication problems or things like that . And when we are ready with this first prototype I I think we can add some software functionalities on a programmable chip like browsing by content or um things like that . Okay so can you go down uh\nSo , wha what I think for now is we don't want to have a remote control w which is wired so uh I think we u we can use a battery for the . Then two programmable chips for both software functionalities and communication . And the communication with the T_V_ set is uh made through uh infrared communication\nSo uh this is the the schema of the o of the future uh remote controls so uh you can you can see the components , uh battery and uh the two chips goes to the infrared uh connection to the T_V_ set .\nThe one on top is for the um well the functionali the functionalities and the the th red um sorry the green one is is to well , putting things together , um f transform the data into uh qu into the format to to uh to communicate with the T_V_ set .\nAnd , that's it . I think we should use a F_P_G_A_ for for the functionalities which is easy to to t\nNo . Well , th the F_P_G_A_ will produce the the data to send ."
+    },
+    {
+      "card_id": "IS1007b-I02",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007b",
+      "title": "带充电座的充电电池方案",
+      "description": "在遥控器内嵌入电池，不使用时可放在小型充电器上充电，避免频繁更换电池。",
+      "evidence": [
+        {
+          "content": "Mm . You can put it on the charger when uh you when you don't need to use it .",
+          "speaker": "B",
+          "start_timestamp": 408.5,
+          "end_timestamp": 411.91,
+          "duration_seconds": 3.410000000000025,
+          "events": [],
+          "segment_id": "IS1007b.sync.265",
+          "chunk_index": 80
+        },
+        {
+          "content": "It's a good idea .",
+          "speaker": "C",
+          "start_timestamp": 412.7,
+          "end_timestamp": 413.63,
+          "duration_seconds": 0.9300000000000068,
+          "events": [],
+          "segment_id": "IS1007b.sync.498",
+          "chunk_index": 82
+        },
+        {
+          "content": "Yeah , that's right . Having a charger rather than putting the battery cells always . People don't like it to have to buy the batteries when they run out . We just make a small charger and put it",
+          "speaker": "D",
+          "start_timestamp": 413.6,
+          "end_timestamp": 426.14,
+          "duration_seconds": 12.539999999999964,
+          "events": [],
+          "segment_id": "IS1007b.sync.657",
+          "chunk_index": 83
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "IS1007b-I02",
+      "idea": "带充电座的充电电池方案\n在遥控器内嵌入电池，不使用时可放在小型充电器上充电，避免频繁更换电池。\nMm . You can put it on the charger when uh you when you don't need to use it .\nIt's a good idea .\nYeah , that's right . Having a charger rather than putting the battery cells always . People don't like it to have to buy the batteries when they run out . We just make a small charger and put it"
+    },
+    {
+      "card_id": "IS1007b-I03",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007b",
+      "title": "极简按钮与电视屏幕导航结合的交互设计",
+      "description": "仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。",
+      "evidence": [
+        {
+          "content": "Yeah , yeah , yeah . Ours is a bit uh different . So these are two example . One is from the other one is from , yeah , uh engineering centr yeah . This is the most competing prototypes I've found . But then uh loo but then I found if you look at you see on the left one there are too many buttons",
+          "speaker": "B",
+          "start_timestamp": 550.8,
+          "end_timestamp": 576.33,
+          "duration_seconds": 25.530000000000086,
+          "events": [],
+          "segment_id": "IS1007b.sync.301",
+          "chunk_index": 119
+        },
+        {
+          "content": "Yeah . O on the right I tried to play with the problem is that uh if I have hundred channels I have uh I have to choo press the other button to choose the hundred channels and I have to compose the number so it's very lousy . So you so you move to the next the next one .",
+          "speaker": "B",
+          "start_timestamp": 578.11,
+          "end_timestamp": 596.4,
+          "duration_seconds": 18.289999999999964,
+          "events": [],
+          "segment_id": "IS1007b.sync.303",
+          "chunk_index": 122
+        },
+        {
+          "content": "Yeah , so I talk about the problem . And then I I look at the user manual they are a hundred pages thick , so we don't want that . So I propose the easy to use uh prototype . You can navigate on T_V_ screen and we can the user's preference and we need to have the T_V_ connected to internet so we end in order to access the T_V_ programmes by X_M_L_ and we need some to do some preprocessing . From the technical aspect , the processing should be done on the T_V_ set than on the on the remote controller , right ? And then we the speech recognition as uh Harry says we may just put in we may K_I_V_ .",
+          "speaker": "B",
+          "start_timestamp": 597.83,
+          "end_timestamp": 641.15,
+          "duration_seconds": 43.319999999999936,
+          "events": [],
+          "segment_id": "IS1007b.sync.305",
+          "chunk_index": 126
+        },
+        {
+          "content": "N yeah , that's all . The next one ? So I come up with a simple design , just keep the v navigation buttons .",
+          "speaker": "B",
+          "start_timestamp": 695.46,
+          "end_timestamp": 705.57,
+          "duration_seconds": 10.110000000000014,
+          "events": [],
+          "segment_id": "IS1007b.sync.323",
+          "chunk_index": 151
+        },
+        {
+          "content": "Yes , that's a good idea , I think . We d we don't we we don't need really much buttons to i if we have a screen to navigate on on the T_V_ so uh",
+          "speaker": "C",
+          "start_timestamp": 702.07,
+          "end_timestamp": 711.28,
+          "duration_seconds": 9.209999999999923,
+          "events": [],
+          "segment_id": "IS1007b.sync.540",
+          "chunk_index": 152
+        },
+        {
+          "content": "Well , f four five buttons , it's sufficient . It's easy to build ,",
+          "speaker": "C",
+          "start_timestamp": 712.28,
+          "end_timestamp": 718.42,
+          "duration_seconds": 6.139999999999986,
+          "events": [],
+          "segment_id": "IS1007b.sync.542",
+          "chunk_index": 156
+        },
+        {
+          "content": "Oh , but you have a catch there , um assume that um if you want to go to if you are watching channel two and if you want to go to channel ninety nine , then .",
+          "speaker": "D",
+          "start_timestamp": 726.45,
+          "end_timestamp": 737.4,
+          "duration_seconds": 10.949999999999932,
+          "events": [],
+          "segment_id": "IS1007b.sync.677",
+          "chunk_index": 163
+        },
+        {
+          "content": "Well , then y you you go to the main menu and uh you have uh go to channel and then uh you can",
+          "speaker": "C",
+          "start_timestamp": 737.11,
+          "end_timestamp": 745.01,
+          "duration_seconds": 7.899999999999977,
+          "events": [],
+          "segment_id": "IS1007b.sync.546",
+          "chunk_index": 164
+        },
+        {
+          "content": "Mm . No , because you choose by channel , so you choose by T_V_ program so you don't have hundred channels to choose from .",
+          "speaker": "B",
+          "start_timestamp": 743.5,
+          "end_timestamp": 751.75,
+          "duration_seconds": 8.25,
+          "events": [],
+          "segment_id": "IS1007b.sync.343",
+          "chunk_index": 166
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "IS1007b-I03",
+      "idea": "极简按钮与电视屏幕导航结合的交互设计\n仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。\nYeah , yeah , yeah . Ours is a bit uh different . So these are two example . One is from the other one is from , yeah , uh engineering centr yeah . This is the most competing prototypes I've found . But then uh loo but then I found if you look at you see on the left one there are too many buttons\nYeah . O on the right I tried to play with the problem is that uh if I have hundred channels I have uh I have to choo press the other button to choose the hundred channels and I have to compose the number so it's very lousy . So you so you move to the next the next one .\nYeah , so I talk about the problem . And then I I look at the user manual they are a hundred pages thick , so we don't want that . So I propose the easy to use uh prototype . You can navigate on T_V_ screen and we can the user's preference and we need to have the T_V_ connected to internet so we end in order to access the T_V_ programmes by X_M_L_ and we need some to do some preprocessing . From the technical aspect , the processing should be done on the T_V_ set than on the on the remote controller , right ? And then we the speech recognition as uh Harry says we may just put in we may K_I_V_ .\nN yeah , that's all . The next one ? So I come up with a simple design , just keep the v navigation buttons .\nYes , that's a good idea , I think . We d we don't we we don't need really much buttons to i if we have a screen to navigate on on the T_V_ so uh\nWell , f four five buttons , it's sufficient . It's easy to build ,\nOh , but you have a catch there , um assume that um if you want to go to if you are watching channel two and if you want to go to channel ninety nine , then .\nWell , then y you you go to the main menu and uh you have uh go to channel and then uh you can\nMm . No , because you choose by channel , so you choose by T_V_ program so you don't have hundred channels to choose from ."
+    },
+    {
+      "card_id": "IS1007b-I04",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007b",
+      "title": "有限词汇语音识别控制",
+      "description": "在遥控器中集成麦克风，采用类似手机有限词汇的语音识别（如数字、音量、亮度等命令），用于选择频道或调节设置，而不增加大量按钮。",
+      "evidence": [
+        {
+          "content": "I- mm . But I think if you to recognise numbers it's a well-studied problem . I if you just recognise uh numbers is a limited you have limited vocabulary",
+          "speaker": "B",
+          "start_timestamp": 902.12,
+          "end_timestamp": 914.44,
+          "duration_seconds": 12.32000000000005,
+          "events": [],
+          "segment_id": "IS1007b.sync.371",
+          "chunk_index": 204
+        },
+        {
+          "content": "Oh we can put an limited vocabulary as in the mobile phones . We just have the",
+          "speaker": "D",
+          "start_timestamp": 913.58,
+          "end_timestamp": 918.64,
+          "duration_seconds": 5.059999999999945,
+          "events": [],
+          "segment_id": "IS1007b.sync.705",
+          "chunk_index": 205
+        },
+        {
+          "content": "And this can allow to choose the the program , for instance without uh adding uh buttons",
+          "speaker": "C",
+          "start_timestamp": 919.1,
+          "end_timestamp": 924.61,
+          "duration_seconds": 5.509999999999991,
+          "events": [],
+          "segment_id": "IS1007b.sync.574",
+          "chunk_index": 207
+        },
+        {
+          "content": "Yeah , s s speech is a important extra feature I think",
+          "speaker": "C",
+          "start_timestamp": 971.2,
+          "end_timestamp": 975.19,
+          "duration_seconds": 3.990000000000009,
+          "events": [],
+          "segment_id": "IS1007b.sync.582",
+          "chunk_index": 229
+        },
+        {
+          "content": "I mean , for a lazy guys they could say nine and the nine channel comes . Or they say movie name or I don't go for movie names but only for the numbers on the channel , or volume up , volume down , brightness , contrast .",
+          "speaker": "D",
+          "start_timestamp": 979.98,
+          "end_timestamp": 993.31,
+          "duration_seconds": 13.329999999999927,
+          "events": [],
+          "segment_id": "IS1007b.sync.721",
+          "chunk_index": 236
+        },
+        {
+          "content": "Well , we are we we just have to find a mean how to to add a m a a a microphone or uh well yes a microphone into the the remote control , so",
+          "speaker": "C",
+          "start_timestamp": 1002.36,
+          "end_timestamp": 1014.61,
+          "duration_seconds": 12.25,
+          "events": [],
+          "segment_id": "IS1007b.sync.588",
+          "chunk_index": 242
+        },
+        {
+          "content": "If it's necessary can you can do that . We can integrate small microphone in the remote so it's not really a problem .",
+          "speaker": "A",
+          "start_timestamp": 1020.69,
+          "end_timestamp": 1029.24,
+          "duration_seconds": 8.549999999999955,
+          "events": [],
+          "segment_id": "IS1007b.sync.152",
+          "chunk_index": 247
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "IS1007b-I04",
+      "idea": "有限词汇语音识别控制\n在遥控器中集成麦克风，采用类似手机有限词汇的语音识别（如数字、音量、亮度等命令），用于选择频道或调节设置，而不增加大量按钮。\nI- mm . But I think if you to recognise numbers it's a well-studied problem . I if you just recognise uh numbers is a limited you have limited vocabulary\nOh we can put an limited vocabulary as in the mobile phones . We just have the\nAnd this can allow to choose the the program , for instance without uh adding uh buttons\nYeah , s s speech is a important extra feature I think\nI mean , for a lazy guys they could say nine and the nine channel comes . Or they say movie name or I don't go for movie names but only for the numbers on the channel , or volume up , volume down , brightness , contrast .\nWell , we are we we just have to find a mean how to to add a m a a a microphone or uh well yes a microphone into the the remote control , so\nIf it's necessary can you can do that . We can integrate small microphone in the remote so it's not really a problem ."
+    },
+    {
+      "card_id": "IS1007b-I05",
+      "series_id": "IS1007",
+      "meeting_id": "IS1007b",
+      "title": "应对未来联网电视的遥控器可扩展设计",
+      "description": "设计遥控器时考虑未来电视可接入互联网的场景，预留简便添加互联网访问功能的方式，但不当前实现该功能。",
+      "evidence": [
+        {
+          "content": "Well , so maybe we we can j we can already think uh about a way to to access the internet via the television .",
+          "speaker": "C",
+          "start_timestamp": 1174.88,
+          "end_timestamp": 1184.05,
+          "duration_seconds": 9.169999999999845,
+          "events": [],
+          "segment_id": "IS1007b.sync.610",
+          "chunk_index": 288
+        },
+        {
+          "content": "Yeah , but uh we can think that in a few years there will be T_V_ set that can access the internet .",
+          "speaker": "C",
+          "start_timestamp": 1190.9,
+          "end_timestamp": 1196.98,
+          "duration_seconds": 6.079999999999927,
+          "events": [],
+          "segment_id": "IS1007b.sync.614",
+          "chunk_index": 292
+        },
+        {
+          "content": "Yeah , to desi well , not not to implement it , but to well , to find a way to to add to add this functionality in a yeah , in an in an easy manner , if is possible .",
+          "speaker": "C",
+          "start_timestamp": 1224.38,
+          "end_timestamp": 1237.51,
+          "duration_seconds": 13.129999999999882,
+          "events": [],
+          "segment_id": "IS1007b.sync.620",
+          "chunk_index": 301
+        },
+        {
+          "content": "Yeah . Because all the T_V_ sets will be digital , right . All the programmes , everything will be in digital than analog . Th the system will change and we have to anticipate for those change .",
+          "speaker": "B",
+          "start_timestamp": 1237.3,
+          "end_timestamp": 1248.53,
+          "duration_seconds": 11.230000000000018,
+          "events": [],
+          "segment_id": "IS1007b.sync.449",
+          "chunk_index": 305
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "IS1007b-I05",
+      "idea": "应对未来联网电视的遥控器可扩展设计\n设计遥控器时考虑未来电视可接入互联网的场景，预留简便添加互联网访问功能的方式，但不当前实现该功能。\nWell , so maybe we we can j we can already think uh about a way to to access the internet via the television .\nYeah , but uh we can think that in a few years there will be T_V_ set that can access the internet .\nYeah , to desi well , not not to implement it , but to well , to find a way to to add to add this functionality in a yeah , in an in an easy manner , if is possible .\nYeah . Because all the T_V_ sets will be digital , right . All the programmes , everything will be in digital than analog . Th the system will change and we have to anticipate for those change ."
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "relation": "method_transfer",
+      "base_weight": 0.55,
+      "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "relation": "dependency",
+      "base_weight": 0.8,
+      "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "target_id": "IS1007b-I01",
+      "relation": "dependency",
+      "base_weight": 0.7,
+      "reason": "按节目内容分类检索需要遥控器具备可编程软件功能与无线红外通信能力，后者正是双芯片架构拟预留的功能扩展前提。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "双芯片架构提出后续在可编程芯片上增加按内容浏览等软件功能，其功能方向与具体实现依赖该内容分类检索方案，而非单纯主题相近。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "relation": "refinement",
+      "base_weight": 0.8,
+      "reason": "I03将I01的按节目分类检索与少量分类按钮方案具体化为极简导航按钮加电视屏幕菜单的整体交互原型，并补充了XML获取、电视端预处理和语音识别等实现细节。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "target_id": "IS1007b-I03",
+      "relation": "dependency",
+      "base_weight": 0.7,
+      "reason": "I01的按节目内容分类检索方案依赖I03所说的电视节目XML获取、预处理以及少按钮屏幕导航交互设计才能落地验证。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+      "target_id": "IS1007b-I04",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "按内容分类检索节目需要先解决节目数据的获取与分类，而语音接口是在该检索/选择框架上的可选输入方式，前者是后者的前提。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "IS1007b-I03",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "语音识别接口可替代或补充少量导航按钮，目标卡提出用电视屏幕菜单减少按钮，二者共同细化简化遥控操作的具体方案。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "relation": "method_transfer",
+      "base_weight": 0.65,
+      "reason": "目标卡提出将语音识别放在电视端而非遥控器，可直接迁移到源卡讨论的语音选台与节目检索接口中作为实现方式。"
+    },
+    {
+      "source_id": "IS1007b-I04",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "relation": "refinement",
+      "base_weight": 0.86,
+      "reason": "前者将后者的语音选台接口与削减按钮目标细化为遥控器端有限词汇识别，限定为频道数字与音量亮度等命令，是可落地的方案收敛。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "IS1007b-I04",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "后者依赖遥控器集成麦克风并识别有限命令的前提，若集成不可行则其方案不成立；该可行性问题正对应前者提出但未决的遥控器过薄难容语音接口之忧。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "IS1007b-I05",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "语音识别选台若依赖电视端接入互联网/联网能力，则其待验证的硬件与部署方案以该遥控器预留互联网访问扩展为前提。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "relation": "dependency",
+      "base_weight": 0.65,
+      "reason": "双芯片遥控器架构计划后续在可编程芯片上增加按内容浏览等软件功能，因此该功能讨论以I03提出的屏上频道/内容浏览方式为功能前提。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "target_id": "IS1007b-I03",
+      "relation": "refinement",
+      "base_weight": 0.9,
+      "reason": "target将source的屏幕界面+导航键浏览思路细化为约4-5个按键、按内容/节目分类导航并在电视端预处理的具体方案。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "relation": "refinement",
+      "base_weight": 0.75,
+      "reason": "source在按键数量和电视端处理上更具体，target补充了仅保留导航按钮、屏幕菜单选择内容/频道的通用交互框架作为基础。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "target_id": "IS1007b-I04",
+      "relation": "refinement",
+      "base_weight": 0.62,
+      "reason": "在屏幕界面用导航键浏览选台的基础上，进一步用有限词汇语音识别完成频道选择，减少遥控器按键。"
+    },
+    {
+      "source_id": "IS1007b-I04",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "relation": "dependency",
+      "base_weight": 0.58,
+      "reason": "语音识别只负责触发选择，仍需以屏幕界面展示的频道/节目列表作为可浏览和选择的对象。"
+    },
+    {
+      "source_id": "IS1007b-I05",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "relation": "dependency",
+      "base_weight": 0.6,
+      "reason": "为未来联网电视预留互联网访问功能的前提，是当前已采用屏幕界面与导航键的浏览设计，否则无法平滑扩展联网入口。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "target_id": "IS1007b-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "自适应灯光功能的实现需要遥控器将画面内容信息通过红外链路发送给灯光系统，而该双芯片无线红外遥控器架构正是其前提。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "双芯片架构中可由FPGA/软件芯片生成画面内容数据，为自适应灯光功能提供具体实现载体。"
+    },
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "target_id": "IS1007b-I03",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "自适应灯光需要在遥控器上提供可选按钮，其按钮布局与操作方式以极简按钮加屏幕导航的遥控交互设计为前提。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+      "relation": "refinement",
+      "base_weight": 0.6,
+      "reason": "极简按钮设计针对按钮过多和频道输入繁琐问题，而将灯光调节做成遥控器上少数可选按钮之一，正是该减按钮方案的细化应用。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "IS1007b-I02",
+      "relation": "dependency",
+      "base_weight": 0.72,
+      "reason": "该双芯片无线遥控器架构明确依赖电池供电，因此其原型可行性需以充电电池方案为前提。"
+    },
+    {
+      "source_id": "IS1007b-I02",
+      "target_id": "IS1007b-I01",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "充电座方案为遥控器内嵌电池提供了具体补能方式，细化并支撑该无线遥控器架构的电池使用场景。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "IS1007b-I01",
+      "relation": "dependency",
+      "base_weight": 0.62,
+      "reason": "极简按钮方案依赖电视端联网与预处理来支持内容分类导航，而双芯片遥控器架构正是承载该交互的硬件前提。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "IS1007b-I03",
+      "relation": "refinement",
+      "base_weight": 0.58,
+      "reason": "双芯片架构中软件功能芯片的界面逻辑可具体采用少量导航按钮加电视屏幕菜单的交互方案。"
+    },
+    {
+      "source_id": "IS1007b-I01",
+      "target_id": "IS1007b-I05",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "双芯片架构中软件功能可编程芯片的选型与扩展空间，需以I05提出的“为未来互联网功能预留简便添加方式”作为设计前提。"
+    },
+    {
+      "source_id": "IS1007b-I05",
+      "target_id": "IS1007b-I01",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "I05只提出预留互联网扩展能力的方向，I01进一步给出以独立可编程功能芯片承载软件功能的具体架构，是对前者实现路径的细化。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "IS1007b-I04",
+      "relation": "refinement",
+      "base_weight": 0.62,
+      "reason": "I03 的极简按钮+屏幕导航方案在直接选择特定频道时仍可能需多步，I04 的有限词汇语音识别作为补充输入方式细化其极简控制目标。"
+    },
+    {
+      "source_id": "IS1007b-I04",
+      "target_id": "IS1007b-I03",
+      "relation": "dependency",
+      "base_weight": 0.58,
+      "reason": "I04 语音识别减少按钮的可行性以 I03 的极简按钮与屏幕导航为交互前提，需配合屏幕菜单分类避免大量频道数字选择。"
+    },
+    {
+      "source_id": "IS1007b-I03",
+      "target_id": "IS1007b-I05",
+      "relation": "dependency",
+      "base_weight": 0.75,
+      "reason": "I03的极简遥控器方案依赖电视具备联网与屏幕菜单能力，I05正是为其预留联网功能提供前提与可扩展设计。"
+    },
+    {
+      "source_id": "IS1007b-I05",
+      "target_id": "IS1007b-I03",
+      "relation": "refinement",
+      "base_weight": 0.6,
+      "reason": "I03给出了联网电视下四到五个按钮加屏幕分类导航的具体交互方案，可作为I05“预留简便添加互联网功能”这一设想的细化实例。"
+    }
+  ],
+  "events": [
+    {
+      "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+      "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+      "evidence": [
+        {
+          "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "chunk_index": 229,
+          "quote": "Yeah , s s speech is a important extra feature I think"
+        },
+        {
+          "card_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "chunk_index": 207,
+          "quote": "And this can allow to choose the the program , for instance without uh adding uh buttons"
+        }
+      ],
+      "card_ids": [
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+      ],
+      "reason": "后续把语音识别作为“重要额外功能”讨论其可行性及有限词表，并明确说它能选择节目而不必增加按钮，与保留少量导航按钮的方案直接联系。",
+      "meeting_id": "IS1007b"
+    }
+  ],
+  "history_meetings": [
+    "IS1007a",
+    "IS1007b"
+  ]
+}

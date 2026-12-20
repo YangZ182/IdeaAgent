@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.06] C: satellite video D_V_D_ audio Um so that's a bit of competition there So I mean maybe it's better not to try and compete with that sort of thing and just to market it as a completely different um like different viewpoint as",
+    "[1005.96] B: Yeah",
+    "[1006.08] C: a kind of",
+    "[1006.45] B: yeah",
+    "[1006.80] C: finding your lost control rather than trying to compete with the functions Um the scroll buttons as you've already mentioned um there's examples of those but they don't look as sleek as other models And there's no real advantage and because it impacts on other",
+    "[1025.00] B: On the price",
+    "[1025.34] C: on the materials",
+    "[1025.60] B: yeah",
+    "[1026.00] C: and the price it's not great",
+    "[1028.06] A: So",
+    "[1028.29] C: Um",
+    "[1028.36] A: you were saying the scroll buttons",
+    "[1030.39] C: Yeah Th there was a specialist type of remote that we could think about um There was children's remote where um they just had a very limited range of buttons and they were b uh bright and colourful and um you you could program them so that they could only look at certain channels",
+    "[1048.93] B: 'Kay",
+    "[1049.15] A: Mm-hmm",
+    "[1049.99] C: Um but I don't know if that's really in our field But",
+    "[1052.36] B: I",
+    "[1052.39] C: that's",
+    "[1052.43] B: guess",
+    "[1052.63] C: something",
+    "[1052.66] B: I guess",
+    "[1052.87] C: that's",
+    "[1052.94] B: we're going",
+    "[1053.10] C: out there",
+    "[1053.30] B: for the biggest market maybe not but Was it was it specified that we went for the biggest",
+    "[1059.16] A: Well we're to go for the international market rather than a local market but that",
+    "[1062.76] C: Hmm",
+    "[1062.94] A: that wouldn't necessarily preclude The one thing that you can often do with products is you can uh make small modifications So you have your basic model which you would sell at whatever and then you could have additional features in you know like"
+  ],
+  "chunks": [
+    "query: [990.06] C: satellite video D_V_D_ audio Um so that's a bit of competition there So I mean maybe it's better not to try and compete with that sort of thing and just to market it as a completely different um like different viewpoint as\n[1005.96] B: Yeah\n[1006.08] C: a kind of\n[1006.45] B: yeah\n[1006.80] C: finding your lost control rather than trying to compete with the functions Um the scroll buttons as you've already mentioned um there's examples of those but they don't look as sleek as other models And there's no real advantage and because it impacts on other\n[1025.00] B: On the price\n[1025.34] C: on the materials\n[1025.60] B: yeah\n[1026.00] C: and the price it's not great\n[1028.06] A: So\n[1028.29] C: Um\n[1028.36] A: you were saying the scroll buttons\n[1030.39] C: Yeah Th there was a specialist type of remote that we could think about um There was children's remote where um they just had a very limited range of buttons and they were b uh bright and colourful and um you you could program them so that they could only look at certain channels\n[1048.93] B: 'Kay\n[1049.15] A: Mm-hmm\n[1049.99] C: Um but I don't know if that's really in our field But\n[1052.36] B: I\n[1052.39] C: that's\n[1052.43] B: guess\n[1052.63] C: something\n[1052.66] B: I guess\n[1052.87] C: that's\n[1052.94] B: we're going\n[1053.10] C: out there\n[1053.30] B: for the biggest market maybe not but Was it was it specified that we went for the biggest\n[1059.16] A: Well we're to go for the international market rather than a local market but that\n[1062.76] C: Hmm",
+    "query: [1062.94] A: that wouldn't necessarily preclude The one thing that you can often do with products is you can uh make small modifications So you have your basic model which you would sell at whatever and then you could have additional features in you know like"
+  ]
+}

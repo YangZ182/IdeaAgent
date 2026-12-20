@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.12] A: two modes basic mode where um the joystick's uh left right left right for channels up down for volume um and the uh uh and the menu mode for uh further functions Um now the reason I was particularly interested in using rubber for this is that if we're going to have a highly ergonomic design um it needs to be ergonomic for left or right handed people Um",
+    "[836.67] B: Can I",
+    "[836.83] A: so you",
+    "[836.96] B: just jump in slightly there",
+    "[838.53] A: Mm-hmm",
+    "[838.75] B: That would suggest the double curved design's probably going to be most appropriate then",
+    "[842.64] A: Yes absolutely",
+    "[843.83] B: okay",
+    "[844.29] A: Um basi basically what I basically what the what be having um I would say the the whole thing articulated at two points so that if you if you're handing it from a lef uh left or right handed user you can adjust it so that the um the L_C_ the L_C_D_ and the uh The joystick would be in the right place And",
+    "[872.41] B: Mm",
+    "[873.02] A: also this is a rather nicer de uh design gimmick that the the um you know the whole thing you know it should have sort of organic feel to it that it should be you know soft to touch and can be moved around all nice Um",
+    "[889.65] B: Okay",
+    "[889.91] A: okay",
+    "[890.17] B: Um",
+    "[890.32] A: on to",
+    "[891.38] B: yeah",
+    "[891.57] A: on to the next uh to the next slide",
+    "[894.93] B: Just to let you know we'll probably be quite tight for time as well",
+    "[898.02] A: Okay",
+    "[898.24] B: because I think you've probably got a lot you'd like"
+  ],
+  "chunks": [
+    "query: [810.12] A: two modes basic mode where um the joystick's uh left right left right for channels up down for volume um and the uh uh and the menu mode for uh further functions Um now the reason I was particularly interested in using rubber for this is that if we're going to have a highly ergonomic design um it needs to be ergonomic for left or right handed people Um\n[836.67] B: Can I\n[836.83] A: so you\n[836.96] B: just jump in slightly there\n[838.53] A: Mm-hmm\n[838.75] B: That would suggest the double curved design's probably going to be most appropriate then\n[842.64] A: Yes absolutely\n[843.83] B: okay\n[844.29] A: Um basi basically what I basically what the what be having um I would say the the whole thing articulated at two points so that if you if you're handing it from a lef uh left or right handed user you can adjust it so that the um the L_C_ the L_C_D_ and the uh The joystick would be in the right place And\n[872.41] B: Mm\n[873.02] A: also this is a rather nicer de uh design gimmick that the the um you know the whole thing you know it should have sort of organic feel to it that it should be you know soft to touch and can be moved around all nice Um\n[889.65] B: Okay\n[889.91] A: okay\n[890.17] B: Um\n[890.32] A: on to\n[891.38] B: yeah\n[891.57] A: on to the next uh to the next slide\n[894.93] B: Just to let you know we'll probably be quite tight for time as well\n[898.02] A: Okay\n[898.24] B: because I think you've probably got a lot you'd like"
+  ]
+}

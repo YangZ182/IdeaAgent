@@ -1,0 +1,2101 @@
+{
+  "cards": [
+    {
+      "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010a",
+      "title": "大按钮、少按钮的操作易用性设计",
+      "description": "采用较大按键并减少按钮总数，避免大量小按钮造成用户不知道每个按钮功能的问题，以提升遥控器操作的易用性。",
+      "evidence": [
+        {
+          "chunk_index": 65,
+          "content": "Big one, they are not easy to use.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 595.792,
+          "end_timestamp": 600.215,
+          "duration_seconds": 4.423000000000002,
+          "events": []
+        },
+        {
+          "chunk_index": 68,
+          "content": "And big buttons, that's easier to use.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 610.984,
+          "end_timestamp": 615.208,
+          "duration_seconds": 4.223999999999933,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "6befd7b7-3691-4483-8a36-27f05adf1b90",
+                "created_topic": {
+                  "id": "6befd7b7-3691-4483-8a36-27f05adf1b90",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "updated_at": "2026-12-16T01:13:23.714898+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "5d88ec37-2580-4dc1-80b3-451ebc21d851",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本调研拟验证大按钮少按钮设计能否提升电视遥控器的可理解性与操作成功率，并梳理公开产品中的按钮集合定义与设备兼容范围。现有学术证据和产品案例总体支持该方向对老年及认知障碍用户的益处，但按钮数量存在最优区间而非越少越好，多设备兼容与少按钮之间存在需权衡的约束。\n学术定位 · 学术研究方面，一项针对30名有视觉或精细动作障碍老年人的对照试验显示，大按钮、大字符、高对比度且仅15键的原型遥控器错误最少且满意度最高，近四分之三受访者偏好更少功能与更大按钮；日本2005年试制少按钮遥控器的SD法评估在“使いやすさ”主成分上优于市售遥控器，且高齡者评价更高，提示初期学习更容易；韩国高齡者任务测试将按钮过多、过小、间距过窄列为主要操作困难。但存在明确适用边界：一项49人虚拟控制台实验发现操作时间在约18个按钮时最短，按钮过少会因同一按钮承担多义操作而增加物理负荷；2025年一项7人智能电视遥控器实验显示离散控制器在内容选择任务上优于连续控制器，且少按钮多功能的组合仍带来使用不适；另有研究指出按钮形状与尺寸对老年人直觉使用的效应依赖既有经验，按钮过小则操作时间与错误率上升。产品案例方面，厂商材料与电商用户评价显示，Flipper、TabTime、エルパIRC-202T等大按钮少按钮遥控器主要面向电视与有线机顶盒基础功能，通过隐藏数字键盘或可屏蔽按键来降低误操作，用户评价普遍肯定其易用性，但亦有反馈指出无法兼容新型WiFi机顶盒、缺少选择键、频道切换定位异常以及学习模式反复失败等问题；One For All、SofaBaton等通用遥控器则通过模式切换、宏与应用配置覆盖多设备，兼容性更广但按钮更密集。综合判断：大按钮对老年及认知障碍用户的益处证据较一致，少按钮的收益集中于降低初期认知负荷与误操作，但“越少越好”不成立，需与功能覆盖和兼容性共同权衡。以上产品结论主要来自厂商材料与用户自述，属于弱证据，需与学术实验区分。\n可行性 · 有条件可行：核心机制有学术实验与大量产品案例支持，概念价值明确；但按钮数量的最优区间、目标用户（普通老年人、认知障碍者或照护者）及兼容设备范围尚未确定，且现有产品先例显示多设备兼容与极简按钮集合存在真实冲突，需在功能定义阶段设定明确约束后再评估。\n关键缺口 · 缺少针对本方向目标用户（如老年或认知障碍者）的按钮数量—操作成功率曲线证据，最优按钮数尚未确定；多设备兼容范围与极简按钮集合的权衡缺少可量化的取舍依据；缺少新型网络机顶盒、智能电视等非红外设备的兼容先例与失败模式分析\n优先路径 · 先确定目标用户与核心使用场景，再据此界定最小按钮集合；以学术实验中的按钮数量与错误率关系为基准，设定按钮数量上下限而非一味减少；优先验证主流红外电视与机顶盒兼容性，并明确排除或降级处理新型网络设备\n[4c475198-cff1-4da9-b6ec-bda82fce7ab5] [cc8a1d46-24fb-4bd4-887a-38bcfa7d46f0] [34b7cbb1-b210-4292-8950-e136a86146dd] [606817f6-5fdb-416f-8f36-6ff28a1a9020] [515eae56-a155-4e79-bd89-d128e4aa24bd] [c7e8b66c-700b-47fc-8d08-ecdd2949d3a5] [3ab81a9d-dd9e-4312-a7d6-9ef532f171bd] [ef4fd6bf-dbb0-4110-bc6c-a8496c1a21a9] [fc3d56c6-ebfc-4222-acb5-43104984b885] [8c0f9bd5-ec3a-4061-a69a-5227d2b9f093] [efc61e9a-91e9-4fb3-95c6-195600013078] [d377e867-d6bf-4002-88c3-8d4a967fee8b] [fe135dac-5ff4-4d62-8326-f557b176ef79] [96ac8ab9-0fe0-48b7-8f75-b104877dc4b3] [6e70ee0a-4b51-41ce-9664-8efe3bca8703] [b3736efa-5129-4a92-8625-037f49f036cf] [e202904f-a440-435b-a4e8-d2de4c6b2a2d] [7c761aef-9925-4f99-b166-71f92cd36f61] [cd7c7173-69f9-46fd-baf9-156d190c5df6] [87fbea9b-e3ae-462a-886f-317e17af3456]",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "thread": {
+                    "thread_id": "5d88ec37-2580-4dc1-80b3-451ebc21d851",
+                    "topic_id": "6befd7b7-3691-4483-8a36-27f05adf1b90",
+                    "insight_ids": [
+                      "5d88ec37-2580-4dc1-80b3-451ebc21d851"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4c475198-cff1-4da9-b6ec-bda82fce7ab5",
+                      "source_url": "http://koreascience.kr/article/CFKO200625752347157.pdf#2"
+                    },
+                    {
+                      "document_id": "cc8a1d46-24fb-4bd4-887a-38bcfa7d46f0",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "34b7cbb1-b210-4292-8950-e136a86146dd",
+                      "source_url": "https://zenodo.org/records/4284658/files/The%20use%20of%20TV%20remote%20control%20by%20older%20adults.pdf?download=1#1"
+                    },
+                    {
+                      "document_id": "606817f6-5fdb-416f-8f36-6ff28a1a9020",
+                      "source_url": "https://www.koreascience.kr/article/JAKO200503018468928.pdf#3"
+                    },
+                    {
+                      "document_id": "515eae56-a155-4e79-bd89-d128e4aa24bd",
+                      "source_url": "https://link.springer.com/chapter/10.1007/978-3-030-50732-9_18?fromPaywallRec=false#1"
+                    },
+                    {
+                      "document_id": "c7e8b66c-700b-47fc-8d08-ecdd2949d3a5",
+                      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10150741/#1"
+                    },
+                    {
+                      "document_id": "3ab81a9d-dd9e-4312-a7d6-9ef532f171bd",
+                      "source_url": "https://www.jstage.jst.go.jp/article/iteac/2005/0/2005__21-6-1_/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "ef4fd6bf-dbb0-4110-bc6c-a8496c1a21a9",
+                      "source_url": "https://www.jstage.jst.go.jp/article/ieejeiss/129/10/129_10_1853/_article/-char/en#1"
+                    },
+                    {
+                      "document_id": "fc3d56c6-ebfc-4222-acb5-43104984b885",
+                      "source_url": "https://sage.cnpereading.com/doi/10.1177/10648046221117906#1"
+                    },
+                    {
+                      "document_id": "8c0f9bd5-ec3a-4061-a69a-5227d2b9f093",
+                      "source_url": "https://www.koreascience.kr/article/JAKO200503018468928.pdf#4"
+                    },
+                    {
+                      "document_id": "efc61e9a-91e9-4fb3-95c6-195600013078",
+                      "source_url": "https://www.amazon.ca/Flipper-Button-Universal-Remote-Seniors/dp/B0CR5S1BCN/ref=pd_bxgy_thbs_d_sccl_2/132-2358572-1072025?content-id=amzn1.sym.3fbca0d1-1458-4bd6-b996-3b17cfc4a1ee&pd_rd_w=2GaY9&th=1#2"
+                    },
+                    {
+                      "document_id": "d377e867-d6bf-4002-88c3-8d4a967fee8b",
+                      "source_url": "https://www.amazon.ca/Flipper-Button-Universal-Remote-Seniors/dp/B0CR5S1BCN/ref=pd_bxgy_d_sccl_2/145-2900918-1855708?content-id=amzn1.sym.3fbca0d1-1458-4bd6-b996-3b17cfc4a1ee&pd_rd_w=f0dlq#2"
+                    },
+                    {
+                      "document_id": "fe135dac-5ff4-4d62-8326-f557b176ef79",
+                      "source_url": "https://www.amazon.ca/Flipper-Button-Universal-Remote-Seniors/dp/B0CR5S1BCN/ref=sr_1_19?dib=eyJ2IjoiMSJ9.2izuSOL7qvPaj0M3Y2NncnKocT7OROI4pkSLzrxKa43oJJiYRBTp7sLFvGfyLSsH6RAdklTaoLsIBdoBWCXLWGkblpp2pAsOhJuic9m7TMUZhpqa4VKDXURxWJKqUGuZGbGVHJqI9En7nxevhE34TrrOvZgVB_v9C7MANaILqpyed833GyoTbg3Xkrp6K7d_UNwf8zTAPVZUzFKhexQjPELlJfZezX073sgZU-tcjLIae4GMY-iEpDwBoAdAMV8pD842mIArYy2Z_yxK9oG1o_trB7pzSfviEauYgz73Q2w.LWamXzcMg9X5-Q9EWPsLfMP2x-Lva4LeOcMTNWwK13c&dib_tag=se&qid=1775853188&refinements=p_36%3A12035762011&rnid=12035759011&s=electronics&sr=1-19#2"
+                    },
+                    {
+                      "document_id": "96ac8ab9-0fe0-48b7-8f75-b104877dc4b3",
+                      "source_url": "https://www.amazon.co.uk/dp/B01NA9M3V4?tag=pricecheccouk-21&linkCode=ogi&th=1&psc=1#2"
+                    },
+                    {
+                      "document_id": "6e70ee0a-4b51-41ce-9664-8efe3bca8703",
+                      "source_url": "https://www.amazon.com.au/dp/B0DX7174CQ/#productFactsDesktopExpander#2"
+                    },
+                    {
+                      "document_id": "b3736efa-5129-4a92-8625-037f49f036cf",
+                      "source_url": "https://www.amazon.com/-/zh_TW/Flipper-197644951420-%E5%A4%A7%E6%8C%89%E9%88%95%E9%9B%BB%E8%A6%96%E9%81%99%E6%8E%A7%E5%99%A8-%E8%80%81%E5%B9%B4%E7%99%A1%E5%91%86%E7%97%87-%E8%BC%95%E9%AC%86%E5%AE%89%E8%A3%9D/dp/B0CR5S1BCN/ref=pd_bxgy_thbs_d_sccl_1/136-2347171-4395040?pd_rd_w=l12e4&content-id=amzn1.sym.9bef5913-5870-4504-8883-3ba89d7f8e39&pf_rd_p=9bef5913-5870-4504-8883-3ba89d7f8e39&pf_rd_r=QDA3WST5GX89F1Z3DDZ8&pd_rd_wg=55G9C&pd_rd_r=7767ea06-1fa5-45b4-bf6d-85f8c36fdbd7&pd_rd_i=B0CR5S1BCN&psc=1#2"
+                    },
+                    {
+                      "document_id": "e202904f-a440-435b-a4e8-d2de4c6b2a2d",
+                      "source_url": "https://website-g7g.amazon.co.uk/TabTime-Big-Button-Remote-Control-Silver/product-reviews/B09KNP38R6/ref=cm_cr_arp_d_viewpnt_lft?ie=UTF8&filterByStar=positive&reviewerType=all_reviews#1"
+                    },
+                    {
+                      "document_id": "7c761aef-9925-4f99-b166-71f92cd36f61",
+                      "source_url": "https://www.woot.com/review/B084XXXNVK?offerid=229d443e-6dae-4daf-937c-099aeeeb366b&itemid=5a665168-03ef-43b6-886c-650d6ddf5578&filter=3&isVerified=false&page=1&sort=0#1"
+                    },
+                    {
+                      "document_id": "cd7c7173-69f9-46fd-baf9-156d190c5df6",
+                      "source_url": "https://www.amazon.co.uk/gp/aw/d/B01NA9M3V4/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=9c8a25beb3fb8ebcfaec3ee932cab565&hsa_cr_id=0&sr=1-1-undefined&ref_=sbx_be_dp_arbies_lsi4d_asin_0_bkgd&pd_rd_w=IyKmo&content-id=amzn1.sym.4ed71d98-f336-4ee8-ab89-222c57b7c51d&pf_rd_p=4ed71d98-f336-4ee8-ab89-222c57b7c51d&pf_rd_r=5JDGYNGR4JSW8M684953&pd_rd_wg=hoe0k&pd_rd_r=24b1383d-2bb8-49f9-8947-970db6c966f2&th=1#2"
+                    },
+                    {
+                      "document_id": "87fbea9b-e3ae-462a-886f-317e17af3456",
+                      "source_url": "https://store.shopping.yahoo.co.jp/dentendo/4901087207879.html?sc_i=shopping-pc-web-list-item-rsltlst-title#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "730f3e76-fe0f-4855-8e3e-b4da4a42b394",
+                "created_topic": {
+                  "id": "730f3e76-fe0f-4855-8e3e-b4da4a42b394",
+                  "name": "大按钮少按钮路线",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "updated_at": "2026-12-16T01:13:23.714898+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "862684ae-331c-434a-a1c9-369df94763c2",
+                  "type": "text",
+                  "title": "大按钮少按钮路线",
+                  "content": "结论 · 多项学术实验支持大按钮少按钮对老年及认知障碍用户降低错误率与提升满意度，但按钮过少会增加同一按钮的多义操作负荷，约18键时操作时间最短。\n路线影响 · 决定该方向是否成立以及按钮数量的设计约束，避免把“越少越好”当作前提。\n仍缺 · 尚缺针对拟议目标用户的按钮数量—成功率曲线，以及连续与离散控制任务适配的边界证据。\n验证 · 确定目标用户后，引用按钮数量与错误率关系设定按钮数量上下限，并补充小样本任务测试验证。\n[cc8a1d46-24fb-4bd4-887a-38bcfa7d46f0] [c7e8b66c-700b-47fc-8d08-ecdd2949d3a5] [3ab81a9d-dd9e-4312-a7d6-9ef532f171bd] [ef4fd6bf-dbb0-4110-bc6c-a8496c1a21a9]",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "thread": {
+                    "thread_id": "862684ae-331c-434a-a1c9-369df94763c2",
+                    "topic_id": "730f3e76-fe0f-4855-8e3e-b4da4a42b394",
+                    "insight_ids": [
+                      "862684ae-331c-434a-a1c9-369df94763c2"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "cc8a1d46-24fb-4bd4-887a-38bcfa7d46f0",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "c7e8b66c-700b-47fc-8d08-ecdd2949d3a5",
+                      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10150741/#1"
+                    },
+                    {
+                      "document_id": "3ab81a9d-dd9e-4312-a7d6-9ef532f171bd",
+                      "source_url": "https://www.jstage.jst.go.jp/article/iteac/2005/0/2005__21-6-1_/_pdf/-char/en#1"
+                    },
+                    {
+                      "document_id": "ef4fd6bf-dbb0-4110-bc6c-a8496c1a21a9",
+                      "source_url": "https://www.jstage.jst.go.jp/article/ieejeiss/129/10/129_10_1853/_article/-char/en#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "9d94ca98-e5d2-4714-8c7f-20fea1331bf4",
+                "created_topic": {
+                  "id": "9d94ca98-e5d2-4714-8c7f-20fea1331bf4",
+                  "name": "大按钮少按钮路线",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "updated_at": "2026-12-16T01:13:23.714898+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "e1f6d27d-b1f2-4d0d-9fb3-56070d626bbd",
+                  "type": "text",
+                  "title": "大按钮少按钮路线",
+                  "content": "结论 · Flipper、TabTime、エルパIRC-202T等产品以电视与机顶盒基础功能定义按钮集合，用户评价肯定易用性，但存在新型WiFi机顶盒不兼容、缺选择键、学习模式反复失败等先例。\n路线影响 · 说明少按钮产品已有成熟形态，但兼容范围与按钮集合的取舍是主要失败点，直接影响功能边界定义。\n仍缺 · 缺少对非红外设备与新型机顶盒兼容失败模式的系统梳理，现有结论多来自厂商材料与用户自述。\n验证 · 将兼容设备范围列为功能定义阶段的显式约束，优先覆盖红外电视与机顶盒，并明确排除或降级新型网络设备。\n[efc61e9a-91e9-4fb3-95c6-195600013078] [d377e867-d6bf-4002-88c3-8d4a967fee8b] [e202904f-a440-435b-a4e8-d2de4c6b2a2d] [87fbea9b-e3ae-462a-886f-317e17af3456]",
+                  "created_at": "2026-12-16T01:13:23.714898+00:00",
+                  "thread": {
+                    "thread_id": "e1f6d27d-b1f2-4d0d-9fb3-56070d626bbd",
+                    "topic_id": "9d94ca98-e5d2-4714-8c7f-20fea1331bf4",
+                    "insight_ids": [
+                      "e1f6d27d-b1f2-4d0d-9fb3-56070d626bbd"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "efc61e9a-91e9-4fb3-95c6-195600013078",
+                      "source_url": "https://www.amazon.ca/Flipper-Button-Universal-Remote-Seniors/dp/B0CR5S1BCN/ref=pd_bxgy_thbs_d_sccl_2/132-2358572-1072025?content-id=amzn1.sym.3fbca0d1-1458-4bd6-b996-3b17cfc4a1ee&pd_rd_w=2GaY9&th=1#2"
+                    },
+                    {
+                      "document_id": "d377e867-d6bf-4002-88c3-8d4a967fee8b",
+                      "source_url": "https://www.amazon.ca/Flipper-Button-Universal-Remote-Seniors/dp/B0CR5S1BCN/ref=pd_bxgy_d_sccl_2/145-2900918-1855708?content-id=amzn1.sym.3fbca0d1-1458-4bd6-b996-3b17cfc4a1ee&pd_rd_w=f0dlq#2"
+                    },
+                    {
+                      "document_id": "e202904f-a440-435b-a4e8-d2de4c6b2a2d",
+                      "source_url": "https://website-g7g.amazon.co.uk/TabTime-Big-Button-Remote-Control-Silver/product-reviews/B09KNP38R6/ref=cm_cr_arp_d_viewpnt_lft?ie=UTF8&filterByStar=positive&reviewerType=all_reviews#1"
+                    },
+                    {
+                      "document_id": "87fbea9b-e3ae-462a-886f-317e17af3456",
+                      "source_url": "https://store.shopping.yahoo.co.jp/dentendo/4901087207879.html?sc_i=shopping-pc-web-list-item-rsltlst-title#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 71,
+          "content": "big buttons positive all small buttons like when you have like a hundred buttons on your remote control you won't know what they're working for okay what are your experience",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 622.346,
+          "end_timestamp": 633.366,
+          "duration_seconds": 11.019999999999982,
+          "events": []
+        },
+        {
+          "chunk_index": 94,
+          "content": "not much buttons bust free that when you drop it won't break like some kind of rubber on it or hard plastic buttons not too small",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 742.685,
+          "end_timestamp": 765.675,
+          "duration_seconds": 22.99000000000001,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "f50cb0b89eb57df7b23cea05508cf2a51cb11adc66389701454236aecc0ca33e",
+      "idea_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "idea": "大按钮、少按钮的操作易用性设计\n采用较大按键并减少按钮总数，避免大量小按钮造成用户不知道每个按钮功能的问题，以提升遥控器操作的易用性。\nBig one, they are not easy to use.\nAnd big buttons, that's easier to use.\nbig buttons positive all small buttons like when you have like a hundred buttons on your remote control you won't know what they're working for okay what are your experience\nnot much buttons bust free that when you drop it won't break like some kind of rubber on it or hard plastic buttons not too small"
+    },
+    {
+      "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010a",
+      "title": "按压触发的指示灯工作状态提示",
+      "description": "在遥控器角落设置LED，按下按钮时LED亮起，用于提示按键信号已发送且遥控器仍有电并正常工作。",
+      "evidence": [
+        {
+          "chunk_index": 74,
+          "content": "And I think it's positive if there's a LED on the corner of the remote so that you know it still has batteries on it.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 645.004,
+          "end_timestamp": 657.693,
+          "duration_seconds": 12.688999999999965,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "4f7b81cf-975e-4627-8489-07e0b483cb78",
+                "created_topic": {
+                  "id": "4f7b81cf-975e-4627-8489-07e0b483cb78",
+                  "name": "按键触发LED提示",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "updated_at": "2026-12-16T01:13:43.283669+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "daf5db3f-44b1-4a70-a966-4d1b78a45f7c",
+                  "type": "text",
+                  "title": "按键触发LED提示",
+                  "content": "结论 · 按键触发LED提示在One For All、Roku、Control4等产品中已属常见功能，用户评价多认可暗处找键和电量提示价值。\n路线影响 · 该功能难以作为新颖差异化点，价值主要在体验完善而非创新定位。\n仍缺 · 缺少针对“角落单灯”形态与目标用户群体的直接反馈数据。\n验证 · 将定位调整为体验优化项，并用目标用户小样本测试验证暗处找键与电量提示的实际价值。\n[2b8289fb-32d6-4c20-94a5-13c88c17e8e1] [8da35040-902e-4780-b46d-f43dd46d86e7]",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "thread": {
+                    "thread_id": "daf5db3f-44b1-4a70-a966-4d1b78a45f7c",
+                    "topic_id": "4f7b81cf-975e-4627-8489-07e0b483cb78",
+                    "insight_ids": [
+                      "daf5db3f-44b1-4a70-a966-4d1b78a45f7c"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "2b8289fb-32d6-4c20-94a5-13c88c17e8e1",
+                      "source_url": "https://www.pcrichard.com/one-for-all-essential-8-universal-remote-control-with-led-backlit-buttons/URC3680.html#1"
+                    },
+                    {
+                      "document_id": "8da35040-902e-4780-b46d-f43dd46d86e7",
+                      "source_url": "https://us.amazon.com/gp/customer-reviews/R1PUSKS6YUCEFT/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8&ASIN=B0CTBD4X55#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f5059a07-282a-4c51-8f42-39b2c4718786",
+                "created_topic": {
+                  "id": "f5059a07-282a-4c51-8f42-39b2c4718786",
+                  "name": "按键触发LED提示",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "updated_at": "2026-12-16T01:13:43.283669+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "599ea470-907f-4491-bc73-7abe195a2d44",
+                  "type": "text",
+                  "title": "按键触发LED提示",
+                  "content": "结论 · US20040268391、EP1639565A2、JP1993138828等专利已公开按键按下点亮LED及超时熄灭等机制。\n路线影响 · “按键触发LED”本身不构成专利空白，直接主张新颖性风险高。\n仍缺 · 现有先例多控制整键照明或机顶盒联动，角落单灯作为状态提示的具体权利要求空间需进一步检索。\n验证 · 如需知识产权布局，应转向低电量状态编码或角落灯语义设计等细分点并做针对性检索。\n[e53542b4-d1d9-4ceb-9fb7-809a2a39bda6] [262c89c6-84dc-4621-89e6-d1dcdc58d555] [f6c70777-2406-4c64-a59a-69cde77c3f40]",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "thread": {
+                    "thread_id": "599ea470-907f-4491-bc73-7abe195a2d44",
+                    "topic_id": "f5059a07-282a-4c51-8f42-39b2c4718786",
+                    "insight_ids": [
+                      "599ea470-907f-4491-bc73-7abe195a2d44"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "e53542b4-d1d9-4ceb-9fb7-809a2a39bda6",
+                      "source_url": "https://patentimages.storage.googleapis.com/dc/c4/3c/b6671d783228d9/US20040268391A1.pdf#2"
+                    },
+                    {
+                      "document_id": "262c89c6-84dc-4621-89e6-d1dcdc58d555",
+                      "source_url": "https://patents.google.com/patent/EP1639565A2?oq=5572193#2"
+                    },
+                    {
+                      "document_id": "f6c70777-2406-4c64-a59a-69cde77c3f40",
+                      "source_url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200903072369053163#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "29a61f84-8980-493c-a6de-99e414181349",
+                "created_topic": {
+                  "id": "29a61f84-8980-493c-a6de-99e414181349",
+                  "name": "按键触发LED提示",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "updated_at": "2026-12-16T01:13:43.283669+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "81e2ea97-bd9d-48f0-97f3-080ac42542e7",
+                  "type": "text",
+                  "title": "按键触发LED提示",
+                  "content": "结论 · 专利与产品资料显示，LED反馈通常只表征按键动作或电量编码，亮灯与红外信号被接收之间没有直接对应关系。\n路线影响 · 若用户把亮灯理解为“电视已响应”，按键失灵或遮挡时会产生误判，削弱提示价值。\n仍缺 · 缺少用户对亮灯语义的理解度与误读率数据。\n验证 · 在原型测试中设置遮挡、低电量和按键失灵场景，测量用户对亮灯含义的判断准确率。\n[74deae3d-82d6-4de5-984c-a19d77f4e485] [5e9b463a-9f58-44c3-8b64-c43d233948af]",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "thread": {
+                    "thread_id": "81e2ea97-bd9d-48f0-97f3-080ac42542e7",
+                    "topic_id": "29a61f84-8980-493c-a6de-99e414181349",
+                    "insight_ids": [
+                      "81e2ea97-bd9d-48f0-97f3-080ac42542e7"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "74deae3d-82d6-4de5-984c-a19d77f4e485",
+                      "source_url": "https://patentimages.storage.googleapis.com/2b/7b/23/9747d7410aa621/US20060049801A1.pdf#3"
+                    },
+                    {
+                      "document_id": "5e9b463a-9f58-44c3-8b64-c43d233948af",
+                      "source_url": "https://patentimages.storage.googleapis.com/11/41/f0/9c217cb6bd3c22/CN104835310A.pdf#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "e15367f4-01da-40f7-9e5e-9b87b8b5ff48",
+                "created_topic": {
+                  "id": "e15367f4-01da-40f7-9e5e-9b87b8b5ff48",
+                  "name": "按键触发LED提示",
+                  "description": "",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "updated_at": "2026-12-16T01:13:43.283669+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "136e7d82-ae7d-4f12-94c5-6a99670b7a2e",
+                  "type": "text",
+                  "title": "按键触发LED提示",
+                  "content": "结论 · Merten、IKEA等带按键LED或低电量闪灯提示的遥控器典型电池寿命约18个月至2年，Control4还设置长按30秒后停止闪灯省电。\n路线影响 · 短时按键亮灯本身不构成续航障碍，与“不频繁换电池”的约束相容。\n仍缺 · 缺少本方案在目标按键频率与亮灯时长下的实测功耗与续航数据。\n验证 · 在原型上测量单次亮灯电流与占空比，结合典型使用频率估算续航并设置超时熄灭。\n[337bdb96-5545-4e4e-a1bf-d605ddb70b85] [1ab28b03-c724-4fea-953e-811cb77adeb2]",
+                  "created_at": "2026-12-16T01:13:43.283669+00:00",
+                  "thread": {
+                    "thread_id": "136e7d82-ae7d-4f12-94c5-6a99670b7a2e",
+                    "topic_id": "e15367f4-01da-40f7-9e5e-9b87b8b5ff48",
+                    "insight_ids": [
+                      "136e7d82-ae7d-4f12-94c5-6a99670b7a2e"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "337bdb96-5545-4e4e-a1bf-d605ddb70b85",
+                      "source_url": "https://www.ikea.com/jp/ja/manuals/tradfri-gateway-kit__AA-2159454-5_pub.pdf#2"
+                    },
+                    {
+                      "document_id": "1ab28b03-c724-4fea-953e-811cb77adeb2",
+                      "source_url": "https://www.merten.de/fileadmin/import/files/merten/anleitungen_dokumentationen/5907xx_HW_DE.pdf#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 75,
+          "content": "If you push the button, the LED gives it light and you see that it's working.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 659.014,
+          "end_timestamp": 664.178,
+          "duration_seconds": 5.163999999999987,
+          "events": []
+        },
+        {
+          "chunk_index": 101,
+          "content": "Yeah, well, the lead on the corner that indicates that it's working if you push a button.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 809.826,
+          "end_timestamp": 817.13,
+          "duration_seconds": 7.303999999999974,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "f50cb0b89eb57df7b23cea05508cf2a51cb11adc66389701454236aecc0ca33e",
+      "idea_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "idea": "按压触发的指示灯工作状态提示\n在遥控器角落设置LED，按下按钮时LED亮起，用于提示按键信号已发送且遥控器仍有电并正常工作。\nAnd I think it's positive if there's a LED on the corner of the remote so that you know it still has batteries on it.\nIf you push the button, the LED gives it light and you see that it's working.\nYeah, well, the lead on the corner that indicates that it's working if you push a button."
+    },
+    {
+      "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010a",
+      "title": "按电视端触发的声音防丢寻遥控器",
+      "description": "当用户丢失遥控器（如落在沙发缝隙中）时，在电视上按一个按钮，遥控器发出哔声，使用户能据此找到它。",
+      "evidence": [
+        {
+          "chunk_index": 95,
+          "content": "There's something like when you lose your remote control, sometimes it happens.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 775.241,
+          "end_timestamp": 780.084,
+          "duration_seconds": 4.842999999999961,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "fdeb1e2c-b981-4335-a208-cfe8630fff11",
+                "created_topic": {
+                  "id": "fdeb1e2c-b981-4335-a208-cfe8630fff11",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "updated_at": "2026-12-16T01:14:04.975025+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "b8eb460d-1277-40b4-88c5-5c7e0ac8ab0f",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本创意拟在电视端触发遥控器发出提示音，帮助用户在沙发缝隙等常见遮挡环境中快速找回遥控器，并强调低待机功耗以避免频繁更换电池。现有公开专利与厂商产品表明该机制早有先例，苹果与亚马逊已推出或宣布内置扬声器的遥控器，但提示音在真实遮挡下的可闻度与定位效果尚缺对照实证。整体判断为有条件可行，其价值取决于差异化设计、声学效果验证与配对兼容性约束。\n学术定位 · 公开专利文献显示，“电视端触发遥控器发声”是已有多年历史的成熟构思：US7817035、US7323984、CN109544877A、CN113453205B、CN111583605A、WO2018123445及US20260095614A1等分别提出了通过电视按键或射频信号触发遥控器蜂鸣、发光或震动以辅助寻回，并涉及定时唤醒、低功耗监听等电源管理方案；这些属于专利公开，不等于产品实证。厂商材料方面，苹果第四代Siri Remote已内置扬声器并支持通过“查找”应用播放声音，亚马逊Fire TV Remote Plus也宣布将具备“查找我的遥控器”发声功能，说明该思路在消费电子中已有落地或临近落地。学术文献中未见针对遥控器在沙发缝隙等遮挡条件下提示音可闻度与定位准确率的直接对照实验；现有听觉定位研究（如电动汽车警示音的可定位性实验）提示可检测性不等于可定位性，纯音信号可能难以定位，可作为设计参考但属于间接推断。综上，原创性主张不成立，研究空间应转向遮挡环境下的声学效果验证与低功耗兼容性设计。\n可行性 · 有条件可行：核心机制已被多件专利和苹果、亚马逊产品验证，概念价值有限但工程路径清晰；关键不确定性在于提示音在沙发缝隙等遮挡环境中的可闻度与定位效果缺乏直接实验证据，以及遥控器待机监听对电池续航的实际影响。在配对兼容性、发声功率与低功耗唤醒策略可联合设计的条件下，作为差异化改进功能可行；若以原创卖点或未验证的强效果主张立项，则证据不足。\n关键缺口 · 遮挡环境（沙发缝隙、抽屉等）下提示音的可闻度与定位成功率缺乏直接实验证据，现有听觉定位研究为间接参考。；待机监听寻回信号的电池续航影响缺少针对目标遥控器硬件的实测数据，专利仅提供低功耗方案思路。；与现有电视端配对协议及遥控器硬件的兼容性、发声器件成本与用户使用意愿尚未确认。\n优先路径 · 优先开展遮挡环境提示音可闻度与定位效果的对照实验，比较不同频率、音量与声学设计。；建立待机监听功耗模型并实测电池续航，验证定时唤醒方案在目标硬件上的可行性。；核查现有专利与苹果、亚马逊产品的权利要求边界，明确差异化定位与配对兼容性约束。\n[a19cbbc7-d0ee-4864-bacb-f369684d9895] [a1d3dea9-396c-46bc-aaf1-3af99cb8aee4] [0522a673-1d3b-4434-89f9-75134c67d8f0] [5ae4c8ee-0f42-4d23-bd7c-15208f5eee98] [e50708a8-9fb8-416d-84d4-f2847a717056] [bde95c24-942c-4823-802c-9da70054e91c] [653ea5ae-f7bb-4523-85b7-f3efe7b43a36] [85081c73-64a4-4ccd-ae3d-77909deb11f0] [62313a9e-f4f0-4871-9090-31f9b35c8f71] [98a6724c-9fb6-4bf5-a67d-b18a37296cbc] [008eeee6-110a-433f-bf04-36c2e01b26ef] [e704c54b-3e15-4a0a-8c97-3d843b034569] [e6b9fa89-e478-4461-b7df-5e2cdd4ac772] [c13a0e6d-38df-4615-b57b-e8ed714fea79] [56ff5a53-d5d8-44d2-9e58-9fb0054584a6] [2b6c9a98-61c9-49a3-8570-d48c4cdae690] [92193777-e820-4eb8-a11f-baec7b4ce732] [39147eb3-67ca-40c4-b884-20519f4688f0] [401a6c34-5214-4dcb-94e0-156bea32fdb0] [44bc735b-82fc-4ad0-bf19-ea0b0390407e] [dd118da8-4fc2-416c-8073-813a8f040045] [a5d7b211-e66b-426b-b50b-cbfaa86354c6] [fd69be26-7895-4533-af3d-05e9004b1ede] [f0a5af85-96ba-42ec-94e1-a03856a13b25] [3ad1e3c5-0509-4064-8778-4ba2061085e8] [247f5425-c210-4aee-9b60-a5b3b9e1e176] [d181d94e-8761-4af3-a8dd-5b9651c87a54] [503daf1e-2548-4ca8-a724-fed2aaed3970] [8f77fab8-6328-4551-bddd-dbbffc0454bd] [56bf564d-b8bc-4787-8c2d-8b16841cd0c0] [e52c4a3b-12cf-4e6f-ba38-52df85bbe398] [799ca45a-0475-48e9-8e98-ff72a647a299] [68835037-6a05-440c-936f-19218be9003c] [47d9fffb-8d89-42e2-b120-767348bd06d5] [92286841-1c2f-4428-80ce-275ed580f033] [3319fe28-64af-4963-ad76-364377cc53a3] [23683d3b-5e33-4738-b31f-19baa9086446] [c20958e2-df3f-4a85-8299-d688c333c483] [c7bf1939-5172-4604-b56a-252451c187bc] [d5144a93-0881-4c60-8226-05ae8ad3add4]",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "thread": {
+                    "thread_id": "b8eb460d-1277-40b4-88c5-5c7e0ac8ab0f",
+                    "topic_id": "fdeb1e2c-b981-4335-a208-cfe8630fff11",
+                    "insight_ids": [
+                      "b8eb460d-1277-40b4-88c5-5c7e0ac8ab0f"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "a19cbbc7-d0ee-4864-bacb-f369684d9895",
+                      "source_url": "https://www.eet-china.com/mp/a531072.html#1"
+                    },
+                    {
+                      "document_id": "a1d3dea9-396c-46bc-aaf1-3af99cb8aee4",
+                      "source_url": "https://eng.iotexpo.com.cn/industry-news/apples-latest-launch-puts-uwb-and-bluetooth-channel-sounding-in-the-spotlight.html#1"
+                    },
+                    {
+                      "document_id": "0522a673-1d3b-4434-89f9-75134c67d8f0",
+                      "source_url": "https://www.notebookcheck-cn.com/Amazon-Apple-TV-Siri-Remote.1413043.0.html#1"
+                    },
+                    {
+                      "document_id": "5ae4c8ee-0f42-4d23-bd7c-15208f5eee98",
+                      "source_url": "https://www.trendhunter.com/trends/speaker-equipped-tv-remotes#1"
+                    },
+                    {
+                      "document_id": "e50708a8-9fb8-416d-84d4-f2847a717056",
+                      "source_url": "https://www.notebookcheck.nl/De-aankomende-afstandsbediening-van-Amazon-zal-een-belangrijke-functie-delen-met-de-Apple-TV-Siri-Remote.1412980.0.html#1"
+                    },
+                    {
+                      "document_id": "bde95c24-942c-4823-802c-9da70054e91c",
+                      "source_url": "https://m.rfidworld.com.cn/news/2610_8B8338F2775AFB23.html#1"
+                    },
+                    {
+                      "document_id": "653ea5ae-f7bb-4523-85b7-f3efe7b43a36",
+                      "source_url": "https://tech.yahoo.com/ai/apple-intelligence/articles/cool-siri-remote-upgrade-old-170838820.html#1"
+                    },
+                    {
+                      "document_id": "85081c73-64a4-4ccd-ae3d-77909deb11f0",
+                      "source_url": "https://prezi.com/page/7Dx8kQtKCGBP6kdr3FBhA3/the-remote-finder-invention#1"
+                    },
+                    {
+                      "document_id": "62313a9e-f4f0-4871-9090-31f9b35c8f71",
+                      "source_url": "https://www.notebookcheck.net/Amazon-s-upcoming-remote-will-share-a-key-feature-with-the-Apple-TV-Siri-Remote.1412369.0.html#1"
+                    },
+                    {
+                      "document_id": "98a6724c-9fb6-4bf5-a67d-b18a37296cbc",
+                      "source_url": "https://www.macobserver.com/news/siri-remote-4th-generation-find-my-precision-finding/?utm_source=macobserver&utm_medium=rss&utm_campaign=rss_everything#1"
+                    },
+                    {
+                      "document_id": "008eeee6-110a-433f-bf04-36c2e01b26ef",
+                      "source_url": "https://patentimages.storage.googleapis.com/0d/b4/e6/ecbac4cf5d47f3/CN113453205B.pdf#2"
+                    },
+                    {
+                      "document_id": "e704c54b-3e15-4a0a-8c97-3d843b034569",
+                      "source_url": "https://patentimages.storage.googleapis.com/e0/eb/7b/c70b4bfb8ea816/US7817035.pdf#2"
+                    },
+                    {
+                      "document_id": "e6b9fa89-e478-4461-b7df-5e2cdd4ac772",
+                      "source_url": "http://patentimages.storage.googleapis.com/70/08/f8/2324bcf5148dc5/CN109544877A.pdf#2"
+                    },
+                    {
+                      "document_id": "c13a0e6d-38df-4615-b57b-e8ed714fea79",
+                      "source_url": "https://patentscope.wipo.int/search/docs2/pct/WO2018123445/pdf/Pxvq4YdJjAgqEXGBl4AODcbWWYC0IfIG_In0_v3L7VAjirZZGLUp22LRyVxDWAOJJpg0ze0L2tJIXf3Zs8cDvxf9nOoYs-OFjfohfcQdFQOAN-NSoXnFIGKh64LpZK71?docId=id00000043112079&psAuth=afO84noNKu4flvSgob4fhGrWMUboHixyMFLo1ahdcUk#2"
+                    },
+                    {
+                      "document_id": "56ff5a53-d5d8-44d2-9e58-9fb0054584a6",
+                      "source_url": "https://patents.google.com:443/patent/CN111583605A/en#2"
+                    },
+                    {
+                      "document_id": "2b6c9a98-61c9-49a3-8570-d48c4cdae690",
+                      "source_url": "https://patents.google.com/patent/US7323984#2"
+                    },
+                    {
+                      "document_id": "92193777-e820-4eb8-a11f-baec7b4ce732",
+                      "source_url": "https://patents.google.com/patent/US20070205892#2"
+                    },
+                    {
+                      "document_id": "39147eb3-67ca-40c4-b884-20519f4688f0",
+                      "source_url": "https://eureka.patsnap.com/patent/CN121397283A#3"
+                    },
+                    {
+                      "document_id": "401a6c34-5214-4dcb-94e0-156bea32fdb0",
+                      "source_url": "https://FreePatentsOnline.com/y2008/0186176.html#2"
+                    },
+                    {
+                      "document_id": "44bc735b-82fc-4ad0-bf19-ea0b0390407e",
+                      "source_url": "https://www.patentguru.com/cn/assignee/gennett-ryan#1"
+                    },
+                    {
+                      "document_id": "dd118da8-4fc2-416c-8073-813a8f040045",
+                      "source_url": "https://research.chalmers.se/publication/551980/file/551980_Fulltext.pdf#1"
+                    },
+                    {
+                      "document_id": "a5d7b211-e66b-426b-b50b-cbfaa86354c6",
+                      "source_url": "https://research.chalmers.se/publication/551980/file/551980_Fulltext.pdf#2"
+                    },
+                    {
+                      "document_id": "fd69be26-7895-4533-af3d-05e9004b1ede",
+                      "source_url": "https://patentimages.storage.googleapis.com/59/1d/54/2bbb6994c1e3ec/US10178493.pdf#13"
+                    },
+                    {
+                      "document_id": "f0a5af85-96ba-42ec-94e1-a03856a13b25",
+                      "source_url": "https://patentimages.storage.googleapis.com/92/65/7e/e93a4719c7de35/WO2013132393A1.pdf#1"
+                    },
+                    {
+                      "document_id": "3ad1e3c5-0509-4064-8778-4ba2061085e8",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3756884.3766005?download=true&__cf_chl_tk=ZzZxtDwZHoTWOJZv32kSGhO3SJq1mR3J2_0WwAZYtzM-1783774397-1.0.1.1-EJK.gunnEr2ALHYYeGbxTyPlqPAtdtnnQky7XnwCjkY#3"
+                    },
+                    {
+                      "document_id": "247f5425-c210-4aee-9b60-a5b3b9e1e176",
+                      "source_url": "https://www.koti.re.kr/common/file/download.do?atch_no=75mqdYuZRbrWjiKY%40PLUS%40JSqVg%3D%3D#18"
+                    },
+                    {
+                      "document_id": "d181d94e-8761-4af3-a8dd-5b9651c87a54",
+                      "source_url": "https://research.chalmers.se/en/publication/551657#1"
+                    },
+                    {
+                      "document_id": "503daf1e-2548-4ca8-a724-fed2aaed3970",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201520165687014.pdf#1"
+                    },
+                    {
+                      "document_id": "8f77fab8-6328-4551-bddd-dbbffc0454bd",
+                      "source_url": "https://patentimages.storage.googleapis.com/c4/1e/74/738d88dee02903/EP2495581B1.pdf#1"
+                    },
+                    {
+                      "document_id": "56bf564d-b8bc-4787-8c2d-8b16841cd0c0",
+                      "source_url": "https://ieeexplore.ieee.org/document/7886278/authors#authors#1"
+                    },
+                    {
+                      "document_id": "e52c4a3b-12cf-4e6f-ba38-52df85bbe398",
+                      "source_url": "https://patentimages.storage.googleapis.com/30/bf/e2/eb8d57896831c8/US5686891.pdf#1"
+                    },
+                    {
+                      "document_id": "799ca45a-0475-48e9-8e98-ff72a647a299",
+                      "source_url": "https://patentimages.storage.googleapis.com/d2/4c/46/4ff2a4236c34ee/JP2005192029A.pdf#1"
+                    },
+                    {
+                      "document_id": "68835037-6a05-440c-936f-19218be9003c",
+                      "source_url": "https://patents.google.com/patent/CN104091420A/zh#2"
+                    },
+                    {
+                      "document_id": "47d9fffb-8d89-42e2-b120-767348bd06d5",
+                      "source_url": "https://patentimages.storage.googleapis.com/a3/f1/52/aa83cf873c56b8/US6674364.pdf#2"
+                    },
+                    {
+                      "document_id": "92286841-1c2f-4428-80ce-275ed580f033",
+                      "source_url": "https://patents.google.com/patent/US5638050#1"
+                    },
+                    {
+                      "document_id": "3319fe28-64af-4963-ad76-364377cc53a3",
+                      "source_url": "https://www.sumobrain.com/patents/us/System-locating-object/5686891.html#1"
+                    },
+                    {
+                      "document_id": "23683d3b-5e33-4738-b31f-19baa9086446",
+                      "source_url": "https://patents.google.com:443/patent/US9257034B2/en#4"
+                    },
+                    {
+                      "document_id": "c20958e2-df3f-4a85-8299-d688c333c483",
+                      "source_url": "https://www.sumobrain.com/patents/us/System-locating-object/5638050.html#1"
+                    },
+                    {
+                      "document_id": "c7bf1939-5172-4604-b56a-252451c187bc",
+                      "source_url": "https://www.freepatentsonline.com/5638050.html#1"
+                    },
+                    {
+                      "document_id": "d5144a93-0881-4c60-8226-05ae8ad3add4",
+                      "source_url": "https://FreePatentsOnline.com/5686891.html#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "742a27c9-a9dc-40bb-a6e4-a5ece1edfc16",
+                "created_topic": {
+                  "id": "742a27c9-a9dc-40bb-a6e4-a5ece1edfc16",
+                  "name": "电视触发发声寻回",
+                  "description": "",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "updated_at": "2026-12-16T01:14:04.975025+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "a96554cf-b1bb-4118-b3d4-e8ddcf3d9845",
+                  "type": "text",
+                  "title": "电视触发发声寻回",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[a19cbbc7-d0ee-4864-bacb-f369684d9895] [a1d3dea9-396c-46bc-aaf1-3af99cb8aee4] [0522a673-1d3b-4434-89f9-75134c67d8f0] [5ae4c8ee-0f42-4d23-bd7c-15208f5eee98] [e50708a8-9fb8-416d-84d4-f2847a717056] [bde95c24-942c-4823-802c-9da70054e91c] [653ea5ae-f7bb-4523-85b7-f3efe7b43a36] [85081c73-64a4-4ccd-ae3d-77909deb11f0] [62313a9e-f4f0-4871-9090-31f9b35c8f71] [98a6724c-9fb6-4bf5-a67d-b18a37296cbc]",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "thread": {
+                    "thread_id": "a96554cf-b1bb-4118-b3d4-e8ddcf3d9845",
+                    "topic_id": "742a27c9-a9dc-40bb-a6e4-a5ece1edfc16",
+                    "insight_ids": [
+                      "a96554cf-b1bb-4118-b3d4-e8ddcf3d9845"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "a19cbbc7-d0ee-4864-bacb-f369684d9895",
+                      "source_url": "https://www.eet-china.com/mp/a531072.html#1"
+                    },
+                    {
+                      "document_id": "a1d3dea9-396c-46bc-aaf1-3af99cb8aee4",
+                      "source_url": "https://eng.iotexpo.com.cn/industry-news/apples-latest-launch-puts-uwb-and-bluetooth-channel-sounding-in-the-spotlight.html#1"
+                    },
+                    {
+                      "document_id": "0522a673-1d3b-4434-89f9-75134c67d8f0",
+                      "source_url": "https://www.notebookcheck-cn.com/Amazon-Apple-TV-Siri-Remote.1413043.0.html#1"
+                    },
+                    {
+                      "document_id": "5ae4c8ee-0f42-4d23-bd7c-15208f5eee98",
+                      "source_url": "https://www.trendhunter.com/trends/speaker-equipped-tv-remotes#1"
+                    },
+                    {
+                      "document_id": "e50708a8-9fb8-416d-84d4-f2847a717056",
+                      "source_url": "https://www.notebookcheck.nl/De-aankomende-afstandsbediening-van-Amazon-zal-een-belangrijke-functie-delen-met-de-Apple-TV-Siri-Remote.1412980.0.html#1"
+                    },
+                    {
+                      "document_id": "bde95c24-942c-4823-802c-9da70054e91c",
+                      "source_url": "https://m.rfidworld.com.cn/news/2610_8B8338F2775AFB23.html#1"
+                    },
+                    {
+                      "document_id": "653ea5ae-f7bb-4523-85b7-f3efe7b43a36",
+                      "source_url": "https://tech.yahoo.com/ai/apple-intelligence/articles/cool-siri-remote-upgrade-old-170838820.html#1"
+                    },
+                    {
+                      "document_id": "85081c73-64a4-4ccd-ae3d-77909deb11f0",
+                      "source_url": "https://prezi.com/page/7Dx8kQtKCGBP6kdr3FBhA3/the-remote-finder-invention#1"
+                    },
+                    {
+                      "document_id": "62313a9e-f4f0-4871-9090-31f9b35c8f71",
+                      "source_url": "https://www.notebookcheck.net/Amazon-s-upcoming-remote-will-share-a-key-feature-with-the-Apple-TV-Siri-Remote.1412369.0.html#1"
+                    },
+                    {
+                      "document_id": "98a6724c-9fb6-4bf5-a67d-b18a37296cbc",
+                      "source_url": "https://www.macobserver.com/news/siri-remote-4th-generation-find-my-precision-finding/?utm_source=macobserver&utm_medium=rss&utm_campaign=rss_everything#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "4c62bbb3-15a5-4ecf-ae64-56ba00c0dc29",
+                "created_topic": {
+                  "id": "4c62bbb3-15a5-4ecf-ae64-56ba00c0dc29",
+                  "name": "电视触发发声寻回",
+                  "description": "",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "updated_at": "2026-12-16T01:14:04.975025+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "fdb6f744-2d79-459a-80e7-cded7ee23012",
+                  "type": "text",
+                  "title": "电视触发发声寻回",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[008eeee6-110a-433f-bf04-36c2e01b26ef] [e704c54b-3e15-4a0a-8c97-3d843b034569] [e6b9fa89-e478-4461-b7df-5e2cdd4ac772] [c13a0e6d-38df-4615-b57b-e8ed714fea79] [56ff5a53-d5d8-44d2-9e58-9fb0054584a6] [2b6c9a98-61c9-49a3-8570-d48c4cdae690] [92193777-e820-4eb8-a11f-baec7b4ce732] [39147eb3-67ca-40c4-b884-20519f4688f0] [401a6c34-5214-4dcb-94e0-156bea32fdb0] [44bc735b-82fc-4ad0-bf19-ea0b0390407e]",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "thread": {
+                    "thread_id": "fdb6f744-2d79-459a-80e7-cded7ee23012",
+                    "topic_id": "4c62bbb3-15a5-4ecf-ae64-56ba00c0dc29",
+                    "insight_ids": [
+                      "fdb6f744-2d79-459a-80e7-cded7ee23012"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "008eeee6-110a-433f-bf04-36c2e01b26ef",
+                      "source_url": "https://patentimages.storage.googleapis.com/0d/b4/e6/ecbac4cf5d47f3/CN113453205B.pdf#2"
+                    },
+                    {
+                      "document_id": "e704c54b-3e15-4a0a-8c97-3d843b034569",
+                      "source_url": "https://patentimages.storage.googleapis.com/e0/eb/7b/c70b4bfb8ea816/US7817035.pdf#2"
+                    },
+                    {
+                      "document_id": "e6b9fa89-e478-4461-b7df-5e2cdd4ac772",
+                      "source_url": "http://patentimages.storage.googleapis.com/70/08/f8/2324bcf5148dc5/CN109544877A.pdf#2"
+                    },
+                    {
+                      "document_id": "c13a0e6d-38df-4615-b57b-e8ed714fea79",
+                      "source_url": "https://patentscope.wipo.int/search/docs2/pct/WO2018123445/pdf/Pxvq4YdJjAgqEXGBl4AODcbWWYC0IfIG_In0_v3L7VAjirZZGLUp22LRyVxDWAOJJpg0ze0L2tJIXf3Zs8cDvxf9nOoYs-OFjfohfcQdFQOAN-NSoXnFIGKh64LpZK71?docId=id00000043112079&psAuth=afO84noNKu4flvSgob4fhGrWMUboHixyMFLo1ahdcUk#2"
+                    },
+                    {
+                      "document_id": "56ff5a53-d5d8-44d2-9e58-9fb0054584a6",
+                      "source_url": "https://patents.google.com:443/patent/CN111583605A/en#2"
+                    },
+                    {
+                      "document_id": "2b6c9a98-61c9-49a3-8570-d48c4cdae690",
+                      "source_url": "https://patents.google.com/patent/US7323984#2"
+                    },
+                    {
+                      "document_id": "92193777-e820-4eb8-a11f-baec7b4ce732",
+                      "source_url": "https://patents.google.com/patent/US20070205892#2"
+                    },
+                    {
+                      "document_id": "39147eb3-67ca-40c4-b884-20519f4688f0",
+                      "source_url": "https://eureka.patsnap.com/patent/CN121397283A#3"
+                    },
+                    {
+                      "document_id": "401a6c34-5214-4dcb-94e0-156bea32fdb0",
+                      "source_url": "https://FreePatentsOnline.com/y2008/0186176.html#2"
+                    },
+                    {
+                      "document_id": "44bc735b-82fc-4ad0-bf19-ea0b0390407e",
+                      "source_url": "https://www.patentguru.com/cn/assignee/gennett-ryan#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 96,
+          "content": "It's between the couch and you can't find it.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 781.044,
+          "end_timestamp": 782.826,
+          "duration_seconds": 1.782000000000039,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "dde2d55d-9e8c-4ae5-a5f5-388ff01062fa",
+                "created_topic": {
+                  "id": "dde2d55d-9e8c-4ae5-a5f5-388ff01062fa",
+                  "name": "电视触发发声寻回",
+                  "description": "",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "updated_at": "2026-12-16T01:14:04.975025+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "b291a002-5983-4472-91ff-cba2a8e521e3",
+                  "type": "text",
+                  "title": "电视触发发声寻回",
+                  "content": "未生成带有效引用的建议，已保留检索来源。\n[dd118da8-4fc2-416c-8073-813a8f040045] [a5d7b211-e66b-426b-b50b-cbfaa86354c6] [fd69be26-7895-4533-af3d-05e9004b1ede] [f0a5af85-96ba-42ec-94e1-a03856a13b25] [3ad1e3c5-0509-4064-8778-4ba2061085e8] [247f5425-c210-4aee-9b60-a5b3b9e1e176] [d181d94e-8761-4af3-a8dd-5b9651c87a54] [503daf1e-2548-4ca8-a724-fed2aaed3970] [8f77fab8-6328-4551-bddd-dbbffc0454bd] [56bf564d-b8bc-4787-8c2d-8b16841cd0c0]",
+                  "created_at": "2026-12-16T01:14:04.975025+00:00",
+                  "thread": {
+                    "thread_id": "b291a002-5983-4472-91ff-cba2a8e521e3",
+                    "topic_id": "dde2d55d-9e8c-4ae5-a5f5-388ff01062fa",
+                    "insight_ids": [
+                      "b291a002-5983-4472-91ff-cba2a8e521e3"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "dd118da8-4fc2-416c-8073-813a8f040045",
+                      "source_url": "https://research.chalmers.se/publication/551980/file/551980_Fulltext.pdf#1"
+                    },
+                    {
+                      "document_id": "a5d7b211-e66b-426b-b50b-cbfaa86354c6",
+                      "source_url": "https://research.chalmers.se/publication/551980/file/551980_Fulltext.pdf#2"
+                    },
+                    {
+                      "document_id": "fd69be26-7895-4533-af3d-05e9004b1ede",
+                      "source_url": "https://patentimages.storage.googleapis.com/59/1d/54/2bbb6994c1e3ec/US10178493.pdf#13"
+                    },
+                    {
+                      "document_id": "f0a5af85-96ba-42ec-94e1-a03856a13b25",
+                      "source_url": "https://patentimages.storage.googleapis.com/92/65/7e/e93a4719c7de35/WO2013132393A1.pdf#1"
+                    },
+                    {
+                      "document_id": "3ad1e3c5-0509-4064-8778-4ba2061085e8",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3756884.3766005?download=true&__cf_chl_tk=ZzZxtDwZHoTWOJZv32kSGhO3SJq1mR3J2_0WwAZYtzM-1783774397-1.0.1.1-EJK.gunnEr2ALHYYeGbxTyPlqPAtdtnnQky7XnwCjkY#3"
+                    },
+                    {
+                      "document_id": "247f5425-c210-4aee-9b60-a5b3b9e1e176",
+                      "source_url": "https://www.koti.re.kr/common/file/download.do?atch_no=75mqdYuZRbrWjiKY%40PLUS%40JSqVg%3D%3D#18"
+                    },
+                    {
+                      "document_id": "d181d94e-8761-4af3-a8dd-5b9651c87a54",
+                      "source_url": "https://research.chalmers.se/en/publication/551657#1"
+                    },
+                    {
+                      "document_id": "503daf1e-2548-4ca8-a724-fed2aaed3970",
+                      "source_url": "http://koreascience.or.kr/article/JAKO201520165687014.pdf#1"
+                    },
+                    {
+                      "document_id": "8f77fab8-6328-4551-bddd-dbbffc0454bd",
+                      "source_url": "https://patentimages.storage.googleapis.com/c4/1e/74/738d88dee02903/EP2495581B1.pdf#1"
+                    },
+                    {
+                      "document_id": "56bf564d-b8bc-4787-8c2d-8b16841cd0c0",
+                      "source_url": "https://ieeexplore.ieee.org/document/7886278/authors#authors#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 97,
+          "content": "When you push a button on the TV, then you hear some sort of bleep.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 782.886,
+          "end_timestamp": 788.629,
+          "duration_seconds": 5.743000000000052,
+          "events": []
+        },
+        {
+          "chunk_index": 98,
+          "content": "And then you, hey, there's the remote control.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 788.749,
+          "end_timestamp": 790.81,
+          "duration_seconds": 2.060999999999922,
+          "events": []
+        },
+        {
+          "chunk_index": 99,
+          "content": "So, next, where are these?",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 804.282,
+          "end_timestamp": 806.724,
+          "duration_seconds": 2.4420000000000073,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "f50cb0b89eb57df7b23cea05508cf2a51cb11adc66389701454236aecc0ca33e",
+      "idea_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "idea": "按电视端触发的声音防丢寻遥控器\n当用户丢失遥控器（如落在沙发缝隙中）时，在电视上按一个按钮，遥控器发出哔声，使用户能据此找到它。\nThere's something like when you lose your remote control, sometimes it happens.\nIt's between the couch and you can't find it.\nWhen you push a button on the TV, then you hear some sort of bleep.\nAnd then you, hey, there's the remote control.\nSo, next, where are these?"
+    },
+    {
+      "card_id": "TS3010b-I01",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "单电池设计以降低成本并保持长续航",
+      "description": "只使用一节电池（而非两节），同时通过设计使遥控器更省电或长续航。",
+      "evidence": [
+        {
+          "content": "My preferences ? It's uh it won't be uh We shouldn't make it too big .",
+          "speaker": "C",
+          "start_timestamp": 514.72,
+          "end_timestamp": 519.97,
+          "duration_seconds": 5.25,
+          "events": [],
+          "segment_id": "TS3010b.sync.456",
+          "chunk_index": 71
+        },
+        {
+          "content": "Uh also for the cost , uh we should only put one battery on it . A long-lasting battery . Uh also for the cost , uh use only plastic . Not other materials . Also because of the cost , uh not too much buttons on it .",
+          "speaker": "C",
+          "start_timestamp": 521.72,
+          "end_timestamp": 539.22,
+          "duration_seconds": 17.5,
+          "events": [],
+          "segment_id": "TS3010b.sync.458",
+          "chunk_index": 72
+        },
+        {
+          "content": "If we w if we use only just one uh small pen-light , then it will be cheaper than when we use two .",
+          "speaker": "C",
+          "start_timestamp": 585.6,
+          "end_timestamp": 591.36,
+          "duration_seconds": 5.759999999999991,
+          "events": [],
+          "segment_id": "TS3010b.sync.464",
+          "chunk_index": 78
+        },
+        {
+          "content": "Yeah but then we'll have to make the um remote control uh long lasting . Just",
+          "speaker": "C",
+          "start_timestamp": 596.28,
+          "end_timestamp": 604.39,
+          "duration_seconds": 8.110000000000014,
+          "events": [],
+          "segment_id": "TS3010b.sync.466",
+          "chunk_index": 80
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I01",
+      "idea": "单电池设计以降低成本并保持长续航\n只使用一节电池（而非两节），同时通过设计使遥控器更省电或长续航。\nMy preferences ? It's uh it won't be uh We shouldn't make it too big .\nUh also for the cost , uh we should only put one battery on it . A long-lasting battery . Uh also for the cost , uh use only plastic . Not other materials . Also because of the cost , uh not too much buttons on it .\nIf we w if we use only just one uh small pen-light , then it will be cheaper than when we use two .\nYeah but then we'll have to make the um remote control uh long lasting . Just"
+    },
+    {
+      "card_id": "TS3010b-I02",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "遥控器仅使用塑料材料以控制成本",
+      "description": "遥控器只使用塑料材料，不使用其他材料，以降低成本。",
+      "evidence": [
+        {
+          "content": "Uh also for the cost , uh we should only put one battery on it . A long-lasting battery . Uh also for the cost , uh use only plastic . Not other materials . Also because of the cost , uh not too much buttons on it .",
+          "speaker": "C",
+          "start_timestamp": 521.72,
+          "end_timestamp": 539.22,
+          "duration_seconds": 17.5,
+          "events": [],
+          "segment_id": "TS3010b.sync.458",
+          "chunk_index": 72
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I02",
+      "idea": "遥控器仅使用塑料材料以控制成本\n遥控器只使用塑料材料，不使用其他材料，以降低成本。\nUh also for the cost , uh we should only put one battery on it . A long-lasting battery . Uh also for the cost , uh use only plastic . Not other materials . Also because of the cost , uh not too much buttons on it ."
+    },
+    {
+      "card_id": "TS3010b-I03",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "遥控器防丢：按下按钮发出蜂鸣声",
+      "description": "当遥控器丢失时，按下按钮（可能是电视或遥控器上的按钮）即可让遥控器发出蜂鸣声，以便找到它。",
+      "evidence": [
+        {
+          "content": "And the bleep signal , y uh you told us . Uh but we can also use it uh a bleep like something , when the battery's empty , then there is a bleep . Then you'll have to change it in a in a week or something . And also the bleep , when what I told you about uh when you lost it , and you push a button , and then you hear bleep bleep , and we will find it .",
+          "speaker": "C",
+          "start_timestamp": 555.47,
+          "end_timestamp": 575.09,
+          "duration_seconds": 19.620000000000005,
+          "events": [],
+          "segment_id": "TS3010b.sync.460",
+          "chunk_index": 75
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I03",
+      "idea": "遥控器防丢：按下按钮发出蜂鸣声\n当遥控器丢失时，按下按钮（可能是电视或遥控器上的按钮）即可让遥控器发出蜂鸣声，以便找到它。\nAnd the bleep signal , y uh you told us . Uh but we can also use it uh a bleep like something , when the battery's empty , then there is a bleep . Then you'll have to change it in a in a week or something . And also the bleep , when what I told you about uh when you lost it , and you push a button , and then you hear bleep bleep , and we will find it ."
+    },
+    {
+      "card_id": "TS3010b-I04",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "电池电量低时发出蜂鸣提示",
+      "description": "当电池电量不足时，遥控器发出蜂鸣声提醒用户更换电池。",
+      "evidence": [
+        {
+          "content": "And the bleep signal , y uh you told us . Uh but we can also use it uh a bleep like something , when the battery's empty , then there is a bleep . Then you'll have to change it in a in a week or something . And also the bleep , when what I told you about uh when you lost it , and you push a button , and then you hear bleep bleep , and we will find it .",
+          "speaker": "C",
+          "start_timestamp": 555.47,
+          "end_timestamp": 575.09,
+          "duration_seconds": 19.620000000000005,
+          "events": [],
+          "segment_id": "TS3010b.sync.460",
+          "chunk_index": 75
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I04",
+      "idea": "电池电量低时发出蜂鸣提示\n当电池电量不足时，遥控器发出蜂鸣声提醒用户更换电池。\nAnd the bleep signal , y uh you told us . Uh but we can also use it uh a bleep like something , when the battery's empty , then there is a bleep . Then you'll have to change it in a in a week or something . And also the bleep , when what I told you about uh when you lost it , and you push a button , and then you hear bleep bleep , and we will find it ."
+    },
+    {
+      "card_id": "TS3010b-I05",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "在遥控器上集成LCD屏幕显示菜单",
+      "description": "在遥控器上增加LCD屏幕，菜单（如静音、设置等）显示在遥控器屏幕上，而非电视屏幕上，使遥控器适用于所有电视。",
+      "evidence": [
+        {
+          "content": "I think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options .",
+          "speaker": "D",
+          "start_timestamp": 1736.74,
+          "end_timestamp": 1757.34,
+          "duration_seconds": 20.59999999999991,
+          "events": [],
+          "segment_id": "TS3010b.sync.662",
+          "chunk_index": 270
+        },
+        {
+          "content": "On the L_C_D_ screen ,",
+          "speaker": "A",
+          "start_timestamp": 1758.3,
+          "end_timestamp": 1759.5,
+          "duration_seconds": 1.2000000000000455,
+          "events": [],
+          "segment_id": "TS3010b.sync.246",
+          "chunk_index": 272
+        },
+        {
+          "content": "Uh well yeah that depends on if you have uh the menu on the T_V_ . Or you get the menu on the L_C_D_ screen on the remote control .",
+          "speaker": "D",
+          "start_timestamp": 1762.85,
+          "end_timestamp": 1770.14,
+          "duration_seconds": 7.290000000000191,
+          "events": [],
+          "segment_id": "TS3010b.sync.664",
+          "chunk_index": 274
+        },
+        {
+          "content": "Think it's better to have it on the remote control , 'cause it it has to work on all televisions .",
+          "speaker": "A",
+          "start_timestamp": 1770.15,
+          "end_timestamp": 1776.7,
+          "duration_seconds": 6.5499999999999545,
+          "events": [],
+          "segment_id": "TS3010b.sync.250",
+          "chunk_index": 275
+        },
+        {
+          "content": "And also to find the easy to use uh part very important . So if we have a L_C_D_ sh uh screen , and uh not too many buttons , I think that will incre uh uh even when it's a bit more cost , it will still sell .",
+          "speaker": "D",
+          "start_timestamp": 1807.73,
+          "end_timestamp": 1824.28,
+          "duration_seconds": 16.549999999999955,
+          "events": [],
+          "segment_id": "TS3010b.sync.674",
+          "chunk_index": 285
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I05",
+      "idea": "在遥控器上集成LCD屏幕显示菜单\n在遥控器上增加LCD屏幕，菜单（如静音、设置等）显示在遥控器屏幕上，而非电视屏幕上，使遥控器适用于所有电视。\nI think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options .\nOn the L_C_D_ screen ,\nUh well yeah that depends on if you have uh the menu on the T_V_ . Or you get the menu on the L_C_D_ screen on the remote control .\nThink it's better to have it on the remote control , 'cause it it has to work on all televisions .\nAnd also to find the easy to use uh part very important . So if we have a L_C_D_ sh uh screen , and uh not too many buttons , I think that will incre uh uh even when it's a bit more cost , it will still sell ."
+    },
+    {
+      "card_id": "TS3010b-I06",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010b",
+      "title": "使用方向键和菜单按钮实现导航",
+      "description": "四个方向键（上下控制频道，左右控制音量），加上菜单按钮；按下菜单按钮后，用同一组方向键在菜单中滚动和更改选项。",
+      "evidence": [
+        {
+          "content": "I think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options .",
+          "speaker": "D",
+          "start_timestamp": 1736.74,
+          "end_timestamp": 1757.34,
+          "duration_seconds": 20.59999999999991,
+          "events": [],
+          "segment_id": "TS3010b.sync.662",
+          "chunk_index": 270
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010b-I06",
+      "idea": "使用方向键和菜单按钮实现导航\n四个方向键（上下控制频道，左右控制音量），加上菜单按钮；按下菜单按钮后，用同一组方向键在菜单中滚动和更改选项。\nI think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options ."
+    },
+    {
+      "card_id": "TS3010c-I01",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010c",
+      "title": "手形/游戏手柄式遥控器外形",
+      "description": "将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳；结合硬塑料内核和橡胶包边，使其可握持、防摔并区别于普通遥控器。",
+      "evidence": [
+        {
+          "content": "First uh , the younger people , they want like soft mat uh materials and primary colours . Like , totally yellow , totally red . Uh , so it's visible . Uh , the shapes are curved and round , like uh you also said .",
+          "speaker": "C",
+          "start_timestamp": 408.58,
+          "end_timestamp": 424.29,
+          "duration_seconds": 15.710000000000036,
+          "events": [],
+          "segment_id": "TS3010c.sync.562",
+          "chunk_index": 69
+        },
+        {
+          "content": "Maybe it's nice to uh get a remote control not like all the other ones , straight and uh flat and long . But to give him the shape of your hand , so you it's easier to use or something like that . But that's just an idea . And then ,",
+          "speaker": "C",
+          "start_timestamp": 425.39,
+          "end_timestamp": 441.57,
+          "duration_seconds": 16.180000000000007,
+          "events": [],
+          "segment_id": "TS3010c.sync.563",
+          "chunk_index": 70
+        },
+        {
+          "content": "And maybe like it's hand-shaped . Uh , so uh you take it here in your hand and here are the buttons . Uh material , you use plastic . Hard plastic uh because uh it won't have to burst uh like in the in one time . And also rubber because the younger people like that , what we see in the research .",
+          "speaker": "C",
+          "start_timestamp": 477.41,
+          "end_timestamp": 498.91,
+          "duration_seconds": 21.5,
+          "events": [],
+          "segment_id": "TS3010c.sync.567",
+          "chunk_index": 73
+        },
+        {
+          "content": "But then we'll I think we must discuss who uh what will be better . If we have a better shape of the um remote control , or better options on it . With a scroll menu , a w scroll thing , and a L_C_D_ . And then a flat um remote control . Or , a more hand-shaped remote control , with scroll , without L_C_D_ .",
+          "speaker": "C",
+          "start_timestamp": 748.52,
+          "end_timestamp": 770.83,
+          "duration_seconds": 22.31000000000006,
+          "events": [],
+          "segment_id": "TS3010c.sync.607",
+          "chunk_index": 117
+        },
+        {
+          "content": "We have this , and we had the idea of an um a more uh uh uh like sh in the shape of your hand .",
+          "speaker": "D",
+          "start_timestamp": 1070.46,
+          "end_timestamp": 1074.81,
+          "duration_seconds": 4.349999999999909,
+          "events": [],
+          "segment_id": "TS3010c.sync.901",
+          "chunk_index": 172
+        },
+        {
+          "content": "No , if you have like uh an uh uh a ni a uh Playstation uh game controller . And you move up , f forward , down , left . Then you have uh just , yeah , a little bit curved . It's not just uh straight .",
+          "speaker": "C",
+          "start_timestamp": 1873.86,
+          "end_timestamp": 1888.11,
+          "duration_seconds": 14.25,
+          "events": [],
+          "segment_id": "TS3010c.sync.785",
+          "chunk_index": 369
+        },
+        {
+          "content": "Hard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber .",
+          "speaker": "C",
+          "start_timestamp": 1940.56,
+          "end_timestamp": 1947.65,
+          "duration_seconds": 7.0900000000001455,
+          "events": [],
+          "segment_id": "TS3010c.sync.803",
+          "chunk_index": 392
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010c-I01",
+      "idea": "手形/游戏手柄式遥控器外形\n将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳；结合硬塑料内核和橡胶包边，使其可握持、防摔并区别于普通遥控器。\nFirst uh , the younger people , they want like soft mat uh materials and primary colours . Like , totally yellow , totally red . Uh , so it's visible . Uh , the shapes are curved and round , like uh you also said .\nMaybe it's nice to uh get a remote control not like all the other ones , straight and uh flat and long . But to give him the shape of your hand , so you it's easier to use or something like that . But that's just an idea . And then ,\nAnd maybe like it's hand-shaped . Uh , so uh you take it here in your hand and here are the buttons . Uh material , you use plastic . Hard plastic uh because uh it won't have to burst uh like in the in one time . And also rubber because the younger people like that , what we see in the research .\nBut then we'll I think we must discuss who uh what will be better . If we have a better shape of the um remote control , or better options on it . With a scroll menu , a w scroll thing , and a L_C_D_ . And then a flat um remote control . Or , a more hand-shaped remote control , with scroll , without L_C_D_ .\nWe have this , and we had the idea of an um a more uh uh uh like sh in the shape of your hand .\nNo , if you have like uh an uh uh a ni a uh Playstation uh game controller . And you move up , f forward , down , left . Then you have uh just , yeah , a little bit curved . It's not just uh straight .\nHard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber ."
+    },
+    {
+      "card_id": "TS3010c-I02",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010c",
+      "title": "耐摔橡胶包边与硬塑料内核",
+      "description": "外壳主体使用硬塑料，外围加橡胶包边或手形橡胶握持区，使遥控器跌落时不破裂，同时保留柔软触感。",
+      "evidence": [
+        {
+          "content": "And maybe like it's hand-shaped . Uh , so uh you take it here in your hand and here are the buttons . Uh material , you use plastic . Hard plastic uh because uh it won't have to burst uh like in the in one time . And also rubber because the younger people like that , what we see in the research .",
+          "speaker": "C",
+          "start_timestamp": 477.41,
+          "end_timestamp": 498.91,
+          "duration_seconds": 21.5,
+          "events": [],
+          "segment_id": "TS3010c.sync.567",
+          "chunk_index": 73
+        },
+        {
+          "content": "With the scroll button . And and this one has to be soft . And this has to be harder , because when it falls , it mu mu must not burst . Or some kind of rubber around it .",
+          "speaker": "C",
+          "start_timestamp": 1226.91,
+          "end_timestamp": 1239.66,
+          "duration_seconds": 12.75,
+          "events": [],
+          "segment_id": "TS3010c.sync.685",
+          "chunk_index": 223
+        },
+        {
+          "content": "Now we put uh rubber around it .",
+          "speaker": "C",
+          "start_timestamp": 1935.37,
+          "end_timestamp": 1937.8,
+          "duration_seconds": 2.4300000000000637,
+          "events": [],
+          "segment_id": "TS3010c.sync.801",
+          "chunk_index": 389
+        },
+        {
+          "content": "Okay . If that's possible .",
+          "speaker": "A",
+          "start_timestamp": 1938.14,
+          "end_timestamp": 1940.32,
+          "duration_seconds": 2.1799999999998363,
+          "events": [],
+          "segment_id": "TS3010c.sync.342",
+          "chunk_index": 390
+        },
+        {
+          "content": "Hard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber .",
+          "speaker": "C",
+          "start_timestamp": 1940.56,
+          "end_timestamp": 1947.65,
+          "duration_seconds": 7.0900000000001455,
+          "events": [],
+          "segment_id": "TS3010c.sync.803",
+          "chunk_index": 392
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010c-I02",
+      "idea": "耐摔橡胶包边与硬塑料内核\n外壳主体使用硬塑料，外围加橡胶包边或手形橡胶握持区，使遥控器跌落时不破裂，同时保留柔软触感。\nAnd maybe like it's hand-shaped . Uh , so uh you take it here in your hand and here are the buttons . Uh material , you use plastic . Hard plastic uh because uh it won't have to burst uh like in the in one time . And also rubber because the younger people like that , what we see in the research .\nWith the scroll button . And and this one has to be soft . And this has to be harder , because when it falls , it mu mu must not burst . Or some kind of rubber around it .\nNow we put uh rubber around it .\nOkay . If that's possible .\nHard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber ."
+    },
+    {
+      "card_id": "TS3010c-I03",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010c",
+      "title": "双滚轮与单滚轮切换方案",
+      "description": "提供一个用于音量、一个用于频道的两个滚轮方案，并保留单滚轮加切换键的备选方案；菜单按钮可作为两滚轮之间的分隔，以改善辨识和操作。",
+      "evidence": [
+        {
+          "content": "Uh the push-buttons . We have one new thing uh discovered . It's a scroll push uh thing like a mouse . Maybe it's uh easy to use uh for the channels . When you want to go m move up , you just scroll up and click on the button , if you wanna see the next , uh if you wanna see that channel .",
+          "speaker": "C",
+          "start_timestamp": 499.83,
+          "end_timestamp": 520.29,
+          "duration_seconds": 20.45999999999998,
+          "events": [],
+          "segment_id": "TS3010c.sync.568",
+          "chunk_index": 74
+        },
+        {
+          "content": "And also for the mouse , uh for the volume , it's also uh easy to use . Just scroll a bit up , scroll a bit down . And that's also easy just w when you have a thing like this , and you get it here . You can do it with your thumb .",
+          "speaker": "C",
+          "start_timestamp": 520.92,
+          "end_timestamp": 535.7,
+          "duration_seconds": 14.780000000000086,
+          "events": [],
+          "segment_id": "TS3010c.sync.569",
+          "chunk_index": 75
+        },
+        {
+          "content": "The scrolling . You can do it with your thumb .",
+          "speaker": "C",
+          "start_timestamp": 1124.21,
+          "end_timestamp": 1126.79,
+          "duration_seconds": 2.5799999999999272,
+          "events": [],
+          "segment_id": "TS3010c.sync.657",
+          "chunk_index": 191
+        },
+        {
+          "content": "But now we use one scroll button and the other one is here . One till uh uh zero till nine . And the b",
+          "speaker": "C",
+          "start_timestamp": 1133.23,
+          "end_timestamp": 1140.96,
+          "duration_seconds": 7.730000000000018,
+          "events": [],
+          "segment_id": "TS3010c.sync.661",
+          "chunk_index": 193
+        },
+        {
+          "content": "Uh , two scroll uh wheels .",
+          "speaker": "A",
+          "start_timestamp": 1146.72,
+          "end_timestamp": 1148.71,
+          "duration_seconds": 1.990000000000009,
+          "events": [],
+          "segment_id": "TS3010c.sync.150",
+          "chunk_index": 202
+        },
+        {
+          "content": "If uh 'Kay c If we do If we use one , then we'll have just a switch on it , and you'll just switch it , and now it's the sound to switch back",
+          "speaker": "C",
+          "start_timestamp": 1148.34,
+          "end_timestamp": 1157.1,
+          "duration_seconds": 8.759999999999991,
+          "events": [],
+          "segment_id": "TS3010c.sync.667",
+          "chunk_index": 203
+        },
+        {
+          "content": "M uh yeah , maybe it's better if the uh scroll-wheels are um more separate , yeah . Like , you have the menu button in between uh",
+          "speaker": "D",
+          "start_timestamp": 1435.14,
+          "end_timestamp": 1443.18,
+          "duration_seconds": 8.039999999999964,
+          "events": [],
+          "segment_id": "TS3010c.sync.939",
+          "chunk_index": 264
+        },
+        {
+          "content": "Yeah . On the left a scroll button , and on the right a scroll button .",
+          "speaker": "C",
+          "start_timestamp": 1443.16,
+          "end_timestamp": 1446.74,
+          "duration_seconds": 3.5799999999999272,
+          "events": [],
+          "segment_id": "TS3010c.sync.703",
+          "chunk_index": 267
+        },
+        {
+          "content": "Personally , I think two scroll buttons uh aren't easy to handle .",
+          "speaker": "C",
+          "start_timestamp": 1552.16,
+          "end_timestamp": 1556.29,
+          "duration_seconds": 4.129999999999882,
+          "events": [],
+          "segment_id": "TS3010c.sync.717",
+          "chunk_index": 284
+        },
+        {
+          "content": "For the young peoples I think scroll button's good .",
+          "speaker": "A",
+          "start_timestamp": 1627.4,
+          "end_timestamp": 1630.25,
+          "duration_seconds": 2.849999999999909,
+          "events": [],
+          "segment_id": "TS3010c.sync.252",
+          "chunk_index": 304
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010c-I03",
+      "idea": "双滚轮与单滚轮切换方案\n提供一个用于音量、一个用于频道的两个滚轮方案，并保留单滚轮加切换键的备选方案；菜单按钮可作为两滚轮之间的分隔，以改善辨识和操作。\nUh the push-buttons . We have one new thing uh discovered . It's a scroll push uh thing like a mouse . Maybe it's uh easy to use uh for the channels . When you want to go m move up , you just scroll up and click on the button , if you wanna see the next , uh if you wanna see that channel .\nAnd also for the mouse , uh for the volume , it's also uh easy to use . Just scroll a bit up , scroll a bit down . And that's also easy just w when you have a thing like this , and you get it here . You can do it with your thumb .\nThe scrolling . You can do it with your thumb .\nBut now we use one scroll button and the other one is here . One till uh uh zero till nine . And the b\nUh , two scroll uh wheels .\nIf uh 'Kay c If we do If we use one , then we'll have just a switch on it , and you'll just switch it , and now it's the sound to switch back\nM uh yeah , maybe it's better if the uh scroll-wheels are um more separate , yeah . Like , you have the menu button in between uh\nYeah . On the left a scroll button , and on the right a scroll button .\nPersonally , I think two scroll buttons uh aren't easy to handle .\nFor the young peoples I think scroll button's good ."
+    },
+    {
+      "card_id": "TS3010c-I04",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010c",
+      "title": "LCD 与无 LCD 双概念路线",
+      "description": "并行设计带 LCD 屏幕和不带 LCD 屏幕的两个遥控器概念；带屏方案配先进芯片并可用菜单回顾频道，无屏方案降低芯片和显示成本并依赖电视显示菜单。",
+      "evidence": [
+        {
+          "content": "'Cause it I think if we have an L_C_D_ , it will also sell a lot better .",
+          "speaker": "D",
+          "start_timestamp": 739.53,
+          "end_timestamp": 742.98,
+          "duration_seconds": 3.4500000000000455,
+          "events": [],
+          "segment_id": "TS3010c.sync.859",
+          "chunk_index": 113
+        },
+        {
+          "content": "But then we'll I think we must discuss who uh what will be better . If we have a better shape of the um remote control , or better options on it . With a scroll menu , a w scroll thing , and a L_C_D_ . And then a flat um remote control . Or , a more hand-shaped remote control , with scroll , without L_C_D_ .",
+          "speaker": "C",
+          "start_timestamp": 748.52,
+          "end_timestamp": 770.83,
+          "duration_seconds": 22.31000000000006,
+          "events": [],
+          "segment_id": "TS3010c.sync.607",
+          "chunk_index": 117
+        },
+        {
+          "content": "And if we put an L_C_D_ thing on it , then the costs will uh be much higher .",
+          "speaker": "C",
+          "start_timestamp": 1206.69,
+          "end_timestamp": 1212.45,
+          "duration_seconds": 5.759999999999991,
+          "events": [],
+          "segment_id": "TS3010c.sync.679",
+          "chunk_index": 218
+        },
+        {
+          "content": "Okay , we make two concepts . One with L_C_D_ . One without L_C_D_ .",
+          "speaker": "A",
+          "start_timestamp": 1213.05,
+          "end_timestamp": 1216.91,
+          "duration_seconds": 3.8600000000001273,
+          "events": [],
+          "segment_id": "TS3010c.sync.162",
+          "chunk_index": 219
+        },
+        {
+          "content": "Uh , one with a with a menu , and one without a menu . And the one with with a menu has an L_C_D_ .",
+          "speaker": "A",
+          "start_timestamp": 1295.78,
+          "end_timestamp": 1301.87,
+          "duration_seconds": 6.089999999999918,
+          "events": [],
+          "segment_id": "TS3010c.sync.188",
+          "chunk_index": 243
+        },
+        {
+          "content": "If we use a scroll , then we have the uh regular chip . If we don't use a scroll , then we can use the simple chip . And that's",
+          "speaker": "C",
+          "start_timestamp": 1800.88,
+          "end_timestamp": 1808.72,
+          "duration_seconds": 7.839999999999918,
+          "events": [],
+          "segment_id": "TS3010c.sync.769",
+          "chunk_index": 349
+        },
+        {
+          "content": "Yes , okay . So , depends on the L_C_D_ and the scroll . Okay .",
+          "speaker": "A",
+          "start_timestamp": 1812.5,
+          "end_timestamp": 1817.74,
+          "duration_seconds": 5.240000000000009,
+          "events": [],
+          "segment_id": "TS3010c.sync.306",
+          "chunk_index": 352
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010c-I04",
+      "idea": "LCD 与无 LCD 双概念路线\n并行设计带 LCD 屏幕和不带 LCD 屏幕的两个遥控器概念；带屏方案配先进芯片并可用菜单回顾频道，无屏方案降低芯片和显示成本并依赖电视显示菜单。\n'Cause it I think if we have an L_C_D_ , it will also sell a lot better .\nBut then we'll I think we must discuss who uh what will be better . If we have a better shape of the um remote control , or better options on it . With a scroll menu , a w scroll thing , and a L_C_D_ . And then a flat um remote control . Or , a more hand-shaped remote control , with scroll , without L_C_D_ .\nAnd if we put an L_C_D_ thing on it , then the costs will uh be much higher .\nOkay , we make two concepts . One with L_C_D_ . One without L_C_D_ .\nUh , one with a with a menu , and one without a menu . And the one with with a menu has an L_C_D_ .\nIf we use a scroll , then we have the uh regular chip . If we don't use a scroll , then we can use the simple chip . And that's\nYes , okay . So , depends on the L_C_D_ and the scroll . Okay ."
+    },
+    {
+      "card_id": "TS3010c-I05",
+      "series_id": "TS3010",
+      "meeting_id": "TS3010c",
+      "title": "摇杆替代方向键的菜单与调节交互",
+      "description": "采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制，替代传统四方向键；滚轮继续负责频道和音量调节。",
+      "evidence": [
+        {
+          "content": "But if we have uh a me Yeah . If we have a menu , uh how do we uh choose other options ?",
+          "speaker": "D",
+          "start_timestamp": 1158.34,
+          "end_timestamp": 1163.75,
+          "duration_seconds": 5.410000000000082,
+          "events": [],
+          "segment_id": "TS3010c.sync.917",
+          "chunk_index": 206
+        },
+        {
+          "content": "Yeah , but again maybe th How do we know the T_V_ can handle it ? You don't know . So , there's no menu .",
+          "speaker": "A",
+          "start_timestamp": 1188.1,
+          "end_timestamp": 1197.54,
+          "duration_seconds": 9.440000000000055,
+          "events": [],
+          "segment_id": "TS3010c.sync.158",
+          "chunk_index": 214
+        },
+        {
+          "content": "Then you go down , you switch , you go into the right , you switch , you go down .",
+          "speaker": "A",
+          "start_timestamp": 1566.72,
+          "end_timestamp": 1570.27,
+          "duration_seconds": 3.5499999999999545,
+          "events": [],
+          "segment_id": "TS3010c.sync.234",
+          "chunk_index": 289
+        },
+        {
+          "content": "A joystick .",
+          "speaker": "A",
+          "start_timestamp": 1576.15,
+          "end_timestamp": 1576.81,
+          "duration_seconds": 0.6599999999998545,
+          "events": [],
+          "segment_id": "TS3010c.sync.238",
+          "chunk_index": 292
+        },
+        {
+          "content": "Does that break , a joystick ? Or a small one just like in a laptop .",
+          "speaker": "A",
+          "start_timestamp": 1582.71,
+          "end_timestamp": 1587.04,
+          "duration_seconds": 4.329999999999927,
+          "events": [],
+          "segment_id": "TS3010c.sync.242",
+          "chunk_index": 295
+        },
+        {
+          "content": "Maybe , if it's possible , it's not too expensive , I think a joystick is better . A small one .",
+          "speaker": "A",
+          "start_timestamp": 1680.87,
+          "end_timestamp": 1687.57,
+          "duration_seconds": 6.7000000000000455,
+          "events": [],
+          "segment_id": "TS3010c.sync.274",
+          "chunk_index": 321
+        },
+        {
+          "content": "That's how we use it . That's why they make joysticks like that , I think .",
+          "speaker": "C",
+          "start_timestamp": 1890.03,
+          "end_timestamp": 1893.7,
+          "duration_seconds": 3.6700000000000728,
+          "events": [],
+          "segment_id": "TS3010c.sync.789",
+          "chunk_index": 372
+        }
+      ],
+      "source": "official_manual_extraction",
+      "prompt_version": "idea-extraction-v5",
+      "idea_id": "TS3010c-I05",
+      "idea": "摇杆替代方向键的菜单与调节交互\n采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制，替代传统四方向键；滚轮继续负责频道和音量调节。\nBut if we have uh a me Yeah . If we have a menu , uh how do we uh choose other options ?\nYeah , but again maybe th How do we know the T_V_ can handle it ? You don't know . So , there's no menu .\nThen you go down , you switch , you go into the right , you switch , you go down .\nA joystick .\nDoes that break , a joystick ? Or a small one just like in a laptop .\nMaybe , if it's possible , it's not too expensive , I think a joystick is better . A small one .\nThat's how we use it . That's why they make joysticks like that , I think ."
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "TS3010b-I01",
+      "target_id": "TS3010b-I02",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "单电池方案的降本设计需要塑料材料选择作为具体实现，后者细化了前者的成本控制路径。"
+    },
+    {
+      "source_id": "TS3010b-I02",
+      "target_id": "TS3010b-I01",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "采用塑料材料以控制成本这一结论，以单电池方案所面临的整体成本约束为待验证前提。"
+    },
+    {
+      "source_id": "TS3010b-I01",
+      "target_id": "TS3010b-I05",
+      "relation": "objection",
+      "base_weight": 0.7,
+      "reason": "I01以降低成本为核心，而I05明确提出即使增加成本也要加LCD屏并认为仍会畅销，直接挑战成本优先的假设。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010b-I01",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "I05主张增加LCD屏而接受更高成本，其可行性需要以I01提出的单电池、少按钮等降本为前提来平衡总成本。"
+    },
+    {
+      "source_id": "TS3010b-I06",
+      "target_id": "TS3010b-I01",
+      "relation": "dependency",
+      "base_weight": 0.6,
+      "reason": "用四方向键和菜单按钮实现导航的前提是接受较少按键的简化控制方案，而I01明确以少按键降低成本和省电为设计约束。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010b-I01",
+      "relation": "refinement",
+      "base_weight": 0.8,
+      "reason": "该卡提出大按钮、少按钮的易用性设计，具体细化了另一卡中“因成本不设太多按钮”的设计意图，并同时兼顾操作体验。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010b-I02",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "LCD屏与更少按键的方案在成本和易用性上对塑料/单电池/少按键的低成本约束作了具体细化，且明确接受“稍贵也值”的取舍。"
+    },
+    {
+      "source_id": "TS3010b-I02",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "I02以少按钮控制成本，I01进一步说明大按钮、少按钮可提升易用性，二者对“减少按钮”的动因形成细化。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010b-I02",
+      "relation": "dependency",
+      "base_weight": 0.45,
+      "reason": "I01的少按钮设计若要在成本约束下成立，需要结合I02提出的减少按钮数等成本控制前提。"
+    },
+    {
+      "source_id": "TS3010b-I03",
+      "target_id": "TS3010b-I04",
+      "relation": "method_transfer",
+      "base_weight": 0.5,
+      "reason": "遥控器防丢的蜂鸣定位机制可直接复用为电池低电量的蜂鸣提醒方案，属于同一发声提示手段在另一触发场景的应用。"
+    },
+    {
+      "source_id": "TS3010b-I04",
+      "target_id": "TS3010b-I03",
+      "relation": "method_transfer",
+      "base_weight": 0.5,
+      "reason": "电池低电量蜂鸣提示的触发与发声设计可迁移到防丢场景（按键触发蜂鸣），两者共享同一蜂鸣提示机制。"
+    },
+    {
+      "source_id": "TS3010b-I03",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "按压蜂鸣防丢与按压LED提示都靠按键触发信号反馈，后者可补充遥控器是否仍有电及正常工作的状态提示。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "target_id": "TS3010b-I03",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "按压LED提示已发送信号，而按压蜂鸣可进一步用声音反馈帮助用户在找不到遥控器时定位，属于同一按键反馈思路的具体扩展。"
+    },
+    {
+      "source_id": "TS3010b-I03",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "relation": "refinement",
+      "base_weight": 0.75,
+      "reason": "TS3010b-I03提出按遥控器或电视按钮使遥控器蜂鸣寻回，target将其细化为在电视端固定按钮触发声音，明确解决了丢失场景下的操作入口。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "target_id": "TS3010b-I03",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "target聚焦电视端按钮触发，而source还补充了低电量提示音等延伸功能，可作为target方案的进一步细化与扩展。"
+    },
+    {
+      "source_id": "TS3010b-I04",
+      "target_id": "TS3010b-I05",
+      "relation": "dependency",
+      "base_weight": 0.35,
+      "reason": "蜂鸣提示依赖遥控器具备可操作的用户界面（如I05提出的按键与屏幕），作为低电量提醒的反馈实现基础。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010b-I04",
+      "relation": "refinement",
+      "base_weight": 0.4,
+      "reason": "I05提出用LCD菜单显示而非电视端，I04的蜂鸣提示可作为该遥控器本地反馈的补充，细化提醒方式但未形成方法转移。"
+    },
+    {
+      "source_id": "TS3010b-I04",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "relation": "refinement",
+      "base_weight": 0.4,
+      "reason": "蜂鸣低电量提醒与按键亮灯均为遥控器状态提示，后者把持续电量提醒细化为按压时确认有电且工作正常。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "target_id": "TS3010b-I04",
+      "relation": "refinement",
+      "base_weight": 0.4,
+      "reason": "LED按键提示只确认有电和正常工作，蜂鸣卡进一步提供低电量时的显式更换提醒，是对电量状态反馈的补充细化。"
+    },
+    {
+      "source_id": "TS3010b-I04",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "两者都把哔声用于遥控器状态提示，且I04同时提出低电量提示和按按钮寻回时哔声，与I03的电视端触发寻遥控器在哔声找回机制上高度相关，可视为对哔声提示用途的补充细化。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "target_id": "TS3010b-I04",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "I03聚焦丢失遥控器时由电视端按钮触发哔声寻回，I04也描述了丢失后按按钮听到哔声并找回的场景，二者在寻回触发方式和哔声反馈上形成具体补充与细化。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010b-I06",
+      "relation": "dependency",
+      "base_weight": 0.8,
+      "reason": "遥控器LCD屏幕上的菜单导航依赖于I06所述的方向键与菜单按钮交互方案才能实现。"
+    },
+    {
+      "source_id": "TS3010b-I06",
+      "target_id": "TS3010b-I05",
+      "relation": "method_transfer",
+      "base_weight": 0.55,
+      "reason": "I06的按键复用导航方法可直接用于操作I05提出的遥控器LCD菜单，以提高易用性。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "LCD菜单方案明确提出“不要太多按钮”并重复强调易用性，与少按钮、大按钮的易用性设计原则直接呼应并加以具体化。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010b-I05",
+      "relation": "dependency",
+      "base_weight": 0.6,
+      "reason": "少按钮、大按钮的易用性主张若要落地，需要LCD菜单承担被减少的按键功能；该卡是少按钮方案可行性的具体实现前提之一。"
+    },
+    {
+      "source_id": "TS3010b-I06",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "方向键复用加菜单键的具体方案落实了少按钮、易识别按键的通用原则，并具体说明如何保持按钮总数少。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010b-I06",
+      "relation": "refinement",
+      "base_weight": 0.65,
+      "reason": "大按钮少按钮的通用易用性原则在方向键加菜单键方案中给出了可操作的多功能复用设计，具体化了原则。"
+    },
+    {
+      "source_id": "TS3010b-I01",
+      "target_id": "TS3010c-I04",
+      "relation": "objection",
+      "base_weight": 0.65,
+      "reason": "单电池降本方案与带LCD双概念路线在成本与复杂度上存在取舍冲突，需要评估是否与其中无屏低成本方案兼容。"
+    },
+    {
+      "source_id": "TS3010c-I04",
+      "target_id": "TS3010b-I01",
+      "relation": "dependency",
+      "base_weight": 0.6,
+      "reason": "无LCD/简单芯片路线的成本可行性以单电池等降本设计为前提，需参考该卡片验证能否维持低成本。"
+    },
+    {
+      "source_id": "TS3010c-I02",
+      "target_id": "TS3010b-I02",
+      "relation": "objection",
+      "base_weight": 0.7,
+      "reason": "该卡提出硬塑料加橡胶包边与橡胶握持区，与I02“仅用塑料材料且不用其他材料”直接冲突，构成对成本极简材料方案的具体反对。"
+    },
+    {
+      "source_id": "TS3010b-I02",
+      "target_id": "TS3010c-I02",
+      "relation": "objection",
+      "base_weight": 0.65,
+      "reason": "I02主张只用塑料以控制成本，而该卡引入橡胶包边和手形橡胶握持区，会与纯塑料降本方向直接冲突，值得召回以辨明成本与耐摔触感的取舍。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010c-I01",
+      "relation": "objection",
+      "base_weight": 0.55,
+      "reason": "手形外壳方案讨论中明确质疑在已有LCD菜单和滚轮的遥控器上再加手形外形是否更优，构成对遥控器集成LCD方案的价值与取舍的反对/权衡。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "TS3010b-I05",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "手形遥控器是否值得采用，取决于与带LCD屏幕菜单和滚轮的平面遥控器方案比较；该外形方案的取舍以LCD菜单方案作为待比较前提。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010c-I03",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "两者都在改进遥控器交互；TS3010b-I05提出LCD菜单与少按键方案，TS3010c-I03进一步给出滚轮布局与菜单键分隔，可作为其输入方式的具体细化。"
+    },
+    {
+      "source_id": "TS3010c-I03",
+      "target_id": "TS3010b-I05",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "TS3010c-I03的滚轮方案需与菜单交互配合，而TS3010b-I05定义的LCD菜单和统一遥控操作可作为其待验证菜单操作前提。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010c-I04",
+      "relation": "dependency",
+      "base_weight": 0.7,
+      "reason": "带屏遥控器能否适用于所有电视、覆盖成本并仍好卖，需要以双概念路线中带LCD方案的芯片、菜单回顾与无屏对比为前提来验证取舍。"
+    },
+    {
+      "source_id": "TS3010c-I04",
+      "target_id": "TS3010b-I05",
+      "relation": "refinement",
+      "base_weight": 0.75,
+      "reason": "双概念路线把是否上LCD、是否配菜单和芯片成本拆成两套并行方案，是对带LCD遥控器及其通用菜单主张的具体产品化细化。"
+    },
+    {
+      "source_id": "TS3010c-I05",
+      "target_id": "TS3010b-I05",
+      "relation": "dependency",
+      "base_weight": 0.7,
+      "reason": "摇杆导航方案的必要性以菜单能脱离电视菜单、改由遥控器LCD显示为前提；否则摇杆失去可交互的菜单对象。"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010c-I05",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "LCD显示菜单解决了菜单载体问题，而摇杆方案进一步细化了该菜单在遥控器上的导航与选择交互方式。"
+    },
+    {
+      "source_id": "TS3010c-I03",
+      "target_id": "TS3010b-I06",
+      "relation": "objection",
+      "base_weight": 0.62,
+      "reason": "双滚轮方案提出单滚轮需切换键且辨识较差，质疑了依赖同一组按键在不同模式间复用的导航方式。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "TS3010c-I02",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "I02具体化了I01手形遥控器外壳中硬塑料内核与橡胶包边的材料方案，是对其结构细节的细化。"
+    },
+    {
+      "source_id": "TS3010c-I02",
+      "target_id": "TS3010c-I01",
+      "relation": "dependency",
+      "base_weight": 0.65,
+      "reason": "I02的耐摔橡胶包边方案要落实，需以I01提出的手形/手柄式三维外壳造型为前提来设计包边与握持区。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "TS3010c-I03",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "手形外壳方案需决定按键/滚轮布局，而双滚轮或单滚轮切换方案是其控制界面设计的前提选项。"
+    },
+    {
+      "source_id": "TS3010c-I03",
+      "target_id": "TS3010c-I01",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "双滚轮方案的拇指操作可行性取决于遥控器是否采用可握持的手形/游戏手柄式外壳。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "TS3010c-I04",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "手形外壳方案需在讨论带LCD/菜单还是无LCD的路线中确定最终形态，因此其成形以I04的双概念取舍为前提。"
+    },
+    {
+      "source_id": "TS3010c-I04",
+      "target_id": "TS3010c-I01",
+      "relation": "refinement",
+      "base_weight": 0.6,
+      "reason": "I04明确将手形外壳分别与带LCD/菜单、无LCD/滚动菜单组合成两条具体概念，细化了I01提出的外壳与选项搭配问题。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "TS3010c-I05",
+      "relation": "dependency",
+      "base_weight": 0.62,
+      "reason": "手形握持外壳需要确定方向与菜单控件如何布置，而I05提出用摇杆替代方向键，为其内侧按键/控制区提供可衔接的交互方案。"
+    },
+    {
+      "source_id": "TS3010c-I05",
+      "target_id": "TS3010c-I01",
+      "relation": "refinement",
+      "base_weight": 0.58,
+      "reason": "I05的小型摇杆可嵌入I01所述游戏手柄式外壳的握持区域，把手形外形细化为具有明确导航控件的实体布局。"
+    },
+    {
+      "source_id": "TS3010c-I01",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "手形/游戏手柄式外形设计可与大按钮、少按钮的易用性设计结合，明确手形外壳上的按键布局如何提升握持与操作。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010c-I01",
+      "relation": "refinement",
+      "base_weight": 0.5,
+      "reason": "大按钮、少按钮方案可借助手形外壳的三维曲面与橡胶包边来具体化握持人机布局和防摔结构。"
+    },
+    {
+      "source_id": "TS3010c-I02",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.55,
+      "reason": "硬塑料内核加橡胶包边的耐摔结构可支撑并细化大按钮易用设计中“跌落不碎”的按键与外壳要求。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010c-I02",
+      "relation": "dependency",
+      "base_weight": 0.5,
+      "reason": "大按钮易用方案中“橡胶或硬塑料”落到具体材料与防摔结构，需要以硬塑料内核加橡胶包边的方案为前提才能实现。"
+    },
+    {
+      "source_id": "TS3010c-I03",
+      "target_id": "TS3010c-I04",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "双滚轮/单滚轮切换方案需要结合LCD与无LCD的芯片和成本路线来取舍，因滚轮选择决定使用常规芯片还是简单芯片。"
+    },
+    {
+      "source_id": "TS3010c-I05",
+      "target_id": "TS3010c-I03",
+      "relation": "dependency",
+      "base_weight": 0.65,
+      "reason": "摇杆方案明确保留滚轮负责频道和音量调节，其交互分工以双滚轮/单滚轮切换方案所确定的具体滚轮职责为前提。"
+    },
+    {
+      "source_id": "TS3010c-I03",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "relation": "refinement",
+      "base_weight": 0.7,
+      "reason": "双滚轮/单滚轮方案是在减少按钮数量和简化操作的方向上，对“大按钮、少按钮”易用性原则的具体输入方案细化。"
+    },
+    {
+      "source_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "target_id": "TS3010c-I03",
+      "relation": "objection",
+      "base_weight": 0.6,
+      "reason": "少按钮原则对双滚轮方案构成潜在反对：两滚轮加按压与切换会增加操作复杂度，且材料中有人明确认为双滚轮不易操作。"
+    }
+  ],
+  "events": [
+    {
+      "source_id": "TS3010b-I06",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+      "evidence": [
+        {
+          "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+          "chunk_index": 58,
+          "quote": "Uh , yeah so good uh good icons on the buttons , and uh and big buttons is my uh personal uh"
+        },
+        {
+          "card_id": "TS3010b-I06",
+          "chunk_index": 19,
+          "quote": "Uh the volume and channel quadrants , uh left and right , up and down arrows , to uh do the volume and channel . And the menu menu button to man manipulate the L_C_D_ uh display ."
+        }
+      ],
+      "card_ids": [
+        "TS3010b-I06",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01"
+      ],
+      "reason": "两者都围绕遥控器按键方案（大按键/少按键与方向键+菜单键导航）展开操作易用性讨论。",
+      "meeting_id": "TS3010c"
+    },
+    {
+      "source_id": "TS3010b-I03",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+      "evidence": [
+        {
+          "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03",
+          "chunk_index": 16,
+          "quote": "Uh , first I'll uh I'll uh discuss the buttons we just chose , uh show you some samples , uh"
+        },
+        {
+          "card_id": "TS3010b-I03",
+          "chunk_index": 349,
+          "quote": "If we use a scroll , then we have the uh regular chip . If we don't use a scroll , then we can use the simple chip . And that's"
+        }
+      ],
+      "card_ids": [
+        "TS3010b-I03",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+      ],
+      "reason": "两条历史卡都提出通过按钮触发蜂鸣声来寻找丢失的遥控器，本场虽未直接展开该防丢方案，但会议多次讨论按钮、蜂鸣器与成本，可作为同一概念组参照。",
+      "meeting_id": "TS3010c"
+    },
+    {
+      "source_id": "TS3010b-I01",
+      "target_id": "TS3010b-I02",
+      "evidence": [
+        {
+          "card_id": "TS3010b-I01",
+          "chunk_index": 336,
+          "quote": "we use a normal battery ."
+        },
+        {
+          "card_id": "TS3010b-I02",
+          "chunk_index": 392,
+          "quote": "Hard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber ."
+        }
+      ],
+      "card_ids": [
+        "TS3010b-I01",
+        "TS3010b-I02"
+      ],
+      "reason": "两者同属控制器成本/材料约束：一节电池与仅用塑料，会议在决定电池和材料方案时把成本作为共同判断依据。",
+      "meeting_id": "TS3010c"
+    },
+    {
+      "source_id": "TS3010b-I05",
+      "target_id": "TS3010b-I06",
+      "evidence": [
+        {
+          "card_id": "TS3010b-I05",
+          "chunk_index": 79,
+          "quote": "And you have also advanced um chips . But that's with the L_C_D_ uh screen . And the costs will increase a lot more . And I think our budget is too low to use and an L_C_D_ , and the chip who is more expensive ."
+        },
+        {
+          "card_id": "TS3010b-I06",
+          "chunk_index": 208,
+          "quote": "with the menu uh button . And then you also can scroll uh scroll in it . Just not like all the other ones , with uh this thing , and uh here an arrow , here an arrow , here an arrow , here an arrow . Because uh , from h hundred uh remote controls , ninety nine have it ."
+        }
+      ],
+      "card_ids": [
+        "TS3010b-I05",
+        "TS3010b-I06"
+      ],
+      "reason": "LCD屏幕菜单与方向键/菜单键导航被放在同一交互方案中比较：有LCD时菜单由遥控器显示并用方向键或滚轮操作，无LCD时则需依赖电视端菜单。",
+      "meeting_id": "TS3010c"
+    },
+    {
+      "source_id": "TS3010b-I04",
+      "target_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+      "evidence": [
+        {
+          "card_id": "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+          "chunk_index": 58,
+          "quote": "Uh , yeah so good uh good icons on the buttons , and uh and big buttons is my uh personal uh"
+        },
+        {
+          "card_id": "TS3010b-I04",
+          "chunk_index": 349,
+          "quote": "If we use a scroll , then we have the uh regular chip . If we don't use a scroll , then we can use the simple chip . And that's"
+        }
+      ],
+      "card_ids": [
+        "TS3010b-I04",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "reason": "指示灯状态提示与低电量蜂鸣提示都被作为通过反馈提示用户遥控器状态的功能性方案，会议中围绕低成本与易用性将它们一并考虑。",
+      "meeting_id": "TS3010c"
+    }
+  ],
+  "history_meetings": [
+    "TS3010a",
+    "TS3010b",
+    "TS3010c"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "语音识别用于遥控器查找（finder function）",
+    "在遥控器中加入语音识别小单元，用户说出预设问题（如“遥控器在哪”）后，遥控器以语音回应，从而帮助找到遥控器。该功能不发送电视控制信号，作为独立附加单元，不影响主电路板选择。",
+    "Yeah . And I don't think you could really perform any of the remote functions with it . 'Cause the example that they've given there is good morning coffee machine , good morning Jo . It might be useful to say like where are you remote . Here I am , Jo . But I think that's maybe as far as that one could go ?",
+    "I think because there's already um very good voice recognition technology out there , and because ours might not cover the same functions that the leading brands do , it might be a good idea to market it as a um finder function .",
+    "Uh the fi Yeah , the finder function rather than as a speech function to find your remote . Okay .",
+    "Yeah . Yeah and and the voice recognition , we can use that can't we , just to find it .",
+    "And see we could always decide against it if something comes up that's just something to that we seemed to leave out ."
+  ],
+  "chunks": [
+    "passage: 语音识别用于遥控器查找(finder function)\n在遥控器中加入语音识别小单元,用户说出预设问题(如“遥控器在哪”)后,遥控器以语音回应,从而帮助找到遥控器。该功能不发送电视控制信号,作为独立附加单元,不影响主电路板选择。\nYeah. And I don't think you could really perform any of the remote functions with it. 'Cause the example that they've given there is good morning coffee machine, good morning Jo. It might be useful to say like where are you remote. Here I am, Jo. But I think that's maybe as far as that one could go?\nI think because there's already um very good voice recognition technology out there, and because ours might not cover the same functions that the leading brands do, it might be a good idea to market it as a um finder function.\nUh the fi Yeah, the finder function rather than as a speech function to find your remote. Okay.\nYeah. Yeah and and the voice recognition, we can use that can't we, just to find it.\nAnd see we could always decide against it if something comes up that's just something to that we seemed to leave out."
+  ]
+}

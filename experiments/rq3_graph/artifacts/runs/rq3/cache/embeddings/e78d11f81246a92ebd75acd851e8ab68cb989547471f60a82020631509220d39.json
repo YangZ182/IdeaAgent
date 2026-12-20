@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2072.24] A: And I will be uh talking to the bosses basically and uh f fielding off some more spam and uh",
+    "[2090.12] B: Great",
+    "[2091.01] A: that's it really Keeping things t well uh you know ho hopefully uh keeping things together Um Yeah that's This is this is uh good So we know for definite we know we've we've now got some definite things going on We definitely",
+    "[2114.46] C: Mm",
+    "[2114.62] A: know how it's powered we definitely know that um it's gonna be a simple buttons we're not gonna be going for the new technological chip on print expensive things so we've we're keeping the costs down It's this rubber casing that we can sell as um fun and funky Don't know of any other remote controls that are made out of this stuff",
+    "[2137.23] D: Mm",
+    "[2138.28] A: People you know people are saying oh standard stuff gives you repetitive strain injury well this remote control is designed to do the complete opposite",
+    "[2147.56] D: Yeah",
+    "[2148.17] A: It's supposed to fix it rather than cause it Um you know we're gonna we we're gonna as a sort of extra something on it you know"
+  ],
+  "chunks": [
+    "query: [2072.24] A: And I will be uh talking to the bosses basically and uh f fielding off some more spam and uh\n[2090.12] B: Great\n[2091.01] A: that's it really Keeping things t well uh you know ho hopefully uh keeping things together Um Yeah that's This is this is uh good So we know for definite we know we've we've now got some definite things going on We definitely\n[2114.46] C: Mm\n[2114.62] A: know how it's powered we definitely know that um it's gonna be a simple buttons we're not gonna be going for the new technological chip on print expensive things so we've we're keeping the costs down It's this rubber casing that we can sell as um fun and funky Don't know of any other remote controls that are made out of this stuff\n[2137.23] D: Mm\n[2138.28] A: People you know people are saying oh standard stuff gives you repetitive strain injury well this remote control is designed to do the complete opposite\n[2147.56] D: Yeah\n[2148.17] A: It's supposed to fix it rather than cause it Um you know we're gonna we we're gonna as a sort of extra something on it you know"
+  ]
+}

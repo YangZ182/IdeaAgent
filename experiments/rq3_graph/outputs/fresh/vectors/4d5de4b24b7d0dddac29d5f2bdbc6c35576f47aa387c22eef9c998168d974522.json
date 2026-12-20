@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "使用长续航锂电池的遥控器",
+    "提出使用比AA电池更耐用的锂电池（如MP3播放器中常见的类型）来为遥控器供电。",
+    "What about batteries and things like that?",
+    "Are there some remotes that don't require batteries?",
+    "Or do all remotes require batteries?",
+    "But it's also we could use a lithium battery that would last a lot longer than double A's.",
+    "Those are the batteries that are used in a lot of MP3 players now and that kind of thing."
+  ],
+  "chunks": [
+    "passage: 使用长续航锂电池的遥控器\n提出使用比AA电池更耐用的锂电池(如MP3播放器中常见的类型)来为遥控器供电。\nWhat about batteries and things like that?\nAre there some remotes that don't require batteries?\nOr do all remotes require batteries?\nBut it's also we could use a lithium battery that would last a lot longer than double A's.\nThose are the batteries that are used in a lot of MP3 players now and that kind of thing."
+  ]
+}

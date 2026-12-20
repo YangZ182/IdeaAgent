@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "动能供电方案",
+    "采用类似自动上链手表的动能机制（内部含滚珠等结构），通过晃动遥控器将运动转化为电能，为遥控器供电，避免更换电池。",
+    "It's um I think it works on the basis they have some kind of ball bearings inside . It's um it's some on watches which you you kind of you shake to power it up . Somehow the mechanism inside powers up through movement . So you'd you'd move the remote around a little bit and then that powers it up to use it .",
+    "So did we did we decide on the kinetic power supply ? The one you move around ? Okay . Um",
+    "Yeah I think that think that's a good idea ."
+  ],
+  "chunks": [
+    "passage: 动能供电方案\n采用类似自动上链手表的动能机制(内部含滚珠等结构),通过晃动遥控器将运动转化为电能,为遥控器供电,避免更换电池。\nIt's um I think it works on the basis they have some kind of ball bearings inside. It's um it's some on watches which you you kind of you shake to power it up. Somehow the mechanism inside powers up through movement. So you'd you'd move the remote around a little bit and then that powers it up to use it.\nSo did we did we decide on the kinetic power supply? The one you move around? Okay. Um\nYeah I think that think that's a good idea."
+  ]
+}

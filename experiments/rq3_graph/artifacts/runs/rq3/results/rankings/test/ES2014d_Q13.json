@@ -1,0 +1,1156 @@
+{
+  "query_id": "ES2014d_Q13",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "ES2014b-I01",
+        "ES2014b-I03",
+        "ES2014c-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "ES2014c-I03",
+        "ES2014c-I02",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "ES2014b-I02",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+        "ES2014c-I05",
+        "ES2014c-I04",
+        "ES2014b-I04"
+      ],
+      "seeds": [
+        "ES2014b-I01",
+        "ES2014b-I03"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "ES2014b-I01",
+        "ES2014b-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+        "ES2014c-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "ES2014c-I02",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "ES2014b-I02",
+        "ES2014b-I04",
+        "ES2014c-I05",
+        "ES2014c-I01",
+        "ES2014c-I04"
+      ],
+      "seeds": [
+        "ES2014b-I01",
+        "ES2014b-I03"
+      ],
+      "scores": {
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": 0.09384310345362055,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": 0.1172146315106697,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": 0.07137644040481145,
+        "ES2014b-I01": 0.22035321433996416,
+        "ES2014b-I02": 0.05911945591087835,
+        "ES2014b-I03": 0.1269871770094401,
+        "ES2014b-I04": 0.05888627423687304,
+        "ES2014c-I01": 0.028101280814108193,
+        "ES2014c-I02": 0.0744066428768347,
+        "ES2014c-I03": 0.09418110147700594,
+        "ES2014c-I04": 0.014922459461163457,
+        "ES2014c-I05": 0.04060821850463054
+      },
+      "paths": {
+        "ES2014b-I01": [
+          "ES2014b-I01"
+        ],
+        "ES2014b-I03": [
+          "ES2014b-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+        ],
+        "ES2014c-I03": [
+          "ES2014b-I01",
+          "ES2014c-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+        ],
+        "ES2014c-I02": [
+          "ES2014b-I03",
+          "ES2014c-I02"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03"
+        ],
+        "ES2014b-I02": [
+          "ES2014b-I01",
+          "ES2014b-I02"
+        ],
+        "ES2014b-I04": [
+          "ES2014b-I01",
+          "ES2014b-I04"
+        ],
+        "ES2014c-I05": [
+          "ES2014b-I01",
+          "ES2014c-I03",
+          "ES2014c-I05"
+        ],
+        "ES2014c-I01": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "ES2014c-I01"
+        ],
+        "ES2014c-I04": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "ES2014c-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "精简正面按键方案仅保留数字键，必须依赖延时识别机制才能在少量按键上输入多位数频道。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "多位数频道的数字键输入方案以避免正面保留完整数字键面板为前提，依赖精简按键设计才能体现其减少按键数量的价值。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.82,
+          "reason": "I04具体化I01提出的隐藏面板方案，补充了其中应包含的调谐、确认和亮度对比度设置按钮，使精简正面与隐藏功能的划分更可操作。",
+          "weight": 0.82,
+          "query_weight": 0.82
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.78,
+          "reason": "I04将调谐与显示设置放入隐藏面板或背面，其前提是I01已确立正面精简、不常用功能收纳于隐藏面板的整体交互结构。",
+          "weight": 0.78,
+          "query_weight": 0.78
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "source把target的精简按键易用性目标细化为只保留约16个常用键并将不常用功能藏入滑动面板，直接回应按钮过多导致困惑的问题。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.52,
+          "reason": "target的具体布局（正面精简常用键、隐藏面板）可作为target提出按键易按、易识别方案时采用的结构化设计方法。",
+          "weight": 0.52,
+          "query_weight": 0.52
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "自主移动遥控器的动机是用户常找不到遥控器，而隐藏面板保留全部功能虽减少误触，却依赖功能可被找回或触达；若采用自主移动方案，需以精简后的正面交互和隐藏功能定位为前提来保证可发现与可用。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "正面精简按键、隐藏面板的方案仍需要配套说明帮助用户发现并操作隐藏功能，因此该想法可由“更清晰的说明”进一步细化和补充。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "讨论遥控器说明是否需要改进时，其前提是已明确遥控器本身要采用精简按键和隐藏面板等设计复杂度来源。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "数字延时识别多位数频道方案是在“按键数量过多导致困惑”这一简化需求下，对少键输入多频道能力的具体实现方式。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用精简按键方案，需要依赖延时识别机制用少量数字键输入多位频道，否则精简按键会限制频道选择能力。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "改进遥控器说明可专门解释数字按键延时输入多位数频道的交互方式，使说明方案更具体。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "若遥控器能自主移动到用户附近，就无需再通过拍手发声寻找，二者是对遥控器离手问题两种相斥方案的直接比较。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "拍手发声方案主张单一设备内实现并帮助找回丢失遥控器，与自主移动遥控器的思路相竞争，因此讨论拍手方案时需回应自主移动替代方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "隐藏面板里的调谐与显示设置按钮较难发现和操作，其可用性以更清晰的配套说明为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "更清晰的配套说明可具体补充隐藏面板中调谐和显示设置功能的操作指引，使该功能更易被用户理解。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "正面16键方案中音量上下键的符号与文字标注如何避免方向歧义，需要ES2014c-I03的防歧义标签/形状规则来具体化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.68,
+          "reason": "ES2014c-I03提出的音量键文字与上下标注方案，需以ES2014b-I01所定义的正面精简按键集合及保留音量加/减键为前提才能落地。",
+          "weight": 0.68,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "ES2014c-I01",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者提出语音识别查找，后者指出用户对语音识别接受度不高并最终改选拍手触发，构成对语音方案的具体异议。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "ES2014c-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "拍手寻找功能需遥控器在待机时保持可响应，因此依赖动能供电能持续维持传感器与蜂鸣器供电。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自主移动遥控器的方案以先解决“找不到遥控器”为前提，I01 的语音查找功能正是该前提的一种实现方向。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014c-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能供电方案要为可自主移动的遥控器提供可靠电源，其中晃动发电是否足以支撑移动与待机是待验证前提。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I02",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "自主移动遥控器需要稳定持续供电，而依靠晃动发电的动能方案可能因电量不足或需频繁晃动而难以支撑移动功能。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014c-I05",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I05中“按钮形状保持简单、主要用圆形或朴素形状”为I03的防歧义按钮标签与形状设计提供了具体的形状约束。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2014c-I05",
+          "target_id": "ES2014c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I05确定采用简单圆形橡胶按钮时，需要以I03提出的避免形状和标签歧义作为设计前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "按键易用性方案聚焦按键难按和数量过多，而ES2014c-I03补充了按钮标签与形状防歧义设计，具体化了“更易识别”的按键界面要求",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ES2014c-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "苹果形状待机按钮的时尚造型主张可能加剧遥控器按键识别与简洁性设计中的用户困惑，构成针对该易用性目标的质疑。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按键易用性设计强调易按压、易识别与数量精简，可进一步约束苹果形状待机按钮的设计，使其在保持可识别性的同时不影响功能辨识。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "ES2014b-I01",
+        "ES2014b-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+        "ES2014c-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "ES2014c-I02",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "ES2014b-I02",
+        "ES2014b-I04",
+        "ES2014c-I05",
+        "ES2014c-I01",
+        "ES2014c-I04"
+      ],
+      "seeds": [
+        "ES2014b-I01",
+        "ES2014b-I03"
+      ],
+      "scores": {
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": 0.09384310345362055,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": 0.1172146315106697,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": 0.07137644040481145,
+        "ES2014b-I01": 0.22035321433996416,
+        "ES2014b-I02": 0.05911945591087835,
+        "ES2014b-I03": 0.1269871770094401,
+        "ES2014b-I04": 0.05888627423687304,
+        "ES2014c-I01": 0.028101280814108193,
+        "ES2014c-I02": 0.0744066428768347,
+        "ES2014c-I03": 0.09418110147700594,
+        "ES2014c-I04": 0.014922459461163457,
+        "ES2014c-I05": 0.04060821850463054
+      },
+      "paths": {
+        "ES2014b-I01": [
+          "ES2014b-I01"
+        ],
+        "ES2014b-I03": [
+          "ES2014b-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+        ],
+        "ES2014c-I03": [
+          "ES2014b-I01",
+          "ES2014c-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+        ],
+        "ES2014c-I02": [
+          "ES2014b-I03",
+          "ES2014c-I02"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03"
+        ],
+        "ES2014b-I02": [
+          "ES2014b-I01",
+          "ES2014b-I02"
+        ],
+        "ES2014b-I04": [
+          "ES2014b-I01",
+          "ES2014b-I04"
+        ],
+        "ES2014c-I05": [
+          "ES2014b-I01",
+          "ES2014c-I03",
+          "ES2014c-I05"
+        ],
+        "ES2014c-I01": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "ES2014c-I01"
+        ],
+        "ES2014c-I04": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "ES2014c-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "精简正面按键方案仅保留数字键，必须依赖延时识别机制才能在少量按键上输入多位数频道。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "多位数频道的数字键输入方案以避免正面保留完整数字键面板为前提，依赖精简按键设计才能体现其减少按键数量的价值。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.82,
+          "reason": "I04具体化I01提出的隐藏面板方案，补充了其中应包含的调谐、确认和亮度对比度设置按钮，使精简正面与隐藏功能的划分更可操作。",
+          "weight": 0.82,
+          "query_weight": 0.82
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.78,
+          "reason": "I04将调谐与显示设置放入隐藏面板或背面，其前提是I01已确立正面精简、不常用功能收纳于隐藏面板的整体交互结构。",
+          "weight": 0.78,
+          "query_weight": 0.78
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "source把target的精简按键易用性目标细化为只保留约16个常用键并将不常用功能藏入滑动面板，直接回应按钮过多导致困惑的问题。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.52,
+          "reason": "target的具体布局（正面精简常用键、隐藏面板）可作为target提出按键易按、易识别方案时采用的结构化设计方法。",
+          "weight": 0.52,
+          "query_weight": 0.52
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "自主移动遥控器的动机是用户常找不到遥控器，而隐藏面板保留全部功能虽减少误触，却依赖功能可被找回或触达；若采用自主移动方案，需以精简后的正面交互和隐藏功能定位为前提来保证可发现与可用。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "正面精简按键、隐藏面板的方案仍需要配套说明帮助用户发现并操作隐藏功能，因此该想法可由“更清晰的说明”进一步细化和补充。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "讨论遥控器说明是否需要改进时，其前提是已明确遥控器本身要采用精简按键和隐藏面板等设计复杂度来源。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "数字延时识别多位数频道方案是在“按键数量过多导致困惑”这一简化需求下，对少键输入多频道能力的具体实现方式。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用精简按键方案，需要依赖延时识别机制用少量数字键输入多位频道，否则精简按键会限制频道选择能力。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "改进遥控器说明可专门解释数字按键延时输入多位数频道的交互方式，使说明方案更具体。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "若遥控器能自主移动到用户附近，就无需再通过拍手发声寻找，二者是对遥控器离手问题两种相斥方案的直接比较。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "拍手发声方案主张单一设备内实现并帮助找回丢失遥控器，与自主移动遥控器的思路相竞争，因此讨论拍手方案时需回应自主移动替代方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "隐藏面板里的调谐与显示设置按钮较难发现和操作，其可用性以更清晰的配套说明为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "更清晰的配套说明可具体补充隐藏面板中调谐和显示设置功能的操作指引，使该功能更易被用户理解。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "正面16键方案中音量上下键的符号与文字标注如何避免方向歧义，需要ES2014c-I03的防歧义标签/形状规则来具体化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.68,
+          "reason": "ES2014c-I03提出的音量键文字与上下标注方案，需以ES2014b-I01所定义的正面精简按键集合及保留音量加/减键为前提才能落地。",
+          "weight": 0.68,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "ES2014c-I01",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者提出语音识别查找，后者指出用户对语音识别接受度不高并最终改选拍手触发，构成对语音方案的具体异议。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "ES2014c-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "拍手寻找功能需遥控器在待机时保持可响应，因此依赖动能供电能持续维持传感器与蜂鸣器供电。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自主移动遥控器的方案以先解决“找不到遥控器”为前提，I01 的语音查找功能正是该前提的一种实现方向。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014c-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能供电方案要为可自主移动的遥控器提供可靠电源，其中晃动发电是否足以支撑移动与待机是待验证前提。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I02",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "自主移动遥控器需要稳定持续供电，而依靠晃动发电的动能方案可能因电量不足或需频繁晃动而难以支撑移动功能。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014c-I05",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I05中“按钮形状保持简单、主要用圆形或朴素形状”为I03的防歧义按钮标签与形状设计提供了具体的形状约束。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2014c-I05",
+          "target_id": "ES2014c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I05确定采用简单圆形橡胶按钮时，需要以I03提出的避免形状和标签歧义作为设计前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "按键易用性方案聚焦按键难按和数量过多，而ES2014c-I03补充了按钮标签与形状防歧义设计，具体化了“更易识别”的按键界面要求",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ES2014c-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "苹果形状待机按钮的时尚造型主张可能加剧遥控器按键识别与简洁性设计中的用户困惑，构成针对该易用性目标的质疑。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按键易用性设计强调易按压、易识别与数量精简，可进一步约束苹果形状待机按钮的设计，使其在保持可识别性的同时不影响功能辨识。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "ES2014b-I01",
+        "ES2014b-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "ES2014c-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "ES2014c-I02",
+        "ES2014b-I02",
+        "ES2014b-I04",
+        "ES2014c-I05",
+        "ES2014c-I01",
+        "ES2014c-I04"
+      ],
+      "seeds": [
+        "ES2014b-I01",
+        "ES2014b-I03"
+      ],
+      "scores": {
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": 0.09776812890873092,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": 0.12059826104744263,
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": 0.07589523078017227,
+        "ES2014b-I01": 0.2203201610715275,
+        "ES2014b-I02": 0.05670593568748108,
+        "ES2014b-I03": 0.1308785683151438,
+        "ES2014b-I04": 0.0560295282703588,
+        "ES2014c-I01": 0.027501941921099365,
+        "ES2014c-I02": 0.07098912733526305,
+        "ES2014c-I03": 0.08996595325171809,
+        "ES2014c-I04": 0.014556404420695501,
+        "ES2014c-I05": 0.03879075899036732
+      },
+      "paths": {
+        "ES2014b-I01": [
+          "ES2014b-I01"
+        ],
+        "ES2014b-I03": [
+          "ES2014b-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+        ],
+        "ES2014c-I03": [
+          "ES2014b-I01",
+          "ES2014c-I03"
+        ],
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03"
+        ],
+        "ES2014c-I02": [
+          "ES2014b-I03",
+          "ES2014c-I02"
+        ],
+        "ES2014b-I02": [
+          "ES2014b-I01",
+          "ES2014b-I02"
+        ],
+        "ES2014b-I04": [
+          "ES2014b-I01",
+          "ES2014b-I04"
+        ],
+        "ES2014c-I05": [
+          "ES2014b-I01",
+          "ES2014c-I03",
+          "ES2014c-I05"
+        ],
+        "ES2014c-I01": [
+          "ES2014b-I03",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "ES2014c-I01"
+        ],
+        "ES2014c-I04": [
+          "ES2014b-I01",
+          "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "ES2014c-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.72,
+          "reinforcement_count": 1,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "精简正面按键方案仅保留数字键，必须依赖延时识别机制才能在少量按键上输入多位数频道。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "多位数频道的数字键输入方案以避免正面保留完整数字键面板为前提，依赖精简按键设计才能体现其减少按键数量的价值。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.82,
+          "reason": "I04具体化I01提出的隐藏面板方案，补充了其中应包含的调谐、确认和亮度对比度设置按钮，使精简正面与隐藏功能的划分更可操作。",
+          "weight": 0.82,
+          "reinforcement_count": 0,
+          "query_weight": 0.82
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.78,
+          "reason": "I04将调谐与显示设置放入隐藏面板或背面，其前提是I01已确立正面精简、不常用功能收纳于隐藏面板的整体交互结构。",
+          "weight": 0.78,
+          "reinforcement_count": 0,
+          "query_weight": 0.78
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "source把target的精简按键易用性目标细化为只保留约16个常用键并将不常用功能藏入滑动面板，直接回应按钮过多导致困惑的问题。",
+          "weight": 0.82,
+          "reinforcement_count": 1,
+          "query_weight": 0.82
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.52,
+          "reason": "target的具体布局（正面精简常用键、隐藏面板）可作为target提出按键易按、易识别方案时采用的结构化设计方法。",
+          "weight": 0.62,
+          "reinforcement_count": 1,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "自主移动遥控器的动机是用户常找不到遥控器，而隐藏面板保留全部功能虽减少误触，却依赖功能可被找回或触达；若采用自主移动方案，需以精简后的正面交互和隐藏功能定位为前提来保证可发现与可用。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "正面精简按键、隐藏面板的方案仍需要配套说明帮助用户发现并操作隐藏功能，因此该想法可由“更清晰的说明”进一步细化和补充。",
+          "weight": 0.72,
+          "reinforcement_count": 1,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "讨论遥控器说明是否需要改进时，其前提是已明确遥控器本身要采用精简按键和隐藏面板等设计复杂度来源。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2014b-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "数字延时识别多位数频道方案是在“按键数量过多导致困惑”这一简化需求下，对少键输入多频道能力的具体实现方式。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用精简按键方案，需要依赖延时识别机制用少量数字键输入多位频道，否则精简按键会限制频道选择能力。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "改进遥控器说明可专门解释数字按键延时输入多位数频道的交互方式，使说明方案更具体。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "若遥控器能自主移动到用户附近，就无需再通过拍手发声寻找，二者是对遥控器离手问题两种相斥方案的直接比较。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "拍手发声方案主张单一设备内实现并帮助找回丢失遥控器，与自主移动遥控器的思路相竞争，因此讨论拍手方案时需回应自主移动替代方案。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2014b-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "隐藏面板里的调谐与显示设置按钮较难发现和操作，其可用性以更清晰的配套说明为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "ES2014b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "更清晰的配套说明可具体补充隐藏面板中调谐和显示设置功能的操作指引，使该功能更易被用户理解。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2014b-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "正面16键方案中音量上下键的符号与文字标注如何避免方向歧义，需要ES2014c-I03的防歧义标签/形状规则来具体化。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014b-I01",
+          "relation": "dependency",
+          "base_weight": 0.68,
+          "reason": "ES2014c-I03提出的音量键文字与上下标注方案，需以ES2014b-I01所定义的正面精简按键集合及保留音量加/减键为前提才能落地。",
+          "weight": 0.68,
+          "reinforcement_count": 0,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "ES2014c-I01",
+          "target_id": "ES2014b-I03",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者提出语音识别查找，后者指出用户对语音识别接受度不高并最终改选拍手触发，构成对语音方案的具体异议。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014b-I03",
+          "target_id": "ES2014c-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "拍手寻找功能需遥控器在待机时保持可响应，因此依赖动能供电能持续维持传感器与蜂鸣器供电。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自主移动遥控器的方案以先解决“找不到遥控器”为前提，I01 的语音查找功能正是该前提的一种实现方向。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2014c-I02",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能供电方案要为可自主移动的遥控器提供可靠电源，其中晃动发电是否足以支撑移动与待机是待验证前提。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+          "target_id": "ES2014c-I02",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "自主移动遥控器需要稳定持续供电，而依靠晃动发电的动能方案可能因电量不足或需频繁晃动而难以支撑移动功能。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2014c-I03",
+          "target_id": "ES2014c-I05",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I05中“按钮形状保持简单、主要用圆形或朴素形状”为I03的防歧义按钮标签与形状设计提供了具体的形状约束。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2014c-I05",
+          "target_id": "ES2014c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I05确定采用简单圆形橡胶按钮时，需要以I03提出的避免形状和标签歧义作为设计前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "按键易用性方案聚焦按键难按和数量过多，而ES2014c-I03补充了按钮标签与形状防歧义设计，具体化了“更易识别”的按键界面要求",
+          "weight": 0.75,
+          "reinforcement_count": 0,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ES2014c-I04",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "objection",
+          "base_weight": 0.6,
+          "reason": "苹果形状待机按钮的时尚造型主张可能加剧遥控器按键识别与简洁性设计中的用户困惑，构成针对该易用性目标的质疑。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "ES2014c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "按键易用性设计强调易按压、易识别与数量精简，可进一步约束苹果形状待机按钮的设计，使其在保持可识别性的同时不影响功能辨识。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": 0.7999576926231384,
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": 0.7856652736663818,
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": 0.8072271347045898,
+    "ES2014b-I01": 0.8483582735061646,
+    "ES2014b-I02": 0.7911821603775024,
+    "ES2014b-I03": 0.8461081981658936,
+    "ES2014b-I04": 0.775702714920044,
+    "ES2014c-I01": 0.8119860887527466,
+    "ES2014c-I02": 0.8000394701957703,
+    "ES2014c-I03": 0.8056126832962036,
+    "ES2014c-I04": 0.7837693691253662,
+    "ES2014c-I05": 0.7843528389930725
+  },
+  "intent": "neutral",
+  "graph_hash": "4079a52bf6a622a92b1086d43e7dce01b301f9396760da77d4ff238320b6e466",
+  "labels_hash": "86f262f13b0271d8b787ede608e30d54c0f63e3237493ed663ee555c11d19682",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

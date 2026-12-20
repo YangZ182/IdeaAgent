@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1710.02] A: um I'm not sure about the buttons being in the shape of fruit though",
+    "[1715.28] C: Yeah I don't know how we",
+    "[1715.91] B: No",
+    "[1715.91] C: incorporate",
+    "[1716.19] B: vegetables",
+    "[1720.10] C: We don't have",
+    "[1720.35] D: Maybe",
+    "[1720.40] C: to follow",
+    "[1720.60] D: make",
+    "[1720.76] C: every",
+    "[1720.83] D: it",
+    "[1720.95] C: trend",
+    "[1720.95] D: like",
+    "[1721.26] C: I guess",
+    "[1721.32] D: fruity colours or something Some",
+    "[1724.48] C: Uh-huh",
+    "[1724.60] D: sort Or",
+    "[1729.89] C: The power",
+    "[1730.28] D: Mm",
+    "[1730.30] C: button could be like a big apple or something",
+    "[1734.06] B: Well yeah but Apple would sue you for that",
+    "[1736.08] A: Yeah this is true",
+    "[1737.80] C: They don they don't own all images of apples",
+    "[1741.31] B: sued the Beatles so",
+    "[1743.40] C: Okay we'll make it a uh pomegranate a big pomegranate",
+    "[1747.87] A: Well okay it seems like the only thing that we haven't really finally um agreed on is its image Like yeah we're we're saying no we don't want it to be fruit and vegetables but we dunno what it should be or like are we going yeah it looks slick but",
+    "[1767.72] D: Well",
+    "[1767.93] A: what do what do we mean by slick sort of thing",
+    "[1772.45] D: I think if it's rubber it needs to be",
+    "[1777.76] A: I mean you said earlier on i it should be funky",
+    "[1779.60] D: different I think it's it should be I mean what do you associate with rubber You know like really different",
+    "[1787.44] A: L",
+    "[1787.60] D: colours",
+    "[1787.75] A: keep it",
+    "[1788.09] D: basically",
+    "[1788.12] A: clean keep",
+    "[1788.60] D: Okay",
+    "[1788.77] A: it clean",
+    "[1788.98] D: sor I sorry I used the wrong word what do you associate with the mate the material that material"
+  ],
+  "chunks": [
+    "query: [1710.02] A: um I'm not sure about the buttons being in the shape of fruit though\n[1715.28] C: Yeah I don't know how we\n[1715.91] B: No\n[1715.91] C: incorporate\n[1716.19] B: vegetables\n[1720.10] C: We don't have\n[1720.35] D: Maybe\n[1720.40] C: to follow\n[1720.60] D: make\n[1720.76] C: every\n[1720.83] D: it\n[1720.95] C: trend\n[1720.95] D: like\n[1721.26] C: I guess\n[1721.32] D: fruity colours or something Some\n[1724.48] C: Uh-huh\n[1724.60] D: sort Or\n[1729.89] C: The power\n[1730.28] D: Mm\n[1730.30] C: button could be like a big apple or something\n[1734.06] B: Well yeah but Apple would sue you for that\n[1736.08] A: Yeah this is true\n[1737.80] C: They don they don't own all images of apples\n[1741.31] B: sued the Beatles so\n[1743.40] C: Okay we'll make it a uh pomegranate a big pomegranate\n[1747.87] A: Well okay it seems like the only thing that we haven't really finally um agreed on is its image Like yeah we're we're saying no we don't want it to be fruit and vegetables but we dunno what it should be or like are we going yeah it looks slick but\n[1767.72] D: Well\n[1767.93] A: what do what do we mean by slick sort of thing\n[1772.45] D: I think if it's rubber it needs to be\n[1777.76] A: I mean you said earlier on i it should be funky\n[1779.60] D: different I think it's it should be I mean what do you associate with rubber You know like really different\n[1787.44] A: L\n[1787.60] D: colours\n[1787.75] A: keep it\n[1788.09] D: basically\n[1788.12] A: clean keep\n[1788.60] D: Okay",
+    "query: [1788.77] A: it clean\n[1788.98] D: sor I sorry I used the wrong word what do you associate with the mate the material that material"
+  ]
+}

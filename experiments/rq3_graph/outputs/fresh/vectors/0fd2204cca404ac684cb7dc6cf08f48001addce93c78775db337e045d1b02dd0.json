@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: Right",
+    "A: And",
+    "D: okay",
+    "A: if",
+    "B: 'Kay",
+    "A: you're definitely going for the sample sensor and sample speaker then because that the other functions we've got in are are more at the The special material the rubber wood titanium et cetera if you go for that th that's at the high end 'cause that's point six whereas down at uh just special colours uh is point two Now you're trying to lose one point two so it seems to me that if you're going for the sample sensors speaker you're basically then having to go for the cheaper options on everything else",
+    "D: Mm-hmm",
+    "B: Okay",
+    "A: And",
+    "B: Um",
+    "A: and the simple way to do it would be to have a battery to have your uh sample sensor speaker and then you're looking to uh take out",
+    "D: S",
+    "A: uh point two",
+    "D: I'm just gonna check my email",
+    "A: which would be come from the button supplements category",
+    "D: I'm just gonna check exactly what it said in the email for um the product",
+    "C: How much of a difference would it make if we made the case in plastic Because we did say that we don't wanna follow the fashion too much If the buttons are rubber that might be spongy enough And then it",
+    "A: Um",
+    "C: stand the",
+    "A: interface",
+    "C: test of time better",
+    "A: type um well plastic rather than rubber",
+    "D: Okay But I",
+    "A: That that that would make the significant difference You could either you could have it If you"
+  ],
+  "chunks": [
+    "query: D: Right\nA: And\nD: okay\nA: if\nB: 'Kay\nA: you're definitely going for the sample sensor and sample speaker then because that the other functions we've got in are are more at the The special material the rubber wood titanium et cetera if you go for that th that's at the high end 'cause that's point six whereas down at uh just special colours uh is point two Now you're trying to lose one point two so it seems to me that if you're going for the sample sensors speaker you're basically then having to go for the cheaper options on everything else\nD: Mm-hmm\nB: Okay\nA: And\nB: Um\nA: and the simple way to do it would be to have a battery to have your uh sample sensor speaker and then you're looking to uh take out\nD: S\nA: uh point two\nD: I'm just gonna check my email\nA: which would be come from the button supplements category\nD: I'm just gonna check exactly what it said in the email for um the product\nC: How much of a difference would it make if we made the case in plastic Because we did say that we don't wanna follow the fashion too much If the buttons are rubber that might be spongy enough And then it\nA: Um\nC: stand the\nA: interface\nC: test of time better\nA: type um well plastic rather than rubber\nD: Okay But I\nA: That that that would make the significant difference You could either you could have it If you"
+  ]
+}

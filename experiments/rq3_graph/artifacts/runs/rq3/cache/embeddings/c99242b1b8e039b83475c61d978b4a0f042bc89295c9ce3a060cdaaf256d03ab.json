@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1890.05] D: television like that sort of thing",
+    "[1892.36] B: Mm",
+    "[1893.05] A: So maybe it's more useful to d d to define objectives like fashion and",
+    "[1896.66] B: Yeah",
+    "[1896.76] A: simplicity than",
+    "[1897.44] B: t probably",
+    "[1897.55] A: to find specific target group as far",
+    "[1900.49] C: Yeah",
+    "[1900.65] A: as age is because yeah things so different will appeal to different people but Okay Um oh there're a couple functions do we want something so that do we want some kind of thing to find it if it's lost",
+    "[1916.13] B: Mm",
+    "[1916.39] D: Yeah",
+    "[1916.53] A: Like a button on a T_V_ you can press and it'll ring or something I don't know like or",
+    "[1920.80] D: H",
+    "[1920.82] A: beep",
+    "[1922.12] D: I mean like I said before fifty per cent of of the fru f like frustration someone can have that was the biggest one and half the people said that happened and we all mentioned it before we",
+    "[1931.32] A: Mm-hmm",
+    "[1932.11] D: knew about it",
+    "[1933.59] C: Yeah",
+    "[1934.33] D: And if we're talking about making something easy that sort of goes along with it so it wouldn't be like a random thing to sort of add in",
+    "[1941.66] B: Mm",
+    "[1941.83] D: It would be relevant to like the overall goal",
+    "[1943.47] A: Mm",
+    "[1943.52] D: I think",
+    "[1943.91] B: Yeah",
+    "[1944.04] D: so",
+    "[1944.39] B: that'll probably be good",
+    "[1945.78] A: Okay we have to we have about four minutes left to define our functions So let's do that quickly Um so we want something to keep it from getting lost",
+    "[1953.99] C: Yep",
+    "[1954.45] B: Yeah",
+    "[1956.28] A: And we want um we want large buttons for the essential things",
+    "[1965.76] C: Yeah",
+    "[1966.16] B: Yeah",
+    "[1966.56] A: Large accessible buttons for the essentials We want a possibility to um to get um a possibility to"
+  ],
+  "chunks": [
+    "query: [1890.05] D: television like that sort of thing\n[1892.36] B: Mm\n[1893.05] A: So maybe it's more useful to d d to define objectives like fashion and\n[1896.66] B: Yeah\n[1896.76] A: simplicity than\n[1897.44] B: t probably\n[1897.55] A: to find specific target group as far\n[1900.49] C: Yeah\n[1900.65] A: as age is because yeah things so different will appeal to different people but Okay Um oh there're a couple functions do we want something so that do we want some kind of thing to find it if it's lost\n[1916.13] B: Mm\n[1916.39] D: Yeah\n[1916.53] A: Like a button on a T_V_ you can press and it'll ring or something I don't know like or\n[1920.80] D: H\n[1920.82] A: beep\n[1922.12] D: I mean like I said before fifty per cent of of the fru f like frustration someone can have that was the biggest one and half the people said that happened and we all mentioned it before we\n[1931.32] A: Mm-hmm\n[1932.11] D: knew about it\n[1933.59] C: Yeah\n[1934.33] D: And if we're talking about making something easy that sort of goes along with it so it wouldn't be like a random thing to sort of add in\n[1941.66] B: Mm\n[1941.83] D: It would be relevant to like the overall goal\n[1943.47] A: Mm\n[1943.52] D: I think\n[1943.91] B: Yeah\n[1944.04] D: so\n[1944.39] B: that'll probably be good\n[1945.78] A: Okay we have to we have about four minutes left to define our functions So let's do that quickly Um so we want something to keep it from getting lost\n[1953.99] C: Yep\n[1954.45] B: Yeah\n[1956.28] A: And we want um we want large buttons for the essential things\n[1965.76] C: Yeah\n[1966.16] B: Yeah",
+    "query: [1966.56] A: Large accessible buttons for the essentials We want a possibility to um to get um a possibility to"
+  ]
+}

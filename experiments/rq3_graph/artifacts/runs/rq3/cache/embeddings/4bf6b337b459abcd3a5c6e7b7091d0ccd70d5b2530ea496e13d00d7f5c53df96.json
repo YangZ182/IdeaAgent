@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "电视屏幕显示用户界面与少量按键导航",
+    "将完整、图形化的菜单界面显示在电视屏幕上，遥控器仅保留少量简单按键（如五键：上下左右加确认）进行导航和选择。",
+    "Big buttons are convenient , voice recognition helps , push buttons , scroll buttons , spinning wheels can be used as navigation tools . And uh user customisable is important and finally simplicity simplicity is the key . Yeah . So we have many concepts there but we have to choose later on which ones are important to be used . And basically uh",
+    "Yeah I I I think that uh well uh as we have seen in the in the presentation uh well uh about uh uh fifty percent of the of the percent n choose the button so uh I think to have uh five uh simple button is sufficient for our functionality .",
+    "But if i i if we if we could have a a a display uh g a user interface that is very complete on the T_V_ screen I think that just five buttons are sufficient , one to go up left right down and uh enter and you you you just select the functionality you want to access or things like that . You don't have to to switch to a channel to another uh",
+    "But the uh the thing is is i is that we can add a functionality on the on the T_V_ screen like uh a a list of function and then you choose with the with the button to well you navigate and you",
+    "Yeah . If you re-use the existing screen , we element eliminate the L_C_D_ , after all the L_C_D_ just to display and if you have the colourful screen you can make the display colourful , fancy , as fancy as the one on the L_C_D_ , maybe even better . So"
+  ],
+  "chunks": [
+    "passage: 电视屏幕显示用户界面与少量按键导航\n将完整、图形化的菜单界面显示在电视屏幕上,遥控器仅保留少量简单按键(如五键:上下左右加确认)进行导航和选择。\nBig buttons are convenient, voice recognition helps, push buttons, scroll buttons, spinning wheels can be used as navigation tools. And uh user customisable is important and finally simplicity simplicity is the key. Yeah. So we have many concepts there but we have to choose later on which ones are important to be used. And basically uh\nYeah I I I think that uh well uh as we have seen in the in the presentation uh well uh about uh uh fifty percent of the of the percent n choose the button so uh I think to have uh five uh simple button is sufficient for our functionality.\nBut if i i if we if we could have a a a display uh g a user interface that is very complete on the T_V_ screen I think that just five buttons are sufficient, one to go up left right down and uh enter and you you you just select the functionality you want to access or things like that. You don't have to to switch to a channel to another uh\nBut the uh the thing is is i is that we can add a functionality on the on the T_V_ screen like uh a a list of function and then you choose with the with the button to well you navigate and you\nYeah. If you re-use the existing screen, we element eliminate the L_C_D_, after all the L_C_D_ just to display and if you have the colourful screen you can make the display colourful, fancy, as fancy as the one on the L_C_D_, maybe even better. So"
+  ]
+}

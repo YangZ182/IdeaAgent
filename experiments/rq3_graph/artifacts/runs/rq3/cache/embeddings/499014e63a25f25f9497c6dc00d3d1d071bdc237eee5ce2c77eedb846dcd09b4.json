@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.91] C: as I said before remote controls are subjective different people want want different things Um personally wa what I want from a remote control is a device that's simple it it's easy to use uh it's got big buttons for doing the things I do most often changing the volume changing the channel It it does everything that I need it to uh as I said before I'm quite lazy I don't wanna walk across the room just to adjust my television I also want something that that looks cool um and that that feels good that's ergonomically designed",
+    "[848.13] A: Mm 'kay Thank you very much That was very useful It's funny to see the drastic difference between those two remotes",
+    "[856.45] B: Hmm",
+    "[856.51] A: Um And neither of them were very pretty you know",
+    "[859.82] D: No",
+    "[860.15] B: Yeah I think that could be our selling point",
+    "[863.11] A: Mm",
+    "[863.15] D: A fashion fashion remote",
+    "[865.46] C: I",
+    "[865.53] B: Right",
+    "[865.62] C: think there's there's certainly a market for technology that looks cool",
+    "[869.27] A: Mm",
+    "[869.37] D: Mm-hmm",
+    "[869.41] C: And I think that's that's why companies like Apple've 've 've",
+    "[872.76] B: Hmm",
+    "[872.94] C: made",
+    "[873.01] D: Yeah",
+    "[873.13] C: a lot of progress",
+    "[874.88] B: Right I really can't see what I'm doing so does anyone have a",
+    "[878.08] A: You there it is",
+    "[888.39] B: Ah-ha look at that showing up already",
+    "[892.25] A: Lovely",
+    "[892.32] D: So wait did it let you go on the Internet or was that just what it let you see",
+    "[895.62] C: Uh that was just on the d on",
+    "[897.36] D: Okay",
+    "[897.39] C: the company web site yeah",
+    "[898.37] D: 'Cause I was like",
+    "[899.46] B: Yeah",
+    "[899.48] D: googling"
+  ],
+  "chunks": [
+    "query: [810.91] C: as I said before remote controls are subjective different people want want different things Um personally wa what I want from a remote control is a device that's simple it it's easy to use uh it's got big buttons for doing the things I do most often changing the volume changing the channel It it does everything that I need it to uh as I said before I'm quite lazy I don't wanna walk across the room just to adjust my television I also want something that that looks cool um and that that feels good that's ergonomically designed\n[848.13] A: Mm 'kay Thank you very much That was very useful It's funny to see the drastic difference between those two remotes\n[856.45] B: Hmm\n[856.51] A: Um And neither of them were very pretty you know\n[859.82] D: No\n[860.15] B: Yeah I think that could be our selling point\n[863.11] A: Mm\n[863.15] D: A fashion fashion remote\n[865.46] C: I\n[865.53] B: Right\n[865.62] C: think there's there's certainly a market for technology that looks cool\n[869.27] A: Mm\n[869.37] D: Mm-hmm\n[869.41] C: And I think that's that's why companies like Apple've've've\n[872.76] B: Hmm\n[872.94] C: made\n[873.01] D: Yeah\n[873.13] C: a lot of progress\n[874.88] B: Right I really can't see what I'm doing so does anyone have a\n[878.08] A: You there it is\n[888.39] B: Ah-ha look at that showing up already\n[892.25] A: Lovely\n[892.32] D: So wait did it let you go on the Internet or was that just what it let you see\n[895.62] C: Uh that was just on the d on\n[897.36] D: Okay\n[897.39] C: the company web site yeah\n[898.37] D: 'Cause I was like\n[899.46] B: Yeah\n[899.48] D: googling"
+  ]
+}

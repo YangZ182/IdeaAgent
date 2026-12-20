@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.53] C: for a design concept um and s that's that's something that that I'll show you some examples of um but essentially we need to choose how how is this device going to work how how what kind of model is there going to be for user interaction with this device Uh once we've chosen a a concept for it we can then design the features around the concept making sure that we get all the essential functions in the device and uh the extra functions and the more advanced features And of course we also have to make it look cool So basically that's what we don't want M we don't want lots of buttons uh complicated features We want something that looks nice and simple Here's a",
+    "[682.44] B: Hmm",
+    "[682.73] C: a fairly simple device This is an an iPod from Apple Um I think the main thing to notice about it is it just has four buttons It's very minimalistic in its design Uh you use these four buttons to m to move around a range of settings on the small L_C_D_ screen Um the thing I like about this is that it's very very quick to access the main features Uh you can just about make out uh that the button three buttons are uh previous track next track and play pause They're the main the main"
+  ],
+  "chunks": [
+    "query: [630.53] C: for a design concept um and s that's that's something that that I'll show you some examples of um but essentially we need to choose how how is this device going to work how how what kind of model is there going to be for user interaction with this device Uh once we've chosen a a concept for it we can then design the features around the concept making sure that we get all the essential functions in the device and uh the extra functions and the more advanced features And of course we also have to make it look cool So basically that's what we don't want M we don't want lots of buttons uh complicated features We want something that looks nice and simple Here's a\n[682.44] B: Hmm\n[682.73] C: a fairly simple device This is an an iPod from Apple Um I think the main thing to notice about it is it just has four buttons It's very minimalistic in its design Uh you use these four buttons to m to move around a range of settings on the small L_C_D_ screen Um the thing I like about this is that it's very very quick to access the main features Uh you can just about make out uh that the button three buttons are uh previous track next track and play pause They're the main the main"
+  ]
+}

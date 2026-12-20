@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "弧形外壳造型",
+    "采用弧形或双弧形外壳设计，具体造型待制造方提供图片后确定。",
+    "Oh and we want a curved case , yeah ? Or a double-curved ?",
+    "I'm thinking curved of some sort .",
+    "Yeah , okay . We don't really know what the difference"
+  ],
+  "chunks": [
+    "passage: 弧形外壳造型\n采用弧形或双弧形外壳设计,具体造型待制造方提供图片后确定。\nOh and we want a curved case, yeah? Or a double-curved?\nI'm thinking curved of some sort.\nYeah, okay. We don't really know what the difference"
+  ]
+}

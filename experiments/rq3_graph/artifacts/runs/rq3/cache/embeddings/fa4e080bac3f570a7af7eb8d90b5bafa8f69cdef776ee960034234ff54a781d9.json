@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2430.75] D: and I don't understand why it would be in separate meetings that you'd do that You know you'd sort of you'd probably present it at one or something like that",
+    "[2438.74] A: Mm The only thing you find is in a manufacturing process you would normally you go to a meeting you decide right you do this you do that you do that",
+    "[2446.13] D: Yeah",
+    "[2446.67] A: Then you go away You find out information You then come back You then discuss it You then",
+    "[2451.93] D: Uh-huh",
+    "[2451.94] A: go and change things around and then go back",
+    "[2454.84] D: Yeah",
+    "[2454.85] A: So",
+    "[2454.95] B: Yeah I suppose and then be going out and finding more information each time and",
+    "[2458.09] A: Whereas",
+    "[2458.12] B: then diff",
+    "[2458.64] D: Yeah",
+    "[2458.85] B: things will",
+    "[2459.12] A: this",
+    "[2459.18] B: be relevant",
+    "[2459.31] A: time you're really getting it from a database source so it's not",
+    "[2461.56] D: Yeah",
+    "[2462.11] A: uh well uh Anyway so what do you want to put down I've put seemed okay Creativity seemed okay Um um flow of information on on any given subject given subject um sometimes disjointed",
+    "[2488.63] D: Yeah",
+    "[2490.99] C: I think it maybe could have been a slightly more creative project I mean a remote control isn't the most um",
+    "[2499.80] D: Yeah the thing",
+    "[2500.33] C: kind",
+    "[2500.36] D: itself",
+    "[2500.51] C: of fancy thing",
+    "[2501.07] A: Um",
+    "[2501.10] C: that you could imagine designing I",
+    "[2503.39] D: Yeah",
+    "[2503.44] C: can't think of a better example at the minute",
+    "[2505.01] A: Have could have used a different example pel to increase",
+    "[2517.09] D: Yeah",
+    "[2517.74] B: Is this go",
+    "[2518.06] A: create",
+    "[2518.08] B: It kinda kis fits the purpose that it was something"
+  ],
+  "chunks": [
+    "query: [2430.75] D: and I don't understand why it would be in separate meetings that you'd do that You know you'd sort of you'd probably present it at one or something like that\n[2438.74] A: Mm The only thing you find is in a manufacturing process you would normally you go to a meeting you decide right you do this you do that you do that\n[2446.13] D: Yeah\n[2446.67] A: Then you go away You find out information You then come back You then discuss it You then\n[2451.93] D: Uh-huh\n[2451.94] A: go and change things around and then go back\n[2454.84] D: Yeah\n[2454.85] A: So\n[2454.95] B: Yeah I suppose and then be going out and finding more information each time and\n[2458.09] A: Whereas\n[2458.12] B: then diff\n[2458.64] D: Yeah\n[2458.85] B: things will\n[2459.12] A: this\n[2459.18] B: be relevant\n[2459.31] A: time you're really getting it from a database source so it's not\n[2461.56] D: Yeah\n[2462.11] A: uh well uh Anyway so what do you want to put down I've put seemed okay Creativity seemed okay Um um flow of information on on any given subject given subject um sometimes disjointed\n[2488.63] D: Yeah\n[2490.99] C: I think it maybe could have been a slightly more creative project I mean a remote control isn't the most um\n[2499.80] D: Yeah the thing\n[2500.33] C: kind\n[2500.36] D: itself\n[2500.51] C: of fancy thing\n[2501.07] A: Um\n[2501.10] C: that you could imagine designing I\n[2503.39] D: Yeah\n[2503.44] C: can't think of a better example at the minute\n[2505.01] A: Have could have used a different example pel to increase\n[2517.09] D: Yeah\n[2517.74] B: Is this go\n[2518.06] A: create",
+    "query: [2518.08] B: It kinda kis fits the purpose that it was something"
+  ]
+}

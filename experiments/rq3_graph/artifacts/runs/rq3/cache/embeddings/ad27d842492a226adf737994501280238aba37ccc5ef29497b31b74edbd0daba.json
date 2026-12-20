@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1890.09] B: got you know a small L_C_D_ joystick e I think it leaves you open to a a potential wide range of shapes something that can make it stand out slightly",
+    "[1899.51] A: Mm-hmm",
+    "[1901.14] B: Um if you could look into what we've suggested so far the feasibility of um small transmitter um and such maybe if an L_C_D_ screen requires too much power or such Ebenezer um Marketing Expert",
+    "[1920.53] C: Well I can give you the frequency what people what options people use most often I guess that's gonna be important in the ts defining the the software side of the interface right You",
+    "[1931.29] B: If",
+    "[1931.35] C: want the stuff",
+    "[1932.23] B: yeah if you could maybe as well see what people think about the idea of this minimalist approach that we've taken where of a joystick to control the very basic functions",
+    "[1941.00] C: Okay",
+    "[1941.36] B: and then the idea of manipulating it like you would a mobile",
+    "[1944.93] C: Okay",
+    "[1945.23] B: I don't know how easy that will be within the time frame but could",
+    "[1947.86] C: Mm-hmm",
+    "[1947.88] B: be something we could maybe look into",
+    "[1949.25] C: Sure Sure",
+    "[1951.37] B: Okay Um any last comments that anybody would like to put forward Anything that they think has been missed out Bit of a wide open question there of course",
+    "[1963.16] C: Mm",
+    "[1967.00] B: Feel free to email me if you think that uh we've screwed something up and wanna get it rectified as soon as possible",
+    "[1973.06] C: Sure 'Kay",
+    "[1974.61] B: Right",
+    "[1975.18] C: Yeah",
+    "[1975.74] D: So I should just look at um the speaker the speaker and an"
+  ],
+  "chunks": [
+    "query: [1890.09] B: got you know a small L_C_D_ joystick e I think it leaves you open to a a potential wide range of shapes something that can make it stand out slightly\n[1899.51] A: Mm-hmm\n[1901.14] B: Um if you could look into what we've suggested so far the feasibility of um small transmitter um and such maybe if an L_C_D_ screen requires too much power or such Ebenezer um Marketing Expert\n[1920.53] C: Well I can give you the frequency what people what options people use most often I guess that's gonna be important in the ts defining the the software side of the interface right You\n[1931.29] B: If\n[1931.35] C: want the stuff\n[1932.23] B: yeah if you could maybe as well see what people think about the idea of this minimalist approach that we've taken where of a joystick to control the very basic functions\n[1941.00] C: Okay\n[1941.36] B: and then the idea of manipulating it like you would a mobile\n[1944.93] C: Okay\n[1945.23] B: I don't know how easy that will be within the time frame but could\n[1947.86] C: Mm-hmm\n[1947.88] B: be something we could maybe look into\n[1949.25] C: Sure Sure\n[1951.37] B: Okay Um any last comments that anybody would like to put forward Anything that they think has been missed out Bit of a wide open question there of course\n[1963.16] C: Mm\n[1967.00] B: Feel free to email me if you think that uh we've screwed something up and wanna get it rectified as soon as possible\n[1973.06] C: Sure 'Kay\n[1974.61] B: Right\n[1975.18] C: Yeah\n[1975.74] D: So I should just look at um the speaker the speaker and an"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.10] C: And I don't really",
+    "[810.72] A: Well",
+    "[810.78] C: think that",
+    "[811.12] A: b uh",
+    "[811.26] C: you need",
+    "[811.43] A: w",
+    "[811.79] C: nine numbers I mean how often do you use seven eight and nine I think just one to six and then channel up and down should be enough",
+    "[819.51] A: Well",
+    "[819.77] C: Like",
+    "[819.79] A: th",
+    "[819.90] C: how",
+    "[819.94] A: the",
+    "[819.99] C: often do",
+    "[820.21] A: on",
+    "[820.24] C: you hit",
+    "[820.43] A: the",
+    "[820.49] C: nine",
+    "[821.31] D: Mm-hmm",
+    "[821.57] A: Well uh for for general television purposes obviously you have channels one to five at this point in time and we'd have to have some room for uh future such channels",
+    "[833.83] B: It's",
+    "[833.91] A: But",
+    "[833.92] B: just people are used to seeing",
+    "[834.82] A: but",
+    "[834.90] B: that so if we didn't have them then",
+    "[836.62] A: But",
+    "[836.71] B: they might think it's",
+    "[837.77] A: well possibly but the the other thing is that with um the current expansion of uh channels uh in the process of taking place certainly the button up and down but uh I mean how many channels do we have to um actual television channels do we have to uh prepare for I would have thought that uh it's forever expanding and at the moment we've got although you've onl you've got the five standard you've got the B_B_C_ have come up with a further six and uh there's uh",
+    "[870.53] D: Mm-hmm",
+    "[870.63] A: I don't know exactly how many channels there are on uh when you take into account uh Sky and various",
+    "[877.76] B: Hmm",
+    "[877.90] A: other um various others So",
+    "[881.51] C: Hmm",
+    "[881.73] A: I would've thought that we wouldn't you know rather Okay if the time of flicking from one to other but presumably it'll take a second 'cause you have to be able to stop it Maybe you could have a fast forward on the on the channels that w and then you could dispense with more otherwise Y you'd want you'd want to get fairly quickly to the"
+  ],
+  "chunks": [
+    "query: [810.10] C: And I don't really\n[810.72] A: Well\n[810.78] C: think that\n[811.12] A: b uh\n[811.26] C: you need\n[811.43] A: w\n[811.79] C: nine numbers I mean how often do you use seven eight and nine I think just one to six and then channel up and down should be enough\n[819.51] A: Well\n[819.77] C: Like\n[819.79] A: th\n[819.90] C: how\n[819.94] A: the\n[819.99] C: often do\n[820.21] A: on\n[820.24] C: you hit\n[820.43] A: the\n[820.49] C: nine\n[821.31] D: Mm-hmm\n[821.57] A: Well uh for for general television purposes obviously you have channels one to five at this point in time and we'd have to have some room for uh future such channels\n[833.83] B: It's\n[833.91] A: But\n[833.92] B: just people are used to seeing\n[834.82] A: but\n[834.90] B: that so if we didn't have them then\n[836.62] A: But\n[836.71] B: they might think it's\n[837.77] A: well possibly but the the other thing is that with um the current expansion of uh channels uh in the process of taking place certainly the button up and down but uh I mean how many channels do we have to um actual television channels do we have to uh prepare for I would have thought that uh it's forever expanding and at the moment we've got although you've onl you've got the five standard you've got the B_B_C_ have come up with a further six and uh there's uh\n[870.53] D: Mm-hmm\n[870.63] A: I don't know exactly how many channels there are on uh when you take into account uh Sky and various\n[877.76] B: Hmm\n[877.90] A: other um various others So\n[881.51] C: Hmm",
+    "query: [881.73] A: I would've thought that we wouldn't you know rather Okay if the time of flicking from one to other but presumably it'll take a second 'cause you have to be able to stop it Maybe you could have a fast forward on the on the channels that w and then you could dispense with more otherwise Y you'd want you'd want to get fairly quickly to the"
+  ]
+}

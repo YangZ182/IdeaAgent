@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2070.05] B: I'm thinking maybe that the additional cost of the U_S_B_ might be prohibitive",
+    "[2074.31] A: Mm",
+    "[2074.34] B: We don't know unless it would make sense to",
+    "[2076.84] C: But",
+    "[2076.91] A: Yeah",
+    "[2077.32] C: you're",
+    "[2077.40] A: I mean",
+    "[2077.51] C: gonna",
+    "[2077.65] A: it's",
+    "[2077.66] C: need some type of flash memory or something Well something that doesn't you",
+    "[2082.38] A: Yeah",
+    "[2082.39] C: wouldn't have to redo the whole thing once the batteries are changed you know once",
+    "[2085.33] A: Yeah",
+    "[2085.40] C: you turn off the power",
+    "[2086.23] A: The other thing I mean it I mean it would need to ha it would need to have um some sort of on board memory",
+    "[2093.24] C: Yeah",
+    "[2093.37] A: anyway Um f for one for one thing because I do think that the menu system should be um uh I mean although you know it's not going to be terribly complicated if it's just controlling one device the menu system ought to be um o ought to be customisable and",
+    "[2113.12] C: Different",
+    "[2113.24] A: uh",
+    "[2113.46] C: languages uh different skins",
+    "[2115.93] B: Mm-hmm",
+    "[2116.24] C: and stuff like",
+    "[2116.71] A: Mm-hmm",
+    "[2116.78] C: that",
+    "[2117.34] B: W",
+    "[2117.53] A: How uh how uh how you want say the um the the menu structure for flicking through channels if you've got lots of channels",
+    "[2125.38] C: Sure I",
+    "[2126.17] A: That sort",
+    "[2126.32] C: if",
+    "[2126.44] A: of",
+    "[2126.46] C: it",
+    "[2126.52] A: thing",
+    "[2126.54] C: was customisable as in different languages and stuff that does open it is supposed to be international right So",
+    "[2132.94] B: It would make sense to",
+    "[2134.17] C: It would make sense",
+    "[2134.60] B: I would",
+    "[2134.80] C: if",
+    "[2134.86] B: say",
+    "[2134.92] C: you could",
+    "[2135.12] B: to Um and we'd better be careful about the time as well",
+    "[2139.13] C: Okay",
+    "[2139.20] B: We've already had the five minute warning so Um I would say yeah International would make sense Um you're gonna look at product evaluation I'm I'd better start writing up a hell of a lot of crap Um you're gonna look a bit more at the kind of the physical make up you say Um looks",
+    "[2158.02] A: Yeah",
+    "[2158.23] B: like we're gonna need a maybe a kind of"
+  ],
+  "chunks": [
+    "query: [2070.05] B: I'm thinking maybe that the additional cost of the U_S_B_ might be prohibitive\n[2074.31] A: Mm\n[2074.34] B: We don't know unless it would make sense to\n[2076.84] C: But\n[2076.91] A: Yeah\n[2077.32] C: you're\n[2077.40] A: I mean\n[2077.51] C: gonna\n[2077.65] A: it's\n[2077.66] C: need some type of flash memory or something Well something that doesn't you\n[2082.38] A: Yeah\n[2082.39] C: wouldn't have to redo the whole thing once the batteries are changed you know once\n[2085.33] A: Yeah\n[2085.40] C: you turn off the power\n[2086.23] A: The other thing I mean it I mean it would need to ha it would need to have um some sort of on board memory\n[2093.24] C: Yeah\n[2093.37] A: anyway Um f for one for one thing because I do think that the menu system should be um uh I mean although you know it's not going to be terribly complicated if it's just controlling one device the menu system ought to be um o ought to be customisable and\n[2113.12] C: Different\n[2113.24] A: uh\n[2113.46] C: languages uh different skins\n[2115.93] B: Mm-hmm\n[2116.24] C: and stuff like\n[2116.71] A: Mm-hmm\n[2116.78] C: that\n[2117.34] B: W\n[2117.53] A: How uh how uh how you want say the um the the menu structure for flicking through channels if you've got lots of channels\n[2125.38] C: Sure I\n[2126.17] A: That sort\n[2126.32] C: if\n[2126.44] A: of\n[2126.46] C: it\n[2126.52] A: thing",
+    "query: [2126.54] C: was customisable as in different languages and stuff that does open it is supposed to be international right So\n[2132.94] B: It would make sense to\n[2134.17] C: It would make sense\n[2134.60] B: I would\n[2134.80] C: if\n[2134.86] B: say\n[2134.92] C: you could\n[2135.12] B: to Um and we'd better be careful about the time as well\n[2139.13] C: Okay\n[2139.20] B: We've already had the five minute warning so Um I would say yeah International would make sense Um you're gonna look at product evaluation I'm I'd better start writing up a hell of a lot of crap Um you're gonna look a bit more at the kind of the physical make up you say Um looks\n[2158.02] A: Yeah\n[2158.23] B: like we're gonna need a maybe a kind of"
+  ]
+}

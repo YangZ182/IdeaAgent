@@ -1,0 +1,56 @@
+{
+  "teams": [
+    "ES2008",
+    "ES2003",
+    "ES2014",
+    "TS3010",
+    "IS1007",
+    "ES2007"
+  ],
+  "grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "rrf_constant": 60,
+  "facet_rules": {
+    "interaction": [
+      "按键|按钮|菜单|摇杆|滚轮|触摸|语音|选台|界面|编程|显示|频道|交互|操作",
+      "button|keypad|key\\b|menu|joystick|wheel|touch|voice|channel|volume|screen|display|interface|programming|navigation"
+    ],
+    "electronics": [
+      "电池|充电|供电|芯片|红外|信号|通信|网络|电能|动力|存储|USB",
+      "batter|charg|power|chip|infrared|signal|wireless|circuit|energy|solar|memory|usb|internet"
+    ],
+    "industrial_design": [
+      "外壳|造型|形态|尺寸|形状|人体工学|颜色|配色|材料|橡胶|塑料|握持|结构",
+      "shape|form factor|shell|casing|material|rubber|plastic|colour|color|ergonomic|hand shape|grip|style|appearance"
+    ],
+    "safety_recovery": [
+      "防丢|找回|寻找|定位|遗失|丢失|儿童|锁定|误按|锁功能|防摔|防误",
+      "lost|lose|find the remote|locat|track|child|lock|accidental|drop|break"
+    ],
+    "market_accessibility": [
+      "老年|残障|易用|易学|用户群|成本|市场|品牌|企业形象|价格|标志",
+      "elder|disabled|accessib|market|cost|price|brand|logo|customer|target group|usability"
+    ]
+  },
+  "facet_labels": "reconstructed lexical proxy; graph and ranking blind; no human validation",
+  "graph": "symmetrized maximum original reinforced edge weight; MMR-form penalty",
+  "xquad": "four or fewer agglomerative cosine clusters, uniform aspects",
+  "alpha": 0.5,
+  "ideal": "exact unrestricted top-three order",
+  "empty": "zero for no available facet, strict zero for unknown query facet",
+  "serendipity": "fraction outside RRF top three and I>=2",
+  "control": "fixed graph lambda 1; exact conditional rank sum/replacement mean; 199 per-window within-meeting identity shuffles, descriptive",
+  "crossfit": "six leave-one-team-out; team-macro alpha optimum at relative R budget",
+  "bridge_gold": "unavailable; existing R plus low-BM25-R diagnostic only"
+}

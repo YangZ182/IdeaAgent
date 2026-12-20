@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: that see how it feels in your hand That's our number one prototype Um do you wanna present the potato",
+    "A: like a little",
+    "B: or",
+    "A: lightning",
+    "B: shall I",
+    "C: Okay",
+    "B: present",
+    "A: in it",
+    "B: the Martian",
+    "C: um",
+    "A: The little lightning bolt in it",
+    "C: What",
+    "A: very cute",
+    "C: We call that one",
+    "D: I could",
+    "C: the rhombus uh",
+    "A: The v the rhombus",
+    "C: the rhombus",
+    "B: That's",
+    "A: rhombus",
+    "B: the rhombus yep",
+    "C: Um this one is known as the potato uh it's it's a how can I present it It's an ergonomic shape so it it fits in your hand nicely Um it's designed to be used either in your left hand or or in your right hand Um I've gone here just for just for four buttons on this one Um the two blue buttons here are for adjusting the volume So you've got volume up and volume down on the other side here Um the red ones are for uh changing channels channel up and channel down and that's um moves between your favourite channels that you've selected Uh this middle button here brings up the on-screen menu and when you're working in the on-screen menu you use the other four buttons to navigate around the menu system and the middle button uh to select and that's basically it that's the potato",
+    "A: Um on off",
+    "C: Uh that would be one of your channels basically so",
+    "A: Okay",
+    "C: like channel zero would be t to switch",
+    "A: Yeah we turn",
+    "C: switch",
+    "A: it off",
+    "C: the machine off yeah",
+    "D: Could the middle button of the on-screen menu function as a power button"
+  ],
+  "chunks": [
+    "query: B: that see how it feels in your hand That's our number one prototype Um do you wanna present the potato\nA: like a little\nB: or\nA: lightning\nB: shall I\nC: Okay\nB: present\nA: in it\nB: the Martian\nC: um\nA: The little lightning bolt in it\nC: What\nA: very cute\nC: We call that one\nD: I could\nC: the rhombus uh\nA: The v the rhombus\nC: the rhombus\nB: That's\nA: rhombus\nB: the rhombus yep\nC: Um this one is known as the potato uh it's it's a how can I present it It's an ergonomic shape so it it fits in your hand nicely Um it's designed to be used either in your left hand or or in your right hand Um I've gone here just for just for four buttons on this one Um the two blue buttons here are for adjusting the volume So you've got volume up and volume down on the other side here Um the red ones are for uh changing channels channel up and channel down and that's um moves between your favourite channels that you've selected Uh this middle button here brings up the on-screen menu and when you're working in the on-screen menu you use the other four buttons to navigate around the menu system and the middle button uh to select and that's basically it that's the potato\nA: Um on off\nC: Uh that would be one of your channels basically so\nA: Okay\nC: like channel zero would be t to switch\nA: Yeah we turn\nC: switch\nA: it off\nC: the machine off yeah\nD: Could the middle button of the on-screen menu function as a power button"
+  ]
+}

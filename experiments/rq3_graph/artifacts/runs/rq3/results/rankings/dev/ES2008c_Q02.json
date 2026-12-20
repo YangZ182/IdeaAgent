@@ -1,0 +1,759 @@
+{
+  "query_id": "ES2008c_Q02",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "ES2008b-I03",
+        "ES2008b-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "ES2008b-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+      ],
+      "seeds": [
+        "ES2008b-I03",
+        "ES2008b-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "ES2008b-I03",
+        "ES2008b-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "ES2008b-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "ES2008b-I03",
+        "ES2008b-I01"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.13138016328308494,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.1447820966015991,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": 0.049562357689434795,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": 0.06057621495375365,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.06815555189360151,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.13513377742801994,
+        "ES2008b-I01": 0.16097526286925493,
+        "ES2008b-I02": 0.05506928632159422,
+        "ES2008b-I03": 0.19436528895965688
+      },
+      "paths": {
+        "ES2008b-I03": [
+          "ES2008b-I03"
+        ],
+        "ES2008b-I01": [
+          "ES2008b-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05"
+        ],
+        "ES2008b-I02": [
+          "ES2008b-I03",
+          "ES2008b-I02"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都通过隐藏或简化遥控器操作来降低用户面对多个按钮的复杂度，可隐藏额外按钮的方案是对简化开机需求的一种具体实现方向。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "ES2008b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若将多个开机步骤合并为一键，则必须在不重新显示所有复杂按钮的前提下触达相应功能，因此以可隐藏额外按钮的交互设计为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "隐藏式额外功能按钮方案在保留基本大按钮的基础上展开更多按键，是对“减少按键、保留主要功能”布局的补充细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可隐藏按钮方案主张把复杂功能留在同一遥控器内，而分离控制器方案则质疑是否应让日常遥控器承载这些特殊功能。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "ES2008b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "分离控制器方案可视为对“隐藏复杂按钮”思路的另一种具体化：与其在同一遥控器上隐藏，不如把特殊功能整体移出日常使用路径。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I02",
+          "target_id": "ES2008b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "防丢响铃机制要解决遥控器丢失，而卡片I03提出充电基座使遥控器固定在某处、可能减少丢失，是评估防丢方案前提效果的可参考前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "ES2008b-I02",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03在讨论充电基座时明确指出让遥控器留在固定位置可减少丢失，为I02的防丢需求补充了另一种具体实现思路。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可充电基座方案要求遥控器留在充电位置，与避免用户为红外对准而移动遥控器的目标存在潜在冲突。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source提出改用可充电电池配充电基座，隐含需要一块可反复充电、寿命够长的电池；target关于锂电池比AA更耐用的结论正是评估该替代方案时需以之为前提的电池选型依据。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "target_id": "ES2008b-I03",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "target建议采用比AA更耐用的锂电池，实质上反对source把重点放在可充电电池加充电基座的方案上，认为靠一次性长寿命电池即可回避充电基座带来的摆放与丢失问题。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "ES2008b-I03",
+        "ES2008b-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "ES2008b-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "ES2008b-I03",
+        "ES2008b-I01"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.13138016328308494,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.1447820966015991,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": 0.049562357689434795,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": 0.06057621495375365,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.06815555189360151,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.13513377742801994,
+        "ES2008b-I01": 0.16097526286925493,
+        "ES2008b-I02": 0.05506928632159422,
+        "ES2008b-I03": 0.19436528895965688
+      },
+      "paths": {
+        "ES2008b-I03": [
+          "ES2008b-I03"
+        ],
+        "ES2008b-I01": [
+          "ES2008b-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05"
+        ],
+        "ES2008b-I02": [
+          "ES2008b-I03",
+          "ES2008b-I02"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都通过隐藏或简化遥控器操作来降低用户面对多个按钮的复杂度，可隐藏额外按钮的方案是对简化开机需求的一种具体实现方向。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "ES2008b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若将多个开机步骤合并为一键，则必须在不重新显示所有复杂按钮的前提下触达相应功能，因此以可隐藏额外按钮的交互设计为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "隐藏式额外功能按钮方案在保留基本大按钮的基础上展开更多按键，是对“减少按键、保留主要功能”布局的补充细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可隐藏按钮方案主张把复杂功能留在同一遥控器内，而分离控制器方案则质疑是否应让日常遥控器承载这些特殊功能。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "ES2008b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "分离控制器方案可视为对“隐藏复杂按钮”思路的另一种具体化：与其在同一遥控器上隐藏，不如把特殊功能整体移出日常使用路径。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I02",
+          "target_id": "ES2008b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "防丢响铃机制要解决遥控器丢失，而卡片I03提出充电基座使遥控器固定在某处、可能减少丢失，是评估防丢方案前提效果的可参考前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "ES2008b-I02",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03在讨论充电基座时明确指出让遥控器留在固定位置可减少丢失，为I02的防丢需求补充了另一种具体实现思路。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可充电基座方案要求遥控器留在充电位置，与避免用户为红外对准而移动遥控器的目标存在潜在冲突。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source提出改用可充电电池配充电基座，隐含需要一块可反复充电、寿命够长的电池；target关于锂电池比AA更耐用的结论正是评估该替代方案时需以之为前提的电池选型依据。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "target_id": "ES2008b-I03",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "target建议采用比AA更耐用的锂电池，实质上反对source把重点放在可充电电池加充电基座的方案上，认为靠一次性长寿命电池即可回避充电基座带来的摆放与丢失问题。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "ES2008b-I03",
+        "ES2008b-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+        "ES2008b-I02",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02"
+      ],
+      "seeds": [
+        "ES2008b-I03",
+        "ES2008b-I01"
+      ],
+      "scores": {
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.12995877885482535,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.14504504590201334,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": 0.0495631486847125,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": 0.06057718172575973,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.07070199967855541,
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.13714130544959863,
+        "ES2008b-I01": 0.15757969639724323,
+        "ES2008b-I02": 0.05507016520523612,
+        "ES2008b-I03": 0.19436267810205549
+      },
+      "paths": {
+        "ES2008b-I03": [
+          "ES2008b-I03"
+        ],
+        "ES2008b-I01": [
+          "ES2008b-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": [
+          "ES2008b-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05"
+        ],
+        "ES2008b-I02": [
+          "ES2008b-I03",
+          "ES2008b-I02"
+        ],
+        "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": [
+          "ES2008b-I03",
+          "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03通过减少按键并保留开关等主要功能，细化了I01所提的一键简化开机操作在遥控器布局上的实现方式。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I03若要把开关与主要功能合并为精简按键，仍依赖I01先明确一键完成开机所需整合的多个操作。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "按设备分区布局遥控器的方案可把电视相关按键集中，从而减少开机时找不到或按错多个按钮，直接服务于一键开机的目标。",
+          "weight": 0.75,
+          "reinforcement_count": 1,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "一键开机方案需要确定哪些按钮应映射到电视开机流程，而分区布局卡提供了区分电视与其他设备按键的空间组织前提。",
+          "weight": 0.6,
+          "reinforcement_count": 1,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "I07给I03的“减少按键、只留主要功能”提供了具体实现方案：把复杂功能拆到独立遥控器，保留日常主遥控。",
+          "weight": 0.85,
+          "reinforcement_count": 1,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03明确了大而醒目的主功能按键与不宜过小的约束，使I07的“主功能遥控器”在按键形态和可用性上更具可操作细节。",
+          "weight": 0.82,
+          "reinforcement_count": 1,
+          "query_weight": 0.82
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I06提出按设备分区按键，I07进一步将特殊功能转移到单独控制器，是对同一混淆问题的具体化方案。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07的主功能与特殊功能分离可结合I06的空间分区思路，形成日常遥控器内主要按键的清晰布局。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者都通过隐藏或简化遥控器操作来降低用户面对多个按钮的复杂度，可隐藏额外按钮的方案是对简化开机需求的一种具体实现方向。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01",
+          "target_id": "ES2008b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若将多个开机步骤合并为一键，则必须在不重新显示所有复杂按钮的前提下触达相应功能，因此以可隐藏额外按钮的交互设计为前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "隐藏式额外功能按钮方案在保留基本大按钮的基础上展开更多按键，是对“减少按键、保留主要功能”布局的补充细化。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2008b-I01",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可隐藏按钮方案主张把复杂功能留在同一遥控器内，而分离控制器方案则质疑是否应让日常遥控器承载这些特殊功能。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07",
+          "target_id": "ES2008b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "分离控制器方案可视为对“隐藏复杂按钮”思路的另一种具体化：与其在同一遥控器上隐藏，不如把特殊功能整体移出日常使用路径。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I02",
+          "target_id": "ES2008b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "防丢响铃机制要解决遥控器丢失，而卡片I03提出充电基座使遥控器固定在某处、可能减少丢失，是评估防丢方案前提效果的可参考前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "ES2008b-I02",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I03在讨论充电基座时明确指出让遥控器留在固定位置可减少丢失，为I02的防丢需求补充了另一种具体实现思路。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04",
+          "relation": "objection",
+          "base_weight": 0.45,
+          "reason": "可充电基座方案要求遥控器留在充电位置，与避免用户为红外对准而移动遥控器的目标存在潜在冲突。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2008b-I03",
+          "target_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source提出改用可充电电池配充电基座，隐含需要一块可反复充电、寿命够长的电池；target关于锂电池比AA更耐用的结论正是评估该替代方案时需以之为前提的电池选型依据。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05",
+          "target_id": "ES2008b-I03",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "target建议采用比AA更耐用的锂电池，实质上反对source把重点放在可充电电池加充电基座的方案上，认为靠一次性长寿命电池即可回避充电基座带来的摆放与丢失问题。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I01": 0.7860426306724548,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I02": 0.803302526473999,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I03": 0.8274018168449402,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I04": 0.8063976764678955,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I05": 0.8430542945861816,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I06": 0.8149478435516357,
+    "b758464c-46ab-4f0a-8b8f-dec7944ee8be-I07": 0.8153656721115112,
+    "ES2008b-I01": 0.8448116779327393,
+    "ES2008b-I02": 0.8133655786514282,
+    "ES2008b-I03": 0.8523788452148438
+  },
+  "intent": "neutral",
+  "graph_hash": "d25e3f59ea81766c710d6cbc2864155fb5caa78bb89fe6ca74f027f9021ca1c7",
+  "labels_hash": "8f186978d427ad7eb4d43191f236f3b3bce8f5293128d481aeb630ec58c9e0ea",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

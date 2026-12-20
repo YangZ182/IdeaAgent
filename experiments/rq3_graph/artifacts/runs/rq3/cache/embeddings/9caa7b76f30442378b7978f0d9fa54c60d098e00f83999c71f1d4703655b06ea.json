@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "可隐藏/可展开的额外功能按钮",
+    "提出在遥控器上仅保留基本大按钮，额外功能按钮可通过滑动盖板或拉出式舱门隐藏，需要时再显露。",
+    "Can you like I mean this may be too complicated , but , I wish I had something to explain it , like if it was just a simple , either this way or this way , that had like the main buttons and then you could like pull something out , kind of and like you got the rest the buttons , but the rest of them like went in . Do you know what I'm saying ?",
+    "The remote There are remote controls like that , yeah . Like some T_V_s they have a sort of uh a sliding screen on the remote control of it that hides all the complicated buttons . So if you wanna do something complicated like programme your television or re-tune it , then you you open up this little hatch or or slide the screen down and there's all the all the special buttons .",
+    "'Cause then 's like people who don't wanna ever look at them , never even have to see them and if you like get the instruction manual that comes with it and you just don't even read it then you'll never even know that those things can pull out . And you're a happy person and everyone else doesn't have to have like two remotes , one that has the easy ones and one that has",
+    "more complicated ones , but 's all still in one .",
+    "Um we have to be careful that that that doesn't impede um the chip transmitting information , but um that's gonna be mostly technological thing . Um .",
+    "a possibility to get the extra functions .",
+    "they're not as prominent as the main features ."
+  ],
+  "chunks": [
+    "passage: 可隐藏/可展开的额外功能按钮\n提出在遥控器上仅保留基本大按钮,额外功能按钮可通过滑动盖板或拉出式舱门隐藏,需要时再显露。\nCan you like I mean this may be too complicated, but, I wish I had something to explain it, like if it was just a simple, either this way or this way, that had like the main buttons and then you could like pull something out, kind of and like you got the rest the buttons, but the rest of them like went in. Do you know what I'm saying?\nThe remote There are remote controls like that, yeah. Like some T_V_s they have a sort of uh a sliding screen on the remote control of it that hides all the complicated buttons. So if you wanna do something complicated like programme your television or re-tune it, then you you open up this little hatch or or slide the screen down and there's all the all the special buttons.\n'Cause then's like people who don't wanna ever look at them, never even have to see them and if you like get the instruction manual that comes with it and you just don't even read it then you'll never even know that those things can pull out. And you're a happy person and everyone else doesn't have to have like two remotes, one that has the easy ones and one that has\nmore complicated ones, but's all still in one.\nUm we have to be careful that that that doesn't impede um the chip transmitting information, but um that's gonna be mostly technological thing. Um.\na possibility to get the extra functions.\nthey're not as prominent as the main features."
+  ]
+}

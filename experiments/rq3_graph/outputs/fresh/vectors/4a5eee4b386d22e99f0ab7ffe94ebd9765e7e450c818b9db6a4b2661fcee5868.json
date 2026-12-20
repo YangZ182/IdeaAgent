@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "摇杆替代方向键的菜单与调节交互",
+    "采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制，替代传统四方向键；滚轮继续负责频道和音量调节。",
+    "But if we have uh a me Yeah . If we have a menu , uh how do we uh choose other options ?",
+    "Yeah , but again maybe th How do we know the T_V_ can handle it ? You don't know . So , there's no menu .",
+    "Then you go down , you switch , you go into the right , you switch , you go down .",
+    "A joystick .",
+    "Does that break , a joystick ? Or a small one just like in a laptop .",
+    "Maybe , if it's possible , it's not too expensive , I think a joystick is better . A small one .",
+    "That's how we use it . That's why they make joysticks like that , I think ."
+  ],
+  "chunks": [
+    "passage: 摇杆替代方向键的菜单与调节交互\n采用小型笔记本式或游戏手柄式摇杆承担菜单导航及方向控制,替代传统四方向键;滚轮继续负责频道和音量调节。\nBut if we have uh a me Yeah. If we have a menu, uh how do we uh choose other options?\nYeah, but again maybe th How do we know the T_V_ can handle it? You don't know. So, there's no menu.\nThen you go down, you switch, you go into the right, you switch, you go down.\nA joystick.\nDoes that break, a joystick? Or a small one just like in a laptop.\nMaybe, if it's possible, it's not too expensive, I think a joystick is better. A small one.\nThat's how we use it. That's why they make joysticks like that, I think."
+  ]
+}

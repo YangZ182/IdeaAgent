@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.93] B: Sorry about this And is to cover things like um what the parts might be made of um can we uh outsource these from elsewhere um will we have to construct any items ourselves",
+    "[108.19] D: Uh I have a presentation I just saved it in the uh",
+    "[111.35] B: Yeah okay",
+    "[111.96] D: the",
+    "[112.00] B: well I'll just uh",
+    "[112.62] D: folder",
+    "[113.03] B: I'll load it up then Um Which one",
+    "[120.33] D: Uh",
+    "[120.36] B: do y Oh interface concept",
+    "[123.29] A: Yeah that's me",
+    "[123.75] C: Uh",
+    "[123.78] B: That's you We've got trend watching that's",
+    "[125.66] D: It's",
+    "[125.87] B: you",
+    "[125.91] D: uh Components design",
+    "[129.12] B: Components design Okay",
+    "[140.89] D: Alright So Uh The case uh le that's what I wrote first of all could be plastic our plastic Uh but later on we found out that um it can be rubber as well or titanium or even wood So uh we decide what it's gonna be Probably plastic Uh we need the infra-red transmitter Get that off the shelf Uh joystick we'll probably if we're gonna use it um could be plastic w or rubber even as well Um if you go"
+  ],
+  "chunks": [
+    "query: [90.93] B: Sorry about this And is to cover things like um what the parts might be made of um can we uh outsource these from elsewhere um will we have to construct any items ourselves\n[108.19] D: Uh I have a presentation I just saved it in the uh\n[111.35] B: Yeah okay\n[111.96] D: the\n[112.00] B: well I'll just uh\n[112.62] D: folder\n[113.03] B: I'll load it up then Um Which one\n[120.33] D: Uh\n[120.36] B: do y Oh interface concept\n[123.29] A: Yeah that's me\n[123.75] C: Uh\n[123.78] B: That's you We've got trend watching that's\n[125.66] D: It's\n[125.87] B: you\n[125.91] D: uh Components design\n[129.12] B: Components design Okay\n[140.89] D: Alright So Uh The case uh le that's what I wrote first of all could be plastic our plastic Uh but later on we found out that um it can be rubber as well or titanium or even wood So uh we decide what it's gonna be Probably plastic Uh we need the infra-red transmitter Get that off the shelf Uh joystick we'll probably if we're gonna use it um could be plastic w or rubber even as well Um if you go"
+  ]
+}

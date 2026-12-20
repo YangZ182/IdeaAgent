@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "C: look further to uh to devel d develop something news",
+    "A: Okay",
+    "D: Uh can you give an indication in b uh in the cost difference between uh the chip with L_C_D_ or without",
+    "C: I got it on my screen and it was uh higher But I don't know uh how much higher",
+    "D: 'Cause it I think",
+    "A: That's",
+    "D: if",
+    "A: important",
+    "D: we have an L_C_D_ it will also sell a lot better",
+    "C: That's true",
+    "D: And that might uh bring back the costs uh",
+    "C: But then we'll I think we must discuss who uh what will be better If we have a better shape of the um remote control or better options on it With a scroll menu a w scroll thing and a L_C_D_ And then a flat um remote control Or a more hand-shaped remote control with scroll without L_C_D_",
+    "A: Yeah Maybe you can look how how much it is",
+    "C: I can",
+    "A: for",
+    "C: uh",
+    "A: the",
+    "C: look on my",
+    "A: L_C_D_ It's",
+    "C: uh",
+    "A: very important",
+    "C: Uh Note that the push-button requires a simple chip chip A scroll wheel requires minimally a regular chip which is a higher price range The display requires a advanced chip which is which in turn is more"
+  ],
+  "chunks": [
+    "query: C: look further to uh to devel d develop something news\nA: Okay\nD: Uh can you give an indication in b uh in the cost difference between uh the chip with L_C_D_ or without\nC: I got it on my screen and it was uh higher But I don't know uh how much higher\nD: 'Cause it I think\nA: That's\nD: if\nA: important\nD: we have an L_C_D_ it will also sell a lot better\nC: That's true\nD: And that might uh bring back the costs uh\nC: But then we'll I think we must discuss who uh what will be better If we have a better shape of the um remote control or better options on it With a scroll menu a w scroll thing and a L_C_D_ And then a flat um remote control Or a more hand-shaped remote control with scroll without L_C_D_\nA: Yeah Maybe you can look how how much it is\nC: I can\nA: for\nC: uh\nA: the\nC: look on my\nA: L_C_D_ It's\nC: uh\nA: very important\nC: Uh Note that the push-button requires a simple chip chip A scroll wheel requires minimally a regular chip which is a higher price range The display requires a advanced chip which is which in turn is more"
+  ]
+}

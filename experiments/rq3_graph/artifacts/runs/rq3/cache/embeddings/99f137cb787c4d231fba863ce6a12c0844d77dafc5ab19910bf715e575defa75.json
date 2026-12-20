@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.25] A: we'll close",
+    "[91.66] B: Okay",
+    "[91.68] A: So opening Um these are our minutes from r the functional design We decided our target group is the focus on who can afford it because we have international appeal and we said it's for all age groups different um functions of it Our main objectives were simplicity and fashion And s um in specific functions are something to keep the remote from getting lost large buttons for the essential functions a possibility for extra functions like a sliding a sliding piece and a long-life battery or a charging station Okay now three presentations I'd like to do it in this order first do the conceptual specification of components properties and materials um",
+    "[134.20] B: That would be me",
+    "[135.36] A: and then the conceptual specification of user interface",
+    "[138.56] C: Yep",
+    "[138.88] A: and finally trend watching",
+    "[142.36] B: Alright Well",
+    "[152.81] A: Mm 'kay Function F_ eight it There we go",
+    "[164.24] B: Alright Um I'm very excited by this one actually guys I uh had a lot of fun doing it Components design This is where you look at what does it take to make a remote control"
+  ],
+  "chunks": [
+    "query: [90.25] A: we'll close\n[91.66] B: Okay\n[91.68] A: So opening Um these are our minutes from r the functional design We decided our target group is the focus on who can afford it because we have international appeal and we said it's for all age groups different um functions of it Our main objectives were simplicity and fashion And s um in specific functions are something to keep the remote from getting lost large buttons for the essential functions a possibility for extra functions like a sliding a sliding piece and a long-life battery or a charging station Okay now three presentations I'd like to do it in this order first do the conceptual specification of components properties and materials um\n[134.20] B: That would be me\n[135.36] A: and then the conceptual specification of user interface\n[138.56] C: Yep\n[138.88] A: and finally trend watching\n[142.36] B: Alright Well\n[152.81] A: Mm 'kay Function F_ eight it There we go\n[164.24] B: Alright Um I'm very excited by this one actually guys I uh had a lot of fun doing it Components design This is where you look at what does it take to make a remote control"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[451.27] A: So I think it's four",
+    "[453.39] B: Yeah I mean it still has l large buttons and not m many buttons So",
+    "[458.40] C: Mm-hmm",
+    "[458.60] A: No",
+    "[459.21] B: I mean the colours are for young people but",
+    "[461.18] A: Yes So I",
+    "[462.28] B: older",
+    "[462.33] A: think it's four",
+    "[464.25] B: Yeah",
+    "[464.38] C: Maybe version uh three point O_ uh has other colours",
+    "[469.42] B: Yeah Maybe",
+    "[470.49] A: Okay Give it a four",
+    "[471.94] C: Four",
+    "[472.44] D: Four",
+    "[472.61] A: Yep",
+    "[473.31] D: Uh okay Mm",
+    "[479.70] A: We put the fashion in electronics",
+    "[481.67] D: That's uh the motto of our company Yeah well do we do this with uh this product I um Yeah I think if we do this as it's uh uh c uh it's really orientates on the design Um so I would give it a two",
+    "[507.35] C: Me too a two because only the battery is not uh techin uh technologically high standard But the rest of it is So I think a two",
+    "[520.95] B: Yes Two",
+    "[522.46] D: Two",
+    "[522.87] A: Uh I say uh a five It's not fashion it's new It must be a fashion But",
+    "[531.13] C: It",
+    "[531.21] A: it isn't",
+    "[532.08] C: it will be fashion",
+    "[533.20] A: Yes It w If it's not a fashion we can put it in it"
+  ],
+  "chunks": [
+    "query: [451.27] A: So I think it's four\n[453.39] B: Yeah I mean it still has l large buttons and not m many buttons So\n[458.40] C: Mm-hmm\n[458.60] A: No\n[459.21] B: I mean the colours are for young people but\n[461.18] A: Yes So I\n[462.28] B: older\n[462.33] A: think it's four\n[464.25] B: Yeah\n[464.38] C: Maybe version uh three point O_ uh has other colours\n[469.42] B: Yeah Maybe\n[470.49] A: Okay Give it a four\n[471.94] C: Four\n[472.44] D: Four\n[472.61] A: Yep\n[473.31] D: Uh okay Mm\n[479.70] A: We put the fashion in electronics\n[481.67] D: That's uh the motto of our company Yeah well do we do this with uh this product I um Yeah I think if we do this as it's uh uh c uh it's really orientates on the design Um so I would give it a two\n[507.35] C: Me too a two because only the battery is not uh techin uh technologically high standard But the rest of it is So I think a two\n[520.95] B: Yes Two\n[522.46] D: Two\n[522.87] A: Uh I say uh a five It's not fashion it's new It must be a fashion But\n[531.13] C: It\n[531.21] A: it isn't\n[532.08] C: it will be fashion\n[533.20] A: Yes It w If it's not a fashion we can put it in it"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "电视端触发蜂鸣与LED闪烁的遥控器防丢机制",
+    "在电视上安装一个小型发射器/按钮，按下后遥控器通过扬声器发出蜂鸣声并可能闪烁LED以指示位置；发射器可外置或内置于电视。",
+    "Um digital telephones , uh for example , one unit has of course you have to have that base unit , somewhere where there's a button , but maybe it's a button that you attach to the T_V_ . Something which you when you press that , it would beep to give its location away , on the remote unit . And that could be something could um separate us a bit . And that way , because we're attaching what would be a small button to the T_V_ , again say what , it would be a small transmitter , um watch battery type scenario I would say , or something that if it was problems enough you could actually even just um I don't power that might be something that we could look into . Yep . Yeah , it's uh putting a lot on your shoulders there , so I mean that could be something that separates us a bit from the market as well .",
+    "Okay . So um we're actually that sounds like a rough idea . Do we incorporate the idea of trying to f locate the remote control again via a beeping noise ?",
+    "The ability to locate it again . So that would require a um transmitter maybe attached to the T_V_ , just so that it says find me , and what , a basically a small microphone um on the actual unit , can maybe hide it in the base . Sorry ?",
+    "you know a small L_C_D_ , joystick , e I think it leaves you open to a a potential wide range of shapes , something that can make it stand out slightly . Um if you could look into what we've suggested so far , the feasibility of um small transmitter , um and such , maybe if an L_C_D_ screen requires too much power , or such .",
+    "So I should just look at um the speaker , the speaker and an L_E_D_ . And",
+    "Speaker and L_E_D_ for locating , um ,",
+    "Yeah , and a transmitter .",
+    "Actually one one wee thought about that . Um , if we do end up trying to market this to television manufacturers then the um then the transmitter could actually be built into the television ."
+  ],
+  "chunks": [
+    "passage: 电视端触发蜂鸣与LED闪烁的遥控器防丢机制\n在电视上安装一个小型发射器/按钮,按下后遥控器通过扬声器发出蜂鸣声并可能闪烁LED以指示位置;发射器可外置或内置于电视。\nUm digital telephones, uh for example, one unit has of course you have to have that base unit, somewhere where there's a button, but maybe it's a button that you attach to the T_V_. Something which you when you press that, it would beep to give its location away, on the remote unit. And that could be something could um separate us a bit. And that way, because we're attaching what would be a small button to the T_V_, again say what, it would be a small transmitter, um watch battery type scenario I would say, or something that if it was problems enough you could actually even just um I don't power that might be something that we could look into. Yep. Yeah, it's uh putting a lot on your shoulders there, so I mean that could be something that separates us a bit from the market as well.\nOkay. So um we're actually that sounds like a rough idea. Do we incorporate the idea of trying to f locate the remote control again via a beeping noise?\nThe ability to locate it again. So that would require a um transmitter maybe attached to the T_V_, just so that it says find me, and what, a basically a small microphone um on the actual unit, can maybe hide it in the base. Sorry?\nyou know a small L_C_D_, joystick, e I think it leaves you open to a a potential wide range of shapes, something that can make it stand out slightly. Um if you could look into what we've suggested so far, the feasibility of um small transmitter, um and such, maybe if an L_C_D_ screen requires too much power, or such.\nSo I should just look at um the speaker, the speaker and an L_E_D_. And\nSpeaker and L_E_D_ for locating, um,\nYeah, and a transmitter.",
+    "passage: Actually one one wee thought about that. Um, if we do end up trying to market this to television manufacturers then the um then the transmitter could actually be built into the television."
+  ]
+}

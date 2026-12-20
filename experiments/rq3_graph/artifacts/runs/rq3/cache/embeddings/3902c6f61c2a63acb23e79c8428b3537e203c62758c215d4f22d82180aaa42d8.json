@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.63] B: Um due for uh time to market and possibly also cost issues Um also key is the corporate image should stay recognisable um f uh your colour and slogan of course is down at the bottom there Um Now Just to say quickly uh I would have thought that only being used for a television the macro facility may now not be required",
+    "[121.21] A: Mm",
+    "[122.00] B: Um or at l its functionality would have been of limited use So to the point in my opinion anyway that it might not be worth pursuing Um if anybody disagrees we can uh definitely say so Um and hopefully we'll just crack on and we'll get everything going Um I'd like to if possible hear from our Marketing Expert first",
+    "[144.36] C: 'Kay",
+    "[144.53] B: to help us gain an idea of where we're going to go So um I'll just load up your presentation from here if you want",
+    "[151.21] C: Sure Um sh would you like to I'll just do it from here",
+    "[160.27] B: Yep Sorry Uh Is yours the",
+    "[166.37] C: Um try second one maybe Try it yeah maybe",
+    "[176.20] B: Oh sorry",
+    "[176.89] C: Yeah Okay",
+    "[177.37] B: Okay right",
+    "[178.40] C: Oh I thought I put in my last name I guess"
+  ],
+  "chunks": [
+    "query: [90.63] B: Um due for uh time to market and possibly also cost issues Um also key is the corporate image should stay recognisable um f uh your colour and slogan of course is down at the bottom there Um Now Just to say quickly uh I would have thought that only being used for a television the macro facility may now not be required\n[121.21] A: Mm\n[122.00] B: Um or at l its functionality would have been of limited use So to the point in my opinion anyway that it might not be worth pursuing Um if anybody disagrees we can uh definitely say so Um and hopefully we'll just crack on and we'll get everything going Um I'd like to if possible hear from our Marketing Expert first\n[144.36] C: 'Kay\n[144.53] B: to help us gain an idea of where we're going to go So um I'll just load up your presentation from here if you want\n[151.21] C: Sure Um sh would you like to I'll just do it from here\n[160.27] B: Yep Sorry Uh Is yours the\n[166.37] C: Um try second one maybe Try it yeah maybe\n[176.20] B: Oh sorry\n[176.89] C: Yeah Okay\n[177.37] B: Okay right\n[178.40] C: Oh I thought I put in my last name I guess"
+  ]
+}

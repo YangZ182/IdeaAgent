@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.32] B: twelve th We got fourteen that we need I guess",
+    "[993.81] D: Mm-hmm",
+    "[994.65] B: Um which isn't really too many That'll be quite easy to make a user guide for a fourteen",
+    "[998.08] A: Mm-hmm",
+    "[998.35] B: button remote",
+    "[1000.27] A: Well we've we've got um that it's remote for T_V_ only otherwise project would become too complex with uh which would endanger the time to market",
+    "[1012.35] B: 'Kay",
+    "[1012.62] A: was one of the considerations I'm I don't know",
+    "[1014.82] D: Mm-hmm",
+    "[1014.90] A: d did you have that information behind the marketing or was",
+    "[1017.65] D: Um",
+    "[1017.69] A: I meant to give you that information",
+    "[1019.67] D: I'm not sure I had I've had some market information but",
+    "[1022.92] A: Right",
+    "[1023.00] D: not from the company no",
+    "[1024.93] A: Right okay so basically time to market seems to be important therefore",
+    "[1028.64] B: 'Kay",
+    "[1029.23] A: speed of delivery We've only got about another four hours left",
+    "[1036.69] C: Okay so is everyone happy with that",
+    "[1039.03] B: Ah yes yes",
+    "[1039.32] D: Okay",
+    "[1039.80] B: that seems good",
+    "[1041.33] C: Right well that's the end of my presentation",
+    "[1044.54] D: 'Kay I'm gonna pull this off"
+  ],
+  "chunks": [
+    "query: [990.32] B: twelve th We got fourteen that we need I guess\n[993.81] D: Mm-hmm\n[994.65] B: Um which isn't really too many That'll be quite easy to make a user guide for a fourteen\n[998.08] A: Mm-hmm\n[998.35] B: button remote\n[1000.27] A: Well we've we've got um that it's remote for T_V_ only otherwise project would become too complex with uh which would endanger the time to market\n[1012.35] B: 'Kay\n[1012.62] A: was one of the considerations I'm I don't know\n[1014.82] D: Mm-hmm\n[1014.90] A: d did you have that information behind the marketing or was\n[1017.65] D: Um\n[1017.69] A: I meant to give you that information\n[1019.67] D: I'm not sure I had I've had some market information but\n[1022.92] A: Right\n[1023.00] D: not from the company no\n[1024.93] A: Right okay so basically time to market seems to be important therefore\n[1028.64] B: 'Kay\n[1029.23] A: speed of delivery We've only got about another four hours left\n[1036.69] C: Okay so is everyone happy with that\n[1039.03] B: Ah yes yes\n[1039.32] D: Okay\n[1039.80] B: that seems good\n[1041.33] C: Right well that's the end of my presentation\n[1044.54] D: 'Kay I'm gonna pull this off"
+  ]
+}

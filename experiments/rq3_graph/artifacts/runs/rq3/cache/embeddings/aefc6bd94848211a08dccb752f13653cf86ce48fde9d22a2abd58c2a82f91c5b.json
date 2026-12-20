@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.03] D: it for that That were my findings",
+    "[1356.09] A: Okay",
+    "[1356.32] C: Yeah",
+    "[1356.64] A: thank",
+    "[1356.73] C: I have",
+    "[1356.90] A: you",
+    "[1357.08] C: uh one question If",
+    "[1358.05] A: Yes",
+    "[1358.25] C: we aim for the younger people um and there will be uh a lot of features like L_C_D_ or the the the speech uh f recognising uh the cost will be a lot of h uh a lot higher",
+    "[1372.32] D: Yes",
+    "[1372.33] B: Mm-hmm",
+    "[1372.42] C: Uh I think we don't have that in our budget",
+    "[1377.17] B: No",
+    "[1377.44] C: Do you think",
+    "[1377.99] D: No",
+    "[1378.86] B: And I don't",
+    "[1379.18] C: Like",
+    "[1379.35] B: uh I don't think twenty five Euros for a remote is really cheap or something",
+    "[1385.21] C: No No",
+    "[1385.84] B: So it's Yeah it's hard to uh get the younger",
+    "[1393.33] C: Uh-huh",
+    "[1394.57] B: group",
+    "[1394.66] A: I think uh the L_C_D_ is cheaper than speech recognition So",
+    "[1398.83] B: Mm-hmm",
+    "[1399.30] A: I think that can be an d good option L_C_D_",
+    "[1403.60] B: Just the L_C_D_",
+    "[1404.42] A: Yes Only",
+    "[1405.09] B: Mm-hmm",
+    "[1405.30] A: the L_C_D_ So But we'll come back on that",
+    "[1412.78] D: Okay",
+    "[1413.78] A: Now Oh go on What d d d um Um Uh we go back on the decisions later Now we have a few new product requirements"
+  ],
+  "chunks": [
+    "query: [1350.03] D: it for that That were my findings\n[1356.09] A: Okay\n[1356.32] C: Yeah\n[1356.64] A: thank\n[1356.73] C: I have\n[1356.90] A: you\n[1357.08] C: uh one question If\n[1358.05] A: Yes\n[1358.25] C: we aim for the younger people um and there will be uh a lot of features like L_C_D_ or the the the speech uh f recognising uh the cost will be a lot of h uh a lot higher\n[1372.32] D: Yes\n[1372.33] B: Mm-hmm\n[1372.42] C: Uh I think we don't have that in our budget\n[1377.17] B: No\n[1377.44] C: Do you think\n[1377.99] D: No\n[1378.86] B: And I don't\n[1379.18] C: Like\n[1379.35] B: uh I don't think twenty five Euros for a remote is really cheap or something\n[1385.21] C: No No\n[1385.84] B: So it's Yeah it's hard to uh get the younger\n[1393.33] C: Uh-huh\n[1394.57] B: group\n[1394.66] A: I think uh the L_C_D_ is cheaper than speech recognition So\n[1398.83] B: Mm-hmm\n[1399.30] A: I think that can be an d good option L_C_D_\n[1403.60] B: Just the L_C_D_\n[1404.42] A: Yes Only\n[1405.09] B: Mm-hmm\n[1405.30] A: the L_C_D_ So But we'll come back on that\n[1412.78] D: Okay\n[1413.78] A: Now Oh go on What d d d um Um Uh we go back on the decisions later Now we have a few new product requirements"
+  ]
+}

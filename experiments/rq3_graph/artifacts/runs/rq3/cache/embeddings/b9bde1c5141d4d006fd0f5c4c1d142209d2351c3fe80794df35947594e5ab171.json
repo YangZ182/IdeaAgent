@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.14] A: Mm-hmm",
+    "[1170.51] B: As for the design maybe we c should hire a designer",
+    "[1172.89] D: So I take",
+    "[1173.43] B: to",
+    "[1173.56] D: three on",
+    "[1173.98] B: help",
+    "[1174.01] C: Yeah",
+    "[1174.16] D: with",
+    "[1174.25] C: a three",
+    "[1174.35] D: L_C_D_ So without",
+    "[1176.21] B: Yeah",
+    "[1176.25] D: L_C_D_ how would you rate it",
+    "[1178.19] C: Uh four",
+    "[1179.37] D: Four",
+    "[1179.45] C: I think it's it's uh more easy to make f fancy things when it's not complicated so",
+    "[1186.23] B: Yeah",
+    "[1187.01] C: removing the L_C_D_ um gives us a li more liberty to",
+    "[1192.05] B: Yeah",
+    "[1192.85] C: to have a fancy look",
+    "[1194.00] D: And in the sense of innovativeness with L_C_D_",
+    "[1198.63] C: Well it's it's the same for both so I will give a five six",
+    "[1203.18] B: Mm",
+    "[1204.73] D: Five with L_C_D_ and",
+    "[1207.51] C: Well five also uh Norman",
+    "[1209.47] B: Yeah",
+    "[1209.86] C: please",
+    "[1210.81] A: Uh",
+    "[1211.48] B: from the innovation aspect I feel that uh what is most innovative of our prototype compared to the existing prototypes that we saw l in the last meeting is that um the retrieval of T_V_ programmes by content because uh that is really innovative and for now and another innovation we have is simplicity and simplicity few buttons we've uh",
+    "[1244.47] C: With lot of functionalities",
+    "[1245.70] B: A lot of functionalities",
+    "[1247.40] D: So",
+    "[1247.43] B: So",
+    "[1247.85] D: without",
+    "[1248.08] B: that is",
+    "[1248.26] D: L_C_D_",
+    "[1248.42] B: uh that is uh for both th Our gi I think that the our our product is uh has the best in all well this is a biased"
+  ],
+  "chunks": [
+    "query: [1170.14] A: Mm-hmm\n[1170.51] B: As for the design maybe we c should hire a designer\n[1172.89] D: So I take\n[1173.43] B: to\n[1173.56] D: three on\n[1173.98] B: help\n[1174.01] C: Yeah\n[1174.16] D: with\n[1174.25] C: a three\n[1174.35] D: L_C_D_ So without\n[1176.21] B: Yeah\n[1176.25] D: L_C_D_ how would you rate it\n[1178.19] C: Uh four\n[1179.37] D: Four\n[1179.45] C: I think it's it's uh more easy to make f fancy things when it's not complicated so\n[1186.23] B: Yeah\n[1187.01] C: removing the L_C_D_ um gives us a li more liberty to\n[1192.05] B: Yeah\n[1192.85] C: to have a fancy look\n[1194.00] D: And in the sense of innovativeness with L_C_D_\n[1198.63] C: Well it's it's the same for both so I will give a five six\n[1203.18] B: Mm\n[1204.73] D: Five with L_C_D_ and\n[1207.51] C: Well five also uh Norman\n[1209.47] B: Yeah\n[1209.86] C: please\n[1210.81] A: Uh\n[1211.48] B: from the innovation aspect I feel that uh what is most innovative of our prototype compared to the existing prototypes that we saw l in the last meeting is that um the retrieval of T_V_ programmes by content because uh that is really innovative and for now and another innovation we have is simplicity and simplicity few buttons we've uh\n[1244.47] C: With lot of functionalities\n[1245.70] B: A lot of functionalities\n[1247.40] D: So\n[1247.43] B: So\n[1247.85] D: without\n[1248.08] B: that is\n[1248.26] D: L_C_D_",
+    "query: [1248.42] B: uh that is uh for both th Our gi I think that the our our product is uh has the best in all well this is a biased"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "应对未来联网电视的遥控器可扩展设计",
+    "设计遥控器时考虑未来电视可接入互联网的场景，预留简便添加互联网访问功能的方式，但不当前实现该功能。",
+    "Well , so maybe we we can j we can already think uh about a way to to access the internet via the television .",
+    "Yeah , but uh we can think that in a few years there will be T_V_ set that can access the internet .",
+    "Yeah , to desi well , not not to implement it , but to well , to find a way to to add to add this functionality in a yeah , in an in an easy manner , if is possible .",
+    "Yeah . Because all the T_V_ sets will be digital , right . All the programmes , everything will be in digital than analog . Th the system will change and we have to anticipate for those change ."
+  ],
+  "chunks": [
+    "passage: 应对未来联网电视的遥控器可扩展设计\n设计遥控器时考虑未来电视可接入互联网的场景,预留简便添加互联网访问功能的方式,但不当前实现该功能。\nWell, so maybe we we can j we can already think uh about a way to to access the internet via the television.\nYeah, but uh we can think that in a few years there will be T_V_ set that can access the internet.\nYeah, to desi well, not not to implement it, but to well, to find a way to to add to add this functionality in a yeah, in an in an easy manner, if is possible.\nYeah. Because all the T_V_ sets will be digital, right. All the programmes, everything will be in digital than analog. Th the system will change and we have to anticipate for those change."
+  ]
+}

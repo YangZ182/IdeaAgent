@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[92.05] B: So I got the participant uh three W uh Three It's the final design yeah",
+    "[104.13] A: Okay just one",
+    "[109.54] B: S so so I discussed with",
+    "[111.73] C: Mm",
+    "[111.78] B: Guillaume Right",
+    "[114.30] C: Yeah",
+    "[115.15] B: And uh so we have and we we are both agreed on some two versions of the prototypes because we were no not decided whether we wanted to have an L_C_D_ or not because it's too expensive So we come up with two versions One with and one without L_C_D_s Um but both comes with a charger and then detachable and uh or control module And detachable big buttons for all people um So",
+    "[152.51] C: S okay so I'll show you the the two prototypes Here we have the first one with the beautiful uh L_C_D_ um display You you can s here And you can uh just um browse into the the navigation menu by uh joystick",
+    "[171.87] B: Mm",
+    "[172.18] C: joystick-like uh button You can uh choose the direction and if you just push on it it's considered"
+  ],
+  "chunks": [
+    "query: [92.05] B: So I got the participant uh three W uh Three It's the final design yeah\n[104.13] A: Okay just one\n[109.54] B: S so so I discussed with\n[111.73] C: Mm\n[111.78] B: Guillaume Right\n[114.30] C: Yeah\n[115.15] B: And uh so we have and we we are both agreed on some two versions of the prototypes because we were no not decided whether we wanted to have an L_C_D_ or not because it's too expensive So we come up with two versions One with and one without L_C_D_s Um but both comes with a charger and then detachable and uh or control module And detachable big buttons for all people um So\n[152.51] C: S okay so I'll show you the the two prototypes Here we have the first one with the beautiful uh L_C_D_ um display You you can s here And you can uh just um browse into the the navigation menu by uh joystick\n[171.87] B: Mm\n[172.18] C: joystick-like uh button You can uh choose the direction and if you just push on it it's considered"
+  ]
+}

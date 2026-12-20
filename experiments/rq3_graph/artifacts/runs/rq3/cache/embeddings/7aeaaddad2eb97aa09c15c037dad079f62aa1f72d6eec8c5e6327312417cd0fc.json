@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.04] A: a in plastic rather than rubber then that would uh enable you to get you could keep kinetic then you could keep your sample sensor and you'd be looking to take out point two So you could uh fiddle that down your special form at the bottom or your special colour at the bottom",
+    "[1187.93] B: Mm-hmm",
+    "[1188.16] C: Mm-hmm",
+    "[1188.59] A: And that would enable you to to do it",
+    "[1191.10] D: Okay",
+    "[1191.63] B: So it says if we make a slightly more fancy then we lose points innovation and if we make it more innovative innovative",
+    "[1197.50] A: Yeah",
+    "[1198.23] B: then we lose",
+    "[1198.53] D: Yeah",
+    "[1198.73] B: points on",
+    "[1199.08] A: Ye",
+    "[1199.12] B: it being fancy so",
+    "[1200.29] D: I just read the email again and it sort of says it's evaluate the design sort of as it is I think so I think we need to think about finance after we've sort of evaluated that design I don't know whether we're doing it in the wrong order or something or",
+    "[1214.77] A: Well okay but",
+    "[1218.05] C: Well I suppose it's rubber as it is isn't it",
+    "[1220.22] A: It's rubber as it is yes",
+    "[1221.61] D: So I mean does this need to go up a bit or something 'cause we've got both the both the um",
+    "[1231.66] A: We",
+    "[1231.69] D: the",
+    "[1231.78] A: got we've",
+    "[1231.96] C: Yeah",
+    "[1232.23] D: speech",
+    "[1232.32] A: we've got thirteen point seven and we've got it in at the moment and if",
+    "[1235.24] D: Yeah",
+    "[1235.66] A: and basically we're going to reduce down from that But the current one you'd say would be fancy would be too",
+    "[1242.12] B: Yeah yeah",
+    "[1242.84] D: Yeah Um for for innovation so we've got the speech the speech thing and",
+    "[1247.72] A: Mm-hmm I would've said about a two as well",
+    "[1252.45] D: Do you reckon a two",
+    "[1253.01] C: Yeah two or three I'd be happy with a two",
+    "[1256.28] D: Okay",
+    "[1256.49] A: Oh",
+    "[1257.02] D: Two And the next one is I'll have to get"
+  ],
+  "chunks": [
+    "query: [1170.04] A: a in plastic rather than rubber then that would uh enable you to get you could keep kinetic then you could keep your sample sensor and you'd be looking to take out point two So you could uh fiddle that down your special form at the bottom or your special colour at the bottom\n[1187.93] B: Mm-hmm\n[1188.16] C: Mm-hmm\n[1188.59] A: And that would enable you to to do it\n[1191.10] D: Okay\n[1191.63] B: So it says if we make a slightly more fancy then we lose points innovation and if we make it more innovative innovative\n[1197.50] A: Yeah\n[1198.23] B: then we lose\n[1198.53] D: Yeah\n[1198.73] B: points on\n[1199.08] A: Ye\n[1199.12] B: it being fancy so\n[1200.29] D: I just read the email again and it sort of says it's evaluate the design sort of as it is I think so I think we need to think about finance after we've sort of evaluated that design I don't know whether we're doing it in the wrong order or something or\n[1214.77] A: Well okay but\n[1218.05] C: Well I suppose it's rubber as it is isn't it\n[1220.22] A: It's rubber as it is yes\n[1221.61] D: So I mean does this need to go up a bit or something 'cause we've got both the both the um\n[1231.66] A: We\n[1231.69] D: the\n[1231.78] A: got we've\n[1231.96] C: Yeah\n[1232.23] D: speech\n[1232.32] A: we've got thirteen point seven and we've got it in at the moment and if\n[1235.24] D: Yeah\n[1235.66] A: and basically we're going to reduce down from that But the current one you'd say would be fancy would be too\n[1242.12] B: Yeah yeah\n[1242.84] D: Yeah Um for for innovation so we've got the speech the speech thing and",
+    "query: [1247.72] A: Mm-hmm I would've said about a two as well\n[1252.45] D: Do you reckon a two\n[1253.01] C: Yeah two or three I'd be happy with a two\n[1256.28] D: Okay\n[1256.49] A: Oh\n[1257.02] D: Two And the next one is I'll have to get"
+  ]
+}

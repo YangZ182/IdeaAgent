@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: yeah yeah yeah a four Hmm",
+    "C: I think the scroll-button is something also uh new What uh not anoth uh not a lot of uh a lot of uh remote controls have I think technologically I'll give it an seven Si six six Sorry",
+    "D: So now",
+    "C: six",
+    "D: i",
+    "A: Yeah",
+    "D: I think you uh see it um its statement And you true",
+    "C: Oh true",
+    "D: or",
+    "C: or",
+    "D: false",
+    "C: false Oh uh",
+    "D: And true",
+    "C: I'll",
+    "D: is one",
+    "C: I'll give it",
+    "D: So",
+    "C: uh a t",
+    "D: yeah",
+    "C: a two",
+    "D: Yeah",
+    "A: Two",
+    "C: Sorry",
+    "A: You",
+    "B: Three",
+    "A: Me too So it's a three",
+    "D: 'Kay Um well It's a one The first item So okay the second item Um this product is for all sorts of customers",
+    "B: Mm",
+    "D: Well it's a statement which uh I disagree with because we uh really aim uh at at young market and I think the way it looked uh c uh totally in yellow it's not uh really aimed for all customers It doesn't look like that",
+    "A: So it's a",
+    "D: That's uh a six",
+    "C: Five",
+    "B: Mm four",
+    "A: Yes it's for the younger g group",
+    "B: Yeah",
+    "A: So it's",
+    "B: but",
+    "A: uh",
+    "B: it's",
+    "A: half",
+    "B: it's",
+    "A: half of the people"
+  ],
+  "chunks": [
+    "query: D: yeah yeah yeah a four Hmm\nC: I think the scroll-button is something also uh new What uh not anoth uh not a lot of uh a lot of uh remote controls have I think technologically I'll give it an seven Si six six Sorry\nD: So now\nC: six\nD: i\nA: Yeah\nD: I think you uh see it um its statement And you true\nC: Oh true\nD: or\nC: or\nD: false\nC: false Oh uh\nD: And true\nC: I'll\nD: is one\nC: I'll give it\nD: So\nC: uh a t\nD: yeah\nC: a two\nD: Yeah\nA: Two\nC: Sorry\nA: You\nB: Three\nA: Me too So it's a three\nD: 'Kay Um well It's a one The first item So okay the second item Um this product is for all sorts of customers\nB: Mm\nD: Well it's a statement which uh I disagree with because we uh really aim uh at at young market and I think the way it looked uh c uh totally in yellow it's not uh really aimed for all customers It doesn't look like that\nA: So it's a\nD: That's uh a six\nC: Five\nB: Mm four\nA: Yes it's for the younger g group\nB: Yeah\nA: So it's\nB: but\nA: uh\nB: it's\nA: half\nB: it's\nA: half of the people"
+  ]
+}

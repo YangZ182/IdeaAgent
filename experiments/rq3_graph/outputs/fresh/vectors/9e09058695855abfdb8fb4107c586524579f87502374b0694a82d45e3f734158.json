@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: with on on our remote control above all else And then also try and add in technological informat innovation which could be our sort of find the thing with a hand clap And then we need to ma sort of make it easy to use that's as a third priority so perhaps um fewer fewer buttons and functions as we've as we've discussed And then maybe find a way to incorporate these trends so that we sort of capture people's imaginations So maybe we could make the buttons shaped like fruit and veg or the the buttons could be spongy uh somehow Maybe we could make them out of rubber rather than sort of hard plastic And then sort of even wackier than that we could maybe have a fruit or vegetable shaped remote say in the shape of a banana or something like that Right so that'll be it Maybe a banana or courgette or something How how far we actually want to go along and sort of follow the trends do we think the trends are particularly important for this type of gadget or or you know do they not matter that much",
+    "C: I think if you start making the buttons fruit shaped it might make it more complicated to use",
+    "A: Well you were just talking about you've got to be careful how you shape your buttons 'cause you're can mis-direct people And I would've",
+    "D: Yeah",
+    "A: thought",
+    "C: Yeah",
+    "A: the functionality 'cause the people get cheesed off by things by having to read instructions et cetera so"
+  ],
+  "chunks": [
+    "query: D: with on on our remote control above all else And then also try and add in technological informat innovation which could be our sort of find the thing with a hand clap And then we need to ma sort of make it easy to use that's as a third priority so perhaps um fewer fewer buttons and functions as we've as we've discussed And then maybe find a way to incorporate these trends so that we sort of capture people's imaginations So maybe we could make the buttons shaped like fruit and veg or the the buttons could be spongy uh somehow Maybe we could make them out of rubber rather than sort of hard plastic And then sort of even wackier than that we could maybe have a fruit or vegetable shaped remote say in the shape of a banana or something like that Right so that'll be it Maybe a banana or courgette or something How how far we actually want to go along and sort of follow the trends do we think the trends are particularly important for this type of gadget or or you know do they not matter that much\nC: I think if you start making the buttons fruit shaped it might make it more complicated to use\nA: Well you were just talking about you've got to be careful how you shape your buttons 'cause you're can mis-direct people And I would've\nD: Yeah\nA: thought\nC: Yeah\nA: the functionality 'cause the people get cheesed off by things by having to read instructions et cetera so"
+  ]
+}

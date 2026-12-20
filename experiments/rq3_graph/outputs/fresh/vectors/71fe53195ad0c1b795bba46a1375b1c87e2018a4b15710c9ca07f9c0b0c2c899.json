@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: the one before that uh so it just says what it does translate the key press into an infra-red signal and this is received by the T_V_ Uh the chip just needs to detect the signal or detect the key press and then uh it'll send it to the tr the amplifier",
+    "B: Okay",
+    "D: And uh then the next slide just shows how the uh copper wires uh interact with the buttons the rubber buttons uh to uh get sent to the chip So that's just how the control works inside Um we have to decide on what buttons we're gonna use",
+    "B: Okay Um So in the information that you've been supplied how feasible would you say that the idea of using an L_C_D_ looks",
+    "D: Um I think we can do it if uh we use conventional batteries and not have solar cells or kinetic Um and then maybe use single curved uh case Because we might need it to be curved for the uh thumb to use the joyst joystick"
+  ],
+  "chunks": [
+    "query: D: the one before that uh so it just says what it does translate the key press into an infra-red signal and this is received by the T_V_ Uh the chip just needs to detect the signal or detect the key press and then uh it'll send it to the tr the amplifier\nB: Okay\nD: And uh then the next slide just shows how the uh copper wires uh interact with the buttons the rubber buttons uh to uh get sent to the chip So that's just how the control works inside Um we have to decide on what buttons we're gonna use\nB: Okay Um So in the information that you've been supplied how feasible would you say that the idea of using an L_C_D_ looks\nD: Um I think we can do it if uh we use conventional batteries and not have solar cells or kinetic Um and then maybe use single curved uh case Because we might need it to be curved for the uh thumb to use the joyst joystick"
+  ]
+}

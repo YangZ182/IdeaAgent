@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.15] A: the that the device has the remote control controls And most of these functions are not going to be used it creates a rather user unfriendly interface And on the other hand there's a user focused approach that pares things down to just what what is most likely to get used Um With uh a and a and of course there is a certain amount of sort of loss of function here obviously but mostly that's relatively peripheral functions And so you go for something that's fairly intuitive to use and um well f the for the most part for T_V_ remote it's uh tha that would be channel control and volume Um and if you if you if you are wanting to incorporate uh control of a D_V_ D_V_D_ or uh V_C_R_ presumably into that then there's a play pause stop rewind fast-forward record so forth Um My own view is that we should definitely be going for a user focused design Um but uh the pro I think the problem with a lot of the sort of user focused designs that are about is that they sort of make assumptions in advance about what uh what a given user's going to uh want mo want to do from want it to do most So something that's uh something that is more"
+  ],
+  "chunks": [
+    "query: [630.15] A: the that the device has the remote control controls And most of these functions are not going to be used it creates a rather user unfriendly interface And on the other hand there's a user focused approach that pares things down to just what what is most likely to get used Um With uh a and a and of course there is a certain amount of sort of loss of function here obviously but mostly that's relatively peripheral functions And so you go for something that's fairly intuitive to use and um well f the for the most part for T_V_ remote it's uh tha that would be channel control and volume Um and if you if you if you are wanting to incorporate uh control of a D_V_ D_V_D_ or uh V_C_R_ presumably into that then there's a play pause stop rewind fast-forward record so forth Um My own view is that we should definitely be going for a user focused design Um but uh the pro I think the problem with a lot of the sort of user focused designs that are about is that they sort of make assumptions in advance about what uh what a given user's going to uh want mo want to do from want it to do most So something that's uh something that is more"
+  ]
+}

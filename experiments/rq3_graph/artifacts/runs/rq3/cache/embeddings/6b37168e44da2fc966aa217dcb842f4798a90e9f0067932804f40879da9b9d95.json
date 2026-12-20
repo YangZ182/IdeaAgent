@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "正面精简按键与隐藏面板设计",
+    "正面仅保留常用按钮：数字0-9、音量加/减、频道加/减、静音、电源/待机，约16个按钮；亮度、对比度、调谐等不常用功能放在滑动或隐藏面板背后，需要时再显露。",
+    "Um so my personal preference would be the right remote . So , it's got nice big buttons , it's got a very limited number of buttons . Um they're nice , kinda clearly labelled . Um I like the use of the kind of um symbols like the triangles and the squares and the arrows as well as the words on the um kind of play functions and all that . So it's very very user friendly , and it's got a little splash of colour . Could maybe do with some more colour . Um .",
+    "Would you be able to get rid of the the extra buttons here , the the sort of circular section , because that seems to be for a video as well . So we could dispense with that little bit as well and just get it down to just the numbers and the volume . Possibly ?",
+    "And that of all the buttons on the remote control , the sort of setting buttons for sort of the picture picture and brightness and the audio settings , um they weren't used very often at all . People concentrated on the channel buttons and the volume buttons and the power buttons . Uh we also asked them about speech recognition uh for remote control . And young people were quite receptive to this , but as soon as we got sort of over about into a thirty five to forty age forty five age group and older ,",
+    "My personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech , basically . Um and that we should come up with fewer buttons than most of the controls on the market , and we should sort of concentrate on the channels and sort of power , and also volume and that sort of thing , as as Louisa said . Um we could maybe come up with a menu , a sort of a an L_C_D_ menu for other functions on the remote control . That's worth thinking about . Um and maybe we could think about speech recognition as well , because um sort of young people are",
+    "Well , if we're trying to keep it slee sleek and sexy as well , have you seen those remotes where kind of um the bottom bit slides down , so there's kind of um everything else revealed ? So you don't use it that much , you don't have to see it all the time . But it's all there if you need it .",
+    "So y Ah That's a very good idea . So you keep um Right we've got five minutes before we wind up this meeting , so I've been told . I don't know if you've got the same . Okay . So so keep um keep detailed functions um hidden at the back .",
+    "data functions hidden at back . Can bring out when needed .",
+    "Okay . That's sixteen buttons , you reckon . And then at the back ?"
+  ],
+  "chunks": [
+    "passage: 正面精简按键与隐藏面板设计\n正面仅保留常用按钮:数字0-9、音量加/减、频道加/减、静音、电源/待机,约16个按钮;亮度、对比度、调谐等不常用功能放在滑动或隐藏面板背后,需要时再显露。\nUm so my personal preference would be the right remote. So, it's got nice big buttons, it's got a very limited number of buttons. Um they're nice, kinda clearly labelled. Um I like the use of the kind of um symbols like the triangles and the squares and the arrows as well as the words on the um kind of play functions and all that. So it's very very user friendly, and it's got a little splash of colour. Could maybe do with some more colour. Um.\nWould you be able to get rid of the the extra buttons here, the the sort of circular section, because that seems to be for a video as well. So we could dispense with that little bit as well and just get it down to just the numbers and the volume. Possibly?\nAnd that of all the buttons on the remote control, the sort of setting buttons for sort of the picture picture and brightness and the audio settings, um they weren't used very often at all. People concentrated on the channel buttons and the volume buttons and the power buttons. Uh we also asked them about speech recognition uh for remote control. And young people were quite receptive to this, but as soon as we got sort of over about into a thirty five to forty age forty five age group and older,",
+    "passage: My personal preferences from the marketing is that we need to come up with some sort of sleek sort of good looking high high-tech A design which looks high-tech, basically. Um and that we should come up with fewer buttons than most of the controls on the market, and we should sort of concentrate on the channels and sort of power, and also volume and that sort of thing, as as Louisa said. Um we could maybe come up with a menu, a sort of a an L_C_D_ menu for other functions on the remote control. That's worth thinking about. Um and maybe we could think about speech recognition as well, because um sort of young people are\nWell, if we're trying to keep it slee sleek and sexy as well, have you seen those remotes where kind of um the bottom bit slides down, so there's kind of um everything else revealed? So you don't use it that much, you don't have to see it all the time. But it's all there if you need it.\nSo y Ah That's a very good idea. So you keep um Right we've got five minutes before we wind up this meeting, so I've been told. I don't know if you've got the same. Okay. So so keep um keep detailed functions um hidden at the back.\ndata functions hidden at back. Can bring out when needed.\nOkay. That's sixteen buttons, you reckon. And then at the back?"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "A: Okay So now um last time Can you uh push the button One time please So I'm still the secretary Now uh I ask you to presentate the prototype One of your you two",
+    "C: I don't care",
+    "B: Oh this you mean",
+    "C: Huh",
+    "A: Yes The prototype",
+    "B: Yes well uh this is it",
+    "D: This",
+    "A: Well",
+    "D: is it",
+    "A: thank you Uh",
+    "B: It's",
+    "A: now",
+    "B: uh it's uh it's yellow And uh this is rubber And and and this too The the sides",
+    "A: Yes",
+    "B: And the rest is hard plastic And uh We uh we had some uh We had a new idea that that this can uh can be uh uh turned inside And then it covers the these buttons",
+    "A: Okay",
+    "B: until",
+    "D: Yes",
+    "B: here or something And then you can still use the the power button and the mute and the the joystick",
+    "A: Mm-hmm",
+    "B: So you can still operate uh all the things Because you don't always use the menu And then it can break"
+  ],
+  "chunks": [
+    "query: A: Okay So now um last time Can you uh push the button One time please So I'm still the secretary Now uh I ask you to presentate the prototype One of your you two\nC: I don't care\nB: Oh this you mean\nC: Huh\nA: Yes The prototype\nB: Yes well uh this is it\nD: This\nA: Well\nD: is it\nA: thank you Uh\nB: It's\nA: now\nB: uh it's uh it's yellow And uh this is rubber And and and this too The the sides\nA: Yes\nB: And the rest is hard plastic And uh We uh we had some uh We had a new idea that that this can uh can be uh uh turned inside And then it covers the these buttons\nA: Okay\nB: until\nD: Yes\nB: here or something And then you can still use the the power button and the mute and the the joystick\nA: Mm-hmm\nB: So you can still operate uh all the things Because you don't always use the menu And then it can break"
+  ]
+}

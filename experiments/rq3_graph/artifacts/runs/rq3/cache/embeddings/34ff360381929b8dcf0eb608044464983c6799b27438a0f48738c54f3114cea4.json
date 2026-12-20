@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "按节目内容分类检索与分类按钮选择",
+    "从网页等来源获取电视节目单数据（如XML格式），按节目类型分类，用户通过少量分类按钮选择类别，再从排序后的节目列表中挑选节目，而不是从上百个频道中逐个查找。",
+    "maybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say",
+    "So instead of pressing the channel number, I'm choosing the programs directly.",
+    "We just want to retrieve the content and then class it, sort them by the types of programs.",
+    "And then there are only six buttons for six categories, or the most, there are only seven buttons.",
+    "So I just choose the category you want and you reuse the same button, for example, to choose among the sorted list, the program you want.",
+    "So you don't have to choose among 100 channels.",
+    "If you have 100 channels, you just have six buttons, seven buttons.",
+    "So technically, how the problems, how to do it is to how to get the content.",
+    "I think that's the main thing to do and to reflect about it and discuss it in the next meeting."
+  ],
+  "chunks": [
+    "passage: 按节目内容分类检索与分类按钮选择\n从网页等来源获取电视节目单数据(如XML格式),按节目类型分类,用户通过少量分类按钮选择类别,再从排序后的节目列表中挑选节目,而不是从上百个频道中逐个查找。\nmaybe you can have a speech recognition interface just tell the television I want which channel you want or you can say for example I want the list all the program tonight you know instead of just remote control it's doing some searching for you so you don't have to look for the channel you want to say\nSo instead of pressing the channel number, I'm choosing the programs directly.\nWe just want to retrieve the content and then class it, sort them by the types of programs.\nAnd then there are only six buttons for six categories, or the most, there are only seven buttons.\nSo I just choose the category you want and you reuse the same button, for example, to choose among the sorted list, the program you want.\nSo you don't have to choose among 100 channels.\nIf you have 100 channels, you just have six buttons, seven buttons.\nSo technically, how the problems, how to do it is to how to get the content.\nI think that's the main thing to do and to reflect about it and discuss it in the next meeting."
+  ]
+}

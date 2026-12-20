@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "隐藏面板中的调谐与显示设置功能",
+    "在隐藏面板或背面提供调谐（tuner up/down）、确认（enter）按钮，以及亮度、对比度等显示设置按钮，用于老式电视调台和图像调整。",
+    "if people are buying remotes , then they're probably buying it to replace another remote 'cause all most tellies come with remotes , so . I mean we're maybe talking about replacing remotes for slightly older televisions , so we maybe need to keep the the tuning function in .",
+    "it'll have brightness , contrast , anything else ? You're also gonna have the channel tuner , as it were .",
+    "So tuner up and down , I guess .",
+    "sort of s you know , saying that you want that particular thing tuned in . So you go up and down and then it pick it finds something and then you wanna press enter to select it , yeah .",
+    "The detailed ones would be sort of brightness , uh sorta"
+  ],
+  "chunks": [
+    "passage: 隐藏面板中的调谐与显示设置功能\n在隐藏面板或背面提供调谐(tuner up/down)、确认(enter)按钮,以及亮度、对比度等显示设置按钮,用于老式电视调台和图像调整。\nif people are buying remotes, then they're probably buying it to replace another remote 'cause all most tellies come with remotes, so. I mean we're maybe talking about replacing remotes for slightly older televisions, so we maybe need to keep the the tuning function in.\nit'll have brightness, contrast, anything else? You're also gonna have the channel tuner, as it were.\nSo tuner up and down, I guess.\nsort of s you know, saying that you want that particular thing tuned in. So you go up and down and then it pick it finds something and then you wanna press enter to select it, yeah.\nThe detailed ones would be sort of brightness, uh sorta"
+  ]
+}

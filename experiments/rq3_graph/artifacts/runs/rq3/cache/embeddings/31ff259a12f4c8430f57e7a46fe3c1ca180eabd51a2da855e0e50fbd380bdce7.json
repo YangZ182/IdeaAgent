@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.01] A: having the voice recognition was so that they could find the remote if it got lost",
+    "[814.53] D: Mm-hmm Mm Right okay um This is about the evaluation criteria that we use for the the prototype we've got here And so the method is that the design team makes a prototype and we evaluate the prototype against some criteria that we've formulated And those ones are gonna be in response to sort of market research and also finance I guess And do that on a scale from say true being one and false being seven so if it's neither true nor false then that's four So I got a set of criteria just based on the marketing that we need to add in a financial one as well at the end Um so We have to say whether it's true or false that the product looks and feels fancy Um The whether the product demonstrates technical innovation Whether it's easy to use Whether it's incorporating sort of the fashion element to attract the buyer And whether it's a sort of recognisable Real Reaction product And I have to go up onto the whiteboard and do this apparently",
+    "[889.35] B: Okay",
+    "[889.50] D: so I'll go over here"
+  ],
+  "chunks": [
+    "query: [810.01] A: having the voice recognition was so that they could find the remote if it got lost\n[814.53] D: Mm-hmm Mm Right okay um This is about the evaluation criteria that we use for the the prototype we've got here And so the method is that the design team makes a prototype and we evaluate the prototype against some criteria that we've formulated And those ones are gonna be in response to sort of market research and also finance I guess And do that on a scale from say true being one and false being seven so if it's neither true nor false then that's four So I got a set of criteria just based on the marketing that we need to add in a financial one as well at the end Um so We have to say whether it's true or false that the product looks and feels fancy Um The whether the product demonstrates technical innovation Whether it's easy to use Whether it's incorporating sort of the fashion element to attract the buyer And whether it's a sort of recognisable Real Reaction product And I have to go up onto the whiteboard and do this apparently\n[889.35] B: Okay\n[889.50] D: so I'll go over here"
+  ]
+}

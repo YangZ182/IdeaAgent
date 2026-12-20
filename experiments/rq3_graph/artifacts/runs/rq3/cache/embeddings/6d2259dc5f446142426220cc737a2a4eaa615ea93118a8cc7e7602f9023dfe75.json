@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.37] C: not really it would make it hard to turn",
+    "[272.77] A: Mm-hmm",
+    "[272.95] C: the machine off to turn your T_V_ off",
+    "[275.89] B: If you pressed and held it maybe",
+    "[277.78] C: Yeah",
+    "[278.13] D: If you like",
+    "[278.41] C: yeah",
+    "[278.43] D: held",
+    "[278.57] C: that",
+    "[278.62] D: it down",
+    "[278.89] C: that'd be one",
+    "[279.30] B: Yeah",
+    "[279.34] C: way of doing it yeah",
+    "[279.95] D: that would be",
+    "[280.32] C: That'd",
+    "[280.38] D: on",
+    "[280.49] C: work",
+    "[280.79] B: On",
+    "[280.83] D: off",
+    "[281.06] B: off that's",
+    "[281.86] C: yeah",
+    "[282.00] B: a possibility yeah",
+    "[282.77] A: Okay",
+    "[283.99] B: And then finally we have um the Martian or the pear either way Um it's a bit different just a little bit more of a creative feel Uh you have the on off toggle stem on the top We have the five preset seeds And then you have on the sides to make it a little bit more three-dimensional you have your channel changing volume changing buttons and your menu button right here in the middle So that's for your consideration as well",
+    "[316.19] C: Let's pass",
+    "[316.41] B: plus it's an interesting talking point to have standing up We figured it could stand up like this on your table",
+    "[321.74] A: Uh-huh",
+    "[321.85] B: if you wanted it to if I made the bot the bottom flat",
+    "[325.16] D: Sorry what's the yellow one in the middle I forgot",
+    "[327.73] B: Uh the menu select button",
+    "[332.09] A: Very interesting I",
+    "[333.87] C: So that's",
+    "[334.74] A: think that one's my favourite",
+    "[336.31] C: So that's our three prototypes Um basically in terms of making decisions what we'd need to do is first of all decide on a form uh which of the three different shapes we want then decide what kind of button layout we want how many buttons and then to choose what colours we want to make the buttons and if we wanna put any text on the device like label on the buttons or put a brand"
+  ],
+  "chunks": [
+    "query: [270.37] C: not really it would make it hard to turn\n[272.77] A: Mm-hmm\n[272.95] C: the machine off to turn your T_V_ off\n[275.89] B: If you pressed and held it maybe\n[277.78] C: Yeah\n[278.13] D: If you like\n[278.41] C: yeah\n[278.43] D: held\n[278.57] C: that\n[278.62] D: it down\n[278.89] C: that'd be one\n[279.30] B: Yeah\n[279.34] C: way of doing it yeah\n[279.95] D: that would be\n[280.32] C: That'd\n[280.38] D: on\n[280.49] C: work\n[280.79] B: On\n[280.83] D: off\n[281.06] B: off that's\n[281.86] C: yeah\n[282.00] B: a possibility yeah\n[282.77] A: Okay\n[283.99] B: And then finally we have um the Martian or the pear either way Um it's a bit different just a little bit more of a creative feel Uh you have the on off toggle stem on the top We have the five preset seeds And then you have on the sides to make it a little bit more three-dimensional you have your channel changing volume changing buttons and your menu button right here in the middle So that's for your consideration as well\n[316.19] C: Let's pass\n[316.41] B: plus it's an interesting talking point to have standing up We figured it could stand up like this on your table\n[321.74] A: Uh-huh\n[321.85] B: if you wanted it to if I made the bot the bottom flat\n[325.16] D: Sorry what's the yellow one in the middle I forgot\n[327.73] B: Uh the menu select button\n[332.09] A: Very interesting I\n[333.87] C: So that's\n[334.74] A: think that one's my favourite",
+    "query: [336.31] C: So that's our three prototypes Um basically in terms of making decisions what we'd need to do is first of all decide on a form uh which of the three different shapes we want then decide what kind of button layout we want how many buttons and then to choose what colours we want to make the buttons and if we wanna put any text on the device like label on the buttons or put a brand"
+  ]
+}

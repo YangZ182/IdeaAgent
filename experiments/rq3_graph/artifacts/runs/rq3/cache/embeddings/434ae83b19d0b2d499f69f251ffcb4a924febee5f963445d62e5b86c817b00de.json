@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "使用方向键和菜单按钮实现导航",
+    "四个方向键（上下控制频道，左右控制音量），加上菜单按钮；按下菜单按钮后，用同一组方向键在菜单中滚动和更改选项。",
+    "I think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options ."
+  ],
+  "chunks": [
+    "passage: 使用方向键和菜单按钮实现导航\n四个方向键(上下控制频道,左右控制音量),加上菜单按钮;按下菜单按钮后,用同一组方向键在菜单中滚动和更改选项。\nI think it will be um q quite easy to use, to have uh uh four arrows. Up-down for channel selection, and left-right uh for volume. And uh a menu uh button. And if you press the menu button you get into the menu, and you can use the same buttons. But the then to scroll through the menu and to change the options."
+  ]
+}

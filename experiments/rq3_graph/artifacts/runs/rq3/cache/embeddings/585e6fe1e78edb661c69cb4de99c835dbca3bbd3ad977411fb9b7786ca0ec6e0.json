@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.24] B: and who would normally use the unit",
+    "[1352.27] C: Mm-hmm",
+    "[1352.52] A: Mm",
+    "[1352.71] B: I dunno",
+    "[1355.50] A: I th the thing I like about the uh the uh joystick is that uh you you you then basically you can then basically put it I mean for for T_ T_ for T_V_ remote alone you could put um I mean there are like I say the the the main things people do with a T_V_ remote control is the volume and the channel You can pack all that onto was onto a single control",
+    "[1378.60] B: Mm-hmm",
+    "[1379.15] A: Um But uh but the but then o uh obviously if uh you know if you i if you wanted to access further functions i you you then get to sort of menu navigation I mean with things like ch with things like tuning and channels um you know adjusting brightn uh brightness and fiddly things that no one really bothers with most T_V_s these days actually have menus anyway so",
+    "[1406.83] B: Mm-hmm",
+    "[1407.08] A: this would be a fairly rational way of integra integrating the uh the remote with the device it's controlling Um concern about our market Um if we are I mean most of the uh of the replacement remote market is sort of remote control rationalisation Um you've got twenty different devices",
+    "[1436.68] C: Yeah",
+    "[1436.81] A: in your living room",
+    "[1437.70] C: Mm-hmm",
+    "[1438.14] A: you want"
+  ],
+  "chunks": [
+    "query: [1350.24] B: and who would normally use the unit\n[1352.27] C: Mm-hmm\n[1352.52] A: Mm\n[1352.71] B: I dunno\n[1355.50] A: I th the thing I like about the uh the uh joystick is that uh you you you then basically you can then basically put it I mean for for T_ T_ for T_V_ remote alone you could put um I mean there are like I say the the the main things people do with a T_V_ remote control is the volume and the channel You can pack all that onto was onto a single control\n[1378.60] B: Mm-hmm\n[1379.15] A: Um But uh but the but then o uh obviously if uh you know if you i if you wanted to access further functions i you you then get to sort of menu navigation I mean with things like ch with things like tuning and channels um you know adjusting brightn uh brightness and fiddly things that no one really bothers with most T_V_s these days actually have menus anyway so\n[1406.83] B: Mm-hmm\n[1407.08] A: this would be a fairly rational way of integra integrating the uh the remote with the device it's controlling Um concern about our market Um if we are I mean most of the uh of the replacement remote market is sort of remote control rationalisation Um you've got twenty different devices\n[1436.68] C: Yeah\n[1436.81] A: in your living room\n[1437.70] C: Mm-hmm\n[1438.14] A: you want"
+  ]
+}

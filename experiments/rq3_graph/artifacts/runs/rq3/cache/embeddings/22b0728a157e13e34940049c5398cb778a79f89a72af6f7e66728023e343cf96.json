@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.74] D: Um and then you'll need the advanced chip obviously for the L_C_D_",
+    "[638.57] B: Um I mean that sounds like quite a good requirement to me Um conventional battery would seem to make sense Um",
+    "[644.62] A: Mm-hmm",
+    "[645.36] B: I'm not sure if there's any cost differences between single and double curved and I'm I don't know about anybody else but plastic or rubber as a traditional form of casing would seem to be",
+    "[656.71] A: Mm",
+    "[656.92] B: a good way forward",
+    "[658.21] A: Um I'm actually gonna be bold and go oo go straight for rubber um for reasons I'll go into",
+    "[665.99] B: Okay",
+    "[666.48] A: uh",
+    "[666.85] C: I also",
+    "[667.13] A: in more",
+    "[667.27] C: have",
+    "[667.38] A: detail",
+    "[667.41] C: a preference for rubber",
+    "[669.34] B: Okay well um",
+    "[670.91] C: Based on my research",
+    "[672.96] B: Yeah well will we move on to user interface and yeah Um",
+    "[679.24] A: Mm",
+    "[679.40] B: sorry as long as were you",
+    "[680.53] D: Yep I'm finished",
+    "[680.84] B: Yeah Okay Um and d d d interface concept",
+    "[688.45] A: Yep Now I'm gonna have to work between the uh the slides and the uh",
+    "[695.50] B: Yeah",
+    "[696.57] A: and the white board 'cause I actually I have some fairly concrete things this time Uh um I was given a an H_T_M_L_ file giving um various ideas from uh from other previous remote control designs and pretty much decided to just dump them all I wasn't very impressed by them and they didn't seem to re uh nothing I saw seemed to meet"
+  ],
+  "chunks": [
+    "query: [630.74] D: Um and then you'll need the advanced chip obviously for the L_C_D_\n[638.57] B: Um I mean that sounds like quite a good requirement to me Um conventional battery would seem to make sense Um\n[644.62] A: Mm-hmm\n[645.36] B: I'm not sure if there's any cost differences between single and double curved and I'm I don't know about anybody else but plastic or rubber as a traditional form of casing would seem to be\n[656.71] A: Mm\n[656.92] B: a good way forward\n[658.21] A: Um I'm actually gonna be bold and go oo go straight for rubber um for reasons I'll go into\n[665.99] B: Okay\n[666.48] A: uh\n[666.85] C: I also\n[667.13] A: in more\n[667.27] C: have\n[667.38] A: detail\n[667.41] C: a preference for rubber\n[669.34] B: Okay well um\n[670.91] C: Based on my research\n[672.96] B: Yeah well will we move on to user interface and yeah Um\n[679.24] A: Mm\n[679.40] B: sorry as long as were you\n[680.53] D: Yep I'm finished\n[680.84] B: Yeah Okay Um and d d d interface concept\n[688.45] A: Yep Now I'm gonna have to work between the uh the slides and the uh\n[695.50] B: Yeah\n[696.57] A: and the white board 'cause I actually I have some fairly concrete things this time Uh um I was given a an H_T_M_L_ file giving um various ideas from uh from other previous remote control designs and pretty much decided to just dump them all I wasn't very impressed by them and they didn't seem to re uh nothing I saw seemed to meet"
+  ]
+}

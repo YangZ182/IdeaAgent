@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.46] B: that",
+    "[631.87] C: Yeah",
+    "[631.99] B: supposedly",
+    "[632.16] C: fine",
+    "[634.40] B: The next one Mm so somebody some people use uh some people use a spinning wheel th with the L_C_ display so instead of using the mm buttons you have a L_C_D_ screen and then there you can u you can use that as buttons you can use that as real so so that could be an option as well Touch screen I mean",
+    "[661.47] A: Yeah",
+    "[662.49] B: Next one And some people propose a scroll button Integrated with push buttons or you may have scroll button instead of p just the push button Like the one we have here Uh next one So mm",
+    "[690.02] A: Mm-hmm",
+    "[691.30] B: so there are a few aspects that I collected here So s basically this deals with special users children handicapped people old people and uh mm and prog basically they are programmable specially for children And uh mm yeah yeah And then they also secure uh"
+  ],
+  "chunks": [
+    "query: [630.46] B: that\n[631.87] C: Yeah\n[631.99] B: supposedly\n[632.16] C: fine\n[634.40] B: The next one Mm so somebody some people use uh some people use a spinning wheel th with the L_C_ display so instead of using the mm buttons you have a L_C_D_ screen and then there you can u you can use that as buttons you can use that as real so so that could be an option as well Touch screen I mean\n[661.47] A: Yeah\n[662.49] B: Next one And some people propose a scroll button Integrated with push buttons or you may have scroll button instead of p just the push button Like the one we have here Uh next one So mm\n[690.02] A: Mm-hmm\n[691.30] B: so there are a few aspects that I collected here So s basically this deals with special users children handicapped people old people and uh mm and prog basically they are programmable specially for children And uh mm yeah yeah And then they also secure uh"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: So when you finish watching your T_V_ and you the you t you turn off the T_V_ uh and then there's this message coming out that uh please put that back to the charger so",
+    "D: Okay",
+    "B: so that's the or is it that's the reminder part Yeah and um And it also use a programmable channel and vocabulary so we didn't define the vocabulary so it's up to the user to define",
+    "D: Mm hmm hmm hmm",
+    "B: so sorry And then uh because of the chil because children are using the device so we have also a a of T_V_ programmes by genre and this can be used by the adult or by the children So instead of choosing the channel you are choosing the T_V_ contents of the night So it's pretty powerful and that's that's why the num buttons are reduced because of this feature Yeah And and for the materials that is cheap to produce I think uh it's quite clear from yeah And also like the and the fancy designs yeah Maybe we can",
+    "A: What",
+    "B: improve",
+    "A: what's",
+    "B: more on the design",
+    "A: Maybe yeah What's",
+    "B: but",
+    "A: the price to p to produce",
+    "B: uh this is",
+    "C: Well so the price to produce For uh the simplest one say we start from four dollars to produce"
+  ],
+  "chunks": [
+    "query: B: So when you finish watching your T_V_ and you the you t you turn off the T_V_ uh and then there's this message coming out that uh please put that back to the charger so\nD: Okay\nB: so that's the or is it that's the reminder part Yeah and um And it also use a programmable channel and vocabulary so we didn't define the vocabulary so it's up to the user to define\nD: Mm hmm hmm hmm\nB: so sorry And then uh because of the chil because children are using the device so we have also a a of T_V_ programmes by genre and this can be used by the adult or by the children So instead of choosing the channel you are choosing the T_V_ contents of the night So it's pretty powerful and that's that's why the num buttons are reduced because of this feature Yeah And and for the materials that is cheap to produce I think uh it's quite clear from yeah And also like the and the fancy designs yeah Maybe we can\nA: What\nB: improve\nA: what's\nB: more on the design\nA: Maybe yeah What's\nB: but\nA: the price to p to produce\nB: uh this is\nC: Well so the price to produce For uh the simplest one say we start from four dollars to produce"
+  ]
+}

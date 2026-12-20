@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1710.13] C: bad It's in the good section",
+    "[1712.76] B: It's not bad and considering the don't pick the pen",
+    "[1717.69] C: Oops Sorry",
+    "[1719.18] B: Um",
+    "[1720.55] C: I'm I'm sorry",
+    "[1723.16] B: Y oh and you've knocked batteries out Um right",
+    "[1727.39] D: 'S",
+    "[1727.56] B: okay",
+    "[1727.63] D: bad",
+    "[1727.78] B: it's",
+    "[1727.86] D: design that thing",
+    "[1730.55] B: considering the price we had to get this in",
+    "[1732.77] C: Mm-hmm",
+    "[1732.83] B: to have a positive you know even based on the four of us being heavily biased um",
+    "[1739.87] C: Yeah",
+    "[1741.70] B: it was gonna be quite hard to get anything standing out I'd say possibly based on um the the cost features",
+    "[1754.00] D: Mm",
+    "[1754.38] A: Mm",
+    "[1754.79] C: Even",
+    "[1754.82] D: yeah",
+    "[1755.05] C: if we were to increase this entire thing by by seven we were to go down a grade to to four we would have to do I mean we didn't we weren't that kinda optimistic too optim overly optimistic You know like we didn't we didn't add we didn't subtract a whole seven points from these things so I think we're definitely on the good bit Even if we gave this one seven and this one seven that's still only three extra points over seven You know it's yeah",
+    "[1784.86] A: Mm",
+    "[1785.08] C: we did it w it was okay It was good",
+    "[1787.56] A: Personally I think given that the product um only replaces a"
+  ],
+  "chunks": [
+    "query: [1710.13] C: bad It's in the good section\n[1712.76] B: It's not bad and considering the don't pick the pen\n[1717.69] C: Oops Sorry\n[1719.18] B: Um\n[1720.55] C: I'm I'm sorry\n[1723.16] B: Y oh and you've knocked batteries out Um right\n[1727.39] D: 'S\n[1727.56] B: okay\n[1727.63] D: bad\n[1727.78] B: it's\n[1727.86] D: design that thing\n[1730.55] B: considering the price we had to get this in\n[1732.77] C: Mm-hmm\n[1732.83] B: to have a positive you know even based on the four of us being heavily biased um\n[1739.87] C: Yeah\n[1741.70] B: it was gonna be quite hard to get anything standing out I'd say possibly based on um the the cost features\n[1754.00] D: Mm\n[1754.38] A: Mm\n[1754.79] C: Even\n[1754.82] D: yeah\n[1755.05] C: if we were to increase this entire thing by by seven we were to go down a grade to to four we would have to do I mean we didn't we weren't that kinda optimistic too optim overly optimistic You know like we didn't we didn't add we didn't subtract a whole seven points from these things so I think we're definitely on the good bit Even if we gave this one seven and this one seven that's still only three extra points over seven You know it's yeah\n[1784.86] A: Mm\n[1785.08] C: we did it w it was okay It was good\n[1787.56] A: Personally I think given that the product um only replaces a"
+  ]
+}

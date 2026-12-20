@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "遥控器语音命令操作",
+    "在遥控器中加入有限词汇量的语音识别，用户可通过语音命令控制电视（含频道、音量等），并需定义命令词汇表、处理数字通道前缀以避免节目标音误触发，可考虑用户自建词汇。",
+    "so ah by the way I receive an email from the from one our departments saying that the voice recognition has been used in the coffee machine for this by a company when you tell the you say good morning coffee machine and the machine are reply to you . So I just got an email saying that . And it seems like this voice recognition technology is ready to be used so we might consider that ,",
+    "The next one . So this guy this is another company that provides big buttons . At I see that that is useful for old people and then you don't get it lost . But for our product we don't need a big one because you have voice recognition e eventually with use . And you can call your remote controller if you don't know where it is . T_V_ remote controller where are you ? And then , he will beeps and to say that I am here , for example . Is it possible ?",
+    "Yeah . And also the cost for the speech recognition . Ask our R_ and D_ department .",
+    "Mm . It's for it's just for small vocabulary . We it's not yeah .",
+    "Yeah it's o only for a limited vocabulary , say eighty commands or so .",
+    "Mm . I think we need to define also a s the set of vocabularies for the speech recogniser",
+    "No , we have a problem there . You see uh if you have a voice commands and you are s you are watching a score on uh basketball score or something , and if the score comes twenty four thirty five , you've just say twenty five and suddenly the screen the channel goes to twenty five . So I think there should be a prefix to some numbers",
+    "I dunno it will be round about one or two percent . So it's better to have some prefix before the number .",
+    "Or maybe the user can create his own vocabulary , just pronouncing the the name of channels and include in the vocabulary .",
+    "Yeah . Check with the v R_ and D_ department the capability of recogniser . Uh ?"
+  ],
+  "chunks": [
+    "passage: 遥控器语音命令操作\n在遥控器中加入有限词汇量的语音识别,用户可通过语音命令控制电视(含频道、音量等),并需定义命令词汇表、处理数字通道前缀以避免节目标音误触发,可考虑用户自建词汇。\nso ah by the way I receive an email from the from one our departments saying that the voice recognition has been used in the coffee machine for this by a company when you tell the you say good morning coffee machine and the machine are reply to you. So I just got an email saying that. And it seems like this voice recognition technology is ready to be used so we might consider that,\nThe next one. So this guy this is another company that provides big buttons. At I see that that is useful for old people and then you don't get it lost. But for our product we don't need a big one because you have voice recognition e eventually with use. And you can call your remote controller if you don't know where it is. T_V_ remote controller where are you? And then, he will beeps and to say that I am here, for example. Is it possible?\nYeah. And also the cost for the speech recognition. Ask our R_ and D_ department.\nMm. It's for it's just for small vocabulary. We it's not yeah.\nYeah it's o only for a limited vocabulary, say eighty commands or so.\nMm. I think we need to define also a s the set of vocabularies for the speech recogniser\nNo, we have a problem there. You see uh if you have a voice commands and you are s you are watching a score on uh basketball score or something, and if the score comes twenty four thirty five, you've just say twenty five and suddenly the screen the channel goes to twenty five. So I think there should be a prefix to some numbers\nI dunno it will be round about one or two percent. So it's better to have some prefix before the number.\nOr maybe the user can create his own vocabulary, just pronouncing the the name of channels and include in the vocabulary.\nYeah. Check with the v R_ and D_ department the capability of recogniser. Uh?"
+  ]
+}

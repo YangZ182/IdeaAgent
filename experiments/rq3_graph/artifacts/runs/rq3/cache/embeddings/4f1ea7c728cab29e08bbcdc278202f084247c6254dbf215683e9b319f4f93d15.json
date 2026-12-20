@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.17] B: you tell me whether they are titanium case or not",
+    "[452.99] C: All",
+    "[453.11] B: 'Cause I am",
+    "[453.38] C: right",
+    "[453.45] B: not very sure",
+    "[454.75] C: Yeah",
+    "[455.19] B: plastic titanium or whatever There's another point I want to make is that the uh well you've seen them I le na my presentation that um I point out some why buttons are not the mm not the only ways you can use Yeah Yeah maybe n",
+    "[479.39] A: We will okay Three",
+    "[499.65] B: Yeah So the user interface is uh i it uses the aspect uh of a computer system a programme which can be seen or heard or otherwise perceived by the human user and the commands and mechanism the user uses to control its operation and input data So you s this gives you the ways to input data and we have uh we are more we emphasise more on the graphical user interface here The idea is to represent buttons as figures"
+  ],
+  "chunks": [
+    "query: [450.17] B: you tell me whether they are titanium case or not\n[452.99] C: All\n[453.11] B: 'Cause I am\n[453.38] C: right\n[453.45] B: not very sure\n[454.75] C: Yeah\n[455.19] B: plastic titanium or whatever There's another point I want to make is that the uh well you've seen them I le na my presentation that um I point out some why buttons are not the mm not the only ways you can use Yeah Yeah maybe n\n[479.39] A: We will okay Three\n[499.65] B: Yeah So the user interface is uh i it uses the aspect uh of a computer system a programme which can be seen or heard or otherwise perceived by the human user and the commands and mechanism the user uses to control its operation and input data So you s this gives you the ways to input data and we have uh we are more we emphasise more on the graphical user interface here The idea is to represent buttons as figures"
+  ]
+}

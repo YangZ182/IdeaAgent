@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "分区空间布局的电视遥控器",
+    "提出将不同设备或功能（如电视、录像机等）的按键在空间上分区排列，而不是把所有开关按钮集中在一起，以减少混淆。",
+    "Could we get something that just has, you know, doesn't have all the buttons that you need to program the video recorder or programs, other things that I'm not very coherent about, but that just has your major buttons that work for everything, you know, volume control on off.",
+    "channel changing and maybe that spatially divides it so it's like if you're looking if you're trying to get the TV on that's you know like the top thing on the remote I don't know if it'd be vertical or horizontal in terms of how we're gonna make it but if it's like all the TV stuff is here then all the VCR stuff is here all the whatever else you have programmed into it it's all just in a separate place and not like all the on buttons together because then you're like I don't even know what I'm turning on yeah"
+  ],
+  "chunks": [
+    "passage: 分区空间布局的电视遥控器\n提出将不同设备或功能(如电视、录像机等)的按键在空间上分区排列,而不是把所有开关按钮集中在一起,以减少混淆。\nCould we get something that just has, you know, doesn't have all the buttons that you need to program the video recorder or programs, other things that I'm not very coherent about, but that just has your major buttons that work for everything, you know, volume control on off.\nchannel changing and maybe that spatially divides it so it's like if you're looking if you're trying to get the TV on that's you know like the top thing on the remote I don't know if it'd be vertical or horizontal in terms of how we're gonna make it but if it's like all the TV stuff is here then all the VCR stuff is here all the whatever else you have programmed into it it's all just in a separate place and not like all the on buttons together because then you're like I don't even know what I'm turning on yeah"
+  ]
+}

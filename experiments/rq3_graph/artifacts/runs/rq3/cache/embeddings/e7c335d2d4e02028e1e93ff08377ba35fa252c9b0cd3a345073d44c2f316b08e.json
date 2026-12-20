@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.55] D: Yeah Very interesting",
+    "[95.14] B: Uh",
+    "[111.46] A: Industrial Designer Interface concept",
+    "[117.09] B: Yes well uh let's uh talk about the interface uh concept Uh first I'll uh I'll uh discuss the buttons we just chose uh show you some samples uh uh discuss some colours and design maybe already And uh my personal preferences Well we chose the power button to switch the television on and off The bu uh the mute button to switch the volume on and o on and off The channels buttons one to nine and uh off uh uh zero to nine and the uh button to choose uh higher channels than nine Uh the volume and channel quadrants uh left and right up and down arrows to uh do the volume and channel And the menu menu button to man manipulate the L_C_D_ uh display Um I found some uh interesting uh uh samples Examples Um"
+  ],
+  "chunks": [
+    "query: [90.55] D: Yeah Very interesting\n[95.14] B: Uh\n[111.46] A: Industrial Designer Interface concept\n[117.09] B: Yes well uh let's uh talk about the interface uh concept Uh first I'll uh I'll uh discuss the buttons we just chose uh show you some samples uh uh discuss some colours and design maybe already And uh my personal preferences Well we chose the power button to switch the television on and off The bu uh the mute button to switch the volume on and o on and off The channels buttons one to nine and uh off uh uh zero to nine and the uh button to choose uh higher channels than nine Uh the volume and channel quadrants uh left and right up and down arrows to uh do the volume and channel And the menu menu button to man manipulate the L_C_D_ uh display Um I found some uh interesting uh uh samples Examples Um"
+  ]
+}

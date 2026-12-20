@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1531.83] A: um",
+    "[1532.00] B: There is that possibility yes B However I don't know exactly where we'll be going with that but",
+    "[1537.16] C: Mm",
+    "[1537.60] B: it might not even be the avenue of the Marketing Expert that might be sales",
+    "[1542.12] C: Mm-hmm",
+    "[1542.38] B: who are not in this meeting",
+    "[1543.72] C: It's just the way I figure it twelve point five Euros per unit",
+    "[1549.60] B: Mm-hmm",
+    "[1550.31] C: we have to sell at least like three million or something like that not to account for all the the money we waste on remotes that no one buys you know like if we made a perf if we made a ks",
+    "[1562.69] B: Mm-hmm",
+    "[1563.30] C: for every remote we made someone bought it then we have to sell a lot of remote controls We just Is this gonna be enough to to sell",
+    "[1572.78] B: Well something else that you brought up was uh the ability to lose a remote which as you said you've done in fact we've probably all done",
+    "[1580.53] C: Yeah",
+    "[1581.30] B: Um I don't know if it's a gimmick or not but have any of you ever seen those odd little key rings where if you whistle it will beep and you tell you where it is",
+    "[1590.23] C: I had",
+    "[1590.44] A: Mm",
+    "[1590.62] C: one of those",
+    "[1591.12] A: yeah",
+    "[1591.18] C: and my",
+    "[1591.37] A: I've",
+    "[1591.40] C: brother",
+    "[1591.46] A: seen them",
+    "[1592.13] C: and my dad",
+    "[1592.56] B: Um",
+    "[1593.09] C: could have beat me up because it it went off all the time accidentally",
+    "[1597.49] B: Well the other option of course is that um",
+    "[1599.46] C: The clapping one",
+    "[1600.26] B: the well I was going to say clapping um Um digital telephones uh for example one unit has of course you have to have that base unit somewhere where there's a button but maybe it's a button that you attach to the T_V_",
+    "[1616.44] C: To a television",
+    "[1616.81] A: Mm",
+    "[1617.59] B: Something which you when you press"
+  ],
+  "chunks": [
+    "query: [1531.83] A: um\n[1532.00] B: There is that possibility yes B However I don't know exactly where we'll be going with that but\n[1537.16] C: Mm\n[1537.60] B: it might not even be the avenue of the Marketing Expert that might be sales\n[1542.12] C: Mm-hmm\n[1542.38] B: who are not in this meeting\n[1543.72] C: It's just the way I figure it twelve point five Euros per unit\n[1549.60] B: Mm-hmm\n[1550.31] C: we have to sell at least like three million or something like that not to account for all the the money we waste on remotes that no one buys you know like if we made a perf if we made a ks\n[1562.69] B: Mm-hmm\n[1563.30] C: for every remote we made someone bought it then we have to sell a lot of remote controls We just Is this gonna be enough to to sell\n[1572.78] B: Well something else that you brought up was uh the ability to lose a remote which as you said you've done in fact we've probably all done\n[1580.53] C: Yeah\n[1581.30] B: Um I don't know if it's a gimmick or not but have any of you ever seen those odd little key rings where if you whistle it will beep and you tell you where it is\n[1590.23] C: I had\n[1590.44] A: Mm\n[1590.62] C: one of those\n[1591.12] A: yeah\n[1591.18] C: and my\n[1591.37] A: I've\n[1591.40] C: brother\n[1591.46] A: seen them\n[1592.13] C: and my dad\n[1592.56] B: Um\n[1593.09] C: could have beat me up because it it went off all the time accidentally\n[1597.49] B: Well the other option of course is that um\n[1599.46] C: The clapping one",
+    "query: [1600.26] B: the well I was going to say clapping um Um digital telephones uh for example one unit has of course you have to have that base unit somewhere where there's a button but maybe it's a button that you attach to the T_V_\n[1616.44] C: To a television\n[1616.81] A: Mm\n[1617.59] B: Something which you when you press"
+  ]
+}

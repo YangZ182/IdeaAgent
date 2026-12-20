@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.30] C: we've all kind of talked about and seemed to be on the same page um Uh so I was against the speech recognition and against going uh towards anything in in a niche sense I think it should be more general",
+    "[1182.57] A: Mm-hmm",
+    "[1182.85] C: I didn't I didn't think the spinning-wheel or the uh L_C_ display were were crucial for us And yeah that's it for me",
+    "[1191.67] A: Okay Well let's um so w what are our definite decisions on this then as a team The um The the um the interface type we're going for",
+    "[1207.92] C: So we're we're not gonna have any sort of display I think uh",
+    "[1211.47] A: Just the simple",
+    "[1211.96] C: So yeah",
+    "[1212.21] A: s",
+    "[1212.32] C: it's just gonna be",
+    "[1213.03] A: simple straight set",
+    "[1213.97] C: just",
+    "[1214.01] A: of",
+    "[1214.12] C: gonna",
+    "[1214.14] A: buttons",
+    "[1214.24] C: be push-buttons Um I think we shall have a limited number of buttons ideally I mean",
+    "[1220.45] A: Yeah",
+    "[1220.58] C: a a power channel up channel down volume up volume",
+    "[1223.21] A: Yeah",
+    "[1223.37] C: down and a numerical keypad Uh And some sort of it will either have a a lock button like we mentioned or or a cover or something like that",
+    "[1233.30] A: Yeah",
+    "[1233.78] C: I guess it's to the point where we need to decide about that",
+    "[1236.27] A: Okay and we're not yeah",
+    "[1238.90] C: Well now that we've decided",
+    "[1239.65] A: Are",
+    "[1239.74] C: on",
+    "[1239.80] A: we",
+    "[1239.88] C: our",
+    "[1239.97] A: gonna hav hav an are we d have we decided on whether w we're gonna s supplement it with anything you know colours or particular gimmicky bits to it we're not we're just gonna go for something",
+    "[1257.11] C: Um",
+    "[1257.70] A: We're",
+    "[1258.11] C: it seems",
+    "[1258.46] D: Maybe",
+    "[1258.49] C: like we wouldn't wanna",
+    "[1258.93] D: we can",
+    "[1259.09] C: make it too busy"
+  ],
+  "chunks": [
+    "query: [1170.30] C: we've all kind of talked about and seemed to be on the same page um Uh so I was against the speech recognition and against going uh towards anything in in a niche sense I think it should be more general\n[1182.57] A: Mm-hmm\n[1182.85] C: I didn't I didn't think the spinning-wheel or the uh L_C_ display were were crucial for us And yeah that's it for me\n[1191.67] A: Okay Well let's um so w what are our definite decisions on this then as a team The um The the um the interface type we're going for\n[1207.92] C: So we're we're not gonna have any sort of display I think uh\n[1211.47] A: Just the simple\n[1211.96] C: So yeah\n[1212.21] A: s\n[1212.32] C: it's just gonna be\n[1213.03] A: simple straight set\n[1213.97] C: just\n[1214.01] A: of\n[1214.12] C: gonna\n[1214.14] A: buttons\n[1214.24] C: be push-buttons Um I think we shall have a limited number of buttons ideally I mean\n[1220.45] A: Yeah\n[1220.58] C: a a power channel up channel down volume up volume\n[1223.21] A: Yeah\n[1223.37] C: down and a numerical keypad Uh And some sort of it will either have a a lock button like we mentioned or or a cover or something like that\n[1233.30] A: Yeah\n[1233.78] C: I guess it's to the point where we need to decide about that\n[1236.27] A: Okay and we're not yeah\n[1238.90] C: Well now that we've decided\n[1239.65] A: Are\n[1239.74] C: on\n[1239.80] A: we\n[1239.88] C: our\n[1239.97] A: gonna hav hav an are we d have we decided on whether w we're gonna s supplement it with anything you know colours or particular gimmicky bits to it we're not we're just gonna go for something\n[1257.11] C: Um",
+    "query: [1257.70] A: We're\n[1258.11] C: it seems\n[1258.46] D: Maybe\n[1258.49] C: like we wouldn't wanna\n[1258.93] D: we can\n[1259.09] C: make it too busy"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[810.27] D: that it goes",
+    "[811.19] B: if",
+    "[811.35] D: under",
+    "[811.52] B: you",
+    "[811.63] D: the sofa",
+    "[812.04] B: wanna",
+    "[812.11] D: and we can't find",
+    "[812.61] B: find it you just",
+    "[813.47] D: it",
+    "[813.57] B: uh shout y h just it just has to re respond to you when you look for the device",
+    "[821.15] D: Yeah that's",
+    "[822.36] B: I dunno how",
+    "[825.29] D: just give it a name",
+    "[826.26] B: bu",
+    "[826.32] D: and we call him",
+    "[828.32] B: And responds to you",
+    "[829.71] D: Yeah",
+    "[829.72] B: and",
+    "[830.02] D: that's right Yeah that's right",
+    "[835.10] C: Okay so uh next presentation",
+    "[840.63] A: Participant four So Harry",
+    "[851.24] D: Okay after having the inputs from industrial design and user",
+    "[855.68] C: Mm",
+    "[856.15] D: interface I think most of the points which I want to are already covered here And to find the most interesting features what the users would be interested then what we have done is we have put a feedback forms in all the magazines and the users send the feedbacks and based on that These are the findings which we got and yeah adding of a speech interface is always good for a T_V_ remote but the technology We already know that as",
+    "[890.61] C: Well",
+    "[890.73] D: discussed",
+    "[890.78] C: I I",
+    "[891.23] D: earlier",
+    "[891.76] C: think it will be a yes a bit complicated to um make a speech recognisers runs on the"
+  ],
+  "chunks": [
+    "query: [810.27] D: that it goes\n[811.19] B: if\n[811.35] D: under\n[811.52] B: you\n[811.63] D: the sofa\n[812.04] B: wanna\n[812.11] D: and we can't find\n[812.61] B: find it you just\n[813.47] D: it\n[813.57] B: uh shout y h just it just has to re respond to you when you look for the device\n[821.15] D: Yeah that's\n[822.36] B: I dunno how\n[825.29] D: just give it a name\n[826.26] B: bu\n[826.32] D: and we call him\n[828.32] B: And responds to you\n[829.71] D: Yeah\n[829.72] B: and\n[830.02] D: that's right Yeah that's right\n[835.10] C: Okay so uh next presentation\n[840.63] A: Participant four So Harry\n[851.24] D: Okay after having the inputs from industrial design and user\n[855.68] C: Mm\n[856.15] D: interface I think most of the points which I want to are already covered here And to find the most interesting features what the users would be interested then what we have done is we have put a feedback forms in all the magazines and the users send the feedbacks and based on that These are the findings which we got and yeah adding of a speech interface is always good for a T_V_ remote but the technology We already know that as\n[890.61] C: Well\n[890.73] D: discussed\n[890.78] C: I I\n[891.23] D: earlier\n[891.76] C: think it will be a yes a bit complicated to um make a speech recognisers runs on the"
+  ]
+}

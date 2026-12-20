@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.21] C: Sure Okay my bad",
+    "[1174.06] B: We wouldn't actually save a lot by reducing it anyway so I mean for the purposes of this meeting maybe we can state that single curve still allows articulation",
+    "[1183.31] A: Mm",
+    "[1184.21] B: Um unless we hear otherwise we could go ahead with that proposal",
+    "[1190.42] C: So I think the product is not gonna perform so well for my criteria",
+    "[1196.90] B: Which is what we can get onto now As long as so are we gonna say w we have to keep an eye on the time as well but we're gonna say um",
+    "[1206.05] C: Oh wait",
+    "[1206.41] B: single",
+    "[1206.44] C: a minute",
+    "[1206.77] B: curved design",
+    "[1208.02] C: Sample speaker What is a sample speaker Is that somewhat similar to what we want",
+    "[1214.11] B: It could well be",
+    "[1214.72] A: Mm",
+    "[1214.89] B: but",
+    "[1215.00] A: no",
+    "[1215.04] B: at a cost",
+    "[1215.52] A: that's",
+    "[1215.55] B: of",
+    "[1215.77] A: that voice response",
+    "[1216.98] D: Costs",
+    "[1217.11] A: thing",
+    "[1217.23] D: four",
+    "[1217.45] A: that we got the email about",
+    "[1218.47] C: Yeah",
+    "[1219.54] A: But I thought it was just completely pointless",
+    "[1221.92] C: You got a email about voice response",
+    "[1223.87] A: Yeah",
+    "[1224.65] C: I did not so",
+    "[1225.61] A: Alright B i basically it was saying that our labs had come up with a chip that you could you know say hello to and it would say hello back in a friendly female voice",
+    "[1236.78] B: Okay yeah we'll definitely won't go with that one",
+    "[1239.06] C: We won't go with that one did you say I mean",
+    "[1241.43] B: Yeah",
+    "[1241.43] C: I",
+    "[1241.53] B: that's",
+    "[1241.73] C: we",
+    "[1241.74] B: voice recognition so",
+    "[1243.22] C: Okay okay",
+    "[1246.29] B: Um So okay yeah battery definitely",
+    "[1250.86] C: So it looks like we're gonna get rid of the whole loca locator thing",
+    "[1254.96] B: It",
+    "[1254.98] D: Yeah",
+    "[1255.14] B: looks like it unless we can manage to put it in under point two"
+  ],
+  "chunks": [
+    "query: [1170.21] C: Sure Okay my bad\n[1174.06] B: We wouldn't actually save a lot by reducing it anyway so I mean for the purposes of this meeting maybe we can state that single curve still allows articulation\n[1183.31] A: Mm\n[1184.21] B: Um unless we hear otherwise we could go ahead with that proposal\n[1190.42] C: So I think the product is not gonna perform so well for my criteria\n[1196.90] B: Which is what we can get onto now As long as so are we gonna say w we have to keep an eye on the time as well but we're gonna say um\n[1206.05] C: Oh wait\n[1206.41] B: single\n[1206.44] C: a minute\n[1206.77] B: curved design\n[1208.02] C: Sample speaker What is a sample speaker Is that somewhat similar to what we want\n[1214.11] B: It could well be\n[1214.72] A: Mm\n[1214.89] B: but\n[1215.00] A: no\n[1215.04] B: at a cost\n[1215.52] A: that's\n[1215.55] B: of\n[1215.77] A: that voice response\n[1216.98] D: Costs\n[1217.11] A: thing\n[1217.23] D: four\n[1217.45] A: that we got the email about\n[1218.47] C: Yeah\n[1219.54] A: But I thought it was just completely pointless\n[1221.92] C: You got a email about voice response\n[1223.87] A: Yeah\n[1224.65] C: I did not so\n[1225.61] A: Alright B i basically it was saying that our labs had come up with a chip that you could you know say hello to and it would say hello back in a friendly female voice\n[1236.78] B: Okay yeah we'll definitely won't go with that one\n[1239.06] C: We won't go with that one did you say I mean\n[1241.43] B: Yeah\n[1241.43] C: I\n[1241.53] B: that's\n[1241.73] C: we\n[1241.74] B: voice recognition so",
+    "query: [1243.22] C: Okay okay\n[1246.29] B: Um So okay yeah battery definitely\n[1250.86] C: So it looks like we're gonna get rid of the whole loca locator thing\n[1254.96] B: It\n[1254.98] D: Yeah\n[1255.14] B: looks like it unless we can manage to put it in under point two"
+  ]
+}

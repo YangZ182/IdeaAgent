@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.14] B: couldn't see Would that work",
+    "[279.97] A: Get yourself in position",
+    "[284.87] D: Ah",
+    "[284.96] B: Okay so that's me again Um so um for the energy sources we can have a basic battery a hand dynamo which is which was used uh in the fifties for torches if you remember that kind of which wouldn't",
+    "[302.61] A: I don't",
+    "[302.79] B: be v",
+    "[302.98] A: think any of us remember",
+    "[303.79] B: wouldn't",
+    "[303.97] A: the fifties",
+    "[304.15] B: be v",
+    "[304.66] C: Is it like",
+    "[304.94] B: v",
+    "[304.97] C: a crank",
+    "[305.24] B: yeah",
+    "[305.41] C: thing",
+    "[305.58] B: yeah",
+    "[305.62] C: or something",
+    "[306.13] B: It wouldn't be very fancy You can have a kinetic provision of energy which is used on some watches these days So if you have just a bit of gentle movement that it will give",
+    "[315.81] D: Mm",
+    "[315.87] B: it the energy to work Or you can use solar cells but I'm not sure about that indoors really but",
+    "[322.48] C: Well there's sometimes combinations I mean like calculators",
+    "[324.96] B: Yeah",
+    "[325.21] C: do combinations of battery with but also using some solar power",
+    "[330.05] A: Do",
+    "[330.52] D: Mm",
+    "[330.69] A: sol solar panel things do they have to work from the sun or can they work from a light bulb",
+    "[337.14] B: I dunno",
+    "[337.41] A: Does anybody",
+    "[337.55] B: actually",
+    "[337.94] A: know",
+    "[339.38] C: Uh I think it has to be on the on the solar energy but I don't know",
+    "[343.93] B: I dunno Um Think the the uh",
+    "[349.81] A: Okay",
+    "[350.26] B: what would cost the less would be the basic battery really",
+    "[353.59] D: Mm",
+    "[353.72] B: And uh if we want something fancier I think the kinetic provision of"
+  ],
+  "chunks": [
+    "query: [270.14] B: couldn't see Would that work\n[279.97] A: Get yourself in position\n[284.87] D: Ah\n[284.96] B: Okay so that's me again Um so um for the energy sources we can have a basic battery a hand dynamo which is which was used uh in the fifties for torches if you remember that kind of which wouldn't\n[302.61] A: I don't\n[302.79] B: be v\n[302.98] A: think any of us remember\n[303.79] B: wouldn't\n[303.97] A: the fifties\n[304.15] B: be v\n[304.66] C: Is it like\n[304.94] B: v\n[304.97] C: a crank\n[305.24] B: yeah\n[305.41] C: thing\n[305.58] B: yeah\n[305.62] C: or something\n[306.13] B: It wouldn't be very fancy You can have a kinetic provision of energy which is used on some watches these days So if you have just a bit of gentle movement that it will give\n[315.81] D: Mm\n[315.87] B: it the energy to work Or you can use solar cells but I'm not sure about that indoors really but\n[322.48] C: Well there's sometimes combinations I mean like calculators\n[324.96] B: Yeah\n[325.21] C: do combinations of battery with but also using some solar power\n[330.05] A: Do\n[330.52] D: Mm\n[330.69] A: sol solar panel things do they have to work from the sun or can they work from a light bulb\n[337.14] B: I dunno\n[337.41] A: Does anybody\n[337.55] B: actually\n[337.94] A: know\n[339.38] C: Uh I think it has to be on the on the solar energy but I don't know\n[343.93] B: I dunno Um Think the the uh\n[349.81] A: Okay\n[350.26] B: what would cost the less would be the basic battery really\n[353.59] D: Mm",
+    "query: [353.72] B: And uh if we want something fancier I think the kinetic provision of"
+  ]
+}

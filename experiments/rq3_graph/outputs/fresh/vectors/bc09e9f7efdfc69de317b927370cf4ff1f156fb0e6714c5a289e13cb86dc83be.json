@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "A: Yeah actually if you've got a lot of channels the number keypad can be quite annoying as well becau it's you know if you're trying to remember what uh you know what number's the discovery channel or whatever It's just",
+    "C: That's",
+    "A: irritating",
+    "C: a good point You can",
+    "B: Mm-hmm",
+    "C: incorporate",
+    "A: But if you",
+    "C: names",
+    "A: h but but",
+    "C: into",
+    "A: but",
+    "C: the",
+    "A: if",
+    "C: menu",
+    "A: you have a me but if you have a menu structure then you can sub-group them",
+    "C: Okay",
+    "A: So",
+    "C: Even",
+    "B: Okay",
+    "A: you",
+    "C: news music Like they do on uh sky digital kinda",
+    "A: Yeah",
+    "C: Yeah",
+    "B: So what it looks like to me is we'll use a large number of standard components um say something like um lithium ion battery the kind that you find in most um small hand held devices now Um Looks like we going for a double curved design Um I don't know what cost implications there are in that Um looks like we're pretty much decided on some kind of flexible rubber Though I'd have to say depending on how flexible it is we might need to have some kind of inner frame",
+    "A: Yeah I I would say definitely I mean I mean I mean the the idea of having it sort of articulated i th there would be basically two points of articulation W um one below and one above the m the uh the main sort of grip",
+    "B: Do you",
+    "A: So",
+    "B: think there's any way we could maybe remove the articulation I can see why it looks appealing but it could be a weak point in um the structure do you think That would be"
+  ],
+  "chunks": [
+    "query: A: Yeah actually if you've got a lot of channels the number keypad can be quite annoying as well becau it's you know if you're trying to remember what uh you know what number's the discovery channel or whatever It's just\nC: That's\nA: irritating\nC: a good point You can\nB: Mm-hmm\nC: incorporate\nA: But if you\nC: names\nA: h but but\nC: into\nA: but\nC: the\nA: if\nC: menu\nA: you have a me but if you have a menu structure then you can sub-group them\nC: Okay\nA: So\nC: Even\nB: Okay\nA: you\nC: news music Like they do on uh sky digital kinda\nA: Yeah\nC: Yeah\nB: So what it looks like to me is we'll use a large number of standard components um say something like um lithium ion battery the kind that you find in most um small hand held devices now Um Looks like we going for a double curved design Um I don't know what cost implications there are in that Um looks like we're pretty much decided on some kind of flexible rubber Though I'd have to say depending on how flexible it is we might need to have some kind of inner frame\nA: Yeah I I would say definitely I mean I mean I mean the the idea of having it sort of articulated i th there would be basically two points of articulation W um one below and one above the m the uh the main sort of grip\nB: Do you\nA: So\nB: think there's any way we could maybe remove the articulation I can see why it looks appealing but it could be a weak point in um the structure do you think That would be"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "语音通道选择的多方案（数字前缀、用户自建词汇）",
+    "针对语音选台，讨论给数字通道命令加前缀（如“TV 25”）以减少误触发，或让用户通过训练自建频道名称词汇表，使语音识别支持频道名称。",
+    "No , we have a problem there . You see uh if you have a voice commands and you are s you are watching a score on uh basketball score or something , and if the score comes twenty four thirty five , you've just say twenty five and suddenly the screen the channel goes to twenty five . So I think there should be a prefix to some numbers",
+    "I dunno it will be round about one or two percent . So it's better to have some prefix before the number .",
+    "But I I I think that the user would like wou would like to associate the channel or call the channel rather than than the numbers .",
+    "Or maybe the user can create his own vocabulary , just pronouncing the the name of channels and include in the vocabulary .",
+    "Yeah . Check with the v R_ and D_ department the capability of recogniser . Uh ?",
+    "That will be too big . And it will be difficult for the vocabulary also ."
+  ],
+  "chunks": [
+    "passage: 语音通道选择的多方案(数字前缀、用户自建词汇)\n针对语音选台,讨论给数字通道命令加前缀(如“TV 25”)以减少误触发,或让用户通过训练自建频道名称词汇表,使语音识别支持频道名称。\nNo, we have a problem there. You see uh if you have a voice commands and you are s you are watching a score on uh basketball score or something, and if the score comes twenty four thirty five, you've just say twenty five and suddenly the screen the channel goes to twenty five. So I think there should be a prefix to some numbers\nI dunno it will be round about one or two percent. So it's better to have some prefix before the number.\nBut I I I think that the user would like wou would like to associate the channel or call the channel rather than than the numbers.\nOr maybe the user can create his own vocabulary, just pronouncing the the name of channels and include in the vocabulary.\nYeah. Check with the v R_ and D_ department the capability of recogniser. Uh?\nThat will be too big. And it will be difficult for the vocabulary also."
+  ]
+}

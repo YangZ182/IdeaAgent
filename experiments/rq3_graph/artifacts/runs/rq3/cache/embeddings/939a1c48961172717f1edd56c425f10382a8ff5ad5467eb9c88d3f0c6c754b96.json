@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.48] C: The battery there are few options Uh I think the best option is to use uh the basic battery So everybody can buy it uh at the at the supermarket Or use uh a k uh kinetic battery like uh within a watch When you uh shake it a few times it it's loaded Uh the the form of the remote control I think it's also nice have it curved And maybe like it's hand-shaped Uh so uh you take it here in your hand and here are the buttons Uh material you use plastic Hard plastic uh because uh it won't have to burst uh like in the in one time And also rubber because the younger people like that what we see in the research Uh the push-buttons We have one new thing uh discovered It's a scroll push uh thing like a mouse Maybe it's uh easy to use uh for the channels When you want to go m move up you just scroll up and click on the button if you wanna see the next uh if you wanna see that channel And also for the mouse uh for the volume it's also uh easy to use Just scroll a bit up scroll a bit down And that's also easy just w when you have a thing like this and you get it here You can do it with your thumb And with your",
+    "[536.58] D: Hmm",
+    "[536.76] C: l left hand you can uh push the buttons uh if you"
+  ],
+  "chunks": [
+    "query: [450.48] C: The battery there are few options Uh I think the best option is to use uh the basic battery So everybody can buy it uh at the at the supermarket Or use uh a k uh kinetic battery like uh within a watch When you uh shake it a few times it it's loaded Uh the the form of the remote control I think it's also nice have it curved And maybe like it's hand-shaped Uh so uh you take it here in your hand and here are the buttons Uh material you use plastic Hard plastic uh because uh it won't have to burst uh like in the in one time And also rubber because the younger people like that what we see in the research Uh the push-buttons We have one new thing uh discovered It's a scroll push uh thing like a mouse Maybe it's uh easy to use uh for the channels When you want to go m move up you just scroll up and click on the button if you wanna see the next uh if you wanna see that channel And also for the mouse uh for the volume it's also uh easy to use Just scroll a bit up scroll a bit down And that's also easy just w when you have a thing like this and you get it here You can do it with your thumb And with your\n[536.58] D: Hmm\n[536.76] C: l left hand you can uh push the buttons uh if you"
+  ]
+}

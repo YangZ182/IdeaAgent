@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "C: more general but they suggested uh you know going i a little bit into a a niche like either gearing our remote towards kids where you could have lot of colours um the keys might be you know funny or or or uh something",
+    "A: Mm-hmm",
+    "C: for the elderly where the remote's very large and the buttons are very large and there's only a few buttons But you know we can we can discuss this but it sounded like from our last meeting we really wanted something that was general but done well Uh",
+    "A: Yeah",
+    "C: um So the key layout and design are really crucial You don't want uh you want people to be able to quickly access the buttons that they use a lot without uh always pressing the wrong one um And I didn't mention that we need a power button in our last I can give you an example here of uh good layout and bad layout uh from our manufacturing department So this would be an example of bad layout where you have volume",
+    "A: Yeah",
+    "C: up and volume down but they have a V_ on both of them so",
+    "A: Yeah",
+    "C: uh it's sort of confusing for the user Uh",
+    "A: Do we have an uh example",
+    "C: this is",
+    "A: of",
+    "C: the",
+    "A: a",
+    "C: example",
+    "A: good one",
+    "C: of the giant remote that's impossible to lose",
+    "D: Uh-huh",
+    "A: Brilliant",
+    "D: Well",
+    "C: And for something for kids Yeah Um",
+    "A: Yeah",
+    "C: And so yeah I th I think my personal preferences"
+  ],
+  "chunks": [
+    "query: C: more general but they suggested uh you know going i a little bit into a a niche like either gearing our remote towards kids where you could have lot of colours um the keys might be you know funny or or or uh something\nA: Mm-hmm\nC: for the elderly where the remote's very large and the buttons are very large and there's only a few buttons But you know we can we can discuss this but it sounded like from our last meeting we really wanted something that was general but done well Uh\nA: Yeah\nC: um So the key layout and design are really crucial You don't want uh you want people to be able to quickly access the buttons that they use a lot without uh always pressing the wrong one um And I didn't mention that we need a power button in our last I can give you an example here of uh good layout and bad layout uh from our manufacturing department So this would be an example of bad layout where you have volume\nA: Yeah\nC: up and volume down but they have a V_ on both of them so\nA: Yeah\nC: uh it's sort of confusing for the user Uh\nA: Do we have an uh example\nC: this is\nA: of\nC: the\nA: a\nC: example\nA: good one\nC: of the giant remote that's impossible to lose\nD: Uh-huh\nA: Brilliant\nD: Well\nC: And for something for kids Yeah Um\nA: Yeah\nC: And so yeah I th I think my personal preferences"
+  ]
+}

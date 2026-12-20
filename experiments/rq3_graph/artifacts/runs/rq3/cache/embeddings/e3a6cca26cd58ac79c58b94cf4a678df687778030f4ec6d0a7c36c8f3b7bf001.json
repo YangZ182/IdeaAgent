@@ -1,0 +1,57 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.09] B: but I'd like",
+    "[451.23] C: T",
+    "[451.38] B: to think that we've done something about finding",
+    "[453.73] A: Mm",
+    "[453.88] B: the damn thing once we have",
+    "[455.27] C: Sure",
+    "[455.47] A: Mm And making it a bright colour helps with the personally I would have gone for purple",
+    "[459.76] C: Mm Bright colour So we still have that noise thing yeah",
+    "[463.21] A: Mm-hmm",
+    "[463.71] C: Os on a scale of one to seven how would you guys rate it for finding finding it once it's lost",
+    "[471.74] A: I'd say number one",
+    "[473.16] C: Number",
+    "[473.20] D: One",
+    "[473.35] C: one",
+    "[473.87] D: Yeah",
+    "[474.28] C: Okay Number number one for the first criteria",
+    "[478.31] A: I think w if it was just the sounder then th I mean something I've found with uh w w with say tr trying to find uh a cordless phone or a m mobile you can hear it but you can't quite pin it dow pin down where it is",
+    "[495.00] C: Yeah you can tell what room the mobile is",
+    "[497.78] D: What about",
+    "[498.05] A: Bu",
+    "[498.48] D: what if the the volume on the T_V_'s turned up massively and uh you just wanna turn down the volume can't find remote Suppose you have to go to the T_V_ and",
+    "[510.77] C: Yeah",
+    "[510.86] D: do it manually",
+    "[511.38] A: Yeah",
+    "[512.20] D: Mm",
+    "[512.25] B: Mm",
+    "[512.90] C: Yeah",
+    "[513.66] D: Like",
+    "[513.72] B: Um",
+    "[513.82] D: y you wouldn't hear the speaker",
+    "[515.78] C: Mm-hmm",
+    "[516.29] B: just before we go through all of the steps",
+    "[518.67] C: You wanna say something",
+    "[519.29] B: here um well what we'll do is um if we can look at the criteria you're gonna evaluate and then we'll come back to the product evaluation if that's alright",
+    "[530.29] C: That's fine",
+    "[530.89] B: Yeah is that",
+    "[531.94] C: Oh that's that's fine",
+    "[533.43] B: Um so is there anything here that you"
+  ],
+  "chunks": [
+    "query: [450.09] B: but I'd like\n[451.23] C: T\n[451.38] B: to think that we've done something about finding\n[453.73] A: Mm\n[453.88] B: the damn thing once we have\n[455.27] C: Sure\n[455.47] A: Mm And making it a bright colour helps with the personally I would have gone for purple\n[459.76] C: Mm Bright colour So we still have that noise thing yeah\n[463.21] A: Mm-hmm\n[463.71] C: Os on a scale of one to seven how would you guys rate it for finding finding it once it's lost\n[471.74] A: I'd say number one\n[473.16] C: Number\n[473.20] D: One\n[473.35] C: one\n[473.87] D: Yeah\n[474.28] C: Okay Number number one for the first criteria\n[478.31] A: I think w if it was just the sounder then th I mean something I've found with uh w w with say tr trying to find uh a cordless phone or a m mobile you can hear it but you can't quite pin it dow pin down where it is\n[495.00] C: Yeah you can tell what room the mobile is\n[497.78] D: What about\n[498.05] A: Bu\n[498.48] D: what if the the volume on the T_V_'s turned up massively and uh you just wanna turn down the volume can't find remote Suppose you have to go to the T_V_ and\n[510.77] C: Yeah\n[510.86] D: do it manually\n[511.38] A: Yeah\n[512.20] D: Mm\n[512.25] B: Mm\n[512.90] C: Yeah\n[513.66] D: Like\n[513.72] B: Um\n[513.82] D: y you wouldn't hear the speaker\n[515.78] C: Mm-hmm\n[516.29] B: just before we go through all of the steps\n[518.67] C: You wanna say something",
+    "query: [519.29] B: here um well what we'll do is um if we can look at the criteria you're gonna evaluate and then we'll come back to the product evaluation if that's alright\n[530.29] C: That's fine\n[530.89] B: Yeah is that\n[531.94] C: Oh that's that's fine\n[533.43] B: Um so is there anything here that you"
+  ]
+}

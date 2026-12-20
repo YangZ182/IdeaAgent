@@ -1,0 +1,57 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2250.34] A: with losing their remote and yet they didn't provide us with information to",
+    "[2253.73] B: Yeah",
+    "[2253.92] A: um",
+    "[2254.44] D: Yeah",
+    "[2254.54] A: we weren't provided with information to discuss that I know that like people people have like things they can put on their keys that you press it and it'll beep",
+    "[2264.50] B: Yeah",
+    "[2264.56] C: Yeah",
+    "[2264.89] A: but I but I'm sure that would require some kind of technology that I just don't know what it is",
+    "[2269.36] B: I think",
+    "[2269.57] A: but",
+    "[2269.66] B: there are some of those like infomercial remotes that have things so you won't lose them",
+    "[2275.32] A: Mm",
+    "[2276.50] B: I dunno I mean we were talking about it and like i in my household at least there's only about two places that the remote is ever",
+    "[2283.09] A: Hmm",
+    "[2283.41] B: 'cause there's only one T_V_ and there's",
+    "[2286.68] D: That's",
+    "[2286.69] B: only",
+    "[2286.88] D: like",
+    "[2286.91] B: like",
+    "[2287.00] D: saying",
+    "[2287.18] B: three",
+    "[2287.24] D: you're never",
+    "[2287.49] B: chairs",
+    "[2287.51] D: gonna lose your keys and I always do anyway You'll lose 'em in your pocket like you",
+    "[2292.53] A: Mm-hmm",
+    "[2292.57] D: just will forget that or you like put it down somewhere that like made sense and then",
+    "[2297.15] A: Mm",
+    "[2297.28] D: not remember there's always ways to lose things",
+    "[2299.84] B: Yeah",
+    "[2300.69] A: It d yeah it depends on how organised you are personally but",
+    "[2303.04] B: Yeah or like I guess what the setup of the house is too",
+    "[2305.68] A: Mm-hmm",
+    "[2307.51] B: But I mean I am notorious for losing my keys I just I guess I've just never lost the remote I put my keys in the refrigerator the other night and couldn't find them 'Cause I was putting groceries away",
+    "[2321.93] D: That's funny",
+    "[2325.69] A: Oh",
+    "[2326.79] B: You you're taking stuff from a bag and putting them in the refrigerator and then go back to my room",
+    "[2333.00] A: Can't get in",
+    "[2333.76] B: Can't get in look all around the kitchen Definitely in the vegetable drawer"
+  ],
+  "chunks": [
+    "query: [2250.34] A: with losing their remote and yet they didn't provide us with information to\n[2253.73] B: Yeah\n[2253.92] A: um\n[2254.44] D: Yeah\n[2254.54] A: we weren't provided with information to discuss that I know that like people people have like things they can put on their keys that you press it and it'll beep\n[2264.50] B: Yeah\n[2264.56] C: Yeah\n[2264.89] A: but I but I'm sure that would require some kind of technology that I just don't know what it is\n[2269.36] B: I think\n[2269.57] A: but\n[2269.66] B: there are some of those like infomercial remotes that have things so you won't lose them\n[2275.32] A: Mm\n[2276.50] B: I dunno I mean we were talking about it and like i in my household at least there's only about two places that the remote is ever\n[2283.09] A: Hmm\n[2283.41] B: 'cause there's only one T_V_ and there's\n[2286.68] D: That's\n[2286.69] B: only\n[2286.88] D: like\n[2286.91] B: like\n[2287.00] D: saying\n[2287.18] B: three\n[2287.24] D: you're never\n[2287.49] B: chairs\n[2287.51] D: gonna lose your keys and I always do anyway You'll lose 'em in your pocket like you\n[2292.53] A: Mm-hmm\n[2292.57] D: just will forget that or you like put it down somewhere that like made sense and then\n[2297.15] A: Mm\n[2297.28] D: not remember there's always ways to lose things\n[2299.84] B: Yeah\n[2300.69] A: It d yeah it depends on how organised you are personally but\n[2303.04] B: Yeah or like I guess what the setup of the house is too\n[2305.68] A: Mm-hmm",
+    "query: [2307.51] B: But I mean I am notorious for losing my keys I just I guess I've just never lost the remote I put my keys in the refrigerator the other night and couldn't find them 'Cause I was putting groceries away\n[2321.93] D: That's funny\n[2325.69] A: Oh\n[2326.79] B: You you're taking stuff from a bag and putting them in the refrigerator and then go back to my room\n[2333.00] A: Can't get in\n[2333.76] B: Can't get in look all around the kitchen Definitely in the vegetable drawer"
+  ]
+}

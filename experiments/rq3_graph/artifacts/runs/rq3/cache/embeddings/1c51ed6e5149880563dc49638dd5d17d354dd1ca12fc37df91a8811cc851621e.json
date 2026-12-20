@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.84] B: so that you're not waving your remote around and",
+    "[1172.68] A: Mm-hmm",
+    "[1172.70] B: having to get frustrated and go do it by hands So that's pretty much it for the working design",
+    "[1181.11] A: Excellent So um",
+    "[1203.08] B: Rose do you think you can give me a hand with this",
+    "[1204.58] A: Yes absolutely Ah I can never tell which way to turn these things",
+    "[1217.60] B: Yeah",
+    "[1220.68] A: Lefty loosey righty tighty right",
+    "[1222.45] B: Yeah",
+    "[1224.20] C: What's up Lefty",
+    "[1225.26] A: Lefty loosey",
+    "[1225.76] C: loosey",
+    "[1226.41] A: righty tighty",
+    "[1228.13] C: Uh Never heard that before that's good",
+    "[1231.24] A: Oh yes",
+    "[1237.77] C: I'll think of that every time now",
+    "[1239.66] B: It's",
+    "[1239.76] D: Yeah",
+    "[1239.81] B: gonna",
+    "[1239.92] D: that's",
+    "[1240.02] B: stick",
+    "[1240.13] D: a good",
+    "[1240.27] B: in your",
+    "[1240.38] D: one it'll",
+    "[1240.53] B: head",
+    "[1240.73] D: stick with you",
+    "[1247.33] A: Mm 'kay Um I have"
+  ],
+  "chunks": [
+    "query: [1170.84] B: so that you're not waving your remote around and\n[1172.68] A: Mm-hmm\n[1172.70] B: having to get frustrated and go do it by hands So that's pretty much it for the working design\n[1181.11] A: Excellent So um\n[1203.08] B: Rose do you think you can give me a hand with this\n[1204.58] A: Yes absolutely Ah I can never tell which way to turn these things\n[1217.60] B: Yeah\n[1220.68] A: Lefty loosey righty tighty right\n[1222.45] B: Yeah\n[1224.20] C: What's up Lefty\n[1225.26] A: Lefty loosey\n[1225.76] C: loosey\n[1226.41] A: righty tighty\n[1228.13] C: Uh Never heard that before that's good\n[1231.24] A: Oh yes\n[1237.77] C: I'll think of that every time now\n[1239.66] B: It's\n[1239.76] D: Yeah\n[1239.81] B: gonna\n[1239.92] D: that's\n[1240.02] B: stick\n[1240.13] D: a good\n[1240.27] B: in your\n[1240.38] D: one it'll\n[1240.53] B: head\n[1240.73] D: stick with you\n[1247.33] A: Mm 'kay Um I have"
+  ]
+}

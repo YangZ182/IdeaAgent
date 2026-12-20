@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1530.06] A: be very simple and has to be very quick because time to market is is critical",
+    "[1537.58] D: Mm-hmm",
+    "[1538.12] A: S",
+    "[1538.14] B: I suppose if we could get something in which was quite quick and simple that would give us an advantage over the other remotes",
+    "[1542.92] A: It would",
+    "[1543.67] B: Um",
+    "[1544.74] A: But probably quick and simple is primary rather than",
+    "[1549.65] B: 'Kay",
+    "[1550.68] A: added extras Added extras would be nice but the primary consideration is to get the project finished within uh this short time window",
+    "[1559.40] D: Mm-hmm",
+    "[1559.42] A: which effectively now is sort of four hours So and if and we've gotta get to the end Uh d d I think I think first and foremost we've gotta get to the end and then get to the end with um added extras if possible",
+    "[1573.33] B: Mm-hmm",
+    "[1573.57] D: Mm-hmm",
+    "[1574.89] A: Okay",
+    "[1578.16] D: So",
+    "[1578.87] A: Right okay uh so I need to Right So I don't know how long we have left of our uh time But we have to",
+    "[1593.29] D: About",
+    "[1593.36] A: make",
+    "[1593.50] D: five",
+    "[1593.56] A: the decisions",
+    "[1593.74] D: minutes",
+    "[1594.71] A: on uh the remote control functions and how we were planning to proceed so that at the next uh meeting each person that's got a a a task to do is clear",
+    "[1610.72] B: Yes",
+    "[1611.08] A: from this meeting what that task is",
+    "[1613.19] D: Mm-hmm",
+    "[1615.79] B: Um",
+    "[1615.80] A: We'll also know w when the next meeting is I"
+  ],
+  "chunks": [
+    "query: [1530.06] A: be very simple and has to be very quick because time to market is is critical\n[1537.58] D: Mm-hmm\n[1538.12] A: S\n[1538.14] B: I suppose if we could get something in which was quite quick and simple that would give us an advantage over the other remotes\n[1542.92] A: It would\n[1543.67] B: Um\n[1544.74] A: But probably quick and simple is primary rather than\n[1549.65] B: 'Kay\n[1550.68] A: added extras Added extras would be nice but the primary consideration is to get the project finished within uh this short time window\n[1559.40] D: Mm-hmm\n[1559.42] A: which effectively now is sort of four hours So and if and we've gotta get to the end Uh d d I think I think first and foremost we've gotta get to the end and then get to the end with um added extras if possible\n[1573.33] B: Mm-hmm\n[1573.57] D: Mm-hmm\n[1574.89] A: Okay\n[1578.16] D: So\n[1578.87] A: Right okay uh so I need to Right So I don't know how long we have left of our uh time But we have to\n[1593.29] D: About\n[1593.36] A: make\n[1593.50] D: five\n[1593.56] A: the decisions\n[1593.74] D: minutes\n[1594.71] A: on uh the remote control functions and how we were planning to proceed so that at the next uh meeting each person that's got a a a task to do is clear\n[1610.72] B: Yes\n[1611.08] A: from this meeting what that task is\n[1613.19] D: Mm-hmm\n[1615.79] B: Um\n[1615.80] A: We'll also know w when the next meeting is I"
+  ]
+}

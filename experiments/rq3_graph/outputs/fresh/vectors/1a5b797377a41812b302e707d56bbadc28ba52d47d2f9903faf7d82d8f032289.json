@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "动能采集供电的遥控器",
+    "探索利用用户手臂移动等动能采集为遥控器供电的机制，替代普通电池或太阳能。",
+    "So what I have f found is that I think basic battery or kinetic uh energy uh collection is the is the better way to provide energy because I think solar energy wi won't work in a cluttered uh uh environment .",
+    "So um so I think we can start with these two main things . For the case uh well uh I think that uh titanium is um is a good choice because it's trendy and it's uh it's uh well it's modern and uh user are are are mm will be uh very happy to have a a a nice remote . For the interface uh I think that we can ach achieve uh all the desired functionalities by s just uh using uh rubber buttons , simple buttons and th thus this allow to use a regular chip that are uh well cheaper .",
+    "Yeah and by well by just by moving the ar uh your arm the mm well the remote will uh accumulate energy . But I d I don't know it's if it is feasible because I don't know if yet if if the user will move enough to provide the remote um all the necessary energy .",
+    "Yeah . We we might check with our R_ and D_ department to see if they have this product ready for market .",
+    "So uh you're right we can uh see in our uh R_ and D_ uh if the kinetic metal is sufficient to provide enough energy . That's it ."
+  ],
+  "chunks": [
+    "passage: 动能采集供电的遥控器\n探索利用用户手臂移动等动能采集为遥控器供电的机制,替代普通电池或太阳能。\nSo what I have f found is that I think basic battery or kinetic uh energy uh collection is the is the better way to provide energy because I think solar energy wi won't work in a cluttered uh uh environment.\nSo um so I think we can start with these two main things. For the case uh well uh I think that uh titanium is um is a good choice because it's trendy and it's uh it's uh well it's modern and uh user are are are mm will be uh very happy to have a a a nice remote. For the interface uh I think that we can ach achieve uh all the desired functionalities by s just uh using uh rubber buttons, simple buttons and th thus this allow to use a regular chip that are uh well cheaper.\nYeah and by well by just by moving the ar uh your arm the mm well the remote will uh accumulate energy. But I d I don't know it's if it is feasible because I don't know if yet if if the user will move enough to provide the remote um all the necessary energy.\nYeah. We we might check with our R_ and D_ department to see if they have this product ready for market.\nSo uh you're right we can uh see in our uh R_ and D_ uh if the kinetic metal is sufficient to provide enough energy. That's it."
+  ]
+}

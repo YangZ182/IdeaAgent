@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[91.62] A: and",
+    "[93.36] C: Uh Gabriel",
+    "[94.19] A: Gabriel E_L_ is",
+    "[99.60] C: E_L_",
+    "[99.64] A: it 'Kay And you're",
+    "[104.94] D: I",
+    "[104.95] A: s",
+    "[105.16] D: am Reissa R_E_I_S_S_A_",
+    "[106.44] A: r",
+    "[111.18] D: Double S_ A_ yeah yeah Sorry",
+    "[113.59] A: R_E_I_S_S_ Okay 'S just a bit nicer calling people by their names I think",
+    "[123.82] B: Right True",
+    "[126.38] A: Uh right",
+    "[131.72] D: Mm 'kay",
+    "[133.01] A: Okay right welcome to meeting B_ Um this is gonna go a lot better than the last meeting basically uh 'cause I know what I'm supposed to be doing now I am your Project Manager and uh yeah I'm just here to sort of liaise between the three of you and get things going get people talking and and I'm gonna be making notes and sending them off to the powers that be and stuff basically Um right this for the purposes of this meeting what this meeting is all about is um I'm gonna have some presentations from all three of you what you've been working on for the last"
+  ],
+  "chunks": [
+    "query: [91.62] A: and\n[93.36] C: Uh Gabriel\n[94.19] A: Gabriel E_L_ is\n[99.60] C: E_L_\n[99.64] A: it 'Kay And you're\n[104.94] D: I\n[104.95] A: s\n[105.16] D: am Reissa R_E_I_S_S_A_\n[106.44] A: r\n[111.18] D: Double S_ A_ yeah yeah Sorry\n[113.59] A: R_E_I_S_S_ Okay 'S just a bit nicer calling people by their names I think\n[123.82] B: Right True\n[126.38] A: Uh right\n[131.72] D: Mm 'kay\n[133.01] A: Okay right welcome to meeting B_ Um this is gonna go a lot better than the last meeting basically uh 'cause I know what I'm supposed to be doing now I am your Project Manager and uh yeah I'm just here to sort of liaise between the three of you and get things going get people talking and and I'm gonna be making notes and sending them off to the powers that be and stuff basically Um right this for the purposes of this meeting what this meeting is all about is um I'm gonna have some presentations from all three of you what you've been working on for the last"
+  ]
+}

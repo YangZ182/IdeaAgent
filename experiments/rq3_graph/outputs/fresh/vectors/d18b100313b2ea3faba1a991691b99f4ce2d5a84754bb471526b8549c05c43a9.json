@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "按人机工程学优化按键区域",
+    "通过改进按键位置、降低按键高度或采用扁平按键来减少按压幅度，降低重复性劳损风险。",
+    "So y so it's so it's so you got so that's something we should have a look into then i when desi when designing the ergonomics of see have a look if um there's any w any medical background we can find out about this .",
+    "Mm . Maybe th the buttons not so high up so you don't have to press so much , or we just like flat buttons , something ."
+  ],
+  "chunks": [
+    "passage: 按人机工程学优化按键区域\n通过改进按键位置、降低按键高度或采用扁平按键来减少按压幅度,降低重复性劳损风险。\nSo y so it's so it's so you got so that's something we should have a look into then i when desi when designing the ergonomics of see have a look if um there's any w any medical background we can find out about this.\nMm. Maybe th the buttons not so high up so you don't have to press so much, or we just like flat buttons, something."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "极简按钮与电视屏幕导航结合的交互设计",
+    "仅保留少量导航按钮（约四到五个），利用电视屏幕上的菜单和按内容/节目分类的导航，避免大量小按钮和冗长频道数字输入。",
+    "Yeah , yeah , yeah . Ours is a bit uh different . So these are two example . One is from the other one is from , yeah , uh engineering centr yeah . This is the most competing prototypes I've found . But then uh loo but then I found if you look at you see on the left one there are too many buttons",
+    "Yeah . O on the right I tried to play with the problem is that uh if I have hundred channels I have uh I have to choo press the other button to choose the hundred channels and I have to compose the number so it's very lousy . So you so you move to the next the next one .",
+    "Yeah , so I talk about the problem . And then I I look at the user manual they are a hundred pages thick , so we don't want that . So I propose the easy to use uh prototype . You can navigate on T_V_ screen and we can the user's preference and we need to have the T_V_ connected to internet so we end in order to access the T_V_ programmes by X_M_L_ and we need some to do some preprocessing . From the technical aspect , the processing should be done on the T_V_ set than on the on the remote controller , right ? And then we the speech recognition as uh Harry says we may just put in we may K_I_V_ .",
+    "N yeah , that's all . The next one ? So I come up with a simple design , just keep the v navigation buttons .",
+    "Yes , that's a good idea , I think . We d we don't we we don't need really much buttons to i if we have a screen to navigate on on the T_V_ so uh",
+    "Well , f four five buttons , it's sufficient . It's easy to build ,",
+    "Oh , but you have a catch there , um assume that um if you want to go to if you are watching channel two and if you want to go to channel ninety nine , then .",
+    "Well , then y you you go to the main menu and uh you have uh go to channel and then uh you can",
+    "Mm . No , because you choose by channel , so you choose by T_V_ program so you don't have hundred channels to choose from ."
+  ],
+  "chunks": [
+    "passage: 极简按钮与电视屏幕导航结合的交互设计\n仅保留少量导航按钮(约四到五个),利用电视屏幕上的菜单和按内容/节目分类的导航,避免大量小按钮和冗长频道数字输入。\nYeah, yeah, yeah. Ours is a bit uh different. So these are two example. One is from the other one is from, yeah, uh engineering centr yeah. This is the most competing prototypes I've found. But then uh loo but then I found if you look at you see on the left one there are too many buttons\nYeah. O on the right I tried to play with the problem is that uh if I have hundred channels I have uh I have to choo press the other button to choose the hundred channels and I have to compose the number so it's very lousy. So you so you move to the next the next one.\nYeah, so I talk about the problem. And then I I look at the user manual they are a hundred pages thick, so we don't want that. So I propose the easy to use uh prototype. You can navigate on T_V_ screen and we can the user's preference and we need to have the T_V_ connected to internet so we end in order to access the T_V_ programmes by X_M_L_ and we need some to do some preprocessing. From the technical aspect, the processing should be done on the T_V_ set than on the on the remote controller, right? And then we the speech recognition as uh Harry says we may just put in we may K_I_V_.\nN yeah, that's all. The next one? So I come up with a simple design, just keep the v navigation buttons.\nYes, that's a good idea, I think. We d we don't we we don't need really much buttons to i if we have a screen to navigate on on the T_V_ so uh\nWell, f four five buttons, it's sufficient. It's easy to build,\nOh, but you have a catch there, um assume that um if you want to go to if you are watching channel two and if you want to go to channel ninety nine, then.",
+    "passage: Well, then y you you go to the main menu and uh you have uh go to channel and then uh you can\nMm. No, because you choose by channel, so you choose by T_V_ program so you don't have hundred channels to choose from."
+  ]
+}

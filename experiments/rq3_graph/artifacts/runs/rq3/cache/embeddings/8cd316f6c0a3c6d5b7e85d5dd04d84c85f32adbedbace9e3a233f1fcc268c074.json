@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.38] A: Okay now",
+    "[990.93] D: Should",
+    "[991.06] A: we're",
+    "[991.09] D: I plug",
+    "[991.31] A: moving",
+    "[991.36] D: that",
+    "[991.57] A: on",
+    "[991.60] D: in",
+    "[991.65] A: to market Marketing",
+    "[1027.04] C: Is that going on Okay",
+    "[1033.98] D: Maybe it's just not",
+    "[1034.96] C: Uh that should",
+    "[1035.69] D: Is it",
+    "[1035.81] C: be",
+    "[1035.86] D: on",
+    "[1035.90] C: alright actually",
+    "[1043.55] D: Ri What F_ do you have to press five",
+    "[1045.38] A: Eight",
+    "[1047.67] D: I just keep pressing lots of 'em Well I don't know how relevant all of this gonna be If anything the that they gave me",
+    "[1060.52] B: No",
+    "[1060.63] A: Oops",
+    "[1060.69] B: signal",
+    "[1060.84] A: it's not plugged in quite",
+    "[1062.12] D: Alright",
+    "[1062.49] A: in well enough There we are",
+    "[1069.70] B: Oop there we go",
+    "[1072.70] A: Mm 'kay",
+    "[1077.27] D: Oh yeah"
+  ],
+  "chunks": [
+    "query: [990.38] A: Okay now\n[990.93] D: Should\n[991.06] A: we're\n[991.09] D: I plug\n[991.31] A: moving\n[991.36] D: that\n[991.57] A: on\n[991.60] D: in\n[991.65] A: to market Marketing\n[1027.04] C: Is that going on Okay\n[1033.98] D: Maybe it's just not\n[1034.96] C: Uh that should\n[1035.69] D: Is it\n[1035.81] C: be\n[1035.86] D: on\n[1035.90] C: alright actually\n[1043.55] D: Ri What F_ do you have to press five\n[1045.38] A: Eight\n[1047.67] D: I just keep pressing lots of 'em Well I don't know how relevant all of this gonna be If anything the that they gave me\n[1060.52] B: No\n[1060.63] A: Oops\n[1060.69] B: signal\n[1060.84] A: it's not plugged in quite\n[1062.12] D: Alright\n[1062.49] A: in well enough There we are\n[1069.70] B: Oop there we go\n[1072.70] A: Mm 'kay\n[1077.27] D: Oh yeah"
+  ]
+}

@@ -1,0 +1,2434 @@
+{
+  "query_id": "ES2003d_Q08",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "ES2003c-I02",
+        "ES2003b-I01",
+        "ES2003c-I04",
+        "ES2003c-I03",
+        "ES2003b-I03",
+        "ES2003c-I05",
+        "ES2003c-I09",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+        "ES2003b-I02",
+        "ES2003c-I01",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+        "ES2003c-I06",
+        "ES2003b-I04",
+        "ES2003c-I07",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+        "ES2003c-I08",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+      ],
+      "seeds": [
+        "ES2003c-I02",
+        "ES2003b-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "ES2003c-I02",
+        "ES2003b-I01",
+        "ES2003b-I02",
+        "ES2003c-I03",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+        "ES2003b-I03",
+        "ES2003c-I09",
+        "ES2003c-I04",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+        "ES2003c-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+        "ES2003c-I06",
+        "ES2003b-I04",
+        "ES2003c-I01",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+        "ES2003c-I07",
+        "ES2003c-I08"
+      ],
+      "seeds": [
+        "ES2003c-I02",
+        "ES2003b-I01"
+      ],
+      "scores": {
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": 0.044990335412350556,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": 0.07374789136681409,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": 0.020011780181401567,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": 0.02995761621713764,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": 0.03324700941803846,
+        "ES2003b-I01": 0.17908096537060902,
+        "ES2003b-I02": 0.10747159474622438,
+        "ES2003b-I03": 0.053514703975094356,
+        "ES2003b-I04": 0.025167704178936715,
+        "ES2003c-I01": 0.02258234069995186,
+        "ES2003c-I02": 0.16583704282463074,
+        "ES2003c-I03": 0.07642412454822597,
+        "ES2003c-I04": 0.04532163370145394,
+        "ES2003c-I05": 0.03724658720819676,
+        "ES2003c-I06": 0.02838180158026278,
+        "ES2003c-I07": 0.008970400351843029,
+        "ES2003c-I09": 0.04804646821882838
+      },
+      "paths": {
+        "ES2003c-I02": [
+          "ES2003c-I02"
+        ],
+        "ES2003b-I01": [
+          "ES2003b-I01"
+        ],
+        "ES2003b-I02": [
+          "ES2003b-I01",
+          "ES2003b-I02"
+        ],
+        "ES2003c-I03": [
+          "ES2003b-I01",
+          "ES2003c-I03"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I02"
+        ],
+        "ES2003b-I03": [
+          "ES2003b-I01",
+          "ES2003b-I03"
+        ],
+        "ES2003c-I09": [
+          "ES2003b-I01",
+          "ES2003c-I09"
+        ],
+        "ES2003c-I04": [
+          "ES2003c-I02",
+          "ES2003c-I04"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I01"
+        ],
+        "ES2003c-I05": [
+          "ES2003b-I01",
+          "ES2003c-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I04"
+        ],
+        "ES2003c-I06": [
+          "ES2003c-I02",
+          "ES2003c-I06"
+        ],
+        "ES2003b-I04": [
+          "ES2003b-I01",
+          "ES2003b-I04"
+        ],
+        "ES2003c-I01": [
+          "ES2003b-I01",
+          "ES2003b-I02",
+          "ES2003c-I01"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I03"
+        ],
+        "ES2003c-I07": [
+          "ES2003b-I01",
+          "ES2003b-I04",
+          "ES2003c-I07"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I01侧重手形贴合与生物形态外观，I02仅讨论按键式宏功能；前者可视为在后者低成本按键方案上对握持与造型的具体细化，而非替代其功能主张。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02提出以常规按键实现多设备集成与宏控制，I01补充了贴合手形、小巧时尚的整体造型要求；后者可作为前者在工业设计层面的具体细化，但并未依赖其宏功能前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I02侧重低成本宏控制多设备（如录制、播放），I04进一步提出用滑动条设置录制时间，是该遥控器宏/录制功能的具体交互细化。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I04的滑动条录制定时交互需要以I02所构想的低成本集成遥控器及其录制宏能力为设备前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I02提出在常规按键遥控器上保留可编程宏功能，而宏功能的设置需要I05讨论的用户界面与操作反馈作为前提。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I05专门细化I02所指宏功能的可编程用户界面和反馈机制，是对该按键式宏遥控器方案的具体界面补充。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的菜单式导航方案依赖一块显示屏来呈现功能映射和菜单状态，I02正好提供黑白LCD显示这一前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02在I01的LCD菜单遥控器概念上具体化为黑白屏以控制成本和功耗，是对显示方案的具体细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "极简界面方案中的小LCD需考虑功耗与成本，而防丢机制明确要求评估发射器和LCD是否耗电过多，前者为后者提供具体约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "防丢机制建议将发射器集成到极简遥控器中，但需以极简界面和小尺寸方案确定后的功耗与外形为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I01提出用少量按钮加菜单导航，I04具体将确认按钮设计为双R标志，可作为I01确认键的细化方案。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "I04要把双弧标志用作确认按钮，其可行性取决于I01所提出的极简按键加菜单导航方案是否被采用。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "单手握持并用拇指操作摇杆的交互方案，需要以符合手形、贴合手掌的生物形态造型为前提，才能保证舒适握持。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "贴合手形的小巧造型为极简摇杆界面提供具体的人机工程学外形约束，补充说明了按键与摇杆如何舒适布置。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.35,
+          "reason": "极简摇杆菜单界面与低成本按键宏控制器都在精简实体键并强化多功能整合，后者的可编程宏可作为前者的具体菜单导航用例，但前者本身未涉及宏集成。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "低成本按键宏方案强调用常规按键完成多设备宏操作，而极简摇杆菜单方案把大量功能转入LCD菜单和极少数按键，二者在按键数量与宏操作的直接性上存在取舍；前者可作为对后者操作效率的质疑。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "极简遥控器提出的摇杆/少量按键方案可迁移到游戏/交互式电视场景，借用用户熟悉的游戏主机小摇杆或方向键布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "游戏布局主张大按键/方向键便于游戏，但极简方案用摇杆加菜单导航，混合方向移动与确认易误触，需重新权衡导航效率。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "邮件列表评审指出该录制定时交互可能仍然难以使用，是需警惕的反例。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "宏功能需要LCD菜单界面和编程操作，I01的菜单式导航与少量按钮方案可作为实现该界面的具体设计约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I01提出基本菜单式遥控界面但未说明如何设置多设备联动；要实现其菜单导航的高级功能，需要I05所讨论的宏编程与反馈机制。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I02的提案中明确要求评估LCD屏幕功耗及小型发射器的可行性，而I03提出的电视端发射器方案正是该可行性问题所依赖的具体实现。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD显示屏的尺寸、位置和整机布局取决于先确定贴合手形的小型生物形态造型，否则难以判断显示区域是否可行。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "可在偏生物形态、贴合手形的机身中嵌入小尺寸黑白LCD，通过显示菜单减少物理按键，从而同时支持造型差异化和手形舒适。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "LCD显示可用于呈现并导航低成本按键遥控器的多设备宏与可编程功能，使按键式宏设计在界面反馈上更具体。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "该卡主张用常规按键压低成本、无需触摸屏，而LCD方案需额外屏幕及功耗投入，对成本控制构成需权衡的反对意见。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "黑白LCD菜单用于显示当前功能映射与状态，而滑动条定时录制需要在屏幕上呈现时间与菜单导航，因此该显示方案是滑动条交互可行的前提之一。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "宏功能界面需要向用户提供编程反馈，而I02的LCD屏幕是承载该响应信息的可能显示手段。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I02强调用黑白屏控制成本，但宏编程的响应反馈需求可能增加显示内容与界面复杂度，对该成本约束构成挑战。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "防丢机制若采用人体工学且小巧的造型，可将蜂鸣/指示元件隐蔽集成并改善触发与握持体验。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "小巧生物形态造型的可行性需以卡内已讨论的扬声器、LED与发射器方案为前提，才能确定所需空间与元件布局。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "防丢方案的遥控器端需长期待机并响应触发，其可行性取决于按键式方案所代表的低功耗、低成本硬件基础。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "该卡已提出用常规按键实现多设备宏功能，可把“一键同时开启录像机、电视和音响”与防丢触发按键统一为低成本的按键控制面。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "若将双弧标志用作确认按钮，需以专门控制布局对按键功能和位置的定义为前提，才能判断确认按钮在游戏/交互式电视使用场景中如何配置。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "面向游戏的特殊控制布局要求上下左右等大按键和方向键，与把外观口号和双R标志做成确认按钮的品牌化方案在按键功能分配和易用性上存在冲突。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target在source的极简摇杆加菜单导航方案上进一步明确了基本/菜单双模式、两枚功能按钮的具体分工及左右手可用的橡胶摇杆，属于对同一设计的具体化细化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source的双模式摇杆交互以source原案中建立的小摇杆、LCD与极少按钮的极简遥控器框架为前提，其基本模式/菜单模式划分依赖这一基础设计。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "target 具体化了 source 中 LCD 菜单导航的频道选择方式，提出用频道名称和类别分组替代数字键盘。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "target 的菜单式频道分组导航需要以 source 提出的 LCD 菜单和摇杆交互设计为前提才能实现。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡提出双手通用关节结构以适配握持，隐含指出极简摇杆界面还需满足单手操作与左右手适配的人体工学约束。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "极简摇杆菜单式界面若要支持多品牌电视 reprogramming，其菜单导航与按键配置依赖可编程遥控器的程序加载/代码选择方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "可编程遥控器提出用 LCD 查品牌/电视名称和代码，这细化了极简菜单式界面在无电脑编程模式下的具体交互方式。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "菜单式遥控器界面依赖板载持久化存储来保存菜单配置，否则更换电池后用户设置会丢失。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "LCD显示遥控器状态的方案可补充发射器找回功能的状态交互，例如在屏幕上提示或控制发声定位。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "找回遥控器时需触发发声，而该操作及状态可依赖LCD显示菜单/状态来确认或配置。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "后者将前者提出的LCD菜单/导航与按钮成本控制细化为具体双模式摇杆交互方案，并说明菜单分组替代数字键。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式摇杆菜单方案的可行性依赖前者提出的黑白LCD显示与低成本选型前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "频道分组与名称菜单导航必须依托遥控器上的黑白LCD屏幕及摇杆才能实现。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03细化了I02的LCD菜单设计，提出去掉数字键盘并以频道分组和名称导航替代。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "人体工学关节结构的布局需要明确LCD端的位置、尺寸和朝向作为前提，才能确定哪些部分需要旋转以适配左右手。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "电脑端编程和免电脑编程模式都需要LCD显示菜单与设备名称，因此该方案以黑白LCD显示方案为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两卡都提出用声音信号找回遥控器，但source补充了电视端发射器触发遥控器蜂鸣与LED的可行实现，具体化了target的定位方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "target提出可编程的猴子叫声作为定位提示，其待验证的发声与触发机制以source已讨论的扬声器/发射器可行性为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003c-I07",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "两者都围绕将品牌标识元素融入遥控器外观，I04侧重口号与双R标志，I07进一步提出以品牌黄色作为外壳配色，属于对外观品牌化方案的具体补充。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I07",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I07的亮黄色配色与I04的品牌外观设计同属品牌识别方案，I04进一步给出将口号和双R标志用于外观与确认按钮的具体做法，是对I07配色思路的细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I02 的双模式摇杆与 LCD 菜单交互方案中，菜单模式的具体内容正是由 I03 的频道分组与名称导航来细化和支撑。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I03 的菜单式频道导航需要依托 I02 所定义的 LCD 菜单与摇杆交互模式才能实现。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "I02的左右手通用设计以I04的双手通用可旋转关节结构为实现前提",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04把I02的双模式人机交互方案细化为握持区与摇杆/LCD端的双关节可调结构",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "USB电脑编程方案中的无电脑编程模式依赖LCD菜单来按公司名查找设备或逐个尝试，因此需要I02的菜单交互作为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02的LCD菜单结构可进一步细化为通过LCD按公司名和型号查找、逐个试探的控制程序选择流程，而I05的电脑编程可作为其可选补充。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双模式摇杆与LCD菜单需要可装入外壳的物理控件和显示结构，而海绵状柔性橡胶外壳是否能容纳这些元件正是该提案待验证的问题，因此召回外壳支撑方案是论证前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I02",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "海绵状外壳方案担心LED与显示灯件难以嵌入可挤压材料并询问如何装配，而双模式摇杆与LCD方案给出了具体的面板交互与元件布局，构成对该外壳可行性疑问的直接回应和潜在反驳。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式菜单方案的频道分组、名称浏览和自定义功能需要非易失存储来在换电池后保留配置，因此I02的菜单能力以I09的持久化存储为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I09的持久化可定制菜单可直接落实I02提出的LCD菜单模式中的频道分组与自定义功能，并补充换电后保留设置的细节。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD菜单的浏览方式依赖摇杆与LCD端的位置可调，否则左右手用户难以舒适操作这些交互部件。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I05提出的LCD菜单选择厂商与型号来替代查代码，细化了I03用菜单分组导航频道的主张，说明无需电脑时菜单交互同样可承载选择任务。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05中无需电脑的编程模式依赖LCD菜单列出厂商名称、型号并逐项试用，其可行性以I03所讨论的菜单浏览与选择交互为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I09",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03提出菜单式频道分组与名称导航，I09进一步规定用板载非易失性存储持久化菜单配置，是对同一菜单导航方案的具体存储实现细化。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I09的菜单配置持久化与可定制分组需要以I03的菜单式频道分组与名称导航作为其菜单结构前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "关节结构的结构强度与关节可活动性依赖内部刚性支撑框架和海绵状橡胶外壳来共同实现，因此讨论双手通用关节结构时需要召回外壳与支撑方案。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "海绵状橡胶外壳与内部支撑结构的具体方案细化了关节结构中对柔性外层和刚性内架的材质与结构安排。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "ES2003c-I02",
+        "ES2003b-I01",
+        "ES2003b-I02",
+        "ES2003c-I03",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+        "ES2003b-I03",
+        "ES2003c-I09",
+        "ES2003c-I04",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+        "ES2003c-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+        "ES2003c-I06",
+        "ES2003b-I04",
+        "ES2003c-I01",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+        "ES2003c-I07",
+        "ES2003c-I08"
+      ],
+      "seeds": [
+        "ES2003c-I02",
+        "ES2003b-I01"
+      ],
+      "scores": {
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": 0.044990335412350556,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": 0.07374789136681409,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": 0.020011780181401567,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": 0.02995761621713764,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": 0.03324700941803846,
+        "ES2003b-I01": 0.17908096537060902,
+        "ES2003b-I02": 0.10747159474622438,
+        "ES2003b-I03": 0.053514703975094356,
+        "ES2003b-I04": 0.025167704178936715,
+        "ES2003c-I01": 0.02258234069995186,
+        "ES2003c-I02": 0.16583704282463074,
+        "ES2003c-I03": 0.07642412454822597,
+        "ES2003c-I04": 0.04532163370145394,
+        "ES2003c-I05": 0.03724658720819676,
+        "ES2003c-I06": 0.02838180158026278,
+        "ES2003c-I07": 0.008970400351843029,
+        "ES2003c-I09": 0.04804646821882838
+      },
+      "paths": {
+        "ES2003c-I02": [
+          "ES2003c-I02"
+        ],
+        "ES2003b-I01": [
+          "ES2003b-I01"
+        ],
+        "ES2003b-I02": [
+          "ES2003b-I01",
+          "ES2003b-I02"
+        ],
+        "ES2003c-I03": [
+          "ES2003b-I01",
+          "ES2003c-I03"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I02"
+        ],
+        "ES2003b-I03": [
+          "ES2003b-I01",
+          "ES2003b-I03"
+        ],
+        "ES2003c-I09": [
+          "ES2003b-I01",
+          "ES2003c-I09"
+        ],
+        "ES2003c-I04": [
+          "ES2003c-I02",
+          "ES2003c-I04"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I01"
+        ],
+        "ES2003c-I05": [
+          "ES2003b-I01",
+          "ES2003c-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I04"
+        ],
+        "ES2003c-I06": [
+          "ES2003c-I02",
+          "ES2003c-I06"
+        ],
+        "ES2003b-I04": [
+          "ES2003b-I01",
+          "ES2003b-I04"
+        ],
+        "ES2003c-I01": [
+          "ES2003b-I01",
+          "ES2003b-I02",
+          "ES2003c-I01"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I03"
+        ],
+        "ES2003c-I07": [
+          "ES2003b-I01",
+          "ES2003b-I04",
+          "ES2003c-I07"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I01侧重手形贴合与生物形态外观，I02仅讨论按键式宏功能；前者可视为在后者低成本按键方案上对握持与造型的具体细化，而非替代其功能主张。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02提出以常规按键实现多设备集成与宏控制，I01补充了贴合手形、小巧时尚的整体造型要求；后者可作为前者在工业设计层面的具体细化，但并未依赖其宏功能前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I02侧重低成本宏控制多设备（如录制、播放），I04进一步提出用滑动条设置录制时间，是该遥控器宏/录制功能的具体交互细化。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I04的滑动条录制定时交互需要以I02所构想的低成本集成遥控器及其录制宏能力为设备前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I02提出在常规按键遥控器上保留可编程宏功能，而宏功能的设置需要I05讨论的用户界面与操作反馈作为前提。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I05专门细化I02所指宏功能的可编程用户界面和反馈机制，是对该按键式宏遥控器方案的具体界面补充。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的菜单式导航方案依赖一块显示屏来呈现功能映射和菜单状态，I02正好提供黑白LCD显示这一前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02在I01的LCD菜单遥控器概念上具体化为黑白屏以控制成本和功耗，是对显示方案的具体细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "极简界面方案中的小LCD需考虑功耗与成本，而防丢机制明确要求评估发射器和LCD是否耗电过多，前者为后者提供具体约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "防丢机制建议将发射器集成到极简遥控器中，但需以极简界面和小尺寸方案确定后的功耗与外形为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I01提出用少量按钮加菜单导航，I04具体将确认按钮设计为双R标志，可作为I01确认键的细化方案。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "I04要把双弧标志用作确认按钮，其可行性取决于I01所提出的极简按键加菜单导航方案是否被采用。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "单手握持并用拇指操作摇杆的交互方案，需要以符合手形、贴合手掌的生物形态造型为前提，才能保证舒适握持。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "贴合手形的小巧造型为极简摇杆界面提供具体的人机工程学外形约束，补充说明了按键与摇杆如何舒适布置。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.35,
+          "reason": "极简摇杆菜单界面与低成本按键宏控制器都在精简实体键并强化多功能整合，后者的可编程宏可作为前者的具体菜单导航用例，但前者本身未涉及宏集成。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "低成本按键宏方案强调用常规按键完成多设备宏操作，而极简摇杆菜单方案把大量功能转入LCD菜单和极少数按键，二者在按键数量与宏操作的直接性上存在取舍；前者可作为对后者操作效率的质疑。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "极简遥控器提出的摇杆/少量按键方案可迁移到游戏/交互式电视场景，借用用户熟悉的游戏主机小摇杆或方向键布局。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "游戏布局主张大按键/方向键便于游戏，但极简方案用摇杆加菜单导航，混合方向移动与确认易误触，需重新权衡导航效率。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "邮件列表评审指出该录制定时交互可能仍然难以使用，是需警惕的反例。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "宏功能需要LCD菜单界面和编程操作，I01的菜单式导航与少量按钮方案可作为实现该界面的具体设计约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I01提出基本菜单式遥控界面但未说明如何设置多设备联动；要实现其菜单导航的高级功能，需要I05所讨论的宏编程与反馈机制。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I02的提案中明确要求评估LCD屏幕功耗及小型发射器的可行性，而I03提出的电视端发射器方案正是该可行性问题所依赖的具体实现。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD显示屏的尺寸、位置和整机布局取决于先确定贴合手形的小型生物形态造型，否则难以判断显示区域是否可行。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "可在偏生物形态、贴合手形的机身中嵌入小尺寸黑白LCD，通过显示菜单减少物理按键，从而同时支持造型差异化和手形舒适。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "LCD显示可用于呈现并导航低成本按键遥控器的多设备宏与可编程功能，使按键式宏设计在界面反馈上更具体。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "该卡主张用常规按键压低成本、无需触摸屏，而LCD方案需额外屏幕及功耗投入，对成本控制构成需权衡的反对意见。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "黑白LCD菜单用于显示当前功能映射与状态，而滑动条定时录制需要在屏幕上呈现时间与菜单导航，因此该显示方案是滑动条交互可行的前提之一。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "宏功能界面需要向用户提供编程反馈，而I02的LCD屏幕是承载该响应信息的可能显示手段。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I02强调用黑白屏控制成本，但宏编程的响应反馈需求可能增加显示内容与界面复杂度，对该成本约束构成挑战。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "防丢机制若采用人体工学且小巧的造型，可将蜂鸣/指示元件隐蔽集成并改善触发与握持体验。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "小巧生物形态造型的可行性需以卡内已讨论的扬声器、LED与发射器方案为前提，才能确定所需空间与元件布局。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "防丢方案的遥控器端需长期待机并响应触发，其可行性取决于按键式方案所代表的低功耗、低成本硬件基础。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "该卡已提出用常规按键实现多设备宏功能，可把“一键同时开启录像机、电视和音响”与防丢触发按键统一为低成本的按键控制面。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "若将双弧标志用作确认按钮，需以专门控制布局对按键功能和位置的定义为前提，才能判断确认按钮在游戏/交互式电视使用场景中如何配置。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "面向游戏的特殊控制布局要求上下左右等大按键和方向键，与把外观口号和双R标志做成确认按钮的品牌化方案在按键功能分配和易用性上存在冲突。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target在source的极简摇杆加菜单导航方案上进一步明确了基本/菜单双模式、两枚功能按钮的具体分工及左右手可用的橡胶摇杆，属于对同一设计的具体化细化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source的双模式摇杆交互以source原案中建立的小摇杆、LCD与极少按钮的极简遥控器框架为前提，其基本模式/菜单模式划分依赖这一基础设计。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "target 具体化了 source 中 LCD 菜单导航的频道选择方式，提出用频道名称和类别分组替代数字键盘。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "target 的菜单式频道分组导航需要以 source 提出的 LCD 菜单和摇杆交互设计为前提才能实现。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡提出双手通用关节结构以适配握持，隐含指出极简摇杆界面还需满足单手操作与左右手适配的人体工学约束。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "极简摇杆菜单式界面若要支持多品牌电视 reprogramming，其菜单导航与按键配置依赖可编程遥控器的程序加载/代码选择方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "可编程遥控器提出用 LCD 查品牌/电视名称和代码，这细化了极简菜单式界面在无电脑编程模式下的具体交互方式。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "菜单式遥控器界面依赖板载持久化存储来保存菜单配置，否则更换电池后用户设置会丢失。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "LCD显示遥控器状态的方案可补充发射器找回功能的状态交互，例如在屏幕上提示或控制发声定位。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "找回遥控器时需触发发声，而该操作及状态可依赖LCD显示菜单/状态来确认或配置。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "后者将前者提出的LCD菜单/导航与按钮成本控制细化为具体双模式摇杆交互方案，并说明菜单分组替代数字键。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式摇杆菜单方案的可行性依赖前者提出的黑白LCD显示与低成本选型前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "频道分组与名称菜单导航必须依托遥控器上的黑白LCD屏幕及摇杆才能实现。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03细化了I02的LCD菜单设计，提出去掉数字键盘并以频道分组和名称导航替代。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "人体工学关节结构的布局需要明确LCD端的位置、尺寸和朝向作为前提，才能确定哪些部分需要旋转以适配左右手。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "电脑端编程和免电脑编程模式都需要LCD显示菜单与设备名称，因此该方案以黑白LCD显示方案为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两卡都提出用声音信号找回遥控器，但source补充了电视端发射器触发遥控器蜂鸣与LED的可行实现，具体化了target的定位方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "target提出可编程的猴子叫声作为定位提示，其待验证的发声与触发机制以source已讨论的扬声器/发射器可行性为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003c-I07",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "两者都围绕将品牌标识元素融入遥控器外观，I04侧重口号与双R标志，I07进一步提出以品牌黄色作为外壳配色，属于对外观品牌化方案的具体补充。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I07",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I07的亮黄色配色与I04的品牌外观设计同属品牌识别方案，I04进一步给出将口号和双R标志用于外观与确认按钮的具体做法，是对I07配色思路的细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I02 的双模式摇杆与 LCD 菜单交互方案中，菜单模式的具体内容正是由 I03 的频道分组与名称导航来细化和支撑。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I03 的菜单式频道导航需要依托 I02 所定义的 LCD 菜单与摇杆交互模式才能实现。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "I02的左右手通用设计以I04的双手通用可旋转关节结构为实现前提",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04把I02的双模式人机交互方案细化为握持区与摇杆/LCD端的双关节可调结构",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "USB电脑编程方案中的无电脑编程模式依赖LCD菜单来按公司名查找设备或逐个尝试，因此需要I02的菜单交互作为前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02的LCD菜单结构可进一步细化为通过LCD按公司名和型号查找、逐个试探的控制程序选择流程，而I05的电脑编程可作为其可选补充。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双模式摇杆与LCD菜单需要可装入外壳的物理控件和显示结构，而海绵状柔性橡胶外壳是否能容纳这些元件正是该提案待验证的问题，因此召回外壳支撑方案是论证前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I02",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "海绵状外壳方案担心LED与显示灯件难以嵌入可挤压材料并询问如何装配，而双模式摇杆与LCD方案给出了具体的面板交互与元件布局，构成对该外壳可行性疑问的直接回应和潜在反驳。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式菜单方案的频道分组、名称浏览和自定义功能需要非易失存储来在换电池后保留配置，因此I02的菜单能力以I09的持久化存储为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I09的持久化可定制菜单可直接落实I02提出的LCD菜单模式中的频道分组与自定义功能，并补充换电后保留设置的细节。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD菜单的浏览方式依赖摇杆与LCD端的位置可调，否则左右手用户难以舒适操作这些交互部件。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I05提出的LCD菜单选择厂商与型号来替代查代码，细化了I03用菜单分组导航频道的主张，说明无需电脑时菜单交互同样可承载选择任务。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05中无需电脑的编程模式依赖LCD菜单列出厂商名称、型号并逐项试用，其可行性以I03所讨论的菜单浏览与选择交互为前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I09",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03提出菜单式频道分组与名称导航，I09进一步规定用板载非易失性存储持久化菜单配置，是对同一菜单导航方案的具体存储实现细化。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I09的菜单配置持久化与可定制分组需要以I03的菜单式频道分组与名称导航作为其菜单结构前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "关节结构的结构强度与关节可活动性依赖内部刚性支撑框架和海绵状橡胶外壳来共同实现，因此讨论双手通用关节结构时需要召回外壳与支撑方案。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "海绵状橡胶外壳与内部支撑结构的具体方案细化了关节结构中对柔性外层和刚性内架的材质与结构安排。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "ES2003c-I02",
+        "ES2003b-I01",
+        "ES2003b-I02",
+        "ES2003c-I03",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+        "ES2003b-I03",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+        "ES2003c-I09",
+        "ES2003c-I04",
+        "ES2003c-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+        "ES2003c-I06",
+        "ES2003b-I04",
+        "ES2003c-I01",
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+        "ES2003c-I07",
+        "ES2003c-I08"
+      ],
+      "seeds": [
+        "ES2003c-I02",
+        "ES2003b-I01"
+      ],
+      "scores": {
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": 0.047818557528814906,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": 0.07366688632008679,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": 0.01959916887855697,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": 0.029281081304727345,
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": 0.034270575352626925,
+        "ES2003b-I01": 0.1805929565308813,
+        "ES2003b-I02": 0.10961444135234413,
+        "ES2003b-I03": 0.05231535697645921,
+        "ES2003b-I04": 0.024648859830657018,
+        "ES2003c-I01": 0.022147446850236865,
+        "ES2003c-I02": 0.16458829856199525,
+        "ES2003c-I03": 0.07542327835418623,
+        "ES2003c-I04": 0.0449220289504237,
+        "ES2003c-I05": 0.03675215168544566,
+        "ES2003c-I06": 0.028153631775825198,
+        "ES2003c-I07": 0.008785450902776774,
+        "ES2003c-I09": 0.04741982884395587
+      },
+      "paths": {
+        "ES2003c-I02": [
+          "ES2003c-I02"
+        ],
+        "ES2003b-I01": [
+          "ES2003b-I01"
+        ],
+        "ES2003b-I02": [
+          "ES2003b-I01",
+          "ES2003b-I02"
+        ],
+        "ES2003c-I03": [
+          "ES2003b-I01",
+          "ES2003c-I03"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I02": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I02"
+        ],
+        "ES2003b-I03": [
+          "ES2003b-I01",
+          "ES2003b-I03"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I01": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I01"
+        ],
+        "ES2003c-I09": [
+          "ES2003b-I01",
+          "ES2003c-I09"
+        ],
+        "ES2003c-I04": [
+          "ES2003c-I02",
+          "ES2003c-I04"
+        ],
+        "ES2003c-I05": [
+          "ES2003b-I01",
+          "ES2003c-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I05": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I05"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I04": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I04"
+        ],
+        "ES2003c-I06": [
+          "ES2003c-I02",
+          "ES2003c-I06"
+        ],
+        "ES2003b-I04": [
+          "ES2003b-I01",
+          "ES2003b-I04"
+        ],
+        "ES2003c-I01": [
+          "ES2003b-I01",
+          "ES2003b-I02",
+          "ES2003c-I01"
+        ],
+        "f53f1f74-6018-43a4-a417-0b57e1488336-I03": [
+          "ES2003b-I01",
+          "f53f1f74-6018-43a4-a417-0b57e1488336-I03"
+        ],
+        "ES2003c-I07": [
+          "ES2003b-I01",
+          "ES2003b-I04",
+          "ES2003c-I07"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I01侧重手形贴合与生物形态外观，I02仅讨论按键式宏功能；前者可视为在后者低成本按键方案上对握持与造型的具体细化，而非替代其功能主张。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02提出以常规按键实现多设备集成与宏控制，I01补充了贴合手形、小巧时尚的整体造型要求；后者可作为前者在工业设计层面的具体细化，但并未依赖其宏功能前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I02侧重低成本宏控制多设备（如录制、播放），I04进一步提出用滑动条设置录制时间，是该遥控器宏/录制功能的具体交互细化。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I04的滑动条录制定时交互需要以I02所构想的低成本集成遥控器及其录制宏能力为设备前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I02提出在常规按键遥控器上保留可编程宏功能，而宏功能的设置需要I05讨论的用户界面与操作反馈作为前提。",
+          "weight": 0.85,
+          "reinforcement_count": 1,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I05专门细化I02所指宏功能的可编程用户界面和反馈机制，是对该按键式宏遥控器方案的具体界面补充。",
+          "weight": 0.75,
+          "reinforcement_count": 1,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的菜单式导航方案依赖一块显示屏来呈现功能映射和菜单状态，I02正好提供黑白LCD显示这一前提。",
+          "weight": 0.7999999999999999,
+          "reinforcement_count": 1,
+          "query_weight": 0.7999999999999999
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02在I01的LCD菜单遥控器概念上具体化为黑白屏以控制成本和功耗，是对显示方案的具体细化。",
+          "weight": 0.7,
+          "reinforcement_count": 1,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "极简界面方案中的小LCD需考虑功耗与成本，而防丢机制明确要求评估发射器和LCD是否耗电过多，前者为后者提供具体约束。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "防丢机制建议将发射器集成到极简遥控器中，但需以极简界面和小尺寸方案确定后的功耗与外形为前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I01提出用少量按钮加菜单导航，I04具体将确认按钮设计为双R标志，可作为I01确认键的细化方案。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "I04要把双弧标志用作确认按钮，其可行性取决于I01所提出的极简按键加菜单导航方案是否被采用。",
+          "weight": 0.35,
+          "reinforcement_count": 0,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "单手握持并用拇指操作摇杆的交互方案，需要以符合手形、贴合手掌的生物形态造型为前提，才能保证舒适握持。",
+          "weight": 0.72,
+          "reinforcement_count": 1,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "贴合手形的小巧造型为极简摇杆界面提供具体的人机工程学外形约束，补充说明了按键与摇杆如何舒适布置。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.35,
+          "reason": "极简摇杆菜单界面与低成本按键宏控制器都在精简实体键并强化多功能整合，后者的可编程宏可作为前者的具体菜单导航用例，但前者本身未涉及宏集成。",
+          "weight": 0.35,
+          "reinforcement_count": 0,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "低成本按键宏方案强调用常规按键完成多设备宏操作，而极简摇杆菜单方案把大量功能转入LCD菜单和极少数按键，二者在按键数量与宏操作的直接性上存在取舍；前者可作为对后者操作效率的质疑。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "极简遥控器提出的摇杆/少量按键方案可迁移到游戏/交互式电视场景，借用用户熟悉的游戏主机小摇杆或方向键布局。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "游戏布局主张大按键/方向键便于游戏，但极简方案用摇杆加菜单导航，混合方向移动与确认易误触，需重新权衡导航效率。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "邮件列表评审指出该录制定时交互可能仍然难以使用，是需警惕的反例。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "宏功能需要LCD菜单界面和编程操作，I01的菜单式导航与少量按钮方案可作为实现该界面的具体设计约束。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I01提出基本菜单式遥控界面但未说明如何设置多设备联动；要实现其菜单导航的高级功能，需要I05所讨论的宏编程与反馈机制。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I02的提案中明确要求评估LCD屏幕功耗及小型发射器的可行性，而I03提出的电视端发射器方案正是该可行性问题所依赖的具体实现。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD显示屏的尺寸、位置和整机布局取决于先确定贴合手形的小型生物形态造型，否则难以判断显示区域是否可行。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "可在偏生物形态、贴合手形的机身中嵌入小尺寸黑白LCD，通过显示菜单减少物理按键，从而同时支持造型差异化和手形舒适。",
+          "weight": 0.6,
+          "reinforcement_count": 1,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "LCD显示可用于呈现并导航低成本按键遥控器的多设备宏与可编程功能，使按键式宏设计在界面反馈上更具体。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "该卡主张用常规按键压低成本、无需触摸屏，而LCD方案需额外屏幕及功耗投入，对成本控制构成需权衡的反对意见。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "黑白LCD菜单用于显示当前功能映射与状态，而滑动条定时录制需要在屏幕上呈现时间与菜单导航，因此该显示方案是滑动条交互可行的前提之一。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "宏功能界面需要向用户提供编程反馈，而I02的LCD屏幕是承载该响应信息的可能显示手段。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I05",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I02强调用黑白屏控制成本，但宏编程的响应反馈需求可能增加显示内容与界面复杂度，对该成本约束构成挑战。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "防丢机制若采用人体工学且小巧的造型，可将蜂鸣/指示元件隐蔽集成并改善触发与握持体验。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "小巧生物形态造型的可行性需以卡内已讨论的扬声器、LED与发射器方案为前提，才能确定所需空间与元件布局。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "防丢方案的遥控器端需长期待机并响应触发，其可行性取决于按键式方案所代表的低功耗、低成本硬件基础。",
+          "weight": 0.35,
+          "reinforcement_count": 0,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I02",
+          "target_id": "ES2003b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "该卡已提出用常规按键实现多设备宏功能，可把“一键同时开启录像机、电视和音响”与防丢触发按键统一为低成本的按键控制面。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "若将双弧标志用作确认按钮，需以专门控制布局对按键功能和位置的定义为前提，才能判断确认按钮在游戏/交互式电视使用场景中如何配置。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "f53f1f74-6018-43a4-a417-0b57e1488336-I03",
+          "target_id": "ES2003b-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "面向游戏的特殊控制布局要求上下左右等大按键和方向键，与把外观口号和双R标志做成确认按钮的品牌化方案在按键功能分配和易用性上存在冲突。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target在source的极简摇杆加菜单导航方案上进一步明确了基本/菜单双模式、两枚功能按钮的具体分工及左右手可用的橡胶摇杆，属于对同一设计的具体化细化。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "source的双模式摇杆交互以source原案中建立的小摇杆、LCD与极少按钮的极简遥控器框架为前提，其基本模式/菜单模式划分依赖这一基础设计。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "target 具体化了 source 中 LCD 菜单导航的频道选择方式，提出用频道名称和类别分组替代数字键盘。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I01",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "target 的菜单式频道分组导航需要以 source 提出的 LCD 菜单和摇杆交互设计为前提才能实现。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡提出双手通用关节结构以适配握持，隐含指出极简摇杆界面还需满足单手操作与左右手适配的人体工学约束。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "极简摇杆菜单式界面若要支持多品牌电视 reprogramming，其菜单导航与按键配置依赖可编程遥控器的程序加载/代码选择方案。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "可编程遥控器提出用 LCD 查品牌/电视名称和代码，这细化了极简菜单式界面在无电脑编程模式下的具体交互方式。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I01",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "菜单式遥控器界面依赖板载持久化存储来保存菜单配置，否则更换电池后用户设置会丢失。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "LCD显示遥控器状态的方案可补充发射器找回功能的状态交互，例如在屏幕上提示或控制发声定位。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "找回遥控器时需触发发声，而该操作及状态可依赖LCD显示菜单/状态来确认或配置。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "后者将前者提出的LCD菜单/导航与按钮成本控制细化为具体双模式摇杆交互方案，并说明菜单分组替代数字键。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式摇杆菜单方案的可行性依赖前者提出的黑白LCD显示与低成本选型前提。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "频道分组与名称菜单导航必须依托遥控器上的黑白LCD屏幕及摇杆才能实现。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003b-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03细化了I02的LCD菜单设计，提出去掉数字键盘并以频道分组和名称导航替代。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "人体工学关节结构的布局需要明确LCD端的位置、尺寸和朝向作为前提，才能确定哪些部分需要旋转以适配左右手。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003b-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "电脑端编程和免电脑编程模式都需要LCD显示菜单与设备名称，因此该方案以黑白LCD显示方案为前提。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I03",
+          "target_id": "ES2003c-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两卡都提出用声音信号找回遥控器，但source补充了电视端发射器触发遥控器蜂鸣与LED的可行实现，具体化了target的定位方案。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I01",
+          "target_id": "ES2003b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "target提出可编程的猴子叫声作为定位提示，其待验证的发声与触发机制以source已讨论的扬声器/发射器可行性为前提。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003b-I04",
+          "target_id": "ES2003c-I07",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "两者都围绕将品牌标识元素融入遥控器外观，I04侧重口号与双R标志，I07进一步提出以品牌黄色作为外壳配色，属于对外观品牌化方案的具体补充。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I07",
+          "target_id": "ES2003b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I07的亮黄色配色与I04的品牌外观设计同属品牌识别方案，I04进一步给出将口号和双R标志用于外观与确认按钮的具体做法，是对I07配色思路的细化。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I03",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I02 的双模式摇杆与 LCD 菜单交互方案中，菜单模式的具体内容正是由 I03 的频道分组与名称导航来细化和支撑。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I03 的菜单式频道导航需要依托 I02 所定义的 LCD 菜单与摇杆交互模式才能实现。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "I02的左右手通用设计以I04的双手通用可旋转关节结构为实现前提",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04把I02的双模式人机交互方案细化为握持区与摇杆/LCD端的双关节可调结构",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I02",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "USB电脑编程方案中的无电脑编程模式依赖LCD菜单来按公司名查找设备或逐个尝试，因此需要I02的菜单交互作为前提。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I02的LCD菜单结构可进一步细化为通过LCD按公司名和型号查找、逐个试探的控制程序选择流程，而I05的电脑编程可作为其可选补充。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双模式摇杆与LCD菜单需要可装入外壳的物理控件和显示结构，而海绵状柔性橡胶外壳是否能容纳这些元件正是该提案待验证的问题，因此召回外壳支撑方案是论证前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I02",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "海绵状外壳方案担心LED与显示灯件难以嵌入可挤压材料并询问如何装配，而双模式摇杆与LCD方案给出了具体的面板交互与元件布局，构成对该外壳可行性疑问的直接回应和潜在反驳。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I02",
+          "target_id": "ES2003c-I09",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "双模式菜单方案的频道分组、名称浏览和自定义功能需要非易失存储来在换电池后保留配置，因此I02的菜单能力以I09的持久化存储为前提。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "I09的持久化可定制菜单可直接落实I02提出的LCD菜单模式中的频道分组与自定义功能，并补充换电后保留设置的细节。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "LCD菜单的浏览方式依赖摇杆与LCD端的位置可调，否则左右手用户难以舒适操作这些交互部件。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I05提出的LCD菜单选择厂商与型号来替代查代码，细化了I03用菜单分组导航频道的主张，说明无需电脑时菜单交互同样可承载选择任务。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I05",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I05中无需电脑的编程模式依赖LCD菜单列出厂商名称、型号并逐项试用，其可行性以I03所讨论的菜单浏览与选择交互为前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2003c-I03",
+          "target_id": "ES2003c-I09",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03提出菜单式频道分组与名称导航，I09进一步规定用板载非易失性存储持久化菜单配置，是对同一菜单导航方案的具体存储实现细化。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2003c-I09",
+          "target_id": "ES2003c-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I09的菜单配置持久化与可定制分组需要以I03的菜单式频道分组与名称导航作为其菜单结构前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2003c-I04",
+          "target_id": "ES2003c-I06",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "关节结构的结构强度与关节可活动性依赖内部刚性支撑框架和海绵状橡胶外壳来共同实现，因此讨论双手通用关节结构时需要召回外壳与支撑方案。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ES2003c-I06",
+          "target_id": "ES2003c-I04",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "海绵状橡胶外壳与内部支撑结构的具体方案细化了关节结构中对柔性外层和刚性内架的材质与结构安排。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "f53f1f74-6018-43a4-a417-0b57e1488336-I01": 0.8342006206512451,
+    "f53f1f74-6018-43a4-a417-0b57e1488336-I02": 0.8359406590461731,
+    "f53f1f74-6018-43a4-a417-0b57e1488336-I03": 0.8456211090087891,
+    "f53f1f74-6018-43a4-a417-0b57e1488336-I04": 0.8133946657180786,
+    "f53f1f74-6018-43a4-a417-0b57e1488336-I05": 0.805648684501648,
+    "ES2003b-I01": 0.8763288259506226,
+    "ES2003b-I02": 0.8453533053398132,
+    "ES2003b-I03": 0.8483434319496155,
+    "ES2003b-I04": 0.8225076198577881,
+    "ES2003c-I01": 0.8410099148750305,
+    "ES2003c-I02": 0.8808589577674866,
+    "ES2003c-I03": 0.8590240478515625,
+    "ES2003c-I04": 0.8626529574394226,
+    "ES2003c-I05": 0.8482125997543335,
+    "ES2003c-I06": 0.8249131441116333,
+    "ES2003c-I07": 0.8162540197372437,
+    "ES2003c-I08": 0.8069860935211182,
+    "ES2003c-I09": 0.8467925786972046
+  },
+  "intent": "neutral",
+  "graph_hash": "642133fd29bc7fdd0ff161e74551c7df6bb3d2f2014354390557edfbdeca9d66",
+  "labels_hash": "cb4bef4a3c0fc27a54e2953b7ef40d3eca24fa5aa6f35d5341c26103df150f33",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

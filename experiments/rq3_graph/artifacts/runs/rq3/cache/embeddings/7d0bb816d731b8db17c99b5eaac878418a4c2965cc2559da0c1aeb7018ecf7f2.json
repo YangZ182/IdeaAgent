@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.35] D: appropriate behaviour Remember earlier we discussed that people don't use a lot of buttons that they use the channel flipping and the volume the most I think we really took that into account a lot so I'm gonna give it a one",
+    "[1002.43] A: Mm-hmm",
+    "[1002.48] B: Yeah me too",
+    "[1005.39] C: Uh one",
+    "[1006.63] D: Did you say one Rose",
+    "[1008.02] A: Yes",
+    "[1009.77] D: Okay um also we talked earlier about R_S_I_ and wanting to prevent um any sort of like Carpal Tunnely kind of thing Do we think that the latex sort of grip appropriately takes that into account I think I'll give it a two 'cause I almost feel like no matter what you do something",
+    "[1028.22] A: It's gonna",
+    "[1028.42] B: Yeah",
+    "[1028.48] D: is",
+    "[1028.56] A: be",
+    "[1028.58] D: gonna",
+    "[1028.69] A: hard",
+    "[1028.76] D: happen",
+    "[1029.38] C: Yeah yeah",
+    "[1031.32] A: And if it's repetitive movement it is gonna be only four buttons that you're constantly pushing but um",
+    "[1036.98] D: Um um worth the risk",
+    "[1037.95] A: I",
+    "[1038.02] D: I",
+    "[1038.05] A: like",
+    "[1038.18] D: think",
+    "[1038.28] A: how it fits in the hand though so I",
+    "[1040.37] B: Yeah",
+    "[1040.43] A: I'd go with a two",
+    "[1042.39] B: I'll I'll say two as well Because older people that aren't used to like texting with the thumb might find it a bit",
+    "[1048.82] A: Mm",
+    "[1049.43] D: 'Kay",
+    "[1049.65] B: at first but",
+    "[1052.00] C: Yeah I'll I'll say two",
+    "[1053.69] D: Alright awesome And the ease of learning it I know you were saying that you're a little bit nervous about that I dunno It sort of reminds me of the iPod I just got mine I still haven't read the instruction book and I'm doing okay",
+    "[1065.30] A: Mm",
+    "[1065.34] D: so and I'm not good at learning technology So I'll give it a two",
+    "[1071.25] B: The menu system and the the fact that multiple buttons are used for different things might be a bit confusing but I think if it's one it's one of those things that it might take you five"
+  ],
+  "chunks": [
+    "query: [990.35] D: appropriate behaviour Remember earlier we discussed that people don't use a lot of buttons that they use the channel flipping and the volume the most I think we really took that into account a lot so I'm gonna give it a one\n[1002.43] A: Mm-hmm\n[1002.48] B: Yeah me too\n[1005.39] C: Uh one\n[1006.63] D: Did you say one Rose\n[1008.02] A: Yes\n[1009.77] D: Okay um also we talked earlier about R_S_I_ and wanting to prevent um any sort of like Carpal Tunnely kind of thing Do we think that the latex sort of grip appropriately takes that into account I think I'll give it a two 'cause I almost feel like no matter what you do something\n[1028.22] A: It's gonna\n[1028.42] B: Yeah\n[1028.48] D: is\n[1028.56] A: be\n[1028.58] D: gonna\n[1028.69] A: hard\n[1028.76] D: happen\n[1029.38] C: Yeah yeah\n[1031.32] A: And if it's repetitive movement it is gonna be only four buttons that you're constantly pushing but um\n[1036.98] D: Um um worth the risk\n[1037.95] A: I\n[1038.02] D: I\n[1038.05] A: like\n[1038.18] D: think\n[1038.28] A: how it fits in the hand though so I\n[1040.37] B: Yeah\n[1040.43] A: I'd go with a two\n[1042.39] B: I'll I'll say two as well Because older people that aren't used to like texting with the thumb might find it a bit\n[1048.82] A: Mm\n[1049.43] D: 'Kay\n[1049.65] B: at first but\n[1052.00] C: Yeah I'll I'll say two",
+    "query: [1053.69] D: Alright awesome And the ease of learning it I know you were saying that you're a little bit nervous about that I dunno It sort of reminds me of the iPod I just got mine I still haven't read the instruction book and I'm doing okay\n[1065.30] A: Mm\n[1065.34] D: so and I'm not good at learning technology So I'll give it a two\n[1071.25] B: The menu system and the the fact that multiple buttons are used for different things might be a bit confusing but I think if it's one it's one of those things that it might take you five"
+  ]
+}

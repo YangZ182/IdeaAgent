@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: So the marketing made an evaluation criteria and these were some of the findings and uh in the market the people are not really interested with L_C_D_ without L_C_D_ with speech recognition interface or without speech recognition interface but most of the people what they are interested is first thing is they want to have an fancy look and feel it should be very fancy with colourful and uh very handy to hold And",
+    "B: Mm",
+    "D: the second thing is it should be much more technologically innovative Of course in that we could put L_C_D_ or recognition to be more technologically innovative And the third one is easy to use",
+    "C: Well",
+    "B: Mm",
+    "C: I think that the technical in innovation is is in the product itself since we haven't yet a remote who are allowing to to choose interactively with the T_V_ screen uh uh with just four buttons",
+    "D: Okay and if we go to the next slide here you can find these are the latest fashion updates and so this in Paris and Milan they have detected this trends that the this year it's going to be an year of fruit and vegetable"
+  ],
+  "chunks": [
+    "query: D: So the marketing made an evaluation criteria and these were some of the findings and uh in the market the people are not really interested with L_C_D_ without L_C_D_ with speech recognition interface or without speech recognition interface but most of the people what they are interested is first thing is they want to have an fancy look and feel it should be very fancy with colourful and uh very handy to hold And\nB: Mm\nD: the second thing is it should be much more technologically innovative Of course in that we could put L_C_D_ or recognition to be more technologically innovative And the third one is easy to use\nC: Well\nB: Mm\nC: I think that the technical in innovation is is in the product itself since we haven't yet a remote who are allowing to to choose interactively with the T_V_ screen uh uh with just four buttons\nD: Okay and if we go to the next slide here you can find these are the latest fashion updates and so this in Paris and Milan they have detected this trends that the this year it's going to be an year of fruit and vegetable"
+  ]
+}

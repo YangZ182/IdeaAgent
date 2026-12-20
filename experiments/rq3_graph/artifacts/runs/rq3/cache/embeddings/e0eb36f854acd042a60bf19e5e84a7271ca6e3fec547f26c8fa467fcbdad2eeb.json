@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.09] C: suggest that we could go about this is by designing uh several different prototypes of user interfaces for this product um and then uh trying to get some feedback uh about h how well these particular prototypes work uh sorta find out what people think of 'em Um using a remote control is is quite a subjective experience Um",
+    "[655.49] A: Hmm",
+    "[657.32] C: and different different people sort of prefer different things Um we should remember that remote controls are a a fairly standard piece of equipment When a users using a remote control he or she expects the buttons to be in certain places So in some sense we're gonna we're gonna have to aim for a device which is fairly conventional in design uh so that we're not completely shocking people But I think within that there is also room for us to introduce novel ideas uh and to make something that's that's perhaps a little bit different something that stands out Um also in in designing the user interface we need to consider practicalities Uh the first of these is is technological ye uh what can we do with the current state of technology as it is The second is is economic uh we need to find a balance between features and price So as you mentioned things like voice recognition would would add to the price uh but it would also im",
+    "[716.18] A: Hmm",
+    "[716.38] C: improve the design of the product"
+  ],
+  "chunks": [
+    "query: [630.09] C: suggest that we could go about this is by designing uh several different prototypes of user interfaces for this product um and then uh trying to get some feedback uh about h how well these particular prototypes work uh sorta find out what people think of 'em Um using a remote control is is quite a subjective experience Um\n[655.49] A: Hmm\n[657.32] C: and different different people sort of prefer different things Um we should remember that remote controls are a a fairly standard piece of equipment When a users using a remote control he or she expects the buttons to be in certain places So in some sense we're gonna we're gonna have to aim for a device which is fairly conventional in design uh so that we're not completely shocking people But I think within that there is also room for us to introduce novel ideas uh and to make something that's that's perhaps a little bit different something that stands out Um also in in designing the user interface we need to consider practicalities Uh the first of these is is technological ye uh what can we do with the current state of technology as it is The second is is economic uh we need to find a balance between features and price So as you mentioned things like voice recognition would would add to the price uh but it would also im\n[716.18] A: Hmm\n[716.38] C: improve the design of the product"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[811.60] B: Is it possible",
+    "[812.62] A: We should",
+    "[812.81] D: Yeah",
+    "[813.00] A: include",
+    "[813.04] C: Yeah",
+    "[813.40] A: speech synthesis in this case no",
+    "[815.49] B: Uh",
+    "[816.60] C: Yeah",
+    "[816.66] D: Yeah",
+    "[816.96] C: but uh as Norman say if uh there is uh already a commercial product",
+    "[821.64] B: Yeah",
+    "[821.79] C: available who t who do this we we can check uh to integrate",
+    "[825.05] B: Yeah",
+    "[825.62] C: it i",
+    "[826.44] B: Yeah",
+    "[826.64] C: into our uh new remote control",
+    "[829.35] B: Yeah And uh this is another one where you can uh the the the part that's a V_ standing for the volume So there's a up arrow and a down arrow But you the see that in the V_ the V_ appears to be the down arrow on the top on the top up arrow if",
+    "[849.18] A: Mm-hmm",
+    "[849.29] B: you up arrow there's a V_ like as as if it's turning down so it's confusing interface so I",
+    "[854.48] C: Yeah",
+    "[854.51] B: wanna",
+    "[854.74] C: yeah",
+    "[854.95] B: avoid this kind of thing in the design And here are is uh here is a s short summary that I summary that I compiled after the findings I found Big buttons are convenient voice recognition helps push buttons scroll buttons spinning wheels can be used as navigation tools And uh user customisable is important and finally simplicity simplicity is the key Yeah So we have many concepts",
+    "[884.43] C: Hmm",
+    "[884.88] B: there but we have to choose later on",
+    "[887.62] C: Yeah",
+    "[887.84] B: which ones are important to be used And basically",
+    "[891.28] C: Well I",
+    "[891.89] B: uh",
+    "[892.36] C: I think you it's it's it's fine you have uh reviewed all all the",
+    "[897.83] B: Yeah",
+    "[898.19] C: possibilities but"
+  ],
+  "chunks": [
+    "query: [811.60] B: Is it possible\n[812.62] A: We should\n[812.81] D: Yeah\n[813.00] A: include\n[813.04] C: Yeah\n[813.40] A: speech synthesis in this case no\n[815.49] B: Uh\n[816.60] C: Yeah\n[816.66] D: Yeah\n[816.96] C: but uh as Norman say if uh there is uh already a commercial product\n[821.64] B: Yeah\n[821.79] C: available who t who do this we we can check uh to integrate\n[825.05] B: Yeah\n[825.62] C: it i\n[826.44] B: Yeah\n[826.64] C: into our uh new remote control\n[829.35] B: Yeah And uh this is another one where you can uh the the the part that's a V_ standing for the volume So there's a up arrow and a down arrow But you the see that in the V_ the V_ appears to be the down arrow on the top on the top up arrow if\n[849.18] A: Mm-hmm\n[849.29] B: you up arrow there's a V_ like as as if it's turning down so it's confusing interface so I\n[854.48] C: Yeah\n[854.51] B: wanna\n[854.74] C: yeah\n[854.95] B: avoid this kind of thing in the design And here are is uh here is a s short summary that I summary that I compiled after the findings I found Big buttons are convenient voice recognition helps push buttons scroll buttons spinning wheels can be used as navigation tools And uh user customisable is important and finally simplicity simplicity is the key Yeah So we have many concepts\n[884.43] C: Hmm\n[884.88] B: there but we have to choose later on\n[887.62] C: Yeah\n[887.84] B: which ones are important to be used And basically\n[891.28] C: Well I\n[891.89] B: uh\n[892.36] C: I think you it's it's it's fine you have uh reviewed all all the\n[897.83] B: Yeah",
+    "query: [898.19] C: possibilities but"
+  ]
+}

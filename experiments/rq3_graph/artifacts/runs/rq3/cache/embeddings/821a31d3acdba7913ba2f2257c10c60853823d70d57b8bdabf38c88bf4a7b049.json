@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[107.17] A: Okay So welcome back What do do we have to do So first I want to say I'm the secretary so I make the minutes You find them in your in the map in the From the group There's the minutes from the first meeting You'll find the next minutes also there Then I wanna hear from you what you've done And after that I have some new product requirements So And after that we have to make decisions what we will do And then we're ready We have forty minutes for this meeting After that we'll have lunch So first I wanna ask the Industrial Designer to"
+  ],
+  "chunks": [
+    "query: [107.17] A: Okay So welcome back What do do we have to do So first I want to say I'm the secretary so I make the minutes You find them in your in the map in the From the group There's the minutes from the first meeting You'll find the next minutes also there Then I wanna hear from you what you've done And after that I have some new product requirements So And after that we have to make decisions what we will do And then we're ready We have forty minutes for this meeting After that we'll have lunch So first I wanna ask the Industrial Designer to"
+  ]
+}

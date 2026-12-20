@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.10] D: and fashions",
+    "[1350.97] A: Mm-hmm",
+    "[1351.55] D: and also recent investigation that we've done in the remote control market we have found that for the remote control market these are like most important aspects like that we really need to which we've already probably discussed Um the most important aspect is look and feel So the remote control has to look and feel fancier than the ones that already that we already have So it has to be",
+    "[1375.78] A: Yeah why should people",
+    "[1376.51] D: Yep",
+    "[1376.66] A: buy this when they're already got",
+    "[1377.85] D: Exactly",
+    "[1377.86] A: a remote",
+    "[1377.94] C: Mm",
+    "[1378.29] A: that came with the T_V_",
+    "[1379.80] C: Yeah",
+    "[1380.11] D: Um second uh it should be technologically innovative innovative So",
+    "[1389.03] A: What's that mean",
+    "[1391.28] D: Technologically it should be like um work basically I guess It should work",
+    "[1399.14] C: Well it should be it should be",
+    "[1400.26] D: Should",
+    "[1400.45] C: maybe cutting edge in some sense I mean have something that's little more",
+    "[1403.75] D: That's",
+    "[1403.77] C: technologically",
+    "[1403.99] D: new",
+    "[1404.47] C: advanced",
+    "[1404.84] A: Okay",
+    "[1404.87] C: than what's on the market",
+    "[1405.33] D: Yeah",
+    "[1405.46] A: now the trouble is is we've",
+    "[1406.91] C: Yeah",
+    "[1406.92] A: already decided that we're going with the stuff that works already that's",
+    "[1410.44] C: Yeah",
+    "[1410.62] A: cheap",
+    "[1411.29] C: Actually",
+    "[1411.42] D: Yeah",
+    "[1411.59] C: I mean these first two points we've already sort of gone away from 'cause",
+    "[1414.32] D: Mm",
+    "[1414.36] A: Yeah",
+    "[1414.46] C: our rubber one is not fancy I mean it's different but I wouldn't say like a rubber remote is fancy If that's what people want then we maybe we're going in the wrong direction And it's it's not technologically innovative either",
+    "[1425.44] D: So",
+    "[1425.87] A: Maybe",
+    "[1425.99] C: Mm",
+    "[1426.62] A: we",
+    "[1426.65] D: no loose",
+    "[1426.80] A: could um",
+    "[1428.96] D: That's why I was thinking Bluetooth 'cause if you like put up Bluetooth and it's like a Bluetooth remote control everybody's gonna like oh 'cause Bluetooth is the in thing nowadays like it really is like"
+  ],
+  "chunks": [
+    "query: [1350.10] D: and fashions\n[1350.97] A: Mm-hmm\n[1351.55] D: and also recent investigation that we've done in the remote control market we have found that for the remote control market these are like most important aspects like that we really need to which we've already probably discussed Um the most important aspect is look and feel So the remote control has to look and feel fancier than the ones that already that we already have So it has to be\n[1375.78] A: Yeah why should people\n[1376.51] D: Yep\n[1376.66] A: buy this when they're already got\n[1377.85] D: Exactly\n[1377.86] A: a remote\n[1377.94] C: Mm\n[1378.29] A: that came with the T_V_\n[1379.80] C: Yeah\n[1380.11] D: Um second uh it should be technologically innovative innovative So\n[1389.03] A: What's that mean\n[1391.28] D: Technologically it should be like um work basically I guess It should work\n[1399.14] C: Well it should be it should be\n[1400.26] D: Should\n[1400.45] C: maybe cutting edge in some sense I mean have something that's little more\n[1403.75] D: That's\n[1403.77] C: technologically\n[1403.99] D: new\n[1404.47] C: advanced\n[1404.84] A: Okay\n[1404.87] C: than what's on the market\n[1405.33] D: Yeah\n[1405.46] A: now the trouble is is we've\n[1406.91] C: Yeah\n[1406.92] A: already decided that we're going with the stuff that works already that's\n[1410.44] C: Yeah\n[1410.62] A: cheap\n[1411.29] C: Actually\n[1411.42] D: Yeah\n[1411.59] C: I mean these first two points we've already sort of gone away from 'cause\n[1414.32] D: Mm\n[1414.36] A: Yeah",
+    "query: [1414.46] C: our rubber one is not fancy I mean it's different but I wouldn't say like a rubber remote is fancy If that's what people want then we maybe we're going in the wrong direction And it's it's not technologically innovative either\n[1425.44] D: So\n[1425.87] A: Maybe\n[1425.99] C: Mm\n[1426.62] A: we\n[1426.65] D: no loose\n[1426.80] A: could um\n[1428.96] D: That's why I was thinking Bluetooth 'cause if you like put up Bluetooth and it's like a Bluetooth remote control everybody's gonna like oh 'cause Bluetooth is the in thing nowadays like it really is like"
+  ]
+}

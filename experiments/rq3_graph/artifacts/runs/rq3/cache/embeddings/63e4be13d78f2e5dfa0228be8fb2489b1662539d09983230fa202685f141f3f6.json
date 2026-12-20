@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.14] A: some Internet shopping there",
+    "[271.33] D: No no Uh I'm done Okay",
+    "[274.97] A: Okay jolly good Alright let's have um well we all know that it's it's a remote control that we're gonna be dealing with I",
+    "[283.20] D: Mm",
+    "[283.26] A: think the first thing we should look at is um probably the um what it is that it is actually supposed to be So that's gonna be you Catherine",
+    "[292.96] B: Okay",
+    "[293.70] A: if we wanna hear from you first",
+    "[295.31] B: Okay Um just connecting this Are we",
+    "[314.21] A: You",
+    "[314.21] B: getting",
+    "[314.37] A: don't have to",
+    "[314.73] B: i",
+    "[314.84] A: worry about screwing it in just",
+    "[316.51] B: Really Okay",
+    "[317.38] A: there you go",
+    "[318.30] B: Cool Okay So I've got a very quick uh Uh Okay So the working design I've got a very quick presentation on this so um I've oh no you can't see a thing Oh well I'm gonna draw it on the board then It's",
+    "[345.56] C: Oh",
+    "[345.63] B: in blue uh and I couldn't change it We",
+    "[348.42] A: Ah",
+    "[348.43] B: it's fine on my screen but never mind So um the idea is that we've got the energy"
+  ],
+  "chunks": [
+    "query: [270.14] A: some Internet shopping there\n[271.33] D: No no Uh I'm done Okay\n[274.97] A: Okay jolly good Alright let's have um well we all know that it's it's a remote control that we're gonna be dealing with I\n[283.20] D: Mm\n[283.26] A: think the first thing we should look at is um probably the um what it is that it is actually supposed to be So that's gonna be you Catherine\n[292.96] B: Okay\n[293.70] A: if we wanna hear from you first\n[295.31] B: Okay Um just connecting this Are we\n[314.21] A: You\n[314.21] B: getting\n[314.37] A: don't have to\n[314.73] B: i\n[314.84] A: worry about screwing it in just\n[316.51] B: Really Okay\n[317.38] A: there you go\n[318.30] B: Cool Okay So I've got a very quick uh Uh Okay So the working design I've got a very quick presentation on this so um I've oh no you can't see a thing Oh well I'm gonna draw it on the board then It's\n[345.56] C: Oh\n[345.63] B: in blue uh and I couldn't change it We\n[348.42] A: Ah\n[348.43] B: it's fine on my screen but never mind So um the idea is that we've got the energy"
+  ]
+}

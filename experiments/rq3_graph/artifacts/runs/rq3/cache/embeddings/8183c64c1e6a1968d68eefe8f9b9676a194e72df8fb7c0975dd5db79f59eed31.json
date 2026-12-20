@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[457.64] A: Um",
+    "[466.64] B: So is mine",
+    "[468.54] A: It's mine",
+    "[469.64] B: Oh",
+    "[469.90] A: Participant one no",
+    "[471.65] B: Yeah this your",
+    "[476.96] A: Mm Oh we have so let's move to to user interface design",
+    "[484.92] B: Yeah So you can open uh",
+    "[488.45] A: Participant",
+    "[489.20] B: three Yeah So So I'm working on the technical functions design can you show the next slide So the the purpose is to to find uh the important questions to ask is what effect should the apparatus have So so I found on a webs on the internet",
+    "[521.02] A: During the weekend",
+    "[522.16] B: yeah I spent a lot of time searching",
+    "[526.20] A: That's",
+    "[526.39] B: and",
+    "[526.42] A: good",
+    "[526.57] B: uh and I found that uh the function of remote control is to send messages to television set",
+    "[534.11] A: Mm-hmm",
+    "[534.56] D: G",
+    "[534.61] B: For example switch on switch off switch the next channel and"
+  ],
+  "chunks": [
+    "query: [457.64] A: Um\n[466.64] B: So is mine\n[468.54] A: It's mine\n[469.64] B: Oh\n[469.90] A: Participant one no\n[471.65] B: Yeah this your\n[476.96] A: Mm Oh we have so let's move to to user interface design\n[484.92] B: Yeah So you can open uh\n[488.45] A: Participant\n[489.20] B: three Yeah So So I'm working on the technical functions design can you show the next slide So the the purpose is to to find uh the important questions to ask is what effect should the apparatus have So so I found on a webs on the internet\n[521.02] A: During the weekend\n[522.16] B: yeah I spent a lot of time searching\n[526.20] A: That's\n[526.39] B: and\n[526.42] A: good\n[526.57] B: uh and I found that uh the function of remote control is to send messages to television set\n[534.11] A: Mm-hmm\n[534.56] D: G\n[534.61] B: For example switch on switch off switch the next channel and"
+  ]
+}

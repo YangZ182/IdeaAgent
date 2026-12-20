@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.79] B: at which you need something to happen So you make a schematic of the way that the the energy is converted tsh towards this practical function And then I think the easiest thing to do is gonna be work on each task separately So um Uh",
+    "[1008.42] A: You just press yeah just",
+    "[1009.25] B: Uh",
+    "[1009.31] A: click That'll be fine",
+    "[1010.66] B: So the findings that I got uh very just very briefly is that you have a choice of the way that the information is projected to the receiver and in my opinion infra-red is the best way to do that 'cause you don't need a sight line So that's one thing we're gonna work on Um the user interface is critical here because a lot of the things that happen in a remote control happen through the chip that controls that converts the electrical energy into data which then goes through the infra-red so the the chip that uh I think Ian is designing is gonna be crucial And really it all comes down to the to the user because they're the one that's controlling most of the working design So the components that we find here are the energy source you know the battery or whatever that's gonna m make it work then the chip which converts the data the user that's controlling the chip and the infra-red bulb that's gonna let us move the data to the receiver So you have four main components and they are designed sort of like this You have your energy source right there which then um brings uh"
+  ],
+  "chunks": [
+    "query: [990.79] B: at which you need something to happen So you make a schematic of the way that the the energy is converted tsh towards this practical function And then I think the easiest thing to do is gonna be work on each task separately So um Uh\n[1008.42] A: You just press yeah just\n[1009.25] B: Uh\n[1009.31] A: click That'll be fine\n[1010.66] B: So the findings that I got uh very just very briefly is that you have a choice of the way that the information is projected to the receiver and in my opinion infra-red is the best way to do that 'cause you don't need a sight line So that's one thing we're gonna work on Um the user interface is critical here because a lot of the things that happen in a remote control happen through the chip that controls that converts the electrical energy into data which then goes through the infra-red so the the chip that uh I think Ian is designing is gonna be crucial And really it all comes down to the to the user because they're the one that's controlling most of the working design So the components that we find here are the energy source you know the battery or whatever that's gonna m make it work then the chip which converts the data the user that's controlling the chip and the infra-red bulb that's gonna let us move the data to the receiver So you have four main components and they are designed sort of like this You have your energy source right there which then um brings uh"
+  ]
+}

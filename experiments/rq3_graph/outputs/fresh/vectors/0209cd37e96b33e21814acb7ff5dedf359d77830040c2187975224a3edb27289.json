@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: I'm afraid yeah",
+    "A: Yeah",
+    "B: We'll go into that a bit more but please go on",
+    "A: this design could be done with um with uh plastic casing Though I would recommend around the grip part here in the middle having maybe just a rubber grip over that which would allow for a slightly more sort of bio-morphic form and a bit more ergonomic as well As for the um as for the single curve um well this edge and this edge like I say it would be nice to have some curvature to it but it's not absolutely necessary Really the curve that's most needed is the underside so that the jo so that the joystick rests over the the edge of the hand like this Um and you have the uh transmitter here and a wee speaker for the uh for the uh for the uh fi uh for the remote control finder So Any further comments",
+    "D: Um obviously it's gonna be bulkier than how it looks because it's gonna be flat on one side so the L_C_D_ will be s sticking down like this won't it",
+    "A: Mm-hmm Yeah",
+    "D: 'Cause it you can't get it curved Uh",
+    "A: Yeah I mean the",
+    "D: because of costs",
+    "A: uh",
+    "D: And it's",
+    "A: Yeah",
+    "D: plastic as well so it won't be as comfortable on the hand",
+    "B: Mm",
+    "A: Yeah I mean with the with the rubber design it could i you know it could pretty much"
+  ],
+  "chunks": [
+    "query: B: I'm afraid yeah\nA: Yeah\nB: We'll go into that a bit more but please go on\nA: this design could be done with um with uh plastic casing Though I would recommend around the grip part here in the middle having maybe just a rubber grip over that which would allow for a slightly more sort of bio-morphic form and a bit more ergonomic as well As for the um as for the single curve um well this edge and this edge like I say it would be nice to have some curvature to it but it's not absolutely necessary Really the curve that's most needed is the underside so that the jo so that the joystick rests over the the edge of the hand like this Um and you have the uh transmitter here and a wee speaker for the uh for the uh for the uh fi uh for the remote control finder So Any further comments\nD: Um obviously it's gonna be bulkier than how it looks because it's gonna be flat on one side so the L_C_D_ will be s sticking down like this won't it\nA: Mm-hmm Yeah\nD: 'Cause it you can't get it curved Uh\nA: Yeah I mean the\nD: because of costs\nA: uh\nD: And it's\nA: Yeah\nD: plastic as well so it won't be as comfortable on the hand\nB: Mm\nA: Yeah I mean with the with the rubber design it could i you know it could pretty much"
+  ]
+}

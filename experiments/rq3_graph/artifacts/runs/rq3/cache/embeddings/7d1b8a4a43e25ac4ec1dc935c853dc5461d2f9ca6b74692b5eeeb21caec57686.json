@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1530.05] B: worry of mine",
+    "[1531.41] D: If you're going with the fruit and veg thing looks like a banana F if you wanna design it that way",
+    "[1537.91] A: I d I don't thi I don't think that it would be a a structural weakness I mean if you have a firm s sub-structure you can then incorporate articulation into that If you then have a sort of outer skin of mm flexible spongy rubber then you have something that is you know very much you know organic and I think would look rather co I mean mi rather cool I mean my drawing there doesn't doesn't do it justice it makes it makes it look more a little bit more like a vibrator than a than a uh than a remote control but uh",
+    "[1570.71] B: Yeah we won't add that functionality",
+    "[1572.22] C: Okay Course not",
+    "[1573.49] B: However one interesting point is I don't know how serious you were there but we if we take some of the ideas why don't we make the damn thing yellow to incorporate",
+    "[1583.85] D: Yeah",
+    "[1584.44] B: the des the colour of the logo",
+    "[1587.02] C: Sure",
+    "[1587.05] D: Okay",
+    "[1587.65] C: yeah",
+    "[1588.51] B: I dunno It's an",
+    "[1589.45] A: Mm-hmm",
+    "[1589.68] B: certainly a different colour from your average um",
+    "[1593.52] A: Make it harder to lose as well",
+    "[1595.79] D: Yeah",
+    "[1596.31] B: That's",
+    "[1596.38] C: Sure",
+    "[1596.44] B: true Was there anything in your research",
+    "[1600.21] C: The noise for when you lose the banana um f yeah for when you lose the remote control it could be like a a monkey noise or something like that rather than a standard beep beep Y you know you lose the monkey the banana y",
+    "[1614.83] D: monkey",
+    "[1616.13] C: you lose the banana you press a button and you hear like monkey screams or something"
+  ],
+  "chunks": [
+    "query: [1530.05] B: worry of mine\n[1531.41] D: If you're going with the fruit and veg thing looks like a banana F if you wanna design it that way\n[1537.91] A: I d I don't thi I don't think that it would be a a structural weakness I mean if you have a firm s sub-structure you can then incorporate articulation into that If you then have a sort of outer skin of mm flexible spongy rubber then you have something that is you know very much you know organic and I think would look rather co I mean mi rather cool I mean my drawing there doesn't doesn't do it justice it makes it makes it look more a little bit more like a vibrator than a than a uh than a remote control but uh\n[1570.71] B: Yeah we won't add that functionality\n[1572.22] C: Okay Course not\n[1573.49] B: However one interesting point is I don't know how serious you were there but we if we take some of the ideas why don't we make the damn thing yellow to incorporate\n[1583.85] D: Yeah\n[1584.44] B: the des the colour of the logo\n[1587.02] C: Sure\n[1587.05] D: Okay\n[1587.65] C: yeah\n[1588.51] B: I dunno It's an\n[1589.45] A: Mm-hmm\n[1589.68] B: certainly a different colour from your average um\n[1593.52] A: Make it harder to lose as well\n[1595.79] D: Yeah\n[1596.31] B: That's\n[1596.38] C: Sure\n[1596.44] B: true Was there anything in your research\n[1600.21] C: The noise for when you lose the banana um f yeah for when you lose the remote control it could be like a a monkey noise or something like that rather than a standard beep beep Y you know you lose the monkey the banana y\n[1614.83] D: monkey\n[1616.13] C: you lose the banana you press a button and you hear like monkey screams or something"
+  ]
+}

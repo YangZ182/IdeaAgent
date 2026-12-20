@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.51] A: volume left and right for channels",
+    "[1173.40] B: We",
+    "[1173.47] D: Do you think that people will get mixed up like they'll be looking at this screen and that screen and then you know trying to get everything working would it be a bit confusing",
+    "[1183.07] A: Um I think probably for the first couple of hours of using it",
+    "[1187.97] D: Yeah",
+    "[1188.51] A: um but you know muscle memory's a wonderful thing um",
+    "[1193.87] C: Mm",
+    "[1194.24] A: And I think and I think that size of uh display was about what I had in mind Um though I mean I w I would say that uh we could probably probably be required to um mo most of the mobile phone displays you see these days are colour but we should probably try to stick to black and white",
+    "[1214.57] B: I",
+    "[1214.67] A: Si",
+    "[1214.72] B: would agree with",
+    "[1215.17] A: si",
+    "[1215.30] B: you",
+    "[1215.48] A: simply to keep m keep the unit cost down Um I mean colour could be a sort of subsequent development but uh you know cost a bit of extra money f w w w w w once everyone's got the first you know oh colour's out we'll have to replace",
+    "[1230.27] B: Mm-hmm",
+    "[1230.58] A: it won't we It does nothing extra",
+    "[1233.46] B: That would be my feeling as well I think we could possibly create quite a useful user interface Um",
+    "[1239.21] C: Sure",
+    "[1239.27] B: now I mean",
+    "[1239.63] C: but",
+    "[1239.66] B: I don't sorry go for it",
+    "[1241.73] C: the idea of a remote with a menu or and a joystick I think like I h if I was in the habit of buying remote controls then I would want one but I think we don't have a specific audience you know like what is our target audience what niche are niche are we trying to market and"
+  ],
+  "chunks": [
+    "query: [1170.51] A: volume left and right for channels\n[1173.40] B: We\n[1173.47] D: Do you think that people will get mixed up like they'll be looking at this screen and that screen and then you know trying to get everything working would it be a bit confusing\n[1183.07] A: Um I think probably for the first couple of hours of using it\n[1187.97] D: Yeah\n[1188.51] A: um but you know muscle memory's a wonderful thing um\n[1193.87] C: Mm\n[1194.24] A: And I think and I think that size of uh display was about what I had in mind Um though I mean I w I would say that uh we could probably probably be required to um mo most of the mobile phone displays you see these days are colour but we should probably try to stick to black and white\n[1214.57] B: I\n[1214.67] A: Si\n[1214.72] B: would agree with\n[1215.17] A: si\n[1215.30] B: you\n[1215.48] A: simply to keep m keep the unit cost down Um I mean colour could be a sort of subsequent development but uh you know cost a bit of extra money f w w w w w once everyone's got the first you know oh colour's out we'll have to replace\n[1230.27] B: Mm-hmm\n[1230.58] A: it won't we It does nothing extra\n[1233.46] B: That would be my feeling as well I think we could possibly create quite a useful user interface Um\n[1239.21] C: Sure\n[1239.27] B: now I mean\n[1239.63] C: but\n[1239.66] B: I don't sorry go for it\n[1241.73] C: the idea of a remote with a menu or and a joystick I think like I h if I was in the habit of buying remote controls then I would want one but I think we don't have a specific audience you know like what is our target audience what niche are niche are we trying to market and"
+  ]
+}

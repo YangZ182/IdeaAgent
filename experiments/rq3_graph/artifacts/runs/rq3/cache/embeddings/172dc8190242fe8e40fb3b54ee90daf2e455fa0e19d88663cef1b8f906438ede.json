@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1710.12] C: what people use a remote control for most",
+    "[1713.26] B: Okay",
+    "[1713.27] C: Um power",
+    "[1714.53] D: I",
+    "[1714.96] C: is used like once per hour channel selection is used a hundred and sixty eight",
+    "[1720.02] B: Mm-hmm",
+    "[1720.12] C: per hour that's by far the biggest one and then teletext is still here that's like fourteen",
+    "[1727.62] B: Vol",
+    "[1728.25] C: and volume selection",
+    "[1729.37] B: Volume selection okay yep the teletext we're gambling with and we're gonna say",
+    "[1733.14] C: No",
+    "[1733.42] B: it's",
+    "[1733.49] C: yeah",
+    "[1733.64] B: dead",
+    "[1734.07] C: okay okay",
+    "[1734.43] B: the way of the dodo",
+    "[1735.71] C: Yeah um",
+    "[1737.10] B: So we well sorry we could maybe even go as far as saying power button small joystick L_C_D_ and then what maybe is it one more button to say that you're using the menu system and with the possibility of pushing down on the joystick to say okay So we're having very very few buttons involved",
+    "[1760.08] A: Actually",
+    "[1760.23] B: but",
+    "[1760.35] A: how",
+    "[1760.42] B: navigation around a menu for most things",
+    "[1763.56] A: Actually I would say maybe two two function buttons the y we're now using the menus button and um and an og and an okay button I",
+    "[1773.47] B: Okay",
+    "[1773.51] A: mean certainly something I've found with the joystick on mo the joysticks on mobile phones is that a lot of the time th the device mistakes you trying to move it in one direction or the other for pushing down for okay",
+    "[1786.76] B: Okay",
+    "[1786.89] A: Or vice versa And that's really irritating",
+    "[1789.35] C: Mm-hmm",
+    "[1791.22] B: Um",
+    "[1791.32] A: The o the o the other dis design constraint I think we should bear in mind is that people are you know very much used to using a remote control one handedly"
+  ],
+  "chunks": [
+    "query: [1710.12] C: what people use a remote control for most\n[1713.26] B: Okay\n[1713.27] C: Um power\n[1714.53] D: I\n[1714.96] C: is used like once per hour channel selection is used a hundred and sixty eight\n[1720.02] B: Mm-hmm\n[1720.12] C: per hour that's by far the biggest one and then teletext is still here that's like fourteen\n[1727.62] B: Vol\n[1728.25] C: and volume selection\n[1729.37] B: Volume selection okay yep the teletext we're gambling with and we're gonna say\n[1733.14] C: No\n[1733.42] B: it's\n[1733.49] C: yeah\n[1733.64] B: dead\n[1734.07] C: okay okay\n[1734.43] B: the way of the dodo\n[1735.71] C: Yeah um\n[1737.10] B: So we well sorry we could maybe even go as far as saying power button small joystick L_C_D_ and then what maybe is it one more button to say that you're using the menu system and with the possibility of pushing down on the joystick to say okay So we're having very very few buttons involved\n[1760.08] A: Actually\n[1760.23] B: but\n[1760.35] A: how\n[1760.42] B: navigation around a menu for most things\n[1763.56] A: Actually I would say maybe two two function buttons the y we're now using the menus button and um and an og and an okay button I\n[1773.47] B: Okay\n[1773.51] A: mean certainly something I've found with the joystick on mo the joysticks on mobile phones is that a lot of the time th the device mistakes you trying to move it in one direction or the other for pushing down for okay\n[1786.76] B: Okay\n[1786.89] A: Or vice versa And that's really irritating\n[1789.35] C: Mm-hmm\n[1791.22] B: Um",
+    "query: [1791.32] A: The o the o the other dis design constraint I think we should bear in mind is that people are you know very much used to using a remote control one handedly"
+  ]
+}

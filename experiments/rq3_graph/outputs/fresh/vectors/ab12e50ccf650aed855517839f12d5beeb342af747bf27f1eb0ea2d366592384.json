@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: For the buttons we have um an integrated push button which is Oh just to say all all these are um supplied by Real Reaction So I guess for the ease of for quickness and ease we should take them from at least like one of these options Um",
+    "A: Okay",
+    "B: so for the buttons there's an integrated push button which I guess is just the same as the standard ones This says it's uh similar to uh the button on the mouse for a normal for like uh like modern computer Um there's a scroll wheel which is you know the new mouse has just got like the centre section which you can scroll up and down which may be for the volume You could",
+    "A: Mm-hmm",
+    "D: Mm-hmm",
+    "B: do do that Um one issue for the buttons is depending on which material we use if we use rubber buttons then it requires a rubber case so we have to take that into consideration Um moving on to the printed",
+    "A: What would",
+    "B: s",
+    "A: be the cost do do we know",
+    "B: Um that's on the next I th I think the there wasn't too much difference in the cost that that related to the actual buttons but it does affect the printed circuit board Um which is the next section Basically for the circuit board which is the middle it's just see it down there the chips like the",
+    "A: Mm-hmm",
+    "B: like the workings of the actual um of the remote The firm supplies a simple a regular and an advanced um circuit board And there's different prices according to each So if we've got the scroll wheel for one of the buttons that would"
+  ],
+  "chunks": [
+    "query: B: For the buttons we have um an integrated push button which is Oh just to say all all these are um supplied by Real Reaction So I guess for the ease of for quickness and ease we should take them from at least like one of these options Um\nA: Okay\nB: so for the buttons there's an integrated push button which I guess is just the same as the standard ones This says it's uh similar to uh the button on the mouse for a normal for like uh like modern computer Um there's a scroll wheel which is you know the new mouse has just got like the centre section which you can scroll up and down which may be for the volume You could\nA: Mm-hmm\nD: Mm-hmm\nB: do do that Um one issue for the buttons is depending on which material we use if we use rubber buttons then it requires a rubber case so we have to take that into consideration Um moving on to the printed\nA: What would\nB: s\nA: be the cost do do we know\nB: Um that's on the next I th I think the there wasn't too much difference in the cost that that related to the actual buttons but it does affect the printed circuit board Um which is the next section Basically for the circuit board which is the middle it's just see it down there the chips like the\nA: Mm-hmm\nB: like the workings of the actual um of the remote The firm supplies a simple a regular and an advanced um circuit board And there's different prices according to each So if we've got the scroll wheel for one of the buttons that would"
+  ]
+}

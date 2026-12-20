@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "挤压橡胶机身作为动能发电与抗RSI设计",
+    "利用可挤压的橡胶外壳和双曲面结构，将用户的挤压、揉捏动作转化为发电来源，以替代传统电池；同时把这种可揉捏的材质作为对抗重复性劳损（RSI）卖点，使遥控器成为可随手挤压、扔摔而不易损坏的“减压”产品。",
+    "And and this is all tying in very nicely . The fact that it's made out of this rubber , we can throw it about . Th we should encourage people to throw their remote controls about , because it charges itself up by doing it .",
+    "Yeah , we can make the squeezing of the rubber be the be the generating like the energy generator .",
+    "Alright , yeah , no , this i this is good , so through all that we've we go we're right , we're gonna go go back to um going with the kinetic thing , that's great , using the spongy rubber that we were talking about that anti-R_S_I_ you can as you squeeze it you are not only therapeuticising yourself , you are charging the batteries , and um I'm not sure about the buttons being in the shape of fruit though .",
+    "This is this is uh good . So we know for definite we know we've we've now got some definite things going on . We definitely know how it's powered , we definitely know that um it's gonna be a simple buttons , we're not gonna be going for the new technological chip on print expensive things , so we've we're keeping the costs down . It's this rubber casing that we can sell as um fun and funky . Don't know of any other remote controls that are made out of this stuff . People , you know , people are saying , oh , standard stuff gives you repetitive strain injury , well this remote control is designed to do the complete opposite ,",
+    "It's supposed to fix it rather than cause it . Um ."
+  ],
+  "chunks": [
+    "passage: 挤压橡胶机身作为动能发电与抗RSI设计\n利用可挤压的橡胶外壳和双曲面结构,将用户的挤压、揉捏动作转化为发电来源,以替代传统电池;同时把这种可揉捏的材质作为对抗重复性劳损(RSI)卖点,使遥控器成为可随手挤压、扔摔而不易损坏的“减压”产品。\nAnd and this is all tying in very nicely. The fact that it's made out of this rubber, we can throw it about. Th we should encourage people to throw their remote controls about, because it charges itself up by doing it.\nYeah, we can make the squeezing of the rubber be the be the generating like the energy generator.\nAlright, yeah, no, this i this is good, so through all that we've we go we're right, we're gonna go go back to um going with the kinetic thing, that's great, using the spongy rubber that we were talking about that anti-R_S_I_ you can as you squeeze it you are not only therapeuticising yourself, you are charging the batteries, and um I'm not sure about the buttons being in the shape of fruit though.\nThis is this is uh good. So we know for definite we know we've we've now got some definite things going on. We definitely know how it's powered, we definitely know that um it's gonna be a simple buttons, we're not gonna be going for the new technological chip on print expensive things, so we've we're keeping the costs down. It's this rubber casing that we can sell as um fun and funky. Don't know of any other remote controls that are made out of this stuff. People, you know, people are saying, oh, standard stuff gives you repetitive strain injury, well this remote control is designed to do the complete opposite,\nIt's supposed to fix it rather than cause it. Um."
+  ]
+}

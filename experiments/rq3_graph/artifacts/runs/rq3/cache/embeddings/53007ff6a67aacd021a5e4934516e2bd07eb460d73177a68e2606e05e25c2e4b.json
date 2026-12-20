@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "通过发射器找回遥控器",
+    "在遥控器中集成小型发射器，用户可触发遥控器发出声音（可编程，默认可为猴子叫声），以帮助定位遗失的遥控器。",
+    "L_C_D_ and a couple of other buttons for navigation um with power being I suppose one of the main single purpose buttons . Um we were also going to use novelty of being able to locate the remote control again via a small transmitter with any luck , the idea to try and separate us and also because of the minimal design",
+    "The noise for when you lose the banana , um f yeah , for when you lose the remote control , it could be like a a monkey noise or something like that , rather than a standard beep beep . Y you know , you lose the monkey the banana ,",
+    "y you lose the banana , you press a button , and you hear like monkey screams or something like that to direct you towards the banana .",
+    "I th uh I mean if it I think that's something that could perhaps be programmable , though maybe have monkey as default . Um ."
+  ],
+  "chunks": [
+    "passage: 通过发射器找回遥控器\n在遥控器中集成小型发射器,用户可触发遥控器发出声音(可编程,默认可为猴子叫声),以帮助定位遗失的遥控器。\nL_C_D_ and a couple of other buttons for navigation um with power being I suppose one of the main single purpose buttons. Um we were also going to use novelty of being able to locate the remote control again via a small transmitter with any luck, the idea to try and separate us and also because of the minimal design\nThe noise for when you lose the banana, um f yeah, for when you lose the remote control, it could be like a a monkey noise or something like that, rather than a standard beep beep. Y you know, you lose the monkey the banana,\ny you lose the banana, you press a button, and you hear like monkey screams or something like that to direct you towards the banana.\nI th uh I mean if it I think that's something that could perhaps be programmable, though maybe have monkey as default. Um."
+  ]
+}

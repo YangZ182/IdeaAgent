@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "A: So you're next",
+    "C: I'm next okay Yes No Here we go Uh at",
+    "D: Okay",
+    "C: first we will uh I will f",
+    "D: Mm-hmm",
+    "C: uh say something about what younger people want our uh group w uh w uh we want to uh sell our remote controls to And then I'll discuss what my opinion is about the costs about uh what battery is in it what kind of buttons also First uh the younger people they want like soft mat uh materials and primary colours Like totally yellow totally red Uh so it's visible Uh the shapes are curved and round like uh you also said Maybe it's nice to uh get a remote control not like all the other ones straight and uh flat and long But to give him the shape of your hand so you it's easier to use or something like that But that's just an idea And then I'll have to discuss about the costs uh of all the things for the remote"
+  ],
+  "chunks": [
+    "query: A: So you're next\nC: I'm next okay Yes No Here we go Uh at\nD: Okay\nC: first we will uh I will f\nD: Mm-hmm\nC: uh say something about what younger people want our uh group w uh w uh we want to uh sell our remote controls to And then I'll discuss what my opinion is about the costs about uh what battery is in it what kind of buttons also First uh the younger people they want like soft mat uh materials and primary colours Like totally yellow totally red Uh so it's visible Uh the shapes are curved and round like uh you also said Maybe it's nice to uh get a remote control not like all the other ones straight and uh flat and long But to give him the shape of your hand so you it's easier to use or something like that But that's just an idea And then I'll have to discuss about the costs uh of all the things for the remote"
+  ]
+}

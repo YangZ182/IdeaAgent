@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.57] C: and it acts like the previous",
+    "[633.01] B: Yeah",
+    "[633.35] C: one you just plug in and it works",
+    "[636.93] D: Mm-hmm",
+    "[637.46] B: Yeah the i the idea the the conceptual idea is that simplicity and powerful Simplicity meaning that we have few buttons powerful is that all the controls with the one you saw we saw earlier in the meetings with lots of buttons n but here you only have few buttons but you retain the mm the same powerful functionalities But in addition with simplicity So that's the best idea the cond that that's our uh an innovation um uh i in this uh design here",
+    "[678.12] A: Mm-hmm",
+    "[678.17] B: Okay now we come to other important features that I did not tell you The first one is the speech recogniser again it's detachable or add-on And then we also have security feature for example this here oop it's very robust it doesn't break and the material what's the material",
+    "[697.08] C: The",
+    "[697.16] B: again",
+    "[697.23] C: titanium and",
+    "[698.03] B: Titanium",
+    "[698.17] A: Titanium",
+    "[698.21] C: so it's",
+    "[698.54] B: material",
+    "[698.75] C: very uh",
+    "[701.15] B: Again uh and the battery life is uh is an is an endurable one again because this is A_A_ batteries you can choose the types of battery you want",
+    "[709.33] D: Yeah that's fine",
+    "[710.10] B: Lithium-ion may be a good one but you can replace it with cheaper one again you pay for what you get and then um y the other p points are robust and misplacement"
+  ],
+  "chunks": [
+    "query: [630.57] C: and it acts like the previous\n[633.01] B: Yeah\n[633.35] C: one you just plug in and it works\n[636.93] D: Mm-hmm\n[637.46] B: Yeah the i the idea the the conceptual idea is that simplicity and powerful Simplicity meaning that we have few buttons powerful is that all the controls with the one you saw we saw earlier in the meetings with lots of buttons n but here you only have few buttons but you retain the mm the same powerful functionalities But in addition with simplicity So that's the best idea the cond that that's our uh an innovation um uh i in this uh design here\n[678.12] A: Mm-hmm\n[678.17] B: Okay now we come to other important features that I did not tell you The first one is the speech recogniser again it's detachable or add-on And then we also have security feature for example this here oop it's very robust it doesn't break and the material what's the material\n[697.08] C: The\n[697.16] B: again\n[697.23] C: titanium and\n[698.03] B: Titanium\n[698.17] A: Titanium\n[698.21] C: so it's\n[698.54] B: material\n[698.75] C: very uh\n[701.15] B: Again uh and the battery life is uh is an is an endurable one again because this is A_A_ batteries you can choose the types of battery you want\n[709.33] D: Yeah that's fine\n[710.10] B: Lithium-ion may be a good one but you can replace it with cheaper one again you pay for what you get and then um y the other p points are robust and misplacement"
+  ]
+}

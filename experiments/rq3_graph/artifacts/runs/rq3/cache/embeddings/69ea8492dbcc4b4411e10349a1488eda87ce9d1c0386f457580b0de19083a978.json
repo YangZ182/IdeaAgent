@@ -1,0 +1,49 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[271.32] C: Hmm",
+    "[272.55] A: Working design What is this Product documents",
+    "[277.29] C: Yeah And I import this until",
+    "[283.70] A: On the desktop Up up",
+    "[295.78] C: One",
+    "[296.18] A: Up",
+    "[296.25] C: more",
+    "[297.79] A: Up Up Yes My Documents Nope",
+    "[307.90] C: What the fuck",
+    "[308.95] A: Gone",
+    "[309.05] C: is this",
+    "[313.28] A: Well you Um Nah Nah nah nah PowerPoint Working design",
+    "[322.12] C: Yeah that's the empty one",
+    "[326.26] A: And",
+    "[328.05] C: I had one",
+    "[328.90] A: Presentation of",
+    "[331.93] C: Uh-huh",
+    "[332.04] A: working design",
+    "[334.64] C: Open it Okay here it is",
+    "[338.37] A: Save as Uh",
+    "[345.09] D: Desktop",
+    "[345.12] A: it's Project",
+    "[348.75] C: Project",
+    "[349.31] D: Yeah",
+    "[350.62] A: Save",
+    "[351.22] C: Okay",
+    "[351.34] D: Okay",
+    "[353.09] A: Very good",
+    "[354.76] D: Well",
+    "[355.00] C: A little later but here it is",
+    "[356.61] A: Okay So"
+  ],
+  "chunks": [
+    "query: [271.32] C: Hmm\n[272.55] A: Working design What is this Product documents\n[277.29] C: Yeah And I import this until\n[283.70] A: On the desktop Up up\n[295.78] C: One\n[296.18] A: Up\n[296.25] C: more\n[297.79] A: Up Up Yes My Documents Nope\n[307.90] C: What the fuck\n[308.95] A: Gone\n[309.05] C: is this\n[313.28] A: Well you Um Nah Nah nah nah PowerPoint Working design\n[322.12] C: Yeah that's the empty one\n[326.26] A: And\n[328.05] C: I had one\n[328.90] A: Presentation of\n[331.93] C: Uh-huh\n[332.04] A: working design\n[334.64] C: Open it Okay here it is\n[338.37] A: Save as Uh\n[345.09] D: Desktop\n[345.12] A: it's Project\n[348.75] C: Project\n[349.31] D: Yeah\n[350.62] A: Save\n[351.22] C: Okay\n[351.34] D: Okay\n[353.09] A: Very good\n[354.76] D: Well\n[355.00] C: A little later but here it is\n[356.61] A: Okay So"
+  ]
+}

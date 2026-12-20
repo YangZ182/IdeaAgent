@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "有限词汇语音识别控制",
+    "在遥控器中集成麦克风，采用类似手机有限词汇的语音识别（如数字、音量、亮度等命令），用于选择频道或调节设置，而不增加大量按钮。",
+    "I- mm . But I think if you to recognise numbers it's a well-studied problem . I if you just recognise uh numbers is a limited you have limited vocabulary",
+    "Oh we can put an limited vocabulary as in the mobile phones . We just have the",
+    "And this can allow to choose the the program , for instance without uh adding uh buttons",
+    "Yeah , s s speech is a important extra feature I think",
+    "I mean , for a lazy guys they could say nine and the nine channel comes . Or they say movie name or I don't go for movie names but only for the numbers on the channel , or volume up , volume down , brightness , contrast .",
+    "Well , we are we we just have to find a mean how to to add a m a a a microphone or uh well yes a microphone into the the remote control , so",
+    "If it's necessary can you can do that . We can integrate small microphone in the remote so it's not really a problem ."
+  ],
+  "chunks": [
+    "passage: 有限词汇语音识别控制\n在遥控器中集成麦克风,采用类似手机有限词汇的语音识别(如数字、音量、亮度等命令),用于选择频道或调节设置,而不增加大量按钮。\nI- mm. But I think if you to recognise numbers it's a well-studied problem. I if you just recognise uh numbers is a limited you have limited vocabulary\nOh we can put an limited vocabulary as in the mobile phones. We just have the\nAnd this can allow to choose the the program, for instance without uh adding uh buttons\nYeah, s s speech is a important extra feature I think\nI mean, for a lazy guys they could say nine and the nine channel comes. Or they say movie name or I don't go for movie names but only for the numbers on the channel, or volume up, volume down, brightness, contrast.\nWell, we are we we just have to find a mean how to to add a m a a a microphone or uh well yes a microphone into the the remote control, so\nIf it's necessary can you can do that. We can integrate small microphone in the remote so it's not really a problem."
+  ]
+}

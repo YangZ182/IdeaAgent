@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2250.41] C: profits because that's really doing well",
+    "[2252.15] A: I want a share in the space rocket Did you see that this k",
+    "[2255.50] C: Yeah",
+    "[2255.52] A: that this company we've made",
+    "[2257.72] D: Yeah",
+    "[2257.74] A: a spaceship",
+    "[2258.64] C: This company has its its fingers in a lot of different pots",
+    "[2261.09] A: Yeah",
+    "[2264.05] D: Mm",
+    "[2266.26] A: Yeah",
+    "[2267.79] C: Yeah we're definitely not in the money making department Well I I did notice looking at I mean they told you that they wanted whatev our product to represent the the R_R_ brand and and to be immediately",
+    "[2294.31] A: Yeah",
+    "[2294.49] C: noticeable I mean if you look like at the coffee maker at the at the corporate web page it's",
+    "[2300.76] D: Mm",
+    "[2300.98] C: not obvious R_R_ Well it is to us because we we worked worked here for years and we use that coffee machine but it's doesn't have the colour scheme of of the of the company anywhere on it obviously it's just sil",
+    "[2315.13] A: Mm",
+    "[2315.38] C: silver and black",
+    "[2318.09] B: That's true",
+    "[2320.10] A: And the spaceship doesn't have the R_",
+    "[2322.64] C: No",
+    "[2322.86] A: have a massive R_ and R_ down the side of it but",
+    "[2325.50] C: Mm",
+    "[2326.01] B: Doesn't",
+    "[2327.72] A: I still want one Okay Um I've just had a sign flashing up saying finish the meeting",
+    "[2338.14] B: Yeah",
+    "[2339.36] C: Okay"
+  ],
+  "chunks": [
+    "query: [2250.41] C: profits because that's really doing well\n[2252.15] A: I want a share in the space rocket Did you see that this k\n[2255.50] C: Yeah\n[2255.52] A: that this company we've made\n[2257.72] D: Yeah\n[2257.74] A: a spaceship\n[2258.64] C: This company has its its fingers in a lot of different pots\n[2261.09] A: Yeah\n[2264.05] D: Mm\n[2266.26] A: Yeah\n[2267.79] C: Yeah we're definitely not in the money making department Well I I did notice looking at I mean they told you that they wanted whatev our product to represent the the R_R_ brand and and to be immediately\n[2294.31] A: Yeah\n[2294.49] C: noticeable I mean if you look like at the coffee maker at the at the corporate web page it's\n[2300.76] D: Mm\n[2300.98] C: not obvious R_R_ Well it is to us because we we worked worked here for years and we use that coffee machine but it's doesn't have the colour scheme of of the of the company anywhere on it obviously it's just sil\n[2315.13] A: Mm\n[2315.38] C: silver and black\n[2318.09] B: That's true\n[2320.10] A: And the spaceship doesn't have the R_\n[2322.64] C: No\n[2322.86] A: have a massive R_ and R_ down the side of it but\n[2325.50] C: Mm\n[2326.01] B: Doesn't\n[2327.72] A: I still want one Okay Um I've just had a sign flashing up saying finish the meeting\n[2338.14] B: Yeah\n[2339.36] C: Okay"
+  ]
+}

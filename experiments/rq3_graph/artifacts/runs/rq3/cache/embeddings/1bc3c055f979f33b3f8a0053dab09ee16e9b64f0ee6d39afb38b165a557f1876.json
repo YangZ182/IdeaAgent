@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "基于菜单的频道分组与名称导航",
+    "不在遥控器上设置数字键盘，而是在 LCD 菜单中提供频道名称、类别分组（如新闻、音乐）等结构，用户通过摇杆浏览和选择频道。",
+    "I don't actually think we need the um the numeric keypad because if you m because one of the menus that we could have available um v via via the L_C_D_ is one where you scroll through channels , so if there's something f and be bear in mind since this isn't meant to work for um",
+    "Seems like a a lot of the components could be off the shelf , so I don't exactly what cost would be incurred . Um I can see your point about the number keypad , but I've I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels . My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to be",
+    "Yeah , actually if you've got a lot of channels , the number keypad can be quite annoying as well , becau it's you know if you're trying to remember what uh , you know , what number's the discovery channel or whatever . It's just irritating . But if you h but but but if you have a me but if you have a menu structure , then you can sub-group them .",
+    "That's a good point . You can incorporate names into the menu .",
+    "Okay . Even news , music . Like they do on uh sky digital kinda . Yeah ."
+  ],
+  "chunks": [
+    "passage: 基于菜单的频道分组与名称导航\n不在遥控器上设置数字键盘,而是在 LCD 菜单中提供频道名称、类别分组(如新闻、音乐)等结构,用户通过摇杆浏览和选择频道。\nI don't actually think we need the um the numeric keypad because if you m because one of the menus that we could have available um v via via the L_C_D_ is one where you scroll through channels, so if there's something f and be bear in mind since this isn't meant to work for um\nSeems like a a lot of the components could be off the shelf, so I don't exactly what cost would be incurred. Um I can see your point about the number keypad, but I've I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels. My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to be\nYeah, actually if you've got a lot of channels, the number keypad can be quite annoying as well, becau it's you know if you're trying to remember what uh, you know, what number's the discovery channel or whatever. It's just irritating. But if you h but but but if you have a me but if you have a menu structure, then you can sub-group them.\nThat's a good point. You can incorporate names into the menu.\nOkay. Even news, music. Like they do on uh sky digital kinda. Yeah."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1534.45] A: So now",
+    "[1536.60] C: And",
+    "[1536.65] A: it's",
+    "[1536.89] C: the joystick away And its buttons",
+    "[1541.63] A: Yeah It is But then it will be just that ones",
+    "[1549.98] C: Yeah",
+    "[1560.57] A: Now it's",
+    "[1579.83] D: still he waited at the",
+    "[1582.05] A: Very good",
+    "[1584.31] D: No",
+    "[1585.82] A: Now uh project eva evaluation Well What do you think of it Uh",
+    "[1600.85] C: About the",
+    "[1602.15] D: Project",
+    "[1602.19] A: About the project",
+    "[1603.64] C: process Went good Uh I think uh the creativity uh was good enough We have a"
+  ],
+  "chunks": [
+    "query: [1534.45] A: So now\n[1536.60] C: And\n[1536.65] A: it's\n[1536.89] C: the joystick away And its buttons\n[1541.63] A: Yeah It is But then it will be just that ones\n[1549.98] C: Yeah\n[1560.57] A: Now it's\n[1579.83] D: still he waited at the\n[1582.05] A: Very good\n[1584.31] D: No\n[1585.82] A: Now uh project eva evaluation Well What do you think of it Uh\n[1600.85] C: About the\n[1602.15] D: Project\n[1602.19] A: About the project\n[1603.64] C: process Went good Uh I think uh the creativity uh was good enough We have a"
+  ]
+}

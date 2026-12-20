@@ -1,0 +1,21 @@
+{
+  "artifacts\\runs\\rq3\\six_team_v3\\labels_joined.csv": "d09827fa4640d21b42be036c370a2f379ce9fc66dd2ffc99e222e6a53fd91ff3",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2008\\a.json": "1a0282e5a47de7422e520f58c910fd63d394ec07183fc343a07c01d8b2b750f9",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2008\\b.json": "d25e3f59ea81766c710d6cbc2864155fb5caa78bb89fe6ca74f027f9021ca1c7",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2008\\c.json": "d2ff3c45a219e9b010e8d03a85608f8f19a3eee3261a913cc7f65efdee873849",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2003\\a.json": "1f1e9febcb999e76983895ae39344278400069157f9990d861953c30d412b5cd",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2003\\b.json": "8aa604698036c7bd7d8a86efa369d6b81d9f233eec951ecb828fe9d8c6ed024d",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2003\\c.json": "642133fd29bc7fdd0ff161e74551c7df6bb3d2f2014354390557edfbdeca9d66",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2014\\a.json": "ff97654bccdc83c5d5088b2c51e9ae5bef432935e31ffba27318c0c22622f5e4",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2014\\b.json": "772c1ffffa740a8c483160ce0071fa4fa3c89b08e9a276f2885fd6445cd5c5c7",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2014\\c.json": "4079a52bf6a622a92b1086d43e7dce01b301f9396760da77d4ff238320b6e466",
+  "artifacts\\runs\\rq3\\graph_snapshots\\TS3010\\a.json": "1225f757cf18b14a805499f86e31d3f64474ea5526ca08f7393fd2a8506ff9dc",
+  "artifacts\\runs\\rq3\\graph_snapshots\\TS3010\\b.json": "8576a4d90b96a96c92845a83d3194ade83f02ae467ce35d308c4db076dc4cd14",
+  "artifacts\\runs\\rq3\\graph_snapshots\\TS3010\\c.json": "6d9a6d4f2318e077cfd77c11239b8021f2da0b421a51c7d615618669f80d1927",
+  "artifacts\\runs\\rq3\\graph_snapshots\\IS1007\\a.json": "dfbac4c0c6f26df73903809107d683eb85918ac7b5401cc4b96d3a1ae019e746",
+  "artifacts\\runs\\rq3\\graph_snapshots\\IS1007\\b.json": "3b307159ecd91b3ca2ef79ebb6f660bd3dd2abd4a81a40564352eb5c9ccc74bb",
+  "artifacts\\runs\\rq3\\graph_snapshots\\IS1007\\c.json": "dd1ef76ad6663edfc7e06f83bd0167ce166745b42a51e995ac4bcf1de347fb44",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2007\\a.json": "aceef55c18b1a1a7ccf6782f72b147f07f78174272ef223c7aa577ea422e3cc7",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2007\\b.json": "3242cec751a9685f1ba49bba15d1b5675ab31c197484d431e745dafa49017df7",
+  "artifacts\\runs\\rq3\\graph_snapshots\\ES2007\\c.json": "988edf193c67a6a2c8fb267aa7c6f8a867b41d0932a06386e4c797288537463d"
+}

@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "屏幕菜单与简化按键的界面方案",
+    "遥控器本身仅保留少量常用功能按键（开关、音量、收藏频道、菜单等），通过电视屏幕上的菜单访问其他高级功能，使用按键进行菜单导航。",
+    "So we're gonna have like a menu button , so that we can access on-screen things then ? Okay , um so we're doing an on-screen menu that we can scroll through .",
+    "On off , uh volume , favourite channels , uh and menu . Yeah , yeah about yeah like yeah , a bit like radio presets . Um",
+    "Yeah , yeah , you can just and you need some kind of , I dunno , sort of up down kind of button , but the volume control could double for that , for example ."
+  ],
+  "chunks": [
+    "passage: 屏幕菜单与简化按键的界面方案\n遥控器本身仅保留少量常用功能按键(开关、音量、收藏频道、菜单等),通过电视屏幕上的菜单访问其他高级功能,使用按键进行菜单导航。\nSo we're gonna have like a menu button, so that we can access on-screen things then? Okay, um so we're doing an on-screen menu that we can scroll through.\nOn off, uh volume, favourite channels, uh and menu. Yeah, yeah about yeah like yeah, a bit like radio presets. Um\nYeah, yeah, you can just and you need some kind of, I dunno, sort of up down kind of button, but the volume control could double for that, for example."
+  ]
+}

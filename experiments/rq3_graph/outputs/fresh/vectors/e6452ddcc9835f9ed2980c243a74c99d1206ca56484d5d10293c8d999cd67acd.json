@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "基于人体工学的双手通用关节结构",
+    "遥控器在握持区上下设置两个关节，使摇杆区和 LCD 端可旋转调整，从而适配左手或右手用户；握持区可包含电池并保持通用。",
+    "Yes , absolutely . Um , basi basically what I basically what the what be having um , I would say , the the whole thing articulated at two points , so that if you if you're handing it from a lef uh left or right handed user you can adjust it so that the um the L_C_ the L_C_D_ and the uh",
+    "Assuming the hand the hand to be in about sort of this position , um hol uh holding the remote , the um the joystick unit should rest over the uh the joint of the f of the uh four finger so that it's directly accessible for the thumb . Um and it would need t there would need to be a it would need to be articulated just below that so that it could be switched around for uh left or right handed users . So .",
+    "Th this part here is the joystick . This would be the actual grip . Probably where you'd want to have the battery as well . That would be probably the bulkiest part . And you then have , at the uh at the bottom , the L_C_D_ , and this would need to be articulated as well . And basically I'd want this to rest here , right at the base of the wrist . So it would fit just nicely in the hand . And again , this part could be",
+    "So so so that it can be adjusted to either left or right handed user . Um",
+    "Looks like we going for a double curved design . Um I don't know what cost implications there are in that . Um , looks like we're pretty much decided on some kind of flexible rubber . Though I'd have to say depending on how flexible it is , we might need to have some kind of inner frame .",
+    "Yeah , I I would say definitely , I mean I mean I mean the the idea of having it sort of articulated i th there would be basically two points of articulation . W um one below and one above the m the uh the main sort of grip .",
+    "I d I don't thi I don't think that it would be a a structural weakness , I mean if you have a firm s sub-structure , you can then incorporate articulation into that . If you then have a sort of outer skin of mm flexible , spongy rubber then you have something that is you know very much you know"
+  ],
+  "chunks": [
+    "passage: 基于人体工学的双手通用关节结构\n遥控器在握持区上下设置两个关节,使摇杆区和 LCD 端可旋转调整,从而适配左手或右手用户;握持区可包含电池并保持通用。\nYes, absolutely. Um, basi basically what I basically what the what be having um, I would say, the the whole thing articulated at two points, so that if you if you're handing it from a lef uh left or right handed user you can adjust it so that the um the L_C_ the L_C_D_ and the uh\nAssuming the hand the hand to be in about sort of this position, um hol uh holding the remote, the um the joystick unit should rest over the uh the joint of the f of the uh four finger so that it's directly accessible for the thumb. Um and it would need t there would need to be a it would need to be articulated just below that so that it could be switched around for uh left or right handed users. So.\nTh this part here is the joystick. This would be the actual grip. Probably where you'd want to have the battery as well. That would be probably the bulkiest part. And you then have, at the uh at the bottom, the L_C_D_, and this would need to be articulated as well. And basically I'd want this to rest here, right at the base of the wrist. So it would fit just nicely in the hand. And again, this part could be\nSo so so that it can be adjusted to either left or right handed user. Um\nLooks like we going for a double curved design. Um I don't know what cost implications there are in that. Um, looks like we're pretty much decided on some kind of flexible rubber. Though I'd have to say depending on how flexible it is, we might need to have some kind of inner frame.\nYeah, I I would say definitely, I mean I mean I mean the the idea of having it sort of articulated i th there would be basically two points of articulation. W um one below and one above the m the uh the main sort of grip.",
+    "passage: I d I don't thi I don't think that it would be a a structural weakness, I mean if you have a firm s sub-structure, you can then incorporate articulation into that. If you then have a sort of outer skin of mm flexible, spongy rubber then you have something that is you know very much you know"
+  ]
+}

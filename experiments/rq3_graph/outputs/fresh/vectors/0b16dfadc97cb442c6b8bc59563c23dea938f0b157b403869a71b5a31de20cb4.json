@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "语音识别在噪声环境的开关或使用限制",
+    "为语音命令设置前置条件（如限定安静家庭环境），或提供可开关语音识别的选项，以应对噪声环境导致识别失败的风险。",
+    "A and in the same lines we would have a one more problem . If we are using the television in the different environments , say in the factories or in the shops where there is a lot of noise and this voice commands if they fail to work , that would bring a bad name bad uh reputation for our company . So I think we should specify some pre-requirements if we want to use a voice commands , say that it should be used in an silent homely environment or s something .",
+    "Or we can switch on or switch off the the special , yeah .",
+    "Yeah that's well I think that's a good uh a good option because it's simple and uh simple to implement also , so .",
+    "Maybe we'll discuss them in next meeting . It's time to close this meeting ."
+  ],
+  "chunks": [
+    "passage: 语音识别在噪声环境的开关或使用限制\n为语音命令设置前置条件(如限定安静家庭环境),或提供可开关语音识别的选项,以应对噪声环境导致识别失败的风险。\nA and in the same lines we would have a one more problem. If we are using the television in the different environments, say in the factories or in the shops where there is a lot of noise and this voice commands if they fail to work, that would bring a bad name bad uh reputation for our company. So I think we should specify some pre-requirements if we want to use a voice commands, say that it should be used in an silent homely environment or s something.\nOr we can switch on or switch off the the special, yeah.\nYeah that's well I think that's a good uh a good option because it's simple and uh simple to implement also, so.\nMaybe we'll discuss them in next meeting. It's time to close this meeting."
+  ]
+}

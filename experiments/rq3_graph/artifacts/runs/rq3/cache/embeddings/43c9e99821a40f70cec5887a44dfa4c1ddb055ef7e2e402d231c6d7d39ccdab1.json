@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.61] A: adaptive so the remote control should be only used for the the television And of course we should have our image in the in the design So let's start with the the industrial designer",
+    "[114.89] C: Yeah alright So",
+    "[117.01] A: Or",
+    "[117.19] C: uh",
+    "[117.25] A: y you can use the whiteboard",
+    "[119.18] C: Well I have",
+    "[119.60] A: if you",
+    "[119.74] C: a",
+    "[119.85] A: want",
+    "[120.23] C: PowerPoint pr presentation stored",
+    "[122.23] A: Here",
+    "[122.53] C: in my in my personal folder so I I I think you can reach it from here",
+    "[130.26] D: Just go to explorer Or open",
+    "[133.09] A: Oh okay",
+    "[136.05] D: Participant",
+    "[136.92] C: Participant",
+    "[137.19] D: two",
+    "[137.54] C: two",
+    "[143.36] A: This one",
+    "[144.22] C: Yeah",
+    "[145.48] D: Open uh",
+    "[150.48] C: Uh open",
+    "[151.30] A: Do you want to open",
+    "[152.47] B: Because it's open you mean",
+    "[155.59] C: Right so um I will talk about the the w",
+    "[158.41] B: F_ five",
+    "[158.61] C: working design and",
+    "[160.12] D: Slide show view slide show",
+    "[162.30] A: Ah",
+    "[163.17] C: And um well I I will present my my first idea on how to build the our new remote control for television So uh can you go one page down please So I think the"
+  ],
+  "chunks": [
+    "query: [90.61] A: adaptive so the remote control should be only used for the the television And of course we should have our image in the in the design So let's start with the the industrial designer\n[114.89] C: Yeah alright So\n[117.01] A: Or\n[117.19] C: uh\n[117.25] A: y you can use the whiteboard\n[119.18] C: Well I have\n[119.60] A: if you\n[119.74] C: a\n[119.85] A: want\n[120.23] C: PowerPoint pr presentation stored\n[122.23] A: Here\n[122.53] C: in my in my personal folder so I I I think you can reach it from here\n[130.26] D: Just go to explorer Or open\n[133.09] A: Oh okay\n[136.05] D: Participant\n[136.92] C: Participant\n[137.19] D: two\n[137.54] C: two\n[143.36] A: This one\n[144.22] C: Yeah\n[145.48] D: Open uh\n[150.48] C: Uh open\n[151.30] A: Do you want to open\n[152.47] B: Because it's open you mean\n[155.59] C: Right so um I will talk about the the w\n[158.41] B: F_ five\n[158.61] C: working design and\n[160.12] D: Slide show view slide show\n[162.30] A: Ah\n[163.17] C: And um well I I will present my my first idea on how to build the our new remote control for television So uh can you go one page down please So I think the"
+  ]
+}

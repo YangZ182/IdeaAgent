@@ -1,0 +1,2824 @@
+{
+  "query_id": "IS1007d_Q07",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "IS1007b-I03",
+        "IS1007c-I03",
+        "IS1007c-I05",
+        "IS1007c-I01",
+        "IS1007c-I04",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "IS1007b-I04",
+        "IS1007b-I01",
+        "IS1007c-I08",
+        "IS1007c-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "IS1007b-I05",
+        "IS1007c-I10",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+        "IS1007b-I02",
+        "IS1007c-I07",
+        "IS1007c-I09",
+        "IS1007c-I06"
+      ],
+      "seeds": [
+        "IS1007b-I03",
+        "IS1007c-I03"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "IS1007b-I03",
+        "IS1007c-I03",
+        "IS1007b-I04",
+        "IS1007c-I08",
+        "IS1007c-I05",
+        "IS1007c-I04",
+        "IS1007b-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "IS1007c-I10",
+        "IS1007c-I01",
+        "IS1007b-I05",
+        "IS1007c-I09",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+        "IS1007c-I06",
+        "IS1007c-I07",
+        "IS1007b-I02",
+        "IS1007c-I02"
+      ],
+      "seeds": [
+        "IS1007b-I03",
+        "IS1007c-I03"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.043746957213180976,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.05013246764141693,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.04467112247260326,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": 0.016551948055538755,
+        "IS1007b-I01": 0.05431383590609161,
+        "IS1007b-I02": 0.00671522675235936,
+        "IS1007b-I03": 0.20070614305867468,
+        "IS1007b-I04": 0.09465866135418913,
+        "IS1007b-I05": 0.026592443405660554,
+        "IS1007c-I01": 0.031633878632430015,
+        "IS1007c-I03": 0.15045640526461285,
+        "IS1007c-I04": 0.06129316089642327,
+        "IS1007c-I05": 0.06814451607298624,
+        "IS1007c-I06": 0.013870028834874438,
+        "IS1007c-I07": 0.010113502606273408,
+        "IS1007c-I08": 0.06999357138402856,
+        "IS1007c-I09": 0.023585812746110005,
+        "IS1007c-I10": 0.03282031770254589
+      },
+      "paths": {
+        "IS1007b-I03": [
+          "IS1007b-I03"
+        ],
+        "IS1007c-I03": [
+          "IS1007c-I03"
+        ],
+        "IS1007b-I04": [
+          "IS1007b-I03",
+          "IS1007b-I04"
+        ],
+        "IS1007c-I08": [
+          "IS1007b-I03",
+          "IS1007c-I08"
+        ],
+        "IS1007c-I05": [
+          "IS1007b-I03",
+          "IS1007c-I05"
+        ],
+        "IS1007c-I04": [
+          "IS1007b-I03",
+          "IS1007c-I04"
+        ],
+        "IS1007b-I01": [
+          "IS1007b-I03",
+          "IS1007b-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "IS1007c-I10": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I10"
+        ],
+        "IS1007c-I01": [
+          "IS1007b-I03",
+          "IS1007c-I01"
+        ],
+        "IS1007b-I05": [
+          "IS1007b-I03",
+          "IS1007b-I05"
+        ],
+        "IS1007c-I09": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I09"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+        ],
+        "IS1007c-I06": [
+          "IS1007b-I03",
+          "IS1007c-I06"
+        ],
+        "IS1007c-I07": [
+          "IS1007b-I03",
+          "IS1007c-I05",
+          "IS1007c-I07"
+        ],
+        "IS1007b-I02": [
+          "IS1007b-I03",
+          "IS1007b-I01",
+          "IS1007b-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "按节目内容分类检索需要遥控器具备可编程软件功能与无线红外通信能力，后者正是双芯片架构拟预留的功能扩展前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构提出后续在可编程芯片上增加按内容浏览等软件功能，其功能方向与具体实现依赖该内容分类检索方案，而非单纯主题相近。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I03将I01的按节目分类检索与少量分类按钮方案具体化为极简导航按钮加电视屏幕菜单的整体交互原型，并补充了XML获取、电视端预处理和语音识别等实现细节。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的按节目内容分类检索方案依赖I03所说的电视节目XML获取、预处理以及少按钮屏幕导航交互设计才能落地验证。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "按内容分类检索节目需要先解决节目数据的获取与分类，而语音接口是在该检索/选择框架上的可选输入方式，前者是后者的前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "语音识别接口可替代或补充少量导航按钮，目标卡提出用电视屏幕菜单减少按钮，二者共同细化简化遥控操作的具体方案。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "目标卡提出将语音识别放在电视端而非遥控器，可直接迁移到源卡讨论的语音选台与节目检索接口中作为实现方式。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.86,
+          "reason": "前者将后者的语音选台接口与削减按钮目标细化为遥控器端有限词汇识别，限定为频道数字与音量亮度等命令，是可落地的方案收敛。",
+          "weight": 0.86,
+          "query_weight": 0.86
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "后者依赖遥控器集成麦克风并识别有限命令的前提，若集成不可行则其方案不成立；该可行性问题正对应前者提出但未决的遥控器过薄难容语音接口之忧。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音识别选台若依赖电视端接入互联网/联网能力，则其待验证的硬件与部署方案以该遥控器预留互联网访问扩展为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "双芯片遥控器架构计划后续在可编程芯片上增加按内容浏览等软件功能，因此该功能讨论以I03提出的屏上频道/内容浏览方式为功能前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.9,
+          "reason": "target将source的屏幕界面+导航键浏览思路细化为约4-5个按键、按内容/节目分类导航并在电视端预处理的具体方案。",
+          "weight": 0.9,
+          "query_weight": 0.9
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "source在按键数量和电视端处理上更具体，target补充了仅保留导航按钮、屏幕菜单选择内容/频道的通用交互框架作为基础。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "在屏幕界面用导航键浏览选台的基础上，进一步用有限词汇语音识别完成频道选择，减少遥控器按键。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "语音识别只负责触发选择，仍需以屏幕界面展示的频道/节目列表作为可浏览和选择的对象。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "为未来联网电视预留互联网访问功能的前提，是当前已采用屏幕界面与导航键的浏览设计，否则无法平滑扩展联网入口。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光功能的实现需要遥控器将画面内容信息通过红外链路发送给灯光系统，而该双芯片无线红外遥控器架构正是其前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "双芯片架构中可由FPGA/软件芯片生成画面内容数据，为自适应灯光功能提供具体实现载体。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光需要在遥控器上提供可选按钮，其按钮布局与操作方式以极简按钮加屏幕导航的遥控交互设计为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "极简按钮设计针对按钮过多和频道输入繁琐问题，而将灯光调节做成遥控器上少数可选按钮之一，正是该减按钮方案的细化应用。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I02",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "该双芯片无线遥控器架构明确依赖电池供电，因此其原型可行性需以充电电池方案为前提。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I02",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "充电座方案为遥控器内嵌电池提供了具体补能方式，细化并支撑该无线遥控器架构的电池使用场景。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "极简按钮方案依赖电视端联网与预处理来支持内容分类导航，而双芯片遥控器架构正是承载该交互的硬件前提。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "双芯片架构中软件功能芯片的界面逻辑可具体采用少量导航按钮加电视屏幕菜单的交互方案。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构中软件功能可编程芯片的选型与扩展空间，需以I05提出的“为未来互联网功能预留简便添加方式”作为设计前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05只提出预留互联网扩展能力的方向，I01进一步给出以独立可编程功能芯片承载软件功能的具体架构，是对前者实现路径的细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03 的极简按钮+屏幕导航方案在直接选择特定频道时仍可能需多步，I04 的有限词汇语音识别作为补充输入方式细化其极简控制目标。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I04 语音识别减少按钮的可行性以 I03 的极简按钮与屏幕导航为交互前提，需配合屏幕菜单分类避免大量频道数字选择。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I03的极简遥控器方案依赖电视具备联网与屏幕菜单能力，I05正是为其预留联网功能提供前提与可扩展设计。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03给出了联网电视下四到五个按钮加屏幕分类导航的具体交互方案，可作为I05“预留简便添加互联网功能”这一设想的细化实例。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I09",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者主张不再按频道逐个查找而改为选择节目；后者用16频道快照矩阵仍让用户在频道空间中挑选，构成选台交互思路上的具体分歧。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "节目分类检索方案提出用语音识别作为免遥控器的节目选择入口，而该入口在噪声环境是否可用直接取决于对方卡提出的语音识别使用限制，因此其可行性以该限制为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡指出噪声环境会使语音命令失败并损害公司声誉，这对用语音识别替代频道逐个查找的节目检索方案构成适用条件上的具体反对，要求在开放噪声环境限制或关闭该方案。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "该卡在语音选台基础上具体补充了数字前缀和用户自建频道词汇表两种方案，用于减少误触发并提升频道名称识别，属于对原方案的细化。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "语音识别选台接口在实际部署前，需要以噪声环境下的使用限制或开关选项作为前提来规避识别失败风险。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "前者提出用屏幕界面和导航键浏览频道，后者进一步给出4×4缩略图矩阵的具体选台交互，是对屏幕浏览方案的细化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "双芯片遥控器明确要求电池供电，而动能采集方案以替代电池为目标，两者在供能方式上存在直接冲突，召回可用来质疑或权衡供电选型。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "语音命令操作需在遥控器架构中加入有限词汇语音识别，因此依赖双芯片架构提供的可编程芯片与软件功能扩展基础。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "双芯片架构中可编程芯片上的软件功能可具体扩展为语音命令操作，后者细化了前者的功能范围。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "可编程功能芯片的软件功能规划（如内容浏览）与遥控器发出蜂鸣找回的语音/按钮功能同属该架构上待叠加的软件功能层，后者是前者功能范畴的具体细化。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能遥控器方案仍依赖低按钮数、简单按钮的界面设计以降低功耗并验证可行性。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.4,
+          "reason": "若极简遥控器减少按钮和输入操作，可结合动能采集替代电池供电的设计。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.6,
+          "reason": "极简遥控器可通过语音命令替代频道数字输入，减少按钮数量，从而将语音识别方案迁移到按钮精简设计中。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音命令方案需决定是否保留少量导航按钮和屏幕菜单，其数字前缀与频道选择设计以极简按钮/屏幕导航方案为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者同属遥控器易用性设计，前者提出极简按钮方案，后者针对按钮丢失风险补充发声找回机制，是对遥控器可用性问题的具体细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "发声找回机制针对的是遥控器易丢失这一具体问题；而极简按钮方案减少物理按钮后仍需保证遥控器可定位，后者的设计假设以前者所讨论的丢失场景为参考前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "两卡都提出减少遥控器按键并用电视屏幕菜单导航，IS1007c-I05把方案细化为五键（上下左右加确认）及完整图形化界面。",
+          "weight": 0.85,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "该卡关于五键加完整电视界面足以完成功能的主张，需要IS1007b-I03中按节目分类导航、避免百个频道逐一选择的前提来化解其频道跳转质疑。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I06",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "辅助按钮方案细化了极简按钮交互：在保留少量按钮的同时，用电视屏幕上的说明帮助用户理解操作。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮依赖极简按钮与电视屏幕导航设计，因为该帮助内容是为简化后的遥控器操作提供说明。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03仅保留少量按钮并通过电视屏幕菜单按节目/内容分类导航，I08进一步提出语音选台的数字前缀与用户自建频道词汇方案，具体细化了I03中避免冗长频道数字输入、按节目而非频道选择的设计目标。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I08的语音选台方案（加前缀或自建频道词汇）需要以I03提出的电视屏幕菜单按节目/内容分类导航作为前提，以确定可语音命名的频道或节目集合及前端交互基础。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "IS1007c-I03细化了IS1007b-I04的有限词汇语音控制方案，补充了命令词汇表定义、数字通道前缀防误触发及用户自建词汇等具体实现问题。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "IS1007b-I04给出更基础的有限词汇语音遥控器设想，并明确识别数字是成熟问题，是IS1007c-I03具体方案的前提性一般化描述。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "找回遥控器的语音命令方案依赖遥控器具备语音识别能力，而IS1007b-I04正是该语音识别集成方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "IS1007b-I04的遥控器麦克风与有限词汇识别可复用于IS1007c-I04的“find”语音命令，使遥控器识别关键词后蜂鸣。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "有限词汇语音识别作为遥控器输入方式，需与少量按键导航界面（IS1007c-I05）配合判断何时用语音、何时用按键，因此其可用性验证以该导航方案为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "IS1007c-I05的五键界面导航方案可把数字选台、音量等操作交给IS1007b-I04的有限词汇语音命令，从而细化“少量按键导航”的输入分工。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I04",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "用户自建频道名称词汇方案指出直接数字命令易被电视语音误触，并认为大词汇量难以实现，这构成对I04有限词汇数字命令方案适用性的具体质疑。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I08",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04依赖有限词汇语音识别实现数字选台，而I08讨论的误触发与数字前缀/自建词汇问题正是该选台方案需要先解决的前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "有限词汇语音遥控器的可用性取决于噪声环境下识别失败的风险是否可通过使用限制或开关来处理，因此其落地以目标卡提出的前置条件/开关方案为前提。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.68,
+          "reason": "目标卡提出的噪声环境使用限制和开关选项，具体细化了源卡中语音遥控器在非安静环境下如何规避识别失败风险。",
+          "weight": 0.68,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01因采用简单橡胶按键和低成本芯片而成立；若I03语音命令取代部分按键，则I01的按键与芯片方案前提受影响，需先确认语音方案的采纳范围。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "I03提出语音识别可减少大按键需求并可用语音寻回遥控器，直接挑战I01以简单物理按键作为界面基础的设计假设。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "动能采集遥控器需验证用户手臂移动是否足以供电且不换电池；I04的固定充电座补电与发声找回方案可作为其需电与丢失场景的配套前提参考。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I01",
+          "relation": "dependency",
+          "base_weight": 0.3,
+          "reason": "I04的充电座按钮发声机制依赖遥控器持续有电待机，而I01讨论的动能/电池供电可行性是其能否稳定响应蜂鸣的前提条件。",
+          "weight": 0.3,
+          "query_weight": 0.3
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I03提出带限词表中可加入用户自建词汇/命令，I04具体展示了用“find”等语音命令触发蜂鸣来找回遥控器的实现，是该语音命令思路在找回场景的具体化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04的语音命令找回机制以遥控器具备有限词表语音识别为前提，直接依赖I03讨论的语音命令识别能力。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03提出的语音命令需用户通过导航选择和触发具体操作，I05的电视屏幕图形界面与少量按键导航正是其交互前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05在少量按键导航基础上补充语音识别作为简化交互的可行方案，细化了用户操作方式。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "I08将I03中语音遥控器的数字通道前缀与用户自建词汇方案展开为更具体的防误触发选台方案。",
+          "weight": 0.85,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I08讨论的语音选台防误触发方案以I03提出的遥控器有限词汇语音识别及命令词汇表设定为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "遥控器发声找回依赖遥控器具备语音识别或按充电座按钮触发蜂鸣的硬件能力，而I05提出的五键简化遥控器方案会限制语音交互与按键配置，因此I04的待验证可行性以I05对遥控器形态的取舍为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I05主张遥控器只保留少量导航按键并把完整界面放到电视屏幕，与I04依赖遥控器上的语音命令或充电座按钮找回形成遥控器功能定位上的直接冲突。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮在电视屏幕显示说明的功能，需要以I05所述电视屏幕具备完整图形化菜单界面及少量按键导航为前提才能实现。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I07",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "儿童模式依赖电视屏幕图形界面与少量按键来选择儿童类别或输入代码，因此讨论界面方案时儿童锁方案可被召回。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I10",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I10具体化了I05中“voice recognition helps”的语音识别方案，补充了噪声环境下设置前置条件或开关语音识别的使用约束。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I10讨论是否保留或限制语音识别，而I05提出的五键导航可作为语音识别不可用或关闭时的替代输入方案，是该开关决策的可用性前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "语音通道选择方案（数字前缀或自建词汇）可与屏幕缩略图选台共同作为改进频道切换误触发和效率的不同交互路径，二者互相补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I09",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "缩略图选台提供可视化备选，可弥补语音数字命令在误触发场景下的不足；反之语音前缀/自建词汇也为缩略图之外的快速选台方案提供补充。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "IS1007b-I03",
+        "IS1007c-I03",
+        "IS1007b-I04",
+        "IS1007c-I08",
+        "IS1007c-I05",
+        "IS1007c-I04",
+        "IS1007b-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "IS1007c-I10",
+        "IS1007c-I01",
+        "IS1007b-I05",
+        "IS1007c-I09",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+        "IS1007c-I06",
+        "IS1007c-I07",
+        "IS1007b-I02",
+        "IS1007c-I02"
+      ],
+      "seeds": [
+        "IS1007b-I03",
+        "IS1007c-I03"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.043746957213180976,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.05013246764141693,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.04467112247260326,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": 0.016551948055538755,
+        "IS1007b-I01": 0.05431383590609161,
+        "IS1007b-I02": 0.00671522675235936,
+        "IS1007b-I03": 0.20070614305867468,
+        "IS1007b-I04": 0.09465866135418913,
+        "IS1007b-I05": 0.026592443405660554,
+        "IS1007c-I01": 0.031633878632430015,
+        "IS1007c-I03": 0.15045640526461285,
+        "IS1007c-I04": 0.06129316089642327,
+        "IS1007c-I05": 0.06814451607298624,
+        "IS1007c-I06": 0.013870028834874438,
+        "IS1007c-I07": 0.010113502606273408,
+        "IS1007c-I08": 0.06999357138402856,
+        "IS1007c-I09": 0.023585812746110005,
+        "IS1007c-I10": 0.03282031770254589
+      },
+      "paths": {
+        "IS1007b-I03": [
+          "IS1007b-I03"
+        ],
+        "IS1007c-I03": [
+          "IS1007c-I03"
+        ],
+        "IS1007b-I04": [
+          "IS1007b-I03",
+          "IS1007b-I04"
+        ],
+        "IS1007c-I08": [
+          "IS1007b-I03",
+          "IS1007c-I08"
+        ],
+        "IS1007c-I05": [
+          "IS1007b-I03",
+          "IS1007c-I05"
+        ],
+        "IS1007c-I04": [
+          "IS1007b-I03",
+          "IS1007c-I04"
+        ],
+        "IS1007b-I01": [
+          "IS1007b-I03",
+          "IS1007b-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "IS1007c-I10": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I10"
+        ],
+        "IS1007c-I01": [
+          "IS1007b-I03",
+          "IS1007c-I01"
+        ],
+        "IS1007b-I05": [
+          "IS1007b-I03",
+          "IS1007b-I05"
+        ],
+        "IS1007c-I09": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I09"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+        ],
+        "IS1007c-I06": [
+          "IS1007b-I03",
+          "IS1007c-I06"
+        ],
+        "IS1007c-I07": [
+          "IS1007b-I03",
+          "IS1007c-I05",
+          "IS1007c-I07"
+        ],
+        "IS1007b-I02": [
+          "IS1007b-I03",
+          "IS1007b-I01",
+          "IS1007b-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "按节目内容分类检索需要遥控器具备可编程软件功能与无线红外通信能力，后者正是双芯片架构拟预留的功能扩展前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构提出后续在可编程芯片上增加按内容浏览等软件功能，其功能方向与具体实现依赖该内容分类检索方案，而非单纯主题相近。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I03将I01的按节目分类检索与少量分类按钮方案具体化为极简导航按钮加电视屏幕菜单的整体交互原型，并补充了XML获取、电视端预处理和语音识别等实现细节。",
+          "weight": 0.8,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的按节目内容分类检索方案依赖I03所说的电视节目XML获取、预处理以及少按钮屏幕导航交互设计才能落地验证。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "按内容分类检索节目需要先解决节目数据的获取与分类，而语音接口是在该检索/选择框架上的可选输入方式，前者是后者的前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "语音识别接口可替代或补充少量导航按钮，目标卡提出用电视屏幕菜单减少按钮，二者共同细化简化遥控操作的具体方案。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "目标卡提出将语音识别放在电视端而非遥控器，可直接迁移到源卡讨论的语音选台与节目检索接口中作为实现方式。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.86,
+          "reason": "前者将后者的语音选台接口与削减按钮目标细化为遥控器端有限词汇识别，限定为频道数字与音量亮度等命令，是可落地的方案收敛。",
+          "weight": 0.86,
+          "query_weight": 0.86
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "后者依赖遥控器集成麦克风并识别有限命令的前提，若集成不可行则其方案不成立；该可行性问题正对应前者提出但未决的遥控器过薄难容语音接口之忧。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音识别选台若依赖电视端接入互联网/联网能力，则其待验证的硬件与部署方案以该遥控器预留互联网访问扩展为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "双芯片遥控器架构计划后续在可编程芯片上增加按内容浏览等软件功能，因此该功能讨论以I03提出的屏上频道/内容浏览方式为功能前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.9,
+          "reason": "target将source的屏幕界面+导航键浏览思路细化为约4-5个按键、按内容/节目分类导航并在电视端预处理的具体方案。",
+          "weight": 0.9,
+          "query_weight": 0.9
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "source在按键数量和电视端处理上更具体，target补充了仅保留导航按钮、屏幕菜单选择内容/频道的通用交互框架作为基础。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "在屏幕界面用导航键浏览选台的基础上，进一步用有限词汇语音识别完成频道选择，减少遥控器按键。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "语音识别只负责触发选择，仍需以屏幕界面展示的频道/节目列表作为可浏览和选择的对象。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "为未来联网电视预留互联网访问功能的前提，是当前已采用屏幕界面与导航键的浏览设计，否则无法平滑扩展联网入口。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光功能的实现需要遥控器将画面内容信息通过红外链路发送给灯光系统，而该双芯片无线红外遥控器架构正是其前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "双芯片架构中可由FPGA/软件芯片生成画面内容数据，为自适应灯光功能提供具体实现载体。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光需要在遥控器上提供可选按钮，其按钮布局与操作方式以极简按钮加屏幕导航的遥控交互设计为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "极简按钮设计针对按钮过多和频道输入繁琐问题，而将灯光调节做成遥控器上少数可选按钮之一，正是该减按钮方案的细化应用。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I02",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "该双芯片无线遥控器架构明确依赖电池供电，因此其原型可行性需以充电电池方案为前提。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I02",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "充电座方案为遥控器内嵌电池提供了具体补能方式，细化并支撑该无线遥控器架构的电池使用场景。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "极简按钮方案依赖电视端联网与预处理来支持内容分类导航，而双芯片遥控器架构正是承载该交互的硬件前提。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "双芯片架构中软件功能芯片的界面逻辑可具体采用少量导航按钮加电视屏幕菜单的交互方案。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构中软件功能可编程芯片的选型与扩展空间，需以I05提出的“为未来互联网功能预留简便添加方式”作为设计前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05只提出预留互联网扩展能力的方向，I01进一步给出以独立可编程功能芯片承载软件功能的具体架构，是对前者实现路径的细化。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03 的极简按钮+屏幕导航方案在直接选择特定频道时仍可能需多步，I04 的有限词汇语音识别作为补充输入方式细化其极简控制目标。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I04 语音识别减少按钮的可行性以 I03 的极简按钮与屏幕导航为交互前提，需配合屏幕菜单分类避免大量频道数字选择。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I03的极简遥控器方案依赖电视具备联网与屏幕菜单能力，I05正是为其预留联网功能提供前提与可扩展设计。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03给出了联网电视下四到五个按钮加屏幕分类导航的具体交互方案，可作为I05“预留简便添加互联网功能”这一设想的细化实例。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I09",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者主张不再按频道逐个查找而改为选择节目；后者用16频道快照矩阵仍让用户在频道空间中挑选，构成选台交互思路上的具体分歧。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "节目分类检索方案提出用语音识别作为免遥控器的节目选择入口，而该入口在噪声环境是否可用直接取决于对方卡提出的语音识别使用限制，因此其可行性以该限制为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡指出噪声环境会使语音命令失败并损害公司声誉，这对用语音识别替代频道逐个查找的节目检索方案构成适用条件上的具体反对，要求在开放噪声环境限制或关闭该方案。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "该卡在语音选台基础上具体补充了数字前缀和用户自建频道词汇表两种方案，用于减少误触发并提升频道名称识别，属于对原方案的细化。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "语音识别选台接口在实际部署前，需要以噪声环境下的使用限制或开关选项作为前提来规避识别失败风险。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "前者提出用屏幕界面和导航键浏览频道，后者进一步给出4×4缩略图矩阵的具体选台交互，是对屏幕浏览方案的细化。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "双芯片遥控器明确要求电池供电，而动能采集方案以替代电池为目标，两者在供能方式上存在直接冲突，召回可用来质疑或权衡供电选型。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "语音命令操作需在遥控器架构中加入有限词汇语音识别，因此依赖双芯片架构提供的可编程芯片与软件功能扩展基础。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "双芯片架构中可编程芯片上的软件功能可具体扩展为语音命令操作，后者细化了前者的功能范围。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "可编程功能芯片的软件功能规划（如内容浏览）与遥控器发出蜂鸣找回的语音/按钮功能同属该架构上待叠加的软件功能层，后者是前者功能范畴的具体细化。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能遥控器方案仍依赖低按钮数、简单按钮的界面设计以降低功耗并验证可行性。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.4,
+          "reason": "若极简遥控器减少按钮和输入操作，可结合动能采集替代电池供电的设计。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.6,
+          "reason": "极简遥控器可通过语音命令替代频道数字输入，减少按钮数量，从而将语音识别方案迁移到按钮精简设计中。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音命令方案需决定是否保留少量导航按钮和屏幕菜单，其数字前缀与频道选择设计以极简按钮/屏幕导航方案为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者同属遥控器易用性设计，前者提出极简按钮方案，后者针对按钮丢失风险补充发声找回机制，是对遥控器可用性问题的具体细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "发声找回机制针对的是遥控器易丢失这一具体问题；而极简按钮方案减少物理按钮后仍需保证遥控器可定位，后者的设计假设以前者所讨论的丢失场景为参考前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "两卡都提出减少遥控器按键并用电视屏幕菜单导航，IS1007c-I05把方案细化为五键（上下左右加确认）及完整图形化界面。",
+          "weight": 0.85,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "该卡关于五键加完整电视界面足以完成功能的主张，需要IS1007b-I03中按节目分类导航、避免百个频道逐一选择的前提来化解其频道跳转质疑。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I06",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "辅助按钮方案细化了极简按钮交互：在保留少量按钮的同时，用电视屏幕上的说明帮助用户理解操作。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮依赖极简按钮与电视屏幕导航设计，因为该帮助内容是为简化后的遥控器操作提供说明。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03仅保留少量按钮并通过电视屏幕菜单按节目/内容分类导航，I08进一步提出语音选台的数字前缀与用户自建频道词汇方案，具体细化了I03中避免冗长频道数字输入、按节目而非频道选择的设计目标。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I08的语音选台方案（加前缀或自建频道词汇）需要以I03提出的电视屏幕菜单按节目/内容分类导航作为前提，以确定可语音命名的频道或节目集合及前端交互基础。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "IS1007c-I03细化了IS1007b-I04的有限词汇语音控制方案，补充了命令词汇表定义、数字通道前缀防误触发及用户自建词汇等具体实现问题。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "IS1007b-I04给出更基础的有限词汇语音遥控器设想，并明确识别数字是成熟问题，是IS1007c-I03具体方案的前提性一般化描述。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "找回遥控器的语音命令方案依赖遥控器具备语音识别能力，而IS1007b-I04正是该语音识别集成方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "IS1007b-I04的遥控器麦克风与有限词汇识别可复用于IS1007c-I04的“find”语音命令，使遥控器识别关键词后蜂鸣。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "有限词汇语音识别作为遥控器输入方式，需与少量按键导航界面（IS1007c-I05）配合判断何时用语音、何时用按键，因此其可用性验证以该导航方案为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "IS1007c-I05的五键界面导航方案可把数字选台、音量等操作交给IS1007b-I04的有限词汇语音命令，从而细化“少量按键导航”的输入分工。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I04",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "用户自建频道名称词汇方案指出直接数字命令易被电视语音误触，并认为大词汇量难以实现，这构成对I04有限词汇数字命令方案适用性的具体质疑。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I08",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04依赖有限词汇语音识别实现数字选台，而I08讨论的误触发与数字前缀/自建词汇问题正是该选台方案需要先解决的前提。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "有限词汇语音遥控器的可用性取决于噪声环境下识别失败的风险是否可通过使用限制或开关来处理，因此其落地以目标卡提出的前置条件/开关方案为前提。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.68,
+          "reason": "目标卡提出的噪声环境使用限制和开关选项，具体细化了源卡中语音遥控器在非安静环境下如何规避识别失败风险。",
+          "weight": 0.68,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01因采用简单橡胶按键和低成本芯片而成立；若I03语音命令取代部分按键，则I01的按键与芯片方案前提受影响，需先确认语音方案的采纳范围。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "I03提出语音识别可减少大按键需求并可用语音寻回遥控器，直接挑战I01以简单物理按键作为界面基础的设计假设。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "动能采集遥控器需验证用户手臂移动是否足以供电且不换电池；I04的固定充电座补电与发声找回方案可作为其需电与丢失场景的配套前提参考。",
+          "weight": 0.35,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I01",
+          "relation": "dependency",
+          "base_weight": 0.3,
+          "reason": "I04的充电座按钮发声机制依赖遥控器持续有电待机，而I01讨论的动能/电池供电可行性是其能否稳定响应蜂鸣的前提条件。",
+          "weight": 0.3,
+          "query_weight": 0.3
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I03提出带限词表中可加入用户自建词汇/命令，I04具体展示了用“find”等语音命令触发蜂鸣来找回遥控器的实现，是该语音命令思路在找回场景的具体化。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04的语音命令找回机制以遥控器具备有限词表语音识别为前提，直接依赖I03讨论的语音命令识别能力。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03提出的语音命令需用户通过导航选择和触发具体操作，I05的电视屏幕图形界面与少量按键导航正是其交互前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05在少量按键导航基础上补充语音识别作为简化交互的可行方案，细化了用户操作方式。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "I08将I03中语音遥控器的数字通道前缀与用户自建词汇方案展开为更具体的防误触发选台方案。",
+          "weight": 0.85,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I08讨论的语音选台防误触发方案以I03提出的遥控器有限词汇语音识别及命令词汇表设定为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "遥控器发声找回依赖遥控器具备语音识别或按充电座按钮触发蜂鸣的硬件能力，而I05提出的五键简化遥控器方案会限制语音交互与按键配置，因此I04的待验证可行性以I05对遥控器形态的取舍为前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I05主张遥控器只保留少量导航按键并把完整界面放到电视屏幕，与I04依赖遥控器上的语音命令或充电座按钮找回形成遥控器功能定位上的直接冲突。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮在电视屏幕显示说明的功能，需要以I05所述电视屏幕具备完整图形化菜单界面及少量按键导航为前提才能实现。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I07",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "儿童模式依赖电视屏幕图形界面与少量按键来选择儿童类别或输入代码，因此讨论界面方案时儿童锁方案可被召回。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I10",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I10具体化了I05中“voice recognition helps”的语音识别方案，补充了噪声环境下设置前置条件或开关语音识别的使用约束。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I10讨论是否保留或限制语音识别，而I05提出的五键导航可作为语音识别不可用或关闭时的替代输入方案，是该开关决策的可用性前提。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "语音通道选择方案（数字前缀或自建词汇）可与屏幕缩略图选台共同作为改进频道切换误触发和效率的不同交互路径，二者互相补充。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I09",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "缩略图选台提供可视化备选，可弥补语音数字命令在误触发场景下的不足；反之语音前缀/自建词汇也为缩略图之外的快速选台方案提供补充。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "IS1007b-I03",
+        "IS1007c-I03",
+        "IS1007b-I04",
+        "IS1007c-I08",
+        "IS1007c-I05",
+        "IS1007c-I04",
+        "IS1007b-I01",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+        "IS1007c-I10",
+        "IS1007c-I01",
+        "IS1007b-I05",
+        "IS1007c-I09",
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+        "IS1007c-I06",
+        "IS1007c-I07",
+        "IS1007b-I02",
+        "IS1007c-I02"
+      ],
+      "seeds": [
+        "IS1007b-I03",
+        "IS1007c-I03"
+      ],
+      "scores": {
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.04521112787746359,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.05079688491476323,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.04718268856301602,
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": 0.01629478772162056,
+        "IS1007b-I01": 0.05378597715326005,
+        "IS1007b-I02": 0.006649967988172944,
+        "IS1007b-I03": 0.20170873419991542,
+        "IS1007b-I04": 0.09388535032812799,
+        "IS1007b-I05": 0.02618202267142426,
+        "IS1007c-I01": 0.03131740520635197,
+        "IS1007c-I03": 0.1496595456717837,
+        "IS1007c-I04": 0.060703836091486635,
+        "IS1007c-I05": 0.06740168595290773,
+        "IS1007c-I06": 0.013622880129250534,
+        "IS1007c-I07": 0.010003256612774649,
+        "IS1007c-I08": 0.06949018336116063,
+        "IS1007c-I09": 0.023546926367193247,
+        "IS1007c-I10": 0.03255673918932676
+      },
+      "paths": {
+        "IS1007b-I03": [
+          "IS1007b-I03"
+        ],
+        "IS1007c-I03": [
+          "IS1007c-I03"
+        ],
+        "IS1007b-I04": [
+          "IS1007b-I03",
+          "IS1007b-I04"
+        ],
+        "IS1007c-I08": [
+          "IS1007b-I03",
+          "IS1007c-I08"
+        ],
+        "IS1007c-I05": [
+          "IS1007b-I03",
+          "IS1007c-I05"
+        ],
+        "IS1007c-I04": [
+          "IS1007b-I03",
+          "IS1007c-I04"
+        ],
+        "IS1007b-I01": [
+          "IS1007b-I03",
+          "IS1007b-I01"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I02"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I03"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01"
+        ],
+        "IS1007c-I10": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I10"
+        ],
+        "IS1007c-I01": [
+          "IS1007b-I03",
+          "IS1007c-I01"
+        ],
+        "IS1007b-I05": [
+          "IS1007b-I03",
+          "IS1007b-I05"
+        ],
+        "IS1007c-I09": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "IS1007c-I09"
+        ],
+        "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": [
+          "IS1007b-I03",
+          "6952030c-a0cf-4e68-a869-715bcc8685d3-I04"
+        ],
+        "IS1007c-I06": [
+          "IS1007b-I03",
+          "IS1007c-I06"
+        ],
+        "IS1007c-I07": [
+          "IS1007b-I03",
+          "IS1007c-I05",
+          "IS1007c-I07"
+        ],
+        "IS1007b-I02": [
+          "IS1007b-I03",
+          "IS1007b-I01",
+          "IS1007b-I02"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "I01的按类别浏览节目列表可以结合I02的语音识别接口，让用户通过语音表达节目类型或检索请求，减少遥控器按钮。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I02中语音请求“列出当晚节目”等具体检索能力需要依赖I01提出的节目单数据获取、分类和排序机制来实现。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.8,
+          "reason": "I03提出的屏幕界面与导航键交互是I01按节目类型分类后少量按钮选择节目这一方案得以简化频道浏览的前提：若屏幕不能展示分类列表，分类按钮方案无法实施。",
+          "weight": 0.8,
+          "reinforcement_count": 0,
+          "query_weight": 0.8
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I03提出用屏幕界面和导航键减按钮浏览频道，I02以语音检索替代按键操作，两者在减少遥控器按钮和简化选台这一目标上形成具体细化补充。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I02提出语音选台与节目检索，I03的屏幕界面加导航键是另一条减按钮的浏览路径，可作为语音方案的互补实现细化。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "按节目内容分类检索需要遥控器具备可编程软件功能与无线红外通信能力，后者正是双芯片架构拟预留的功能扩展前提。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构提出后续在可编程芯片上增加按内容浏览等软件功能，其功能方向与具体实现依赖该内容分类检索方案，而非单纯主题相近。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "refinement",
+          "base_weight": 0.8,
+          "reason": "I03将I01的按节目分类检索与少量分类按钮方案具体化为极简导航按钮加电视屏幕菜单的整体交互原型，并补充了XML获取、电视端预处理和语音识别等实现细节。",
+          "weight": 0.9,
+          "reinforcement_count": 1,
+          "query_weight": 0.9
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I01的按节目内容分类检索方案依赖I03所说的电视节目XML获取、预处理以及少按钮屏幕导航交互设计才能落地验证。",
+          "weight": 0.7999999999999999,
+          "reinforcement_count": 1,
+          "query_weight": 0.7999999999999999
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "按内容分类检索节目需要先解决节目数据的获取与分类，而语音接口是在该检索/选择框架上的可选输入方式，前者是后者的前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "语音识别接口可替代或补充少量导航按钮，目标卡提出用电视屏幕菜单减少按钮，二者共同细化简化遥控操作的具体方案。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "method_transfer",
+          "base_weight": 0.65,
+          "reason": "目标卡提出将语音识别放在电视端而非遥控器，可直接迁移到源卡讨论的语音选台与节目检索接口中作为实现方式。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.86,
+          "reason": "前者将后者的语音选台接口与削减按钮目标细化为遥控器端有限词汇识别，限定为频道数字与音量亮度等命令，是可落地的方案收敛。",
+          "weight": 0.86,
+          "reinforcement_count": 0,
+          "query_weight": 0.86
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "后者依赖遥控器集成麦克风并识别有限命令的前提，若集成不可行则其方案不成立；该可行性问题正对应前者提出但未决的遥控器过薄难容语音接口之忧。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音识别选台若依赖电视端接入互联网/联网能力，则其待验证的硬件与部署方案以该遥控器预留互联网访问扩展为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "双芯片遥控器架构计划后续在可编程芯片上增加按内容浏览等软件功能，因此该功能讨论以I03提出的屏上频道/内容浏览方式为功能前提。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.9,
+          "reason": "target将source的屏幕界面+导航键浏览思路细化为约4-5个按键、按内容/节目分类导航并在电视端预处理的具体方案。",
+          "weight": 1.0,
+          "reinforcement_count": 1,
+          "query_weight": 1.0
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "source在按键数量和电视端处理上更具体，target补充了仅保留导航按钮、屏幕菜单选择内容/频道的通用交互框架作为基础。",
+          "weight": 0.85,
+          "reinforcement_count": 1,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "在屏幕界面用导航键浏览选台的基础上，进一步用有限词汇语音识别完成频道选择，减少遥控器按键。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "语音识别只负责触发选择，仍需以屏幕界面展示的频道/节目列表作为可浏览和选择的对象。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "为未来联网电视预留互联网访问功能的前提，是当前已采用屏幕界面与导航键的浏览设计，否则无法平滑扩展联网入口。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光功能的实现需要遥控器将画面内容信息通过红外链路发送给灯光系统，而该双芯片无线红外遥控器架构正是其前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "双芯片架构中可由FPGA/软件芯片生成画面内容数据，为自适应灯光功能提供具体实现载体。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "自适应灯光需要在遥控器上提供可选按钮，其按钮布局与操作方式以极简按钮加屏幕导航的遥控交互设计为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "极简按钮设计针对按钮过多和频道输入繁琐问题，而将灯光调节做成遥控器上少数可选按钮之一，正是该减按钮方案的细化应用。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I02",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "该双芯片无线遥控器架构明确依赖电池供电，因此其原型可行性需以充电电池方案为前提。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I02",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "充电座方案为遥控器内嵌电池提供了具体补能方式，细化并支撑该无线遥控器架构的电池使用场景。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.62,
+          "reason": "极简按钮方案依赖电视端联网与预处理来支持内容分类导航，而双芯片遥控器架构正是承载该交互的硬件前提。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "双芯片架构中软件功能芯片的界面逻辑可具体采用少量导航按钮加电视屏幕菜单的交互方案。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "双芯片架构中软件功能可编程芯片的选型与扩展空间，需以I05提出的“为未来互联网功能预留简便添加方式”作为设计前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I01",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05只提出预留互联网扩展能力的方向，I01进一步给出以独立可编程功能芯片承载软件功能的具体架构，是对前者实现路径的细化。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I03 的极简按钮+屏幕导航方案在直接选择特定频道时仍可能需多步，I04 的有限词汇语音识别作为补充输入方式细化其极简控制目标。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I04 语音识别减少按钮的可行性以 I03 的极简按钮与屏幕导航为交互前提，需配合屏幕菜单分类避免大量频道数字选择。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.75,
+          "reason": "I03的极简遥控器方案依赖电视具备联网与屏幕菜单能力，I05正是为其预留联网功能提供前提与可扩展设计。",
+          "weight": 0.75,
+          "reinforcement_count": 0,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "IS1007b-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I03给出了联网电视下四到五个按钮加屏幕分类导航的具体交互方案，可作为I05“预留简便添加互联网功能”这一设想的细化实例。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I09",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者主张不再按频道逐个查找而改为选择节目；后者用16频道快照矩阵仍让用户在频道空间中挑选，构成选台交互思路上的具体分歧。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "节目分类检索方案提出用语音识别作为免遥控器的节目选择入口，而该入口在噪声环境是否可用直接取决于对方卡提出的语音识别使用限制，因此其可行性以该限制为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "该卡指出噪声环境会使语音命令失败并损害公司声誉，这对用语音识别替代频道逐个查找的节目检索方案构成适用条件上的具体反对，要求在开放噪声环境限制或关闭该方案。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "relation": "refinement",
+          "base_weight": 0.65,
+          "reason": "该卡在语音选台基础上具体补充了数字前缀和用户自建频道词汇表两种方案，用于减少误触发并提升频道名称识别，属于对原方案的细化。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I02",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "语音识别选台接口在实际部署前，需要以噪声环境下的使用限制或开关选项作为前提来规避识别失败风险。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "6952030c-a0cf-4e68-a869-715bcc8685d3-I03",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "前者提出用屏幕界面和导航键浏览频道，后者进一步给出4×4缩略图矩阵的具体选台交互，是对屏幕浏览方案的细化。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "双芯片遥控器明确要求电池供电，而动能采集方案以替代电池为目标，两者在供能方式上存在直接冲突，召回可用来质疑或权衡供电选型。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I01",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "语音命令操作需在遥控器架构中加入有限词汇语音识别，因此依赖双芯片架构提供的可编程芯片与软件功能扩展基础。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "双芯片架构中可编程芯片上的软件功能可具体扩展为语音命令操作，后者细化了前者的功能范围。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "可编程功能芯片的软件功能规划（如内容浏览）与遥控器发出蜂鸣找回的语音/按钮功能同属该架构上待叠加的软件功能层，后者是前者功能范畴的具体细化。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "动能遥控器方案仍依赖低按钮数、简单按钮的界面设计以降低功耗并验证可行性。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.4,
+          "reason": "若极简遥控器减少按钮和输入操作，可结合动能采集替代电池供电的设计。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.6,
+          "reason": "极简遥控器可通过语音命令替代频道数字输入，减少按钮数量，从而将语音识别方案迁移到按钮精简设计中。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "语音命令方案需决定是否保留少量导航按钮和屏幕菜单，其数字前缀与频道选择设计以极简按钮/屏幕导航方案为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "两者同属遥控器易用性设计，前者提出极简按钮方案，后者针对按钮丢失风险补充发声找回机制，是对遥控器可用性问题的具体细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "发声找回机制针对的是遥控器易丢失这一具体问题；而极简按钮方案减少物理按钮后仍需保证遥控器可定位，后者的设计假设以前者所讨论的丢失场景为参考前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "两卡都提出减少遥控器按键并用电视屏幕菜单导航，IS1007c-I05把方案细化为五键（上下左右加确认）及完整图形化界面。",
+          "weight": 0.85,
+          "reinforcement_count": 0,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "该卡关于五键加完整电视界面足以完成功能的主张，需要IS1007b-I03中按节目分类导航、避免百个频道逐一选择的前提来化解其频道跳转质疑。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I06",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "辅助按钮方案细化了极简按钮交互：在保留少量按钮的同时，用电视屏幕上的说明帮助用户理解操作。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮依赖极简按钮与电视屏幕导航设计，因为该帮助内容是为简化后的遥控器操作提供说明。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007b-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "I03仅保留少量按钮并通过电视屏幕菜单按节目/内容分类导航，I08进一步提出语音选台的数字前缀与用户自建频道词汇方案，具体细化了I03中避免冗长频道数字输入、按节目而非频道选择的设计目标。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "I08的语音选台方案（加前缀或自建频道词汇）需要以I03提出的电视屏幕菜单按节目/内容分类导航作为前提，以确定可语音命名的频道或节目集合及前端交互基础。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "IS1007c-I03细化了IS1007b-I04的有限词汇语音控制方案，补充了命令词汇表定义、数字通道前缀防误触发及用户自建词汇等具体实现问题。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "IS1007b-I04给出更基础的有限词汇语音遥控器设想，并明确识别数字是成熟问题，是IS1007c-I03具体方案的前提性一般化描述。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007b-I04",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "找回遥控器的语音命令方案依赖遥控器具备语音识别能力，而IS1007b-I04正是该语音识别集成方案。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I04",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "IS1007b-I04的遥控器麦克风与有限词汇识别可复用于IS1007c-I04的“find”语音命令，使遥控器识别关键词后蜂鸣。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "有限词汇语音识别作为遥控器输入方式，需与少量按键导航界面（IS1007c-I05）配合判断何时用语音、何时用按键，因此其可用性验证以该导航方案为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "IS1007c-I05的五键界面导航方案可把数字选台、音量等操作交给IS1007b-I04的有限词汇语音命令，从而细化“少量按键导航”的输入分工。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007b-I04",
+          "relation": "objection",
+          "base_weight": 0.7,
+          "reason": "用户自建频道名称词汇方案指出直接数字命令易被电视语音误触，并认为大词汇量难以实现，这构成对I04有限词汇数字命令方案适用性的具体质疑。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I08",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04依赖有限词汇语音识别实现数字选台，而I08讨论的误触发与数字前缀/自建词汇问题正是该选台方案需要先解决的前提。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007b-I04",
+          "target_id": "IS1007c-I10",
+          "relation": "dependency",
+          "base_weight": 0.72,
+          "reason": "有限词汇语音遥控器的可用性取决于噪声环境下识别失败的风险是否可通过使用限制或开关来处理，因此其落地以目标卡提出的前置条件/开关方案为前提。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.68,
+          "reason": "目标卡提出的噪声环境使用限制和开关选项，具体细化了源卡中语音遥控器在非安静环境下如何规避识别失败风险。",
+          "weight": 0.68,
+          "reinforcement_count": 0,
+          "query_weight": 0.68
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "I01因采用简单橡胶按键和低成本芯片而成立；若I03语音命令取代部分按键，则I01的按键与芯片方案前提受影响，需先确认语音方案的采纳范围。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I01",
+          "relation": "objection",
+          "base_weight": 0.4,
+          "reason": "I03提出语音识别可减少大按键需求并可用语音寻回遥控器，直接挑战I01以简单物理按键作为界面基础的设计假设。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I01",
+          "target_id": "IS1007c-I04",
+          "relation": "dependency",
+          "base_weight": 0.35,
+          "reason": "动能采集遥控器需验证用户手臂移动是否足以供电且不换电池；I04的固定充电座补电与发声找回方案可作为其需电与丢失场景的配套前提参考。",
+          "weight": 0.35,
+          "reinforcement_count": 0,
+          "query_weight": 0.35
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I01",
+          "relation": "dependency",
+          "base_weight": 0.3,
+          "reason": "I04的充电座按钮发声机制依赖遥控器持续有电待机，而I01讨论的动能/电池供电可行性是其能否稳定响应蜂鸣的前提条件。",
+          "weight": 0.3,
+          "reinforcement_count": 0,
+          "query_weight": 0.3
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I04",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "I03提出带限词表中可加入用户自建词汇/命令，I04具体展示了用“find”等语音命令触发蜂鸣来找回遥控器的实现，是该语音命令思路在找回场景的具体化。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "I04的语音命令找回机制以遥控器具备有限词表语音识别为前提，直接依赖I03讨论的语音命令识别能力。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03提出的语音命令需用户通过导航选择和触发具体操作，I05的电视屏幕图形界面与少量按键导航正是其交互前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I03",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "I05在少量按键导航基础上补充语音识别作为简化交互的可行方案，细化了用户操作方式。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I03",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.85,
+          "reason": "I08将I03中语音遥控器的数字通道前缀与用户自建词汇方案展开为更具体的防误触发选台方案。",
+          "weight": 0.85,
+          "reinforcement_count": 0,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I03",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "I08讨论的语音选台防误触发方案以I03提出的遥控器有限词汇语音识别及命令词汇表设定为前提。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "IS1007c-I04",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "遥控器发声找回依赖遥控器具备语音识别或按充电座按钮触发蜂鸣的硬件能力，而I05提出的五键简化遥控器方案会限制语音交互与按键配置，因此I04的待验证可行性以I05对遥控器形态的取舍为前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I04",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "I05主张遥控器只保留少量导航按键并把完整界面放到电视屏幕，与I04依赖遥控器上的语音命令或充电座按钮找回形成遥控器功能定位上的直接冲突。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I06",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "帮助按钮在电视屏幕显示说明的功能，需要以I05所述电视屏幕具备完整图形化菜单界面及少量按键导航为前提才能实现。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I07",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "儿童模式依赖电视屏幕图形界面与少量按键来选择儿童类别或输入代码，因此讨论界面方案时儿童锁方案可被召回。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I05",
+          "target_id": "IS1007c-I10",
+          "relation": "refinement",
+          "base_weight": 0.4,
+          "reason": "I10具体化了I05中“voice recognition helps”的语音识别方案，补充了噪声环境下设置前置条件或开关语音识别的使用约束。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "IS1007c-I10",
+          "target_id": "IS1007c-I05",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "I10讨论是否保留或限制语音识别，而I05提出的五键导航可作为语音识别不可用或关闭时的替代输入方案，是该开关决策的可用性前提。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "IS1007c-I08",
+          "target_id": "IS1007c-I09",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "语音通道选择方案（数字前缀或自建词汇）可与屏幕缩略图选台共同作为改进频道切换误触发和效率的不同交互路径，二者互相补充。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "IS1007c-I09",
+          "target_id": "IS1007c-I08",
+          "relation": "refinement",
+          "base_weight": 0.5,
+          "reason": "缩略图选台提供可视化备选，可弥补语音数字命令在误触发场景下的不足；反之语音前缀/自建词汇也为缩略图之外的快速选台方案提供补充。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I01": 0.8397301435470581,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I02": 0.825753927230835,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I03": 0.8233324885368347,
+    "6952030c-a0cf-4e68-a869-715bcc8685d3-I04": 0.8166857957839966,
+    "IS1007b-I01": 0.8365824818611145,
+    "IS1007b-I02": 0.8039963245391846,
+    "IS1007b-I03": 0.8545979261398315,
+    "IS1007b-I04": 0.8382862210273743,
+    "IS1007b-I05": 0.8224447965621948,
+    "IS1007c-I01": 0.8447008728981018,
+    "IS1007c-I02": 0.8275899291038513,
+    "IS1007c-I03": 0.8483279943466187,
+    "IS1007c-I04": 0.8425806760787964,
+    "IS1007c-I05": 0.8448134660720825,
+    "IS1007c-I06": 0.7974587082862854,
+    "IS1007c-I07": 0.8025081157684326,
+    "IS1007c-I08": 0.8362003564834595,
+    "IS1007c-I09": 0.8011587858200073,
+    "IS1007c-I10": 0.8190769553184509
+  },
+  "intent": "neutral",
+  "graph_hash": "dd1ef76ad6663edfc7e06f83bd0167ce166745b42a51e995ac4bcf1de347fb44",
+  "labels_hash": "85eeeaea91bcbe1e5ee3aa0c8c5a784936213677e8ebb7e13c5b018a6a7de22c",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

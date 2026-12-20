@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.54] A: Okay And the buttons",
+    "[94.58] B: Uh well uh",
+    "[96.10] C: Big",
+    "[97.37] B: Big buttons And everything is blue except the power button And the mute Of uh yeah and the mute and the the other button Yeah Channel higher channel button",
+    "[110.39] D: Yeah",
+    "[111.93] A: And the joystick is for the volume and the channels",
+    "[115.85] B: Uh yes",
+    "[116.14] C: Yes",
+    "[116.67] B: Yes that's uh Very obvious",
+    "[120.05] C: Up is channel up Down is channel down To the right is volume up To the left is volume down",
+    "[125.82] B: Yeah",
+    "[126.93] A: Okay so if joystick and L_C_D_ What's the R_R_ d",
+    "[135.71] C: The R_R_",
+    "[136.14] B: R_R_'s the l the the the the company uh",
+    "[138.61] A: Okay",
+    "[139.16] B: logo",
+    "[140.15] A: Very good So",
+    "[142.18] D: That's",
+    "[142.31] A: we",
+    "[142.37] D: on the",
+    "[142.56] A: have",
+    "[142.98] D: rub rubber part",
+    "[145.19] B: Uh yes Yes That's about here",
+    "[148.37] A: So what they say on the side is put fashion there Yes It's good",
+    "[156.05] B: Oh",
+    "[156.93] A: So",
+    "[157.30] D: Yeah",
+    "[158.91] A: that's it That's prototype Now the finance We don't know if it's th",
+    "[168.18] D: Alright",
+    "[168.24] A: it if it's okay So I'm",
+    "[172.06] D: Do we",
+    "[172.15] A: gonna look",
+    "[172.63] D: Do",
+    "[172.68] A: We",
+    "[172.70] D: we change",
+    "[172.91] A: have",
+    "[173.20] D: the",
+    "[174.23] A: Sorry",
+    "[174.70] D: Do we change the the order Or are we going to uh",
+    "[178.65] A: Finance is",
+    "[179.63] D: ev"
+  ],
+  "chunks": [
+    "query: [90.54] A: Okay And the buttons\n[94.58] B: Uh well uh\n[96.10] C: Big\n[97.37] B: Big buttons And everything is blue except the power button And the mute Of uh yeah and the mute and the the other button Yeah Channel higher channel button\n[110.39] D: Yeah\n[111.93] A: And the joystick is for the volume and the channels\n[115.85] B: Uh yes\n[116.14] C: Yes\n[116.67] B: Yes that's uh Very obvious\n[120.05] C: Up is channel up Down is channel down To the right is volume up To the left is volume down\n[125.82] B: Yeah\n[126.93] A: Okay so if joystick and L_C_D_ What's the R_R_ d\n[135.71] C: The R_R_\n[136.14] B: R_R_'s the l the the the the company uh\n[138.61] A: Okay\n[139.16] B: logo\n[140.15] A: Very good So\n[142.18] D: That's\n[142.31] A: we\n[142.37] D: on the\n[142.56] A: have\n[142.98] D: rub rubber part\n[145.19] B: Uh yes Yes That's about here\n[148.37] A: So what they say on the side is put fashion there Yes It's good\n[156.05] B: Oh\n[156.93] A: So\n[157.30] D: Yeah\n[158.91] A: that's it That's prototype Now the finance We don't know if it's th\n[168.18] D: Alright\n[168.24] A: it if it's okay So I'm\n[172.06] D: Do we\n[172.15] A: gonna look\n[172.63] D: Do\n[172.68] A: We\n[172.70] D: we change\n[172.91] A: have\n[173.20] D: the\n[174.23] A: Sorry\n[174.70] D: Do we change the the order Or are we going to uh\n[178.65] A: Finance is",
+    "query: [179.63] D: ev"
+  ]
+}

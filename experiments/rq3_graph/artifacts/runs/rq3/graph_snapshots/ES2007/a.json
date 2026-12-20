@@ -1,0 +1,744 @@
+{
+  "cards": [
+    {
+      "card_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+      "series_id": "ES2007",
+      "meeting_id": "ES2007a",
+      "title": "翻盖/折叠式遥控器：外侧基本按键、翻开后显示完整按键",
+      "description": "提出类似翻盖手机的遥控器：合上时外侧只保留基本按键，翻开后露出全部按键；可与侧边滑出独立控制面（电视、DVD等）的嵌套滑出式结构结合，使用时滑出对应面、收纳时合成一个紧凑遥控器。",
+      "evidence": [
+        {
+          "chunk_index": 163,
+          "content": "Don't we have one that comes out?",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 795.631,
+          "end_timestamp": 798.473,
+          "duration_seconds": 2.8419999999999845,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "fda9f9f0-3e51-44ad-9eaa-666142ea52d2",
+                "created_topic": {
+                  "id": "fda9f9f0-3e51-44ad-9eaa-666142ea52d2",
+                  "name": "翻盖式",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "updated_at": "2026-12-15T08:03:05.550647+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "eb395431-161b-4d28-8487-3d8f2e33d201",
+                  "type": "text",
+                  "title": "翻盖式",
+                  "content": "结论 · 翻盖折叠遥控器与滑出分层遥控器均有较早专利和空调遥控器商业实例，本构想不属于明显空白而是改进型概念。\n路线影响 · 降低“全新形态”卖点预期，研究重点应转向低成本实现与用户可感知收益。\n仍缺 · 现有先例多面向空调或多设备键盘遥控器，纯电视遥控器场景下的简化与防误触价值未被检验。\n验证 · 梳理可直接借鉴的铰链、滑轨与锁止设计，并标注需规避的专利细节。\n[82fbfbdd-67ef-44e2-aaed-a30df4b62ea5]",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "thread": {
+                    "thread_id": "eb395431-161b-4d28-8487-3d8f2e33d201",
+                    "topic_id": "fda9f9f0-3e51-44ad-9eaa-666142ea52d2",
+                    "insight_ids": [
+                      "eb395431-161b-4d28-8487-3d8f2e33d201"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "82fbfbdd-67ef-44e2-aaed-a30df4b62ea5",
+                      "source_url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200903058645945500#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 166,
+          "content": "And then you have one for your DVD and you sort of slide it out.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 807.974,
+          "end_timestamp": 811.337,
+          "duration_seconds": 3.3629999999999427,
+          "events": []
+        },
+        {
+          "chunk_index": 168,
+          "content": "So it slides.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 813.779,
+          "end_timestamp": 814.52,
+          "duration_seconds": 0.7409999999999854,
+          "events": []
+        },
+        {
+          "chunk_index": 171,
+          "content": "So it's not, you're actually just putting three or four different remotes together, but making them thinner.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 818.463,
+          "end_timestamp": 823.227,
+          "duration_seconds": 4.76400000000001,
+          "events": []
+        },
+        {
+          "chunk_index": 175,
+          "content": "OK. Have one very complicated one on one side with all the DVD and VCR access and stuff.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 830.576,
+          "end_timestamp": 838.96,
+          "duration_seconds": 8.384000000000015,
+          "events": []
+        },
+        {
+          "chunk_index": 181,
+          "content": "Or something like a flip telephone, something like that maybe.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 872.084,
+          "end_timestamp": 875.568,
+          "duration_seconds": 3.4840000000000373,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "a6ee8b12-dbe3-4bc3-8e9b-9d5f482097a1",
+                "created_topic": {
+                  "id": "a6ee8b12-dbe3-4bc3-8e9b-9d5f482097a1",
+                  "name": "翻盖式",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "updated_at": "2026-12-15T08:03:05.550647+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "5edcc572-b03d-42bb-b28a-c9491dcda917",
+                  "type": "text",
+                  "title": "翻盖式",
+                  "content": "结论 · 专利文献主张分层或滑出控制面可减少单面按键数并防误触，用户研究亦显示约20键以内更简单、低光盲操作与触觉区分重要，但非翻盖或滑出的受控效果证据。\n路线影响 · 构成两条路线的核心价值假设，但收益量级尚无法判断。\n仍缺 · 缺少翻盖或滑出与简单锁定或直板方案在同任务下的对照实验。\n验证 · 设计误触率、盲操作正确率与按键寻址时间的对照测试并量化差异。\n[91882d4f-1435-4098-8968-1cbc3c58c939] [0c49678f-77b0-4b29-ba50-f6287ec52dd7]",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "thread": {
+                    "thread_id": "5edcc572-b03d-42bb-b28a-c9491dcda917",
+                    "topic_id": "a6ee8b12-dbe3-4bc3-8e9b-9d5f482097a1",
+                    "insight_ids": [
+                      "5edcc572-b03d-42bb-b28a-c9491dcda917"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "91882d4f-1435-4098-8968-1cbc3c58c939",
+                      "source_url": "https://www.g-mark.org/zh-CN/gallery/winners/33768?companies=4a7bf894-17fd-447f-bb1f-3349dc1c37da#1"
+                    },
+                    {
+                      "document_id": "0c49678f-77b0-4b29-ba50-f6287ec52dd7",
+                      "source_url": "https://www.aerohome.com.cn/hangjiahao/43103.html#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 183,
+          "content": "Flip it open and you've got all the buttons or you flip it closed and you've just got their basic buttons on the outside maybe.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 878.183,
+          "end_timestamp": 885.208,
+          "duration_seconds": 7.024999999999977,
+          "events": []
+        },
+        {
+          "chunk_index": 217,
+          "content": "Having little nested remotes and saying.",
+          "speaker": "SPEAKER_04",
+          "start_timestamp": 1031.075,
+          "end_timestamp": 1032.696,
+          "duration_seconds": 1.6209999999998672,
+          "events": []
+        },
+        {
+          "chunk_index": 221,
+          "content": "I think a flip-up thing because you always have this problem of like if it's on this what I did anyway like we had five or six remotes and they'd be lying on the couch and you'd come and sit down and the television switched on or something so maybe something that like",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 1038.882,
+          "end_timestamp": 1054.257,
+          "duration_seconds": 15.375,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "8fcb784a-098a-45d4-836f-ed31654f5895",
+                "created_topic": {
+                  "id": "8fcb784a-098a-45d4-836f-ed31654f5895",
+                  "name": "翻盖式",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "updated_at": "2026-12-15T08:03:05.550647+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "3729d676-f506-4f67-99ee-af731f5fe664",
+                  "type": "text",
+                  "title": "翻盖式",
+                  "content": "结论 · 专利与公开讨论均把盖板作为防误按和儿童防护手段，但既有滑盖方案被指体积增大、需先滑动、操作不顺，未见统一失效模式结论。\n路线影响 · 决定“盖子防误按”应作为核心价值还是仅作辅助设计。\n仍缺 · 缺少电视遥控器场景下盖板、滑轨磨损、松脱与误触率的直接用户数据。\n验证 · 以锁定按钮或无盖方案为对照，开展小样本误触与开合耐久测试。\n[4ea144f1-9592-4ef9-a059-ead3473c9fee]",
+                  "created_at": "2026-12-15T08:03:05.550647+00:00",
+                  "thread": {
+                    "thread_id": "3729d676-f506-4f67-99ee-af731f5fe664",
+                    "topic_id": "8fcb784a-098a-45d4-836f-ed31654f5895",
+                    "insight_ids": [
+                      "3729d676-f506-4f67-99ee-af731f5fe664"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4ea144f1-9592-4ef9-a059-ead3473c9fee",
+                      "source_url": "https://patentimages.storage.googleapis.com/e4/33/4a/a1044a56ac1993/US5471254.pdf#2"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "303e340463ec5e47fb7c43b47078576e2b39b14dd5f1e77b1ba58c6e70d56cd8",
+      "idea_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+      "idea": "翻盖/折叠式遥控器：外侧基本按键、翻开后显示完整按键\n提出类似翻盖手机的遥控器：合上时外侧只保留基本按键，翻开后露出全部按键；可与侧边滑出独立控制面（电视、DVD等）的嵌套滑出式结构结合，使用时滑出对应面、收纳时合成一个紧凑遥控器。\nDon't we have one that comes out?\nAnd then you have one for your DVD and you sort of slide it out.\nSo it slides.\nSo it's not, you're actually just putting three or four different remotes together, but making them thinner.\nOK. Have one very complicated one on one side with all the DVD and VCR access and stuff.\nOr something like a flip telephone, something like that maybe.\nFlip it open and you've got all the buttons or you flip it closed and you've just got their basic buttons on the outside maybe.\nHaving little nested remotes and saying.\nI think a flip-up thing because you always have this problem of like if it's on this what I did anyway like we had five or six remotes and they'd be lying on the couch and you'd come and sit down and the television switched on or something so maybe something that like"
+    },
+    {
+      "card_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+      "series_id": "ES2007",
+      "meeting_id": "ES2007a",
+      "title": "面向特定人群的易用设计：大按键、触感按键",
+      "description": "提出一个差异化方向：面向视力不佳或残障用户，使用大尺寸按钮和带有触感的按键（touchy buttons），以形成产品小众市场定位。",
+      "evidence": [
+        {
+          "chunk_index": 206,
+          "content": "What will make it interesting for people to buy though?",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 975.539,
+          "end_timestamp": 978.802,
+          "duration_seconds": 3.2630000000000337,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "ba152831-a1a5-4c7a-846a-874708f50077",
+                "created_topic": {
+                  "id": "ba152831-a1a5-4c7a-846a-874708f50077",
+                  "name": "大按键触感按键",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "updated_at": "2026-12-15T08:03:53.883047+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "6bed60bd-a9c3-400c-82df-2996f0113166",
+                  "type": "text",
+                  "title": "大按键触感按键",
+                  "content": "结论 · 成熟大按键遥控产品已存在且有低价批发供应，触感按键更常见于专利与设计研究而非低价零售品。\n路线影响 · 大按键本身不再是空白卖点，差异化需依赖触感与低价的组合。\n仍缺 · 缺少低价带触感按键产品的公开先例与用户评价。\n验证 · 检索并实地测试现有大按键遥控，明确触感未被满足的具体操作环节。\n[c28bdfeb-c43f-4194-ba26-aa7aa38ae662]",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "thread": {
+                    "thread_id": "6bed60bd-a9c3-400c-82df-2996f0113166",
+                    "topic_id": "ba152831-a1a5-4c7a-846a-874708f50077",
+                    "insight_ids": [
+                      "6bed60bd-a9c3-400c-82df-2996f0113166"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "c28bdfeb-c43f-4194-ba26-aa7aa38ae662",
+                      "source_url": "https://patents.google.com/patent/US20240427447A1/en#2"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "633ffc02-a4c9-4daf-8ff0-bb81af8ccff1",
+                "created_topic": {
+                  "id": "633ffc02-a4c9-4daf-8ff0-bb81af8ccff1",
+                  "name": "大按键触感按键",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "updated_at": "2026-12-15T08:03:53.883047+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "dd88fc6f-bba3-4f47-9215-07d482f6ab0f",
+                  "type": "text",
+                  "title": "大按键触感按键",
+                  "content": "结论 · 触感凸点被视作新颖但可能不合常规家电外观，老年用户偏好简洁但现代感外观易引发不安，外观接受度与易用性存在张力。\n路线影响 · 购买意愿可能受温和、熟悉的外观驱动，过度酷炫会削弱目标人群接受度。\n仍缺 · 外观吸引力与易用性的相对购买驱动权重无量化证据。\n验证 · 用外观与触感组合原型做购买意愿配对测试，分解风格与功能贡献。\n[03e6a7b3-1903-46c9-8361-87e33e2b1291] [ecbd7dd7-ca8c-43ed-a8fd-cea62b22e59a] [b7fc29d2-8a6d-48eb-9ab5-ded9aa1a9e49]",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "thread": {
+                    "thread_id": "dd88fc6f-bba3-4f47-9215-07d482f6ab0f",
+                    "topic_id": "633ffc02-a4c9-4daf-8ff0-bb81af8ccff1",
+                    "insight_ids": [
+                      "dd88fc6f-bba3-4f47-9215-07d482f6ab0f"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "03e6a7b3-1903-46c9-8361-87e33e2b1291",
+                      "source_url": "http://link.springer.com/content/pdf/10.1007/978-3-642-21663-3_18#1"
+                    },
+                    {
+                      "document_id": "ecbd7dd7-ca8c-43ed-a8fd-cea62b22e59a",
+                      "source_url": "https://dl.designresearchsociety.org/cgi/viewcontent.cgi?article=1726&context=iasdr&_x_output_type_b6db407c4_=embedded_pdf#2"
+                    },
+                    {
+                      "document_id": "b7fc29d2-8a6d-48eb-9ab5-ded9aa1a9e49",
+                      "source_url": "https://saberaberto.uneb.br/server/api/core/bitstreams/4ba630d9-dfa6-4455-97a1-5754b9b4806d/content#4"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 207,
+          "content": "Well maybe even something that's for disabled people or people that I don't see very well or big buttons for touchy buttons for... To find a niche for our remote, like market it to a certain kind of people.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 979.163,
+          "end_timestamp": 994.917,
+          "duration_seconds": 15.754000000000019,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "7a959372-c044-4d8a-9930-e0b6fa84a2c3",
+                "created_topic": {
+                  "id": "7a959372-c044-4d8a-9930-e0b6fa84a2c3",
+                  "name": "大按键触感按键",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "updated_at": "2026-12-15T08:03:53.883047+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "186d8b79-f836-44e5-9e17-b8e54449e591",
+                  "type": "text",
+                  "title": "大按键触感按键",
+                  "content": "结论 · 欧洲无障碍法案与Ruwido用户研究显示触觉反馈加极简界面在盲操作下提升可用性，但样本小且含视力正常者。\n路线影响 · 机制成立但效果边界与目标人群划分尚不清晰，不能直接外推到纯视力不佳用户。\n仍缺 · 缺少针对视力不佳与残障人群的大按键尺寸阈值与触感形式对照数据。\n验证 · 以目标用户做小样本盲操作与日常操作任务测试，量化正确率、时间与求助次数。\n[b46080ee-bcfe-4ade-8ff1-4f2c699188e7] [16d1c53a-aa9a-47d2-a579-1cd0bbf36f7e]",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "thread": {
+                    "thread_id": "186d8b79-f836-44e5-9e17-b8e54449e591",
+                    "topic_id": "7a959372-c044-4d8a-9930-e0b6fa84a2c3",
+                    "insight_ids": [
+                      "186d8b79-f836-44e5-9e17-b8e54449e591"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "b46080ee-bcfe-4ade-8ff1-4f2c699188e7",
+                      "source_url": "https://hal.science/hal-05527541v1/file/Impact_of_European_Accessibility.pdf#1"
+                    },
+                    {
+                      "document_id": "16d1c53a-aa9a-47d2-a579-1cd0bbf36f7e",
+                      "source_url": "https://naric.com/rehab-srch-results-rec?document=O18564.pdf#5"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f6f12929-8a7a-481e-a173-c6be41c1557f",
+                "created_topic": {
+                  "id": "f6f12929-8a7a-481e-a173-c6be41c1557f",
+                  "name": "大按键触感按键",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "updated_at": "2026-12-15T08:03:53.883047+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "69fbb842-9569-4658-9ab6-41016fd86c90",
+                  "type": "text",
+                  "title": "大按键触感按键",
+                  "content": "结论 · 老年与视力不佳用户的主要困难是小按键、间距窄、标注难读、功能过多与界面复杂，多点触控和简化界面被提及但非因果验证。\n路线影响 · 大按键与触感可覆盖识别、按压准确性，但功能简化与界面复杂度问题不解决则收益有限。\n仍缺 · 触感按键对标注难读与功能过多的改善程度未被独立测量。\n验证 · 在原型中同时控制按键数量与布局，分解大按键、触感与简化的各自贡献。\n[a5faf607-4325-4799-92f5-f23db5a5e004] [24776ba4-b60a-4a0c-839f-ff6dcece09e7] [f18b9da6-87db-46fa-b519-778e7dd6775b]",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "thread": {
+                    "thread_id": "69fbb842-9569-4658-9ab6-41016fd86c90",
+                    "topic_id": "f6f12929-8a7a-481e-a173-c6be41c1557f",
+                    "insight_ids": [
+                      "69fbb842-9569-4658-9ab6-41016fd86c90"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "a5faf607-4325-4799-92f5-f23db5a5e004",
+                      "source_url": "https://www.ttbz.org.cn/upload/file/20210524/6375746119645294064398189.pdf#1"
+                    },
+                    {
+                      "document_id": "24776ba4-b60a-4a0c-839f-ff6dcece09e7",
+                      "source_url": "https://www.ofcom.org.uk/internet-based-services/technology/identifying-challenges-and-solutions-for-improving-inclusivity-and-usability-in-the-consumption-of-internet-delivered-television#1"
+                    },
+                    {
+                      "document_id": "f18b9da6-87db-46fa-b519-778e7dd6775b",
+                      "source_url": "https://rd.springer.com/chapter/10.1007/978-3-030-81996-5_9#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "7ce567e5-5f0c-49c2-9ba3-5deedcb67824",
+                "created_topic": {
+                  "id": "7ce567e5-5f0c-49c2-9ba3-5deedcb67824",
+                  "name": "大按键触感按键",
+                  "description": "",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "updated_at": "2026-12-15T08:03:53.883047+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "36392cf6-3df0-4857-bd24-458e90c319c1",
+                  "type": "text",
+                  "title": "大按键触感按键",
+                  "content": "结论 · 低价大按键遥控用户反馈显示易于上手、提升独立性，但也报告缺少数码键或菜单键、兼容性不足与部分功能无法操作。\n路线影响 · 简化布局会牺牲部分功能，失败经验集中在兼容性与功能缺失，需在定义中取舍。\n仍缺 · 缺少针对目标人群优先级的功能裁剪依据。\n验证 · 通过访谈确定必须保留的最低功能集，再据此制定原型规格。\n[b9afcf3a-cc9f-4bca-a906-37344d9e46ee]",
+                  "created_at": "2026-12-15T08:03:53.883047+00:00",
+                  "thread": {
+                    "thread_id": "36392cf6-3df0-4857-bd24-458e90c319c1",
+                    "topic_id": "7ce567e5-5f0c-49c2-9ba3-5deedcb67824",
+                    "insight_ids": [
+                      "36392cf6-3df0-4857-bd24-458e90c319c1"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "b9afcf3a-cc9f-4bca-a906-37344d9e46ee",
+                      "source_url": "https://www.amazon.co.jp/-/en/product-reviews/B015DVZH3U/ref=zg_mg_g_615963011_d_sccl_14_cr/357-8470276-6372253#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "303e340463ec5e47fb7c43b47078576e2b39b14dd5f1e77b1ba58c6e70d56cd8",
+      "idea_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+      "idea": "面向特定人群的易用设计：大按键、触感按键\n提出一个差异化方向：面向视力不佳或残障用户，使用大尺寸按钮和带有触感的按键（touchy buttons），以形成产品小众市场定位。\nWhat will make it interesting for people to buy though?\nWell maybe even something that's for disabled people or people that I don't see very well or big buttons for touchy buttons for... To find a niche for our remote, like market it to a certain kind of people."
+    },
+    {
+      "card_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+      "series_id": "ES2007",
+      "meeting_id": "ES2007a",
+      "title": "带锁功能的遥控器，防止误按与儿童误换台",
+      "description": "参考手机锁键盘的方式，为遥控器增加锁定功能使其在不需要时不可用；也可用盖子/翻盖闭合来实现，用于避免坐在沙发上误触发电视，并限制儿童切换到不允许的频道。",
+      "evidence": [
+        {
+          "chunk_index": 222,
+          "content": "It does have a lid or closes so you don't accidentally press a button or recall a button or something.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 1055.883,
+          "end_timestamp": 1061.788,
+          "duration_seconds": 5.904999999999973,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "580f99bd-98af-4946-a379-691d1940ae7f",
+                "created_topic": {
+                  "id": "580f99bd-98af-4946-a379-691d1940ae7f",
+                  "name": "物理遮盖/翻盖",
+                  "description": "",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "updated_at": "2026-12-15T08:04:23.523245+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "a5a92038-1047-444e-b843-83bd423f955c",
+                  "type": "text",
+                  "title": "物理遮盖/翻盖",
+                  "content": "结论 · 多件专利已公开遥控器按键盖板、旋转盖、滑盖及儿童安全锁，物理遮盖与锁定机制本身不具新颖性。\n路线影响 · 差异化不能建立在“有盖板”或“有锁定”本身，需转向低成本集成或特定使用场景。\n仍缺 · 缺少针对≤12.50欧元价位、兼顾误触与儿童换台限制的集成方案对比。\n验证 · 梳理相关专利权利要求范围，确定可自由实施的简化机械或电子锁定结构。\n[37a7a3b4-c322-45cb-8d68-52af1a6bf55d] [a404882c-02ab-4f18-8f64-81059c6ea773] [713440a1-8a98-4db1-a94a-aa6da60bcff7] [4d805243-ab47-4c64-8b6f-d18a367d9722]",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "thread": {
+                    "thread_id": "a5a92038-1047-444e-b843-83bd423f955c",
+                    "topic_id": "580f99bd-98af-4946-a379-691d1940ae7f",
+                    "insight_ids": [
+                      "a5a92038-1047-444e-b843-83bd423f955c"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "37a7a3b4-c322-45cb-8d68-52af1a6bf55d",
+                      "source_url": "https://patentimages.storage.googleapis.com/63/7a/ca/9c6f45ed388411/US6753789.pdf#1"
+                    },
+                    {
+                      "document_id": "a404882c-02ab-4f18-8f64-81059c6ea773",
+                      "source_url": "https://patentimages.storage.googleapis.com/e4/33/4a/a1044a56ac1993/US5471254.pdf#2"
+                    },
+                    {
+                      "document_id": "713440a1-8a98-4db1-a94a-aa6da60bcff7",
+                      "source_url": "https://patents.google.com/patent/CN201608795U/zh#1"
+                    },
+                    {
+                      "document_id": "4d805243-ab47-4c64-8b6f-d18a367d9722",
+                      "source_url": "https://patents.google.com/patent/CN1337791A#2"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "18f25ae7-9115-4b17-bc35-4174be7b8ff5",
+                "created_topic": {
+                  "id": "18f25ae7-9115-4b17-bc35-4174be7b8ff5",
+                  "name": "物理遮盖/翻盖",
+                  "description": "",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "updated_at": "2026-12-15T08:04:23.523245+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "52cc91f6-6b20-43bb-9ef0-1e34007eb99b",
+                  "type": "text",
+                  "title": "物理遮盖/翻盖",
+                  "content": "结论 · 专利文献指出翻盖遮盖可减少误触，但存在盖子收纳不便、开合易损坏及对熟练用户操作变慢等已知障碍。\n路线影响 · 误触减少效果尚未经用户实验量化，且可能以牺牲日常操作便利为代价。\n仍缺 · 缺少翻盖或锁定方案对误触率与操作时间影响的对照实验数据。\n验证 · 制作带盖板与无盖板原型，测量盲操作误触率、开盖耗时与用户满意度。\n[d1581497-4d24-45e4-9901-d5dcba5d7fdc] [6e705061-760c-4314-88b4-867a6c5eb629] [3b4a6c81-9e1f-4442-a717-0787495c49e3]",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "thread": {
+                    "thread_id": "52cc91f6-6b20-43bb-9ef0-1e34007eb99b",
+                    "topic_id": "18f25ae7-9115-4b17-bc35-4174be7b8ff5",
+                    "insight_ids": [
+                      "52cc91f6-6b20-43bb-9ef0-1e34007eb99b"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "d1581497-4d24-45e4-9901-d5dcba5d7fdc",
+                      "source_url": "https://patentimages.storage.googleapis.com/14/65/0c/9d6b46faf6bbf1/JP2009224921A.pdf#1"
+                    },
+                    {
+                      "document_id": "6e705061-760c-4314-88b4-867a6c5eb629",
+                      "source_url": "https://patentimages.storage.googleapis.com/63/7a/ca/9c6f45ed388411/US6753789.pdf#1"
+                    },
+                    {
+                      "document_id": "3b4a6c81-9e1f-4442-a717-0787495c49e3",
+                      "source_url": "https://FreePatentsOnline.com/5436625.html#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 223,
+          "content": "Like a lock function on it like you have on your telephone.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 1061.808,
+          "end_timestamp": 1064.771,
+          "duration_seconds": 2.9629999999999654,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "9cc3abc1-c69f-426f-9172-5352b709f8b9",
+                "created_topic": {
+                  "id": "9cc3abc1-c69f-426f-9172-5352b709f8b9",
+                  "name": "限制儿童换台",
+                  "description": "",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "updated_at": "2026-12-15T08:04:23.523245+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "7499a9e7-862c-49a1-9e5e-e63059618064",
+                  "type": "text",
+                  "title": "限制儿童换台",
+                  "content": "结论 · LG、Samsung、Toshiba等电视已内置频道锁定、节目分级锁和机身按键锁，但锁定对象是电视端或机身按钮，并非遥控器按键。\n路线影响 · 儿童频道限制作为电视端功能已普及，遥控器端锁定的差异化可能在于便捷性和即时物理阻断。\n仍缺 · 尚不清楚家长为何不满足于电视内置频道锁而需要遥控器端锁定。\n验证 · 对比遥控器端锁定与电视端频道锁的操作路径，在用户测试中验证前者是否提供额外价值。\n[226b60fc-5e02-4551-9809-3e20200c5fd3] [9cd9b957-daaa-42ca-b00e-d9d5ae3d67d2] [d6a9444f-63ea-4899-96d1-1372fb3df3f0] [42168196-1328-4c0c-9a69-67620a688c01]",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "thread": {
+                    "thread_id": "7499a9e7-862c-49a1-9e5e-e63059618064",
+                    "topic_id": "9cc3abc1-c69f-426f-9172-5352b709f8b9",
+                    "insight_ids": [
+                      "7499a9e7-862c-49a1-9e5e-e63059618064"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "226b60fc-5e02-4551-9809-3e20200c5fd3",
+                      "source_url": "https://www.lg.com/es/soporte/soporte-producto/resolucion-problemas/help-library/cs-CT52002100-20154381350002/#1"
+                    },
+                    {
+                      "document_id": "9cd9b957-daaa-42ca-b00e-d9d5ae3d67d2",
+                      "source_url": "http://downloadcenter2.samsung.com/content/UM/202011/20201116132707416/MUSDVBCNR-4.0.4_EM_MUSE_CHINA_HKG_201023.0.pdf#9"
+                    },
+                    {
+                      "document_id": "d6a9444f-63ea-4899-96d1-1372fb3df3f0",
+                      "source_url": "https://patentimages.storage.googleapis.com/db/5b/e0/5ce29b8569e94e/US20100229194A1.pdf#2"
+                    },
+                    {
+                      "document_id": "42168196-1328-4c0c-9a69-67620a688c01",
+                      "source_url": "http://downloadcenter.samsung.com/content/UM/201505/20150518095929744/ENG-US_HPATSCJ-1.308-0416.pdf#8"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 231,
+          "content": "It can just have a lock function so that it's not usable when you don't want it to be usable.",
+          "speaker": "SPEAKER_04",
+          "start_timestamp": 1074.099,
+          "end_timestamp": 1079.024,
+          "duration_seconds": 4.9249999999999545,
+          "events": []
+        },
+        {
+          "chunk_index": 234,
+          "content": "And even for kids as well, it's safer for them, I guess, like they don't flick onto.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 1080.817,
+          "end_timestamp": 1085.899,
+          "duration_seconds": 5.08199999999988,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "6a923e34-cecb-4e1a-b9de-8aa384c40b7e",
+                "created_topic": {
+                  "id": "6a923e34-cecb-4e1a-b9de-8aa384c40b7e",
+                  "name": "限制儿童换台",
+                  "description": "",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "updated_at": "2026-12-15T08:04:23.523245+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "c480696e-76c6-4a39-b112-1e5d82f7c4f4",
+                  "type": "text",
+                  "title": "限制儿童换台",
+                  "content": "结论 · 芬兰调查显示多数家长会限制儿童看电视的时间或内容，但仅约6%使用机顶盒儿童锁，且无证据表明儿童频繁误换到不适宜频道。\n路线影响 · 家长限制电视观看是普遍行为，但“儿童误换台”作为具体痛点的强度与付费意愿仍不明确。\n仍缺 · 缺少直接测量儿童误换台频率及家长对遥控器硬件锁定支付意愿的实证数据。\n验证 · 开展小样本家长访谈与问卷，量化误换台场景频率和硬件锁定的购买意向。\n[c6b4e062-23d7-40d7-b029-9d927ab7f879] [f6604318-66ba-4415-bba7-a3704320d1c9] [dfc9d316-acca-4394-94d9-5b562029c869]",
+                  "created_at": "2026-12-15T08:04:23.523245+00:00",
+                  "thread": {
+                    "thread_id": "c480696e-76c6-4a39-b112-1e5d82f7c4f4",
+                    "topic_id": "6a923e34-cecb-4e1a-b9de-8aa384c40b7e",
+                    "insight_ids": [
+                      "c480696e-76c6-4a39-b112-1e5d82f7c4f4"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "c6b4e062-23d7-40d7-b029-9d927ab7f879",
+                      "source_url": "https://files.eric.ed.gov/fulltext/ED362927.pdf#2"
+                    },
+                    {
+                      "document_id": "f6604318-66ba-4415-bba7-a3704320d1c9",
+                      "source_url": "http://www.viestintavirasto.fi/attachments/5BJpXL0eJ/Julkaisu102008lastenmediakauttotutkimus.pdf#4"
+                    },
+                    {
+                      "document_id": "dfc9d316-acca-4394-94d9-5b562029c869",
+                      "source_url": "http://api.lib.ntnu.edu.tw:8080/server/api/core/bitstreams/ec547e59-8928-4883-8474-44e956a8eb75/content#12"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 235,
+          "content": "Channels are not allowed to flick onto.",
+          "speaker": "SPEAKER_01",
+          "start_timestamp": 1087.139,
+          "end_timestamp": 1091.121,
+          "duration_seconds": 3.9820000000001983,
+          "events": []
+        },
+        {
+          "chunk_index": 236,
+          "content": "No porn channel for children.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 1091.861,
+          "end_timestamp": 1093.181,
+          "duration_seconds": 1.3199999999999363,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "303e340463ec5e47fb7c43b47078576e2b39b14dd5f1e77b1ba58c6e70d56cd8",
+      "idea_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+      "idea": "带锁功能的遥控器，防止误按与儿童误换台\n参考手机锁键盘的方式，为遥控器增加锁定功能使其在不需要时不可用；也可用盖子/翻盖闭合来实现，用于避免坐在沙发上误触发电视，并限制儿童切换到不允许的频道。\nIt does have a lid or closes so you don't accidentally press a button or recall a button or something.\nLike a lock function on it like you have on your telephone.\nIt can just have a lock function so that it's not usable when you don't want it to be usable.\nAnd even for kids as well, it's safer for them, I guess, like they don't flick onto.\nChannels are not allowed to flick onto.\nNo porn channel for children."
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+      "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "翻盖遥控器方案若要解决“放在沙发上误按导致电视开启”的问题，需以锁定/合盖不可用功能作为防误触前提之一。"
+    },
+    {
+      "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+      "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+      "relation": "refinement",
+      "base_weight": 0.6,
+      "reason": "目标卡片给出的翻盖合上只留基本按键结构，可作为源卡片中“用盖子/翻盖闭合实现锁定”的具体实现方式。"
+    }
+  ],
+  "events": [],
+  "history_meetings": [
+    "ES2007a"
+  ]
+}

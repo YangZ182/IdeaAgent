@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[811.45] B: Problem comes here as you can see in the interface Um if I've read this thing correctly then we can save point five of a Euro here in that it's not per push button That might make sense because then a numeric keypad would come in at um what four point five Euros which is an awful lot so that could well be wrong Even if we save point five there it would just mean that we're most likely placing it in actually just gaining a colour for the unit which has had to be put to one side As you can see the use of an L_C_ display um advanced chip and what would determine the scroll wheel here as well because it's an integrated scroll scroll wheel push button that wasn't quite what I think they had in mind with a joystick",
+    "[855.37] C: Why would why would that be more expensive than an individual push button and scroll wheel together That's quite significantly expensive",
+    "[864.55] B: I that's something you'll have to take up with the bean counters Um",
+    "[869.83] A: Mm yeah",
+    "[871.20] B: as you can see I mean that's taken up well over half of the price",
+    "[874.16] C: Yeah",
+    "[875.03] B: So um I'm very much open to suggestions of where we go but because we need to shed what was four Euros off of the um the price of for what we really desired this one comes in under price as you can see but this was the one that sacrificed the material for the case and for the actual case design",
+    "[899.62] C: We don't"
+  ],
+  "chunks": [
+    "query: [811.45] B: Problem comes here as you can see in the interface Um if I've read this thing correctly then we can save point five of a Euro here in that it's not per push button That might make sense because then a numeric keypad would come in at um what four point five Euros which is an awful lot so that could well be wrong Even if we save point five there it would just mean that we're most likely placing it in actually just gaining a colour for the unit which has had to be put to one side As you can see the use of an L_C_ display um advanced chip and what would determine the scroll wheel here as well because it's an integrated scroll scroll wheel push button that wasn't quite what I think they had in mind with a joystick\n[855.37] C: Why would why would that be more expensive than an individual push button and scroll wheel together That's quite significantly expensive\n[864.55] B: I that's something you'll have to take up with the bean counters Um\n[869.83] A: Mm yeah\n[871.20] B: as you can see I mean that's taken up well over half of the price\n[874.16] C: Yeah\n[875.03] B: So um I'm very much open to suggestions of where we go but because we need to shed what was four Euros off of the um the price of for what we really desired this one comes in under price as you can see but this was the one that sacrificed the material for the case and for the actual case design\n[899.62] C: We don't"
+  ]
+}

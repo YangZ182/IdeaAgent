@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[992.44] D: Um yeah okay This bit too far So So I'm uh gonna have a presentation about um the market about um yeah what people think Uh we did a usability lab-test with a hundred persons And we looked at uh several um things Uh among them design uh d d how d did they like the use of it uh what frustrations they had while using remote controls Uh well what what will be our market And uh we asked them if we had some new featu features If um that would be a good idea or not Well our findings Uh our users they disliked the look and feel of current remote controls Um uh they especially found found them very ugly And um th they also found them hard to to learn how to use it Uh well they also zap a lot So uh zapping uh should be very easy And uh fifty percent of the users only use ten percent of the buttons So a lot of unused buttons There is more findings Uh on the buttons Which uh buttons find users uh very important and which which"
+  ],
+  "chunks": [
+    "query: [992.44] D: Um yeah okay This bit too far So So I'm uh gonna have a presentation about um the market about um yeah what people think Uh we did a usability lab-test with a hundred persons And we looked at uh several um things Uh among them design uh d d how d did they like the use of it uh what frustrations they had while using remote controls Uh well what what will be our market And uh we asked them if we had some new featu features If um that would be a good idea or not Well our findings Uh our users they disliked the look and feel of current remote controls Um uh they especially found found them very ugly And um th they also found them hard to to learn how to use it Uh well they also zap a lot So uh zapping uh should be very easy And uh fifty percent of the users only use ten percent of the buttons So a lot of unused buttons There is more findings Uh on the buttons Which uh buttons find users uh very important and which which"
+  ]
+}

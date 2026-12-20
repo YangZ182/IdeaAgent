@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "按钮标签与形状的防歧义设计",
+    "按钮标签和形状设计需避免歧义，例如音量上下按钮不采用可能引起方向误解的三角形，而采用“volume up / down”文字或在按钮旁标注“volume”再在按钮上标上下。",
+    "Yeah . Um there was a mention just as kind of a warning about button design . Um just to avoid ambiguity . So it gave the example of say your volume buttons for up and down , they might both have a V_ on for volume ,",
+    "So , be careful what you put on the buttons and be careful of the shape that you make them , because they might be kind of two um",
+    "Yeah I I know what you mean . So maybe we could have volume written on the side and then up and down on the on the buttons themselves .",
+    "Yeah that seems pretty straight forward . 'Cause most of them will just be kind of mainly circular or like very plain ."
+  ],
+  "chunks": [
+    "passage: 按钮标签与形状的防歧义设计\n按钮标签和形状设计需避免歧义,例如音量上下按钮不采用可能引起方向误解的三角形,而采用“volume up / down”文字或在按钮旁标注“volume”再在按钮上标上下。\nYeah. Um there was a mention just as kind of a warning about button design. Um just to avoid ambiguity. So it gave the example of say your volume buttons for up and down, they might both have a V_ on for volume,\nSo, be careful what you put on the buttons and be careful of the shape that you make them, because they might be kind of two um\nYeah I I know what you mean. So maybe we could have volume written on the side and then up and down on the on the buttons themselves.\nYeah that seems pretty straight forward. 'Cause most of them will just be kind of mainly circular or like very plain."
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "cards": [
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "遥控器按键易用性设计",
+      "description": "针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题，设计更易按压、更易识别且数量精简的按键方案，以提升操作简便性。",
+      "evidence": [
+        {
+          "chunk_index": 103,
+          "content": "Um, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 739.743,
+          "end_timestamp": 744.549,
+          "duration_seconds": 4.805999999999926,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                "created_topic": {
+                  "id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                  "name": "精简易按按键",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "updated_at": "2026-12-16T01:17:13.506090+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "14b480a8-c086-480a-962a-f6ec2b09f2d2",
+                  "type": "text",
+                  "title": "精简易按按键",
+                  "content": "结论 · 多项学术研究显示现有遥控器按键偏小、间距窄是用户主要抱怨，按键过小会延长操作时间并提高错误率，支持增大按键的方向。\n路线影响 · 证明“解决按钮太小难按”的核心主张有学术依据，增强主路线可信度。\n仍缺 · 但按键尺寸效应量在不同研究间不一致，且缺少在低单价、耐用约束下“大而好按”的成本与结构证据。\n验证 · 制作几种按键尺寸与按压力的低 fidelity 样机，在目标用户中做按压手感与误触测测，并同步初算成本。\n[ef3bb42a-ea66-4370-bb4e-60e2a596b0ee] [7e96544a-9982-4416-9a99-d3aa74ecdba7] [bc48bce2-6605-4db9-aaf2-58f1a1634472]",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "thread": {
+                    "thread_id": "14b480a8-c086-480a-962a-f6ec2b09f2d2",
+                    "topic_id": "80c75158-bf81-47d9-bace-6e64271e1a37",
+                    "insight_ids": [
+                      "14b480a8-c086-480a-962a-f6ec2b09f2d2"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "ef3bb42a-ea66-4370-bb4e-60e2a596b0ee",
+                      "source_url": "https://www.jstage.jst.go.jp/article/jsmewes/2002.2/0/2002.2_175/_pdf#1"
+                    },
+                    {
+                      "document_id": "7e96544a-9982-4416-9a99-d3aa74ecdba7",
+                      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-50732-9_18.pdf?pdf=inline%20link#1"
+                    },
+                    {
+                      "document_id": "bc48bce2-6605-4db9-aaf2-58f1a1634472",
+                      "source_url": "https://sage.cnpereading.com/doi/10.1177/10648046221117906#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 104,
+          "content": "So maybe we can look for something where they're easy to press, but as I was the main function.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 745.229,
+          "end_timestamp": 750.335,
+          "duration_seconds": 5.1059999999999945,
+          "events": []
+        },
+        {
+          "chunk_index": 118,
+          "content": "One of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 839.743,
+          "end_timestamp": 852.471,
+          "duration_seconds": 12.727999999999952,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                "created_topic": {
+                  "id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                  "name": "精简易按按键",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "updated_at": "2026-12-16T01:17:13.506090+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "0ac12176-52a8-4491-a0db-7afd4392976c",
+                  "type": "text",
+                  "title": "精简易按按键",
+                  "content": "结论 · 研究表明减少按钮可提升易学性，但复杂性会转移到屏幕菜单，过少按键可能降低效率；功能分组与按需显示比单纯减少数量更关键。\n路线影响 · 提示“按钮少→更易用”不是自动成立，精简须配合分组、标识和屏幕提示，否则可能把困惑转到菜单。\n仍缺 · 缺少针对本项目精简按键方案与常规多键方案的直接对照实验。\n验证 · 设计精简版与常规版两组界面，在任务完成时间、错误率和主观困惑度上做小规模对照测试。\n[aac92aae-2688-4536-90b7-7115a7769792] [89b85d6b-44f1-470c-acc5-8fcd8ebc578b] [23618dc8-a715-41a1-9664-31eebd3e7da3]",
+                  "created_at": "2026-12-16T01:17:13.506090+00:00",
+                  "thread": {
+                    "thread_id": "0ac12176-52a8-4491-a0db-7afd4392976c",
+                    "topic_id": "5be24f17-d956-4fd5-ab52-bf6dd1e182f5",
+                    "insight_ids": [
+                      "0ac12176-52a8-4491-a0db-7afd4392976c"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "aac92aae-2688-4536-90b7-7115a7769792",
+                      "source_url": "https://snu.elsevierpure.com/en/publications/addressing-complexity-between-controller-and-display-using-discre/#1"
+                    },
+                    {
+                      "document_id": "89b85d6b-44f1-470c-acc5-8fcd8ebc578b",
+                      "source_url": "https://dl.acm.org/doi/abs/10.1145/1809777.1809806#1"
+                    },
+                    {
+                      "document_id": "23618dc8-a715-41a1-9664-31eebd3e7da3",
+                      "source_url": "https://ieeexplore.ieee.org/document/4266943#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                "created_topic": {
+                  "id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                  "name": "配套说明改进",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc",
+                  "type": "text",
+                  "title": "配套说明改进",
+                  "content": "结论 · 图文邻近、信息分层和快速查找有设计原则支持，但实证显示说明与操作相互干扰、概念图被字面理解、简化术语仍可能不被理解。\n路线影响 · 说明形式存在可靠先例但失效模式明确，不能仅凭“写得更清楚”推断有效。\n仍缺 · 缺少针对电视遥控器说明形式（纸质卡、屏幕引导、电子说明）的效果比较数据。\n验证 · 以快速入门卡和屏幕引导为原型，在目标用户中测试信息分层与图示邻近的实际理解效果。\n[8ecfe226-6339-4470-aa4e-5dc380652c25]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc",
+                    "topic_id": "45fae9a8-1739-432c-a32f-1acc3b97982e",
+                    "insight_ids": [
+                      "8b87c209-dcb1-4bd6-9816-9efe73a4e9cc"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "8ecfe226-6339-4470-aa4e-5dc380652c25",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3209882?download=true&__cf_chl_tk=jjUHqcdqmMs_UZuzvTrPgHJgCOXFNk4sx6KM5.v8EEE-1766337383-1.0.1.1-smo60wpGmFeV8GWsXy2ShmU5rStnIYI.LqhPEJ_XaIc#5"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                "created_topic": {
+                  "id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                  "name": "市场基线对比",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "f08957aa-81d9-4e5c-9156-5d53e5a1f333",
+                  "type": "text",
+                  "title": "市场基线对比",
+                  "content": "结论 · 市场基线显示快速入门卡、分步图示和App引导已是常规做法，部分产品以简化按键和屏幕引导替代复杂说明。\n路线影响 · “更清晰的说明”可能不是研究空白，需避免将常规做法误判为差异化机会。\n仍缺 · 缺少对纸质说明、快速入门卡和屏幕引导在实际产品中表现的横向比较。\n验证 · 选取代表性竞品，对比其说明形式与用户反馈，明确本方案相对市场基线的差异点。\n[963d9406-b267-475a-8ba7-35f5158c6fb2] [1b6d7f22-a1d4-4298-b85c-afcc6f601d4b]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "f08957aa-81d9-4e5c-9156-5d53e5a1f333",
+                    "topic_id": "487b3704-0455-4325-87d1-85dba9890b9b",
+                    "insight_ids": [
+                      "f08957aa-81d9-4e5c-9156-5d53e5a1f333"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "963d9406-b267-475a-8ba7-35f5158c6fb2",
+                      "source_url": "https://www.bgr.com/2148312/best-universal-remotes-you-can-buy/#1"
+                    },
+                    {
+                      "document_id": "1b6d7f22-a1d4-4298-b85c-afcc6f601d4b",
+                      "source_url": "https://bestphonesforseniors.com/tv-remote-for-seniors#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 126,
+          "content": "Because you want simplicity as well.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 898.496,
+          "end_timestamp": 900.457,
+          "duration_seconds": 1.9610000000000127,
+          "events": []
+        },
+        {
+          "chunk_index": 127,
+          "content": "You want any idiot to be able to use it.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 900.537,
+          "end_timestamp": 903.96,
+          "duration_seconds": 3.423000000000002,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "idea": "遥控器按键易用性设计\n针对现有遥控器按键太小、难以按压且按钮数量过多导致用户困惑的问题，设计更易按压、更易识别且数量精简的按键方案，以提升操作简便性。\nUm, I may be found with some remote controls, the buttons are a little small, they're quite hard to press.\nSo maybe we can look for something where they're easy to press, but as I was the main function.\nOne of the things we've found from the market research is that people often get confused by the number of buttons on them as well, because there's quite often lots and lots.\nBecause you want simplicity as well.\nYou want any idiot to be able to use it."
+    },
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "遥控器自主移动以靠近用户",
+      "description": "探索一种能够自行移动的遥控器，使其在用户需要时移动至用户附近，缓解遥控器不在手边的问题；发言中也提到通过语音控制电视可能是未来替代方向。",
+      "evidence": [
+        {
+          "chunk_index": 119,
+          "content": "Sometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 853.832,
+          "end_timestamp": 862.398,
+          "duration_seconds": 8.566000000000031,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                "created_topic": {
+                  "id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                  "name": "讨论总结",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "a4458e35-e937-41a6-a55e-3d6e362b3537",
+                  "type": "text",
+                  "title": "讨论总结",
+                  "content": "核心构思 · 本调研旨在评估一款可自主移动靠近用户的电视遥控器，以解决遥控器不在手边的问题。公开资料显示已有轮式控制设备、移动茶几等先例，但技术可行性尚缺少小型化实证；同时，语音控制等替代方案已部分覆盖同一痛点，因此需要先明确差异化价值，再决定是否投入。\n学术定位 · 学术与专利文献显示，可自主移动的控制设备已有概念先例：专利描述了带轮可移动控制设备根据用户位置接近并保持距离的机制，另一专利则涉及无人机搭载移动设备靠近用户；学术研究如UWB PDOA自动跟随购物车验证了室内定位与跟随的可行性，ASTROMOBILE系统通过环境传感器定位用户并控制机器人到达。厂商材料与展会案例中，智慧移动茶几、移动马桶机器人等产品实现了召唤靠近功能，但主要面向养老场景且体积较大。语音控制方面，厂商材料与用户评测表明远场语音可覆盖换台、调音量等基础操作，但复杂设置仍依赖遥控器。上述证据多为专利、产品展示或小规模研究，缺少针对小型手持设备自主移动的长期用户接受度实证。\n可行性 · 有条件可行\n关键缺口 · 缺少小型手持遥控器自主移动的原型验证，现有先例多为轮式底盘或无人机，体积与成本约束未解决；语音控制等无遥控器替代方案已覆盖部分痛点，自主移动的差异化价值与用户付费意愿尚未确认；室内定位、避障与误移动风险在小户型家居环境中的可靠性缺少实证数据\n优先路径 · 先开展小范围用户调研，确认遥控器不在手边是否构成高频痛点及对移动遥控器的接受度；制作低成本轮式原型，在典型客厅环境中测试定位、避障与误移动边界；与语音控制方案做对比评估，明确自主移动遥控器的增量价值后再决定是否立项\n[4aa7495a-90de-4cbe-b975-712ac432817a] [1d308f7b-5e6c-4e21-9119-7516f8c08af5] [340dc6a0-c5ad-4aa6-9353-9e9fbf0cc613] [86a7e482-edf7-476f-b02f-17e9c8f61052] [e25fdc18-2b0b-4806-b992-c456e86adadb] [a23abbdf-fda2-42f0-9a8e-4a7fdb567122] [d9f960a7-6429-4d95-9d60-b5e99b259de6] [2d1b45c3-acb7-4084-b5ea-bd2d334e436d] [d2505642-e587-44c1-b79e-38e61d6ddde7] [5caf2772-1f39-47c6-b69f-9715d4ba3f34] [085c2261-7ca9-4c5c-aeff-ecabb2bc477f] [d6b20e88-d217-41f3-8214-1bcd5b98202c] [20685c68-beb0-4d19-bc6d-2ce73dc709de] [fa0c9ed4-8317-4108-ad91-19666529473f] [1060b919-e93c-4988-a0b8-0c337fc35e4d] [272f9a5d-7765-4299-a84e-7c09089d80dd] [4446bcf7-b388-4fc4-a5a6-db888e5de95b] [62cb7e19-80d6-453a-b55a-b4e6b75b8fd2] [704b4155-a1d0-4314-82b5-9077b24dc103] [3d913a1f-a73e-4e69-946a-87086f0b51ce] [fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73] [959ffd0e-0810-4087-b47e-886813696a0b] [ab975985-f1d8-4af4-812e-0ce02ffb24c9] [8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012] [473e132c-1ad2-472e-b4ba-9c04c155b17a] [328440b5-7c18-4531-985e-ccc94b59c6ab] [57258a92-4c7e-42eb-978a-e6518cc0c02f] [dd1cc3bc-06ff-4e23-bccf-e1c1a0efa418] [840135dd-0ede-43f3-9af4-288e237185af] [15871fb0-b04f-4395-9fd1-4473dc76ee9b]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "a4458e35-e937-41a6-a55e-3d6e362b3537",
+                    "topic_id": "635a4472-3c1d-4e8f-b90c-bb06dd0d0b24",
+                    "insight_ids": [
+                      "a4458e35-e937-41a6-a55e-3d6e362b3537"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4aa7495a-90de-4cbe-b975-712ac432817a",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250348858A1#4"
+                    },
+                    {
+                      "document_id": "1d308f7b-5e6c-4e21-9119-7516f8c08af5",
+                      "source_url": "https://gies.hk/zh-hk/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "340dc6a0-c5ad-4aa6-9353-9e9fbf0cc613",
+                      "source_url": "https://gies.hk/zh-cn/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "86a7e482-edf7-476f-b02f-17e9c8f61052",
+                      "source_url": "https://patentimages.storage.googleapis.com/82/34/2b/b2f32376fd67d6/US10948908.pdf#12"
+                    },
+                    {
+                      "document_id": "e25fdc18-2b0b-4806-b992-c456e86adadb",
+                      "source_url": "https://eureka.patsnap.com/patent/CN122891387A#1"
+                    },
+                    {
+                      "document_id": "a23abbdf-fda2-42f0-9a8e-4a7fdb567122",
+                      "source_url": "https://patents.google.com/patent/US20240153504A1/en#4"
+                    },
+                    {
+                      "document_id": "d9f960a7-6429-4d95-9d60-b5e99b259de6",
+                      "source_url": "https://eureka.patsnap.com/patent/CN224184073U#2"
+                    },
+                    {
+                      "document_id": "2d1b45c3-acb7-4084-b5ea-bd2d334e436d",
+                      "source_url": "https://36kr.com/p/3890395178826245?f=rss#1"
+                    },
+                    {
+                      "document_id": "d2505642-e587-44c1-b79e-38e61d6ddde7",
+                      "source_url": "https://es.ejournal.org.cn/cn/article/171170609#1"
+                    },
+                    {
+                      "document_id": "5caf2772-1f39-47c6-b69f-9715d4ba3f34",
+                      "source_url": "https://www.nxtt.org.cn/tec/304/304662.html#1"
+                    },
+                    {
+                      "document_id": "085c2261-7ca9-4c5c-aeff-ecabb2bc477f",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3613653?download=true#11"
+                    },
+                    {
+                      "document_id": "d6b20e88-d217-41f3-8214-1bcd5b98202c",
+                      "source_url": "https://dl.acm.org/doi/pdf/10.1145/3770643?download=true&__cf_chl_tk=zINljzasKPe8EmwgNH15JWjxGeMmjjgiEBeganhANGI-1786243743-1.0.1.1-gxn2lu83Y4HpzPsWMXYZrNNmVr1hm7QiUZBblGQEeBo#2"
+                    },
+                    {
+                      "document_id": "20685c68-beb0-4d19-bc6d-2ce73dc709de",
+                      "source_url": "https://etd.adm.unipi.it/theses/available/etd-05272020-103441/unrestricted/TesiDiLaureaAB.pdf#4"
+                    },
+                    {
+                      "document_id": "fa0c9ed4-8317-4108-ad91-19666529473f",
+                      "source_url": "http://course.ece.cmu.edu/~ece500/projects/s26-teame3/wp-content/uploads/sites/434/2026/04/TeamE3_poster.pdf#1"
+                    },
+                    {
+                      "document_id": "1060b919-e93c-4988-a0b8-0c337fc35e4d",
+                      "source_url": "https://www.jst.go.jp/erato/igarashi/projects/Pebbles/pebbles_wiss2012.pdf#2"
+                    },
+                    {
+                      "document_id": "272f9a5d-7765-4299-a84e-7c09089d80dd",
+                      "source_url": "https://patentimages.storage.googleapis.com/60/89/4b/a716fbd343519c/CN107659918B.pdf#2"
+                    },
+                    {
+                      "document_id": "4446bcf7-b388-4fc4-a5a6-db888e5de95b",
+                      "source_url": "http://www.wineme.uni-siegen.de/wp-content/uploads/2016/11/bachelorarbeit_johannes_hees.pdf#5"
+                    },
+                    {
+                      "document_id": "62cb7e19-80d6-453a-b55a-b4e6b75b8fd2",
+                      "source_url": "https://iris.sssup.it/retrieve/dd9e0b31-e924-709e-e053-3705fe0a83fd/astromobile_springer_ver12.pdf#2"
+                    },
+                    {
+                      "document_id": "704b4155-a1d0-4314-82b5-9077b24dc103",
+                      "source_url": "https://dl.acm.org/doi/full/10.1145/3696005?expand=all&af=R&KeywordRaw=mobility&sortBy=recency&mi=1fol0ll&content=standard&target=default#5"
+                    },
+                    {
+                      "document_id": "3d913a1f-a73e-4e69-946a-87086f0b51ce",
+                      "source_url": "http://vb.vgtu.lt/object/elaba:53615277/53615277.pdf#2"
+                    },
+                    {
+                      "document_id": "fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73",
+                      "source_url": "https://app.xinhuanet.com/news/article.html?articleId=202611050d8b27d2ec934fdbbc3f2163dfa1cc2e#1"
+                    },
+                    {
+                      "document_id": "959ffd0e-0810-4087-b47e-886813696a0b",
+                      "source_url": "https://www.gcable.com.cn/xwzx/gddt/content/mpost_108235.html#1"
+                    },
+                    {
+                      "document_id": "ab975985-f1d8-4af4-812e-0ce02ffb24c9",
+                      "source_url": "https://computerhoy.20minutos.es/dispositivos/2026-fin-control-remoto-mando-distancia-televisor-ahora-cualquiera-que-este-sentado-frente-tv-podra-cambiar-canal_6932615_0.html#1"
+                    },
+                    {
+                      "document_id": "8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012",
+                      "source_url": "https://www.pocket-lint.com/streaming-box-ai-assistants-siri-alexa-gemini/#1"
+                    },
+                    {
+                      "document_id": "473e132c-1ad2-472e-b4ba-9c04c155b17a",
+                      "source_url": "https://www.sina.cn/gc/article/nispymz0821652.html#1"
+                    },
+                    {
+                      "document_id": "328440b5-7c18-4531-985e-ccc94b59c6ab",
+                      "source_url": "http://mp.weixin.qq.com/s?__biz=MzI3MjUzMDU2Mg==&mid=2247593694&idx=2&sn=d2fa02e471a4d26bdf088d7561ed1947#1"
+                    },
+                    {
+                      "document_id": "57258a92-4c7e-42eb-978a-e6518cc0c02f",
+                      "source_url": "https://m.genk.vn/bam-mot-nut-hoi-gi-dap-nay-ngay-tren-man-hinh-samsung-bien-chiec-tv-phong-khach-thanh-tro-ly-ai-biet-tro-chuyen-voi-ca-nha-16526061915002262.chn#1"
+                    },
+                    {
+                      "document_id": "dd1cc3bc-06ff-4e23-bccf-e1c1a0efa418",
+                      "source_url": "https://www.eet-china.com/mp/a537182.html#1"
+                    },
+                    {
+                      "document_id": "840135dd-0ede-43f3-9af4-288e237185af",
+                      "source_url": "https://www.chinaz.com/feed/0506/1750492.shtml#1"
+                    },
+                    {
+                      "document_id": "15871fb0-b04f-4395-9fd1-4473dc76ee9b",
+                      "source_url": "https://news.qq.com/rain/a/20250717A08PTQ00#1"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                "created_topic": {
+                  "id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                  "name": "自主移动遥控器",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af",
+                  "type": "text",
+                  "title": "自主移动遥控器",
+                  "content": "结论 · 专利US20250348858A1已描述带轮可移动控制设备接近用户的机制，智慧移动茶几等产品实现了召唤靠近，但均非小型手持遥控器形态。\n路线影响 · 说明构想并非全新，需在体积、成本与家居适配性上找到差异化空间。\n仍缺 · 现有先例多为轮式底盘或无人机，缺少遥控器尺寸的自主移动实证。\n验证 · 梳理专利与产品形态差异，明确小型化遥控器的技术切入点。\n[4aa7495a-90de-4cbe-b975-712ac432817a] [1d308f7b-5e6c-4e21-9119-7516f8c08af5] [86a7e482-edf7-476f-b02f-17e9c8f61052]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af",
+                    "topic_id": "5f4d5667-7d84-4417-ae36-f2b814b80349",
+                    "insight_ids": [
+                      "1e7e9b4c-2f08-4f54-ba98-7b1d306f85af"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "4aa7495a-90de-4cbe-b975-712ac432817a",
+                      "source_url": "https://eureka.patsnap.com/patent/US20250348858A1#4"
+                    },
+                    {
+                      "document_id": "1d308f7b-5e6c-4e21-9119-7516f8c08af5",
+                      "source_url": "https://gies.hk/zh-hk/expo/exhibition-products/detail/4139#1"
+                    },
+                    {
+                      "document_id": "86a7e482-edf7-476f-b02f-17e9c8f61052",
+                      "source_url": "https://patentimages.storage.googleapis.com/82/34/2b/b2f32376fd67d6/US10948908.pdf#12"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                "created_topic": {
+                  "id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                  "name": "自主移动遥控器",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "3ca5e539-b145-4542-aaa3-6583becc7403",
+                  "type": "text",
+                  "title": "自主移动遥控器",
+                  "content": "结论 · UWB PDOA跟随购物车在商超环境实现定位误差小于30厘米，ASTROMOBILE通过环境传感器辅助机器人在室内到达用户，但均依赖较大平台或预置基础设施。\n路线影响 · 技术可行性有参考，但小型手持设备在低基础设施家居环境中的可靠性仍待验证。\n仍缺 · 缺少小户型、无预置传感器条件下的定位与避障实证。\n验证 · 设计低成本原型并在典型客厅测试定位精度与误移动率。\n[62cb7e19-80d6-453a-b55a-b4e6b75b8fd2]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "3ca5e539-b145-4542-aaa3-6583becc7403",
+                    "topic_id": "30ffe1ae-67f5-4794-a6d6-6739de8ea345",
+                    "insight_ids": [
+                      "3ca5e539-b145-4542-aaa3-6583becc7403"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "62cb7e19-80d6-453a-b55a-b4e6b75b8fd2",
+                      "source_url": "https://iris.sssup.it/retrieve/dd9e0b31-e924-709e-e053-3705fe0a83fd/astromobile_springer_ver12.pdf#2"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 120,
+          "content": "So, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 862.958,
+          "end_timestamp": 868.56,
+          "duration_seconds": 5.601999999999975,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "ef086a70-745d-4953-af86-97a954227608",
+                "created_topic": {
+                  "id": "ef086a70-745d-4953-af86-97a954227608",
+                  "name": "语音控制替代",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "updated_at": "2026-12-16T01:17:27.012348+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "305e9bfe-bb21-47ab-8302-df8200ce0d1e",
+                  "type": "text",
+                  "title": "语音控制替代",
+                  "content": "结论 · 厂商材料显示远场语音已覆盖换台、调音量等基础操作，用户评测指出复杂设置仍依赖遥控器且存在隐私与识别短板。\n路线影响 · 语音控制削弱了自主移动遥控器在基础操作场景的必要性，差异化空间收窄。\n仍缺 · 尚不清楚用户是否愿意为实体遥控器自主靠近支付溢价。\n验证 · 通过用户调研对比语音控制与移动遥控器的场景偏好与付费意愿。\n[fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73] [8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012] [473e132c-1ad2-472e-b4ba-9c04c155b17a]",
+                  "created_at": "2026-12-16T01:17:27.012348+00:00",
+                  "thread": {
+                    "thread_id": "305e9bfe-bb21-47ab-8302-df8200ce0d1e",
+                    "topic_id": "ef086a70-745d-4953-af86-97a954227608",
+                    "insight_ids": [
+                      "305e9bfe-bb21-47ab-8302-df8200ce0d1e"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "fd35d17c-22ea-4eeb-bb5d-8a2523e5ca73",
+                      "source_url": "https://app.xinhuanet.com/news/article.html?articleId=202611050d8b27d2ec934fdbbc3f2163dfa1cc2e#1"
+                    },
+                    {
+                      "document_id": "8ee9cf3f-8c5f-49f3-b2a4-7ade61b07012",
+                      "source_url": "https://www.pocket-lint.com/streaming-box-ai-assistants-siri-alexa-gemini/#1"
+                    },
+                    {
+                      "document_id": "473e132c-1ad2-472e-b4ba-9c04c155b17a",
+                      "source_url": "https://www.sina.cn/gc/article/nispymz0821652.html#1"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 121,
+          "content": "So, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 868.68,
+          "end_timestamp": 879.465,
+          "duration_seconds": 10.785000000000082,
+          "events": []
+        },
+        {
+          "chunk_index": 123,
+          "content": "That's maybe something for the future when you talk to your television.",
+          "speaker": "SPEAKER_02",
+          "start_timestamp": 882.806,
+          "end_timestamp": 887.729,
+          "duration_seconds": 4.923000000000002,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02",
+      "idea": "遥控器自主移动以靠近用户\n探索一种能够自行移动的遥控器，使其在用户需要时移动至用户附近，缓解遥控器不在手边的问题；发言中也提到通过语音控制电视可能是未来替代方向。\nSometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.\nSo, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.\nSo, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.\nThat's maybe something for the future when you talk to your television."
+    },
+    {
+      "card_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "series_id": "ES2014",
+      "meeting_id": "ES2014a",
+      "title": "为遥控器设计更清晰的配套说明",
+      "description": "提出通过更好的使用说明来帮助用户理解和操作遥控器，降低使用复杂度。",
+      "evidence": [
+        {
+          "chunk_index": 132,
+          "content": "Maybe we can have better instructions with the remote.",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 930.996,
+          "end_timestamp": 933.637,
+          "duration_seconds": 2.6409999999999627,
+          "events": [
+            {
+              "event": "topic_detector",
+              "data": {
+                "current_topic_id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                "created_topic": {
+                  "id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                  "name": "配套说明改进",
+                  "description": "",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "updated_at": "2026-12-16T01:17:43.912529+00:00"
+                }
+              }
+            },
+            {
+              "event": "insight_generated",
+              "data": {
+                "insight": {
+                  "id": "aca585ec-aa24-4643-8761-4b55b31c4f3b",
+                  "type": "text",
+                  "title": "配套说明改进",
+                  "content": "结论 · 学术研究表明用户通常不阅读完整说明书，遥控器可用性问题主要源于按键数量、尺寸和标签，说明改进的独立效应缺乏对照证据。\n路线影响 · 若说明改进不能独立显著改善首次使用和按键查找，则不应作为优先投入方向。\n仍缺 · 缺少说明改进与按键标签、屏幕提示、简化界面的直接对照实验。\n验证 · 设计小样本对照测试，比较纸质说明、屏幕引导和简化按键标签在首次使用与按键查找上的效果差异。\n[b543f158-629e-4be8-84f7-3ddab95bacc0] [ac1041f8-fc3c-49a9-921f-a180bbc6fb91] [af72d663-0fb0-4a8d-908c-fb90fc1b2e86]",
+                  "created_at": "2026-12-16T01:17:43.912529+00:00",
+                  "thread": {
+                    "thread_id": "aca585ec-aa24-4643-8761-4b55b31c4f3b",
+                    "topic_id": "f23702af-8fec-4872-a618-4da8cc8660f3",
+                    "insight_ids": [
+                      "aca585ec-aa24-4643-8761-4b55b31c4f3b"
+                    ]
+                  },
+                  "cited_documents": [
+                    {
+                      "document_id": "b543f158-629e-4be8-84f7-3ddab95bacc0",
+                      "source_url": "http://www.ma-hsh.de/cms/upload/downloads/schriftreihen/usability.pdf#5"
+                    },
+                    {
+                      "document_id": "ac1041f8-fc3c-49a9-921f-a180bbc6fb91",
+                      "source_url": "https://eprints.qut.edu.au/1441/1/Designing_for_intuitve_use_of_products._An_investigation.pdf#2"
+                    },
+                    {
+                      "document_id": "af72d663-0fb0-4a8d-908c-fb90fc1b2e86",
+                      "source_url": "https://d-nb.info/1018330968/34#64"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "chunk_index": 133,
+          "content": "Are we just doing the design of the remote control itself or the instructions that would come with it?",
+          "speaker": "SPEAKER_03",
+          "start_timestamp": 933.757,
+          "end_timestamp": 937.7,
+          "duration_seconds": 3.9430000000000973,
+          "events": []
+        },
+        {
+          "chunk_index": 134,
+          "content": "Better instructions.",
+          "speaker": "SPEAKER_00",
+          "start_timestamp": 939.91,
+          "end_timestamp": 940.912,
+          "duration_seconds": 1.0020000000000664,
+          "events": []
+        }
+      ],
+      "source": "frozen_asr_extraction",
+      "transcript_hash": "cc3c25a1c5efede71dd0e382e7f3103d25b314f44be06c80a3756bcacb4daf2b",
+      "idea_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "idea": "为遥控器设计更清晰的配套说明\n提出通过更好的使用说明来帮助用户理解和操作遥控器，降低使用复杂度。\nMaybe we can have better instructions with the remote.\nAre we just doing the design of the remote control itself or the instructions that would come with it?\nBetter instructions."
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "relation": "refinement",
+      "base_weight": 0.62,
+      "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。"
+    },
+    {
+      "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+      "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+      "relation": "dependency",
+      "base_weight": 0.55,
+      "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。"
+    }
+  ],
+  "events": [],
+  "history_meetings": [
+    "ES2014a"
+  ]
+}

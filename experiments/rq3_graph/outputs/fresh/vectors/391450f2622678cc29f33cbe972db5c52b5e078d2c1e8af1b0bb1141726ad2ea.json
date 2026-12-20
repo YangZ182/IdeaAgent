@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "D: With",
+    "C: that's",
+    "D: bells",
+    "C: m",
+    "D: on it",
+    "C: that's that's better too More accurate numbers Technologically innovative Well we're getting rid of the locator thing which",
+    "B: Which is a shame",
+    "C: which yeah",
+    "A: Mm I'd",
+    "D: No",
+    "A: give",
+    "D: need",
+    "A: it a three",
+    "D: for teletext",
+    "A: for this for that Yeah I mean",
+    "C: 'Kay",
+    "A: the menus thing is something you don't normally see on um on a remote but you see it in a lot of other places",
+    "C: Yeah mobile phones",
+    "B: Mm",
+    "C: And y what you're doing is moving the menu from the television to the remote control so it's",
+    "A: Mm-hmm",
+    "C: You say three I might go as far as two on that Three",
+    "A: I'd give",
+    "B: I'd",
+    "A: it",
+    "B: be",
+    "A: a three",
+    "B: tempted with three",
+    "C: Three",
+    "B: yeah",
+    "C: Okay Okay",
+    "B: We'll get panned on the next one anyway",
+    "C: Materials that people find pleasing Sponginess",
+    "B: Yeah w",
+    "C: is what they really would have wanted apparently",
+    "B: It is yeah Don't blame them Um because of the way that we've minimalised the number of buttons and such",
+    "C: Yeah",
+    "B: Plastic it sucks But it's no worse than any of the other pl remote controls we have",
+    "C: That's true It's not a step backwards",
+    "A: Mm-hmm",
+    "D: five Six",
+    "A: I'd s I I'd give it a six",
+    "D: Six",
+    "A: to be honest",
+    "C: Yeah okay let's give it a six Okay that's totally thrown everything off balance Inspired by the latest interior and clothing"
+  ],
+  "chunks": [
+    "query: D: With\nC: that's\nD: bells\nC: m\nD: on it\nC: that's that's better too More accurate numbers Technologically innovative Well we're getting rid of the locator thing which\nB: Which is a shame\nC: which yeah\nA: Mm I'd\nD: No\nA: give\nD: need\nA: it a three\nD: for teletext\nA: for this for that Yeah I mean\nC: 'Kay\nA: the menus thing is something you don't normally see on um on a remote but you see it in a lot of other places\nC: Yeah mobile phones\nB: Mm\nC: And y what you're doing is moving the menu from the television to the remote control so it's\nA: Mm-hmm\nC: You say three I might go as far as two on that Three\nA: I'd give\nB: I'd\nA: it\nB: be\nA: a three\nB: tempted with three\nC: Three\nB: yeah\nC: Okay Okay\nB: We'll get panned on the next one anyway\nC: Materials that people find pleasing Sponginess\nB: Yeah w\nC: is what they really would have wanted apparently\nB: It is yeah Don't blame them Um because of the way that we've minimalised the number of buttons and such\nC: Yeah\nB: Plastic it sucks But it's no worse than any of the other pl remote controls we have\nC: That's true It's not a step backwards\nA: Mm-hmm\nD: five Six\nA: I'd s I I'd give it a six\nD: Six\nA: to be honest\nC: Yeah okay let's give it a six Okay that's totally thrown everything off balance Inspired by the latest interior and clothing"
+  ]
+}

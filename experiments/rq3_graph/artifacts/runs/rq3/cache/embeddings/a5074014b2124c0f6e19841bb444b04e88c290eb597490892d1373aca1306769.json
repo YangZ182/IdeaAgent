@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "遥控器自主移动以靠近用户",
+    "探索一种能够自行移动的遥控器，使其在用户需要时移动至用户附近，缓解遥控器不在手边的问题；发言中也提到通过语音控制电视可能是未来替代方向。",
+    "Sometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.",
+    "So, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.",
+    "So, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.",
+    "That's maybe something for the future when you talk to your television."
+  ],
+  "chunks": [
+    "passage: 遥控器自主移动以靠近用户\n探索一种能够自行移动的遥控器,使其在用户需要时移动至用户附近,缓解遥控器不在手边的问题;发言中也提到通过语音控制电视可能是未来替代方向。\nSometimes remote controllers defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room.\nSo, whereas in the past you'd have to get up to change the channel, now you have to get up to sort of pick up the remote.\nSo, we need to sort of maybe think about how we could maybe develop a remote control which moves around through.\nThat's maybe something for the future when you talk to your television."
+  ]
+}

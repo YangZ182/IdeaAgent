@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1712.27] D: And on the L_C_D_ how much it costs Uh it costs extra",
+    "[1719.50] C: Uh they're not uh in details It's more expensive or",
+    "[1727.11] A: Yeah",
+    "[1727.23] C: less",
+    "[1727.34] A: we",
+    "[1727.43] C: expensive",
+    "[1727.73] A: I think",
+    "[1728.04] C: huh",
+    "[1728.19] A: you get it So after this meeting you have half an hour to uh fix it",
+    "[1740.81] C: Then I have to come with it",
+    "[1744.51] A: Yes",
+    "[1744.79] C: I got my personal costs I I don't I don't know the costs",
+    "[1749.00] A: Your problem Not mine",
+    "[1755.63] C: Then I'll uh make something up",
+    "[1757.79] A: Okay So do we have other concepts Then for the components we use a normal battery",
+    "[1772.71] B: Mm",
+    "[1772.72] A: Then it's",
+    "[1773.81] B: yeah",
+    "[1774.14] A: Ch cheapest",
+    "[1774.64] C: Yeah or",
+    "[1774.77] A: way",
+    "[1774.94] C: the",
+    "[1775.00] A: I think",
+    "[1775.06] C: or the kinetic uh with normal",
+    "[1777.08] A: No",
+    "[1777.15] C: battery",
+    "[1777.22] A: no kinetic",
+    "[1777.50] C: Yeah I think it's",
+    "[1777.96] A: Kinetic",
+    "[1778.19] C: uh yeah",
+    "[1778.35] A: is uh ch makes it more expensive",
+    "[1779.76] C: more expensive Yeah",
+    "[1780.76] A: So",
+    "[1780.82] D: Yeah",
+    "[1781.02] A: we use a normal battery",
+    "[1783.03] B: Yeah",
+    "[1783.19] C: Okay",
+    "[1783.24] D: Yes",
+    "[1795.09] A: Chip Depends on the L_C_D_",
+    "[1797.92] C: Depends on the scroll"
+  ],
+  "chunks": [
+    "query: [1712.27] D: And on the L_C_D_ how much it costs Uh it costs extra\n[1719.50] C: Uh they're not uh in details It's more expensive or\n[1727.11] A: Yeah\n[1727.23] C: less\n[1727.34] A: we\n[1727.43] C: expensive\n[1727.73] A: I think\n[1728.04] C: huh\n[1728.19] A: you get it So after this meeting you have half an hour to uh fix it\n[1740.81] C: Then I have to come with it\n[1744.51] A: Yes\n[1744.79] C: I got my personal costs I I don't I don't know the costs\n[1749.00] A: Your problem Not mine\n[1755.63] C: Then I'll uh make something up\n[1757.79] A: Okay So do we have other concepts Then for the components we use a normal battery\n[1772.71] B: Mm\n[1772.72] A: Then it's\n[1773.81] B: yeah\n[1774.14] A: Ch cheapest\n[1774.64] C: Yeah or\n[1774.77] A: way\n[1774.94] C: the\n[1775.00] A: I think\n[1775.06] C: or the kinetic uh with normal\n[1777.08] A: No\n[1777.15] C: battery\n[1777.22] A: no kinetic\n[1777.50] C: Yeah I think it's\n[1777.96] A: Kinetic\n[1778.19] C: uh yeah\n[1778.35] A: is uh ch makes it more expensive\n[1779.76] C: more expensive Yeah\n[1780.76] A: So\n[1780.82] D: Yeah\n[1781.02] A: we use a normal battery\n[1783.03] B: Yeah\n[1783.19] C: Okay\n[1783.24] D: Yes\n[1795.09] A: Chip Depends on the L_C_D_\n[1797.92] C: Depends on the scroll"
+  ]
+}

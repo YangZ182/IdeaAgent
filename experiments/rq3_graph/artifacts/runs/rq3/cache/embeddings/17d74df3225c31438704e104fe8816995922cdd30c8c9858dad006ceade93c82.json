@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1890.03] C: to us but we're used to using menus all the time",
+    "[1894.00] A: Mm-hmm I s I suppose one thing is that b because it's technically innovative um for someone who's sort of technophobic the fact that it simply looks unfamiliar",
+    "[1906.56] C: Yeah",
+    "[1906.78] A: would be daunting",
+    "[1908.69] C: Yeah I think",
+    "[1909.41] A: Um",
+    "[1909.58] C: it's totally uh radical to have a remote control with no no",
+    "[1912.62] D: Yeah",
+    "[1913.23] C: numbered buttons yeah",
+    "[1914.31] D: Yeah",
+    "[1916.18] C: But like radical good maybe",
+    "[1918.85] B: Okay Um don't know how lo much longer we've got At least five minutes I think Um quickly we'll pop onto project evaluation Um So we've got these uh four criteria here for uh satisfaction Does anybody want to um um do you have any opinions on any of them For example um we'll work backwards I suppose The ability to work on this project using the technology we've been presented with Um people made good use of the uh pen and paper I would",
+    "[1964.50] A: Yeah",
+    "[1964.65] B: say",
+    "[1964.92] A: got notes",
+    "[1965.57] D: Yeah",
+    "[1965.72] A: and doodles",
+    "[1967.32] C: Wrote nearly a page but not",
+    "[1971.03] B: I'm not quite sure what the advantage for us using a digital pen might be",
+    "[1975.94] C: I think",
+    "[1976.24] A: Well I think this",
+    "[1976.50] C: tracking",
+    "[1976.57] A: is a I think the digital pen's mostly for the benefit",
+    "[1978.35] B: Mm",
+    "[1978.50] A: of the uh"
+  ],
+  "chunks": [
+    "query: [1890.03] C: to us but we're used to using menus all the time\n[1894.00] A: Mm-hmm I s I suppose one thing is that b because it's technically innovative um for someone who's sort of technophobic the fact that it simply looks unfamiliar\n[1906.56] C: Yeah\n[1906.78] A: would be daunting\n[1908.69] C: Yeah I think\n[1909.41] A: Um\n[1909.58] C: it's totally uh radical to have a remote control with no no\n[1912.62] D: Yeah\n[1913.23] C: numbered buttons yeah\n[1914.31] D: Yeah\n[1916.18] C: But like radical good maybe\n[1918.85] B: Okay Um don't know how lo much longer we've got At least five minutes I think Um quickly we'll pop onto project evaluation Um So we've got these uh four criteria here for uh satisfaction Does anybody want to um um do you have any opinions on any of them For example um we'll work backwards I suppose The ability to work on this project using the technology we've been presented with Um people made good use of the uh pen and paper I would\n[1964.50] A: Yeah\n[1964.65] B: say\n[1964.92] A: got notes\n[1965.57] D: Yeah\n[1965.72] A: and doodles\n[1967.32] C: Wrote nearly a page but not\n[1971.03] B: I'm not quite sure what the advantage for us using a digital pen might be\n[1975.94] C: I think\n[1976.24] A: Well I think this\n[1976.50] C: tracking\n[1976.57] A: is a I think the digital pen's mostly for the benefit\n[1978.35] B: Mm\n[1978.50] A: of the uh"
+  ]
+}

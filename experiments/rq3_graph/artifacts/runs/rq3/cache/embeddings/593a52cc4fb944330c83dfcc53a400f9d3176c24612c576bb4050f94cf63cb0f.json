@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "双模式摇杆与 LCD 菜单交互",
+    "使用小摇杆和 LCD 构成基本模式与菜单模式：基本模式下左右切换频道、上下调节音量；菜单模式提供频道分组、名称浏览和自定义功能。两个功能按钮分别承担电源/确认及模式切换。",
+    "I don't actually think we need the um the numeric keypad because if you m because one of the menus that we could have available um v via via the L_C_D_ is one where you scroll through channels , so if there's something f and be bear in mind since this isn't meant to work for um",
+    "You must have two two modes , basic mode , where um the joystick's uh left right left right for channels , up down for volume , um and the uh uh and the menu mode for uh further functions . Um now the reason I was particularly interested in using rubber for this is that if we're going to have a highly ergonomic design , um it needs to be ergonomic for left or right handed people . Um , so you",
+    "So the t uh the top function button in basic mode would be the on off switch and menu mode would be the enter button . And then the bottom function buttons switches between between modes . Um now programming it actually thi this is one thing I've found with um the replacement remote control . Programming them can be a right pain . So I thought th the simplest way around that would be to have um",
+    "Seems like a a lot of the components could be off the shelf , so I don't exactly what cost would be incurred . Um I can see your point about the number keypad , but I've I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels . My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to be",
+    "Yeah , actually if you've got a lot of channels , the number keypad can be quite annoying as well , becau it's you know if you're trying to remember what uh , you know , what number's the discovery channel or whatever . It's just irritating . But if you h but but but if you have a me but if you have a menu structure , then you can sub-group them .",
+    "That's a good point . You can incorporate names into the menu .",
+    "Okay . Even news , music . Like they do on uh sky digital kinda . Yeah .",
+    "Um well I I think other than ge getting a sort of more aesthetically pleasing form for it , um mo most of the sort of layout design decisions are are made , I would say . Um but then again , the um the menu structure to to a considerable extent that's gonna vary according to the model of television , and also any customisations that the user might wish to incorporate . So um and one of the nice things about having an L_C_D_ and a menu structure is that there is that flexibility to it ."
+  ],
+  "chunks": [
+    "passage: 双模式摇杆与 LCD 菜单交互\n使用小摇杆和 LCD 构成基本模式与菜单模式:基本模式下左右切换频道、上下调节音量;菜单模式提供频道分组、名称浏览和自定义功能。两个功能按钮分别承担电源/确认及模式切换。\nI don't actually think we need the um the numeric keypad because if you m because one of the menus that we could have available um v via via the L_C_D_ is one where you scroll through channels, so if there's something f and be bear in mind since this isn't meant to work for um\nYou must have two two modes, basic mode, where um the joystick's uh left right left right for channels, up down for volume, um and the uh uh and the menu mode for uh further functions. Um now the reason I was particularly interested in using rubber for this is that if we're going to have a highly ergonomic design, um it needs to be ergonomic for left or right handed people. Um, so you\nSo the t uh the top function button in basic mode would be the on off switch and menu mode would be the enter button. And then the bottom function buttons switches between between modes. Um now programming it actually thi this is one thing I've found with um the replacement remote control. Programming them can be a right pain. So I thought th the simplest way around that would be to have um\nSeems like a a lot of the components could be off the shelf, so I don't exactly what cost would be incurred. Um I can see your point about the number keypad, but I've I would say that we can probably incorporate it into the menu system if you need to do traversal of a large number of channels. My feeling would be that even if at a later date this was to be taking control of um boxes as well um having the use of the L_C_D_ and the joystick would probably allow you to manipulate enough channel numbers for you to be",
+    "passage: Yeah, actually if you've got a lot of channels, the number keypad can be quite annoying as well, becau it's you know if you're trying to remember what uh, you know, what number's the discovery channel or whatever. It's just irritating. But if you h but but but if you have a me but if you have a menu structure, then you can sub-group them.\nThat's a good point. You can incorporate names into the menu.\nOkay. Even news, music. Like they do on uh sky digital kinda. Yeah.\nUm well I I think other than ge getting a sort of more aesthetically pleasing form for it, um mo most of the sort of layout design decisions are are made, I would say. Um but then again, the um the menu structure to to a considerable extent that's gonna vary according to the model of television, and also any customisations that the user might wish to incorporate. So um and one of the nice things about having an L_C_D_ and a menu structure is that there is that flexibility to it."
+  ]
+}

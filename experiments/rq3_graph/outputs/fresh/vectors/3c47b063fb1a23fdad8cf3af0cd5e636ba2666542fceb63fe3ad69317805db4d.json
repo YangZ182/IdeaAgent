@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "C: have uh speakers here The like uh we uh what about speakers and transmitters and stuff like that Have we factored that in",
+    "D: Mm",
+    "B: Uh no we haven't",
+    "C: Transmitter",
+    "B: not",
+    "C: receiver speakers Plus the extra device itself that's gonna be on a T_V_ Is that gonna be a button or",
+    "B: That'll it literally would just be a button",
+    "C: Yeah",
+    "D: That's",
+    "B: We might have to",
+    "D: too expensive isn't it",
+    "B: It looks like almost nothing Mm Oh good call I missed that",
+    "C: I I mean it's not on here but um",
+    "B: that's a very valid point",
+    "C: Did they s do we have to use an advanced chip for the L_C_D_",
+    "D: Yeah",
+    "C: Okay Well that's",
+    "B: So",
+    "C: yeah",
+    "B: if we're gonna go with the L_C_ display then that's",
+    "C: What's a hand dyna dynamo You have to wind it up",
+    "B: I believe so yeah That would probably not be in keeping with the um",
+    "C: Technology",
+    "B: the fashion",
+    "D: Fashion",
+    "B: statement",
+    "C: Yeah",
+    "B: and such yeah",
+    "C: Okay",
+    "D: So basically the only new thing is the L_C_D_ on the",
+    "B: Being",
+    "D: remote",
+    "B: manipulated",
+    "D: now",
+    "B: by the joystick yeah",
+    "D: Oh and joystick yeah",
+    "B: Which I'm defining as scroll wheel Um",
+    "C: And we couldn't replace the joystick right Because we would need four extra buttons to replace it up down left and right and that would be more expensive than a but is a scroll wheel",
+    "A: Mm",
+    "C: not just back and forward",
+    "B: Yeah"
+  ],
+  "chunks": [
+    "query: C: have uh speakers here The like uh we uh what about speakers and transmitters and stuff like that Have we factored that in\nD: Mm\nB: Uh no we haven't\nC: Transmitter\nB: not\nC: receiver speakers Plus the extra device itself that's gonna be on a T_V_ Is that gonna be a button or\nB: That'll it literally would just be a button\nC: Yeah\nD: That's\nB: We might have to\nD: too expensive isn't it\nB: It looks like almost nothing Mm Oh good call I missed that\nC: I I mean it's not on here but um\nB: that's a very valid point\nC: Did they s do we have to use an advanced chip for the L_C_D_\nD: Yeah\nC: Okay Well that's\nB: So\nC: yeah\nB: if we're gonna go with the L_C_ display then that's\nC: What's a hand dyna dynamo You have to wind it up\nB: I believe so yeah That would probably not be in keeping with the um\nC: Technology\nB: the fashion\nD: Fashion\nB: statement\nC: Yeah\nB: and such yeah\nC: Okay\nD: So basically the only new thing is the L_C_D_ on the\nB: Being\nD: remote\nB: manipulated\nD: now\nB: by the joystick yeah\nD: Oh and joystick yeah\nB: Which I'm defining as scroll wheel Um\nC: And we couldn't replace the joystick right Because we would need four extra buttons to replace it up down left and right and that would be more expensive than a but is a scroll wheel\nA: Mm\nC: not just back and forward\nB: Yeah"
+  ]
+}

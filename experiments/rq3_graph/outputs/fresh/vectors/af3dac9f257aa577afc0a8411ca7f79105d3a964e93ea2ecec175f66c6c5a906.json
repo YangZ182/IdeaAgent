@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: hundred and sixty degrees of direction so you can make a turn and it the additi functions associated to all the actions you ma you have a click you have a double click",
+    "A: Mm",
+    "B: all in a single button You can move up down left right or you can do a swing So a swing to the left a swing to the right defines other functions So even though it's a single button but it is pretty s flexible because of the three hundred and sixty degree movement",
+    "D: And the L_C_D_ is this one on the",
+    "B: Yeah",
+    "D: remote",
+    "C: Yep",
+    "B: This is the version y that comes with L_C_D_",
+    "D: Yeah",
+    "B: Here I present another version without the L_C_D_",
+    "A: I think it's not a good idea because after maybe one or two months",
+    "B: Mm",
+    "A: of function is getting destroyed If",
+    "B: Uh",
+    "A: you",
+    "B: okay",
+    "C: Yeah",
+    "B: this is",
+    "C: it's",
+    "B: new prototype uh",
+    "C: So we have the the second version also with the different uh button configuration The second version is also simpler we d uh we had just uh I have to put the microphone also So basically th it's the",
+    "D: Uh-huh",
+    "C: same",
+    "D: and also",
+    "C: uh",
+    "D: the switch",
+    "C: yeah",
+    "B: Yeah",
+    "D: Okay",
+    "C: Basically",
+    "B: yeah",
+    "C: it's the same uh things uh uh as uh I presented before But here we have uh we have uh four buttons for navigation Press one button uh acting",
+    "B: Mm",
+    "C: as a a enter button So um yeah according to what you said it's more robust to the user",
+    "A: Mm-hmm",
+    "D: Mm-hmm",
+    "C: And uh it's also cheaper to"
+  ],
+  "chunks": [
+    "query: B: hundred and sixty degrees of direction so you can make a turn and it the additi functions associated to all the actions you ma you have a click you have a double click\nA: Mm\nB: all in a single button You can move up down left right or you can do a swing So a swing to the left a swing to the right defines other functions So even though it's a single button but it is pretty s flexible because of the three hundred and sixty degree movement\nD: And the L_C_D_ is this one on the\nB: Yeah\nD: remote\nC: Yep\nB: This is the version y that comes with L_C_D_\nD: Yeah\nB: Here I present another version without the L_C_D_\nA: I think it's not a good idea because after maybe one or two months\nB: Mm\nA: of function is getting destroyed If\nB: Uh\nA: you\nB: okay\nC: Yeah\nB: this is\nC: it's\nB: new prototype uh\nC: So we have the the second version also with the different uh button configuration The second version is also simpler we d uh we had just uh I have to put the microphone also So basically th it's the\nD: Uh-huh\nC: same\nD: and also\nC: uh\nD: the switch\nC: yeah\nB: Yeah\nD: Okay\nC: Basically\nB: yeah\nC: it's the same uh things uh uh as uh I presented before But here we have uh we have uh four buttons for navigation Press one button uh acting\nB: Mm\nC: as a a enter button So um yeah according to what you said it's more robust to the user\nA: Mm-hmm\nD: Mm-hmm\nC: And uh it's also cheaper to"
+  ]
+}

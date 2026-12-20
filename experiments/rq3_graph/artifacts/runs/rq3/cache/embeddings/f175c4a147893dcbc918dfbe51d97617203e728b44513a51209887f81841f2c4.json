@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.26] C: I'm not quite sure",
+    "[451.01] A: That's true",
+    "[451.34] C: how it would",
+    "[451.64] A: mm",
+    "[451.81] C: work",
+    "[451.84] B: Yeah",
+    "[452.26] C: and",
+    "[452.36] A: 'kay",
+    "[452.42] C: then I wonder if it's if it's more just a gimmick then anything else Uh I mean ho how many times do you really seriously lose your remote control and would would a device like that actually help you to find it",
+    "[465.14] B: There might be something that you can do in the circuit board and the chip to make it make a noise or something but it would take a lot more development",
+    "[472.75] A: Mm-hmm",
+    "[472.86] B: than we have this afternoon",
+    "[474.64] A: Okay that's a fair evaluation Getting lost Um we so we do we've decided not to worry about that for now Okay 'cause well the designs are very bright so you're right they're gonna stick out but um",
+    "[488.10] B: So d do people have a preference as far as feel and functionality Um",
+    "[492.69] D: I feel like this is simil or it's sort of what already exists so if we're trying to think of something sort of like new and fun even though this is like what you're init I'm initially drawn to just 'cause it's like comfortable and like not different I sort of like this one like I I don't know why it just it's like small but still sort of like cute looking I dunno But I also like the b the side buttons on that one",
+    "[518.98] A: Mm-hmm",
+    "[519.58] D: like I think that's kind of neat But I dunno how much any of this has to do with the fashionable sort of cool looking thing that we also need to focus on",
+    "[530.40] A: Could we maybe have like an extra button on the top for on off So then w we wouldn't",
+    "[534.00] B: Mm",
+    "[534.15] D: Ah",
+    "[534.22] C: Yeah",
+    "[534.26] A: have to",
+    "[534.44] C: it's",
+    "[534.45] A: have like",
+    "[534.54] C: possible",
+    "[534.63] A: a dual",
+    "[534.67] B: yeah",
+    "[534.86] A: function",
+    "[534.99] B: that's",
+    "[535.02] D: there we",
+    "[535.23] C: yeah",
+    "[535.28] D: go",
+    "[535.29] B: good that's good",
+    "[536.29] C: yeah",
+    "[537.16] B: Here stick it on",
+    "[538.42] C: Put an extra"
+  ],
+  "chunks": [
+    "query: [450.26] C: I'm not quite sure\n[451.01] A: That's true\n[451.34] C: how it would\n[451.64] A: mm\n[451.81] C: work\n[451.84] B: Yeah\n[452.26] C: and\n[452.36] A: 'kay\n[452.42] C: then I wonder if it's if it's more just a gimmick then anything else Uh I mean ho how many times do you really seriously lose your remote control and would would a device like that actually help you to find it\n[465.14] B: There might be something that you can do in the circuit board and the chip to make it make a noise or something but it would take a lot more development\n[472.75] A: Mm-hmm\n[472.86] B: than we have this afternoon\n[474.64] A: Okay that's a fair evaluation Getting lost Um we so we do we've decided not to worry about that for now Okay 'cause well the designs are very bright so you're right they're gonna stick out but um\n[488.10] B: So d do people have a preference as far as feel and functionality Um\n[492.69] D: I feel like this is simil or it's sort of what already exists so if we're trying to think of something sort of like new and fun even though this is like what you're init I'm initially drawn to just 'cause it's like comfortable and like not different I sort of like this one like I I don't know why it just it's like small but still sort of like cute looking I dunno But I also like the b the side buttons on that one\n[518.98] A: Mm-hmm\n[519.58] D: like I think that's kind of neat But I dunno how much any of this has to do with the fashionable sort of cool looking thing that we also need to focus on\n[530.40] A: Could we maybe have like an extra button on the top for on off So then w we wouldn't\n[534.00] B: Mm\n[534.15] D: Ah\n[534.22] C: Yeah\n[534.26] A: have to",
+    "query: [534.44] C: it's\n[534.45] A: have like\n[534.54] C: possible\n[534.63] A: a dual\n[534.67] B: yeah\n[534.86] A: function\n[534.99] B: that's\n[535.02] D: there we\n[535.23] C: yeah\n[535.28] D: go\n[535.29] B: good that's good\n[536.29] C: yeah\n[537.16] B: Here stick it on\n[538.42] C: Put an extra"
+  ]
+}

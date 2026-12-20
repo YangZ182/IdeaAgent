@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "在遥控器上集成LCD屏幕显示菜单",
+    "在遥控器上增加LCD屏幕，菜单（如静音、设置等）显示在遥控器屏幕上，而非电视屏幕上，使遥控器适用于所有电视。",
+    "I think it will be um q quite easy to use , to have uh uh four arrows . Up-down for channel selection , and left-right uh for volume . And uh a menu uh button . And if you press the menu button you get into the menu , and you can use the same buttons . But the then to scroll through the menu and to change the options .",
+    "On the L_C_D_ screen ,",
+    "Uh well yeah that depends on if you have uh the menu on the T_V_ . Or you get the menu on the L_C_D_ screen on the remote control .",
+    "Think it's better to have it on the remote control , 'cause it it has to work on all televisions .",
+    "And also to find the easy to use uh part very important . So if we have a L_C_D_ sh uh screen , and uh not too many buttons , I think that will incre uh uh even when it's a bit more cost , it will still sell ."
+  ],
+  "chunks": [
+    "passage: 在遥控器上集成LCD屏幕显示菜单\n在遥控器上增加LCD屏幕,菜单(如静音、设置等)显示在遥控器屏幕上,而非电视屏幕上,使遥控器适用于所有电视。\nI think it will be um q quite easy to use, to have uh uh four arrows. Up-down for channel selection, and left-right uh for volume. And uh a menu uh button. And if you press the menu button you get into the menu, and you can use the same buttons. But the then to scroll through the menu and to change the options.\nOn the L_C_D_ screen,\nUh well yeah that depends on if you have uh the menu on the T_V_. Or you get the menu on the L_C_D_ screen on the remote control.\nThink it's better to have it on the remote control, 'cause it it has to work on all televisions.\nAnd also to find the easy to use uh part very important. So if we have a L_C_D_ sh uh screen, and uh not too many buttons, I think that will incre uh uh even when it's a bit more cost, it will still sell."
+  ]
+}

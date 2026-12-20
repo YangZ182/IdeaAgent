@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "遥控器防丢机制（电视按钮触发响铃/蜂鸣）",
+    "提出在电视上设置一个按钮，按下后使遥控器发出铃声或蜂鸣声，以帮助找到丢失的遥控器。",
+    "Okay . Um oh , there're a couple functions do we want something so that do we want some kind of thing to find it if it's lost ?",
+    "Like a button on a T_V_ you can press and it'll ring or something , I don't know like or beep ?",
+    "I mean , like I said before , fifty per cent of of the fru f like frustration someone can have that was the biggest one and half the people said that happened and we all mentioned it before we knew about it .",
+    "Okay , we have to we have about four minutes left to define our functions . So let's do that quickly . Um so we want something to keep it from getting lost ."
+  ],
+  "chunks": [
+    "passage: 遥控器防丢机制(电视按钮触发响铃/蜂鸣)\n提出在电视上设置一个按钮,按下后使遥控器发出铃声或蜂鸣声,以帮助找到丢失的遥控器。\nOkay. Um oh, there're a couple functions do we want something so that do we want some kind of thing to find it if it's lost?\nLike a button on a T_V_ you can press and it'll ring or something, I don't know like or beep?\nI mean, like I said before, fifty per cent of of the fru f like frustration someone can have that was the biggest one and half the people said that happened and we all mentioned it before we knew about it.\nOkay, we have to we have about four minutes left to define our functions. So let's do that quickly. Um so we want something to keep it from getting lost."
+  ]
+}

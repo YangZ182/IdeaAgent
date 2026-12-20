@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[288.06] B: Okay right let's get started Um basically the uh for the Um I'll back actually For the components design um next step is basically the the way the remote's gonna work is still the same idea as before We still have the user interface which is all the buttons we're gonna incorporate Then there is a chip and still the sender So um yes including the power s supply as well Um I'll go on to my findings in each of these areas Uh first in the power supply we have the option of just the standard battery um There's a dynamo Any of you think of kind of like the the old torches which you wind up um There's a kinetic option which if any of you've seen those new watches which you kind of you power up by waving around um it just requires a small amount of movement which would mean the batteries wouldn't have to be replaced Um that's",
+    "[353.93] D: Mm-hmm",
+    "[354.10] B: one option but I think that was gonna cost a little more And then there's solar cells Um as a final"
+  ],
+  "chunks": [
+    "query: [288.06] B: Okay right let's get started Um basically the uh for the Um I'll back actually For the components design um next step is basically the the way the remote's gonna work is still the same idea as before We still have the user interface which is all the buttons we're gonna incorporate Then there is a chip and still the sender So um yes including the power s supply as well Um I'll go on to my findings in each of these areas Uh first in the power supply we have the option of just the standard battery um There's a dynamo Any of you think of kind of like the the old torches which you wind up um There's a kinetic option which if any of you've seen those new watches which you kind of you power up by waving around um it just requires a small amount of movement which would mean the batteries wouldn't have to be replaced Um that's\n[353.93] D: Mm-hmm\n[354.10] B: one option but I think that was gonna cost a little more And then there's solar cells Um as a final"
+  ]
+}

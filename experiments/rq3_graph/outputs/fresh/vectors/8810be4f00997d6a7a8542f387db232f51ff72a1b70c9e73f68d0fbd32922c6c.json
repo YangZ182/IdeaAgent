@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "带电脑连接的可编程遥控器",
+    "通过可选 USB 连接将遥控器接至电脑，在电脑端软件中为不同电视品牌下载或编辑控制程序；同时保留无需电脑的编程模式。",
+    "a cable to connect it to the computer some some fair iv fairly fairly simple software on the computer just so that you on your computer just so that you could um pr program it at a rather in a rather more comfortable interface . And you could download programs for it from uh for uh T_V_s from all sort of main manufacturers . Um though you i it would be necessary to have uh have a m uh have a ha have a mode for programming it without the computer , uh just in case there are there are still people left out there who don't have them yet . Um . But uh . Yeah .",
+    "Yeah , that's right . So that's that's quite annoying and we probably would still have to do that . But if we had um some sort of hook-up to your computer as an option , then if you've got a computer you can avoid that",
+    "An interesting point is that if the person doesn't have the computer , we can still make the process easier because instead of having to look up codes , maybe we can have it that one of the options they have is that they look up the name of the company on the L_C_D_ and then they maybe look up different names of um different actual units that have been produced . Or we have the remote control just go through them until it's like does this do the correct function , and such .",
+    "Although of course I mean at twenty five Euros , I don't think we're looking at charging the earth for the uh device . Think that's well within the normal bracket . Um your idea of the U_S_B_ would I think would largely depend on the cost . U_S_B_'s definitely one of the cheapest interfaces out there , but it might push the cost of the overall unit up 'cause it would require not just the connection but the chip for communicating with the rest of the system . That one might have to be based on",
+    "programming it to use your T_V_ , you might hook it up to the P_C_ . I I'm not sure , but I'm thinking maybe that the additional cost of the U_S_B_ might be prohibitive . We don't know unless it would make sense to ."
+  ],
+  "chunks": [
+    "passage: 带电脑连接的可编程遥控器\n通过可选 USB 连接将遥控器接至电脑,在电脑端软件中为不同电视品牌下载或编辑控制程序;同时保留无需电脑的编程模式。\na cable to connect it to the computer some some fair iv fairly fairly simple software on the computer just so that you on your computer just so that you could um pr program it at a rather in a rather more comfortable interface. And you could download programs for it from uh for uh T_V_s from all sort of main manufacturers. Um though you i it would be necessary to have uh have a m uh have a ha have a mode for programming it without the computer, uh just in case there are there are still people left out there who don't have them yet. Um. But uh. Yeah.\nYeah, that's right. So that's that's quite annoying and we probably would still have to do that. But if we had um some sort of hook-up to your computer as an option, then if you've got a computer you can avoid that\nAn interesting point is that if the person doesn't have the computer, we can still make the process easier because instead of having to look up codes, maybe we can have it that one of the options they have is that they look up the name of the company on the L_C_D_ and then they maybe look up different names of um different actual units that have been produced. Or we have the remote control just go through them until it's like does this do the correct function, and such.\nAlthough of course I mean at twenty five Euros, I don't think we're looking at charging the earth for the uh device. Think that's well within the normal bracket. Um your idea of the U_S_B_ would I think would largely depend on the cost. U_S_B_'s definitely one of the cheapest interfaces out there, but it might push the cost of the overall unit up 'cause it would require not just the connection but the chip for communicating with the rest of the system. That one might have to be based on",
+    "passage: programming it to use your T_V_, you might hook it up to the P_C_. I I'm not sure, but I'm thinking maybe that the additional cost of the U_S_B_ might be prohibitive. We don't know unless it would make sense to."
+  ]
+}

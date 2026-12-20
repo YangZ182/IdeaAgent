@@ -1,0 +1,30 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "低成本的按键式宏控制多设备集成遥控器",
+    "用常规按键方案实现原本多见于高价触摸屏遥控器的多设备集成与宏功能，例如一键同时开启录像机、电视和音响，或按播放键同时开启电视并切换频道；同时保留可编程宏能力，无需触摸屏。",
+    "Well, one thing I'm aware of is that at the sort of very high price end of the market there's an emerging market for touch screen LCD remotes that can be programmed in much more sophisticated ways in the sort of conventional model so you get the sort of",
+    "You can redesign the interface to your own needs, you can program in macros, and you get a much greater degree, I mean you get these three and one, five and one, whatever, but you can get integration between the different...",
+    "The different things that are designed to control to a much greater extent, you can have one macro to turn the TV to the right channel, rewind the tape and the VCR and get it to play what's its rewind, for instance.",
+    "It occurs to me there might be a niche for a remote that aimed towards some of that sort of functionality but using a conventional push button design and therefore putting it into a much lower price bracket.",
+    "But you think, again, something to control multiple units in a simple fashion.",
+    "Yeah, I mean, I see, I mean, you get ones that you can switch between multiple units, but something that could operate between multiple units in a more integrated fashion.",
+    "So there's an ideally something into which we should have some at least limited facility for running macros.",
+    "Would the idea of something along the lines of one on button would turn on, say, the video recorded to TV, maybe to sound system as well, all in one go?",
+    "Or you press, say, the play button for the DVD player, and it turns the TV on and on to the right channel as well.",
+    "OK. That sounds like a good, strong idea."
+  ],
+  "chunks": [
+    "passage: 低成本的按键式宏控制多设备集成遥控器\n用常规按键方案实现原本多见于高价触摸屏遥控器的多设备集成与宏功能,例如一键同时开启录像机、电视和音响,或按播放键同时开启电视并切换频道;同时保留可编程宏能力,无需触摸屏。\nWell, one thing I'm aware of is that at the sort of very high price end of the market there's an emerging market for touch screen LCD remotes that can be programmed in much more sophisticated ways in the sort of conventional model so you get the sort of\nYou can redesign the interface to your own needs, you can program in macros, and you get a much greater degree, I mean you get these three and one, five and one, whatever, but you can get integration between the different...\nThe different things that are designed to control to a much greater extent, you can have one macro to turn the TV to the right channel, rewind the tape and the VCR and get it to play what's its rewind, for instance.\nIt occurs to me there might be a niche for a remote that aimed towards some of that sort of functionality but using a conventional push button design and therefore putting it into a much lower price bracket.\nBut you think, again, something to control multiple units in a simple fashion.\nYeah, I mean, I see, I mean, you get ones that you can switch between multiple units, but something that could operate between multiple units in a more integrated fashion.\nSo there's an ideally something into which we should have some at least limited facility for running macros.\nWould the idea of something along the lines of one on button would turn on, say, the video recorded to TV, maybe to sound system as well, all in one go?\nOr you press, say, the play button for the DVD player, and it turns the TV on and on to the right channel as well.\nOK. That sounds like a good, strong idea."
+  ]
+}

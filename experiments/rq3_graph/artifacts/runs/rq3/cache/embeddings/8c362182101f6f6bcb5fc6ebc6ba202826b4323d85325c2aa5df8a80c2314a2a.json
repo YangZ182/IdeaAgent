@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "主功能遥控器与特殊功能控制器分离的设计",
+    "提出一个日常遥控器仅保留主要功能（开关、换台、音量），另外设置一个用于复杂或特殊功能的控制器，以涵盖电视上已没有的按键。",
+    "And if you'd save the more complicated functions, maybe for separate remotes, that you wouldn't need to use every day.",
+    "Okay, so maybe have like one remote that has the main functions on off channel changing volume and another remote with all the special things.",
+    "Because that is one thing that remotes tend to have buttons that the TVs no longer have as well.",
+    "So like you have to have them somewhere because you're going to need those special functions occasionally.",
+    "But not necessarily on the normal remote."
+  ],
+  "chunks": [
+    "passage: 主功能遥控器与特殊功能控制器分离的设计\n提出一个日常遥控器仅保留主要功能(开关、换台、音量),另外设置一个用于复杂或特殊功能的控制器,以涵盖电视上已没有的按键。\nAnd if you'd save the more complicated functions, maybe for separate remotes, that you wouldn't need to use every day.\nOkay, so maybe have like one remote that has the main functions on off channel changing volume and another remote with all the special things.\nBecause that is one thing that remotes tend to have buttons that the TVs no longer have as well.\nSo like you have to have them somewhere because you're going to need those special functions occasionally.\nBut not necessarily on the normal remote."
+  ]
+}

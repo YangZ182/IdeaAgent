@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[90.00] B: way to do this is I'm not sure",
+    "[91.14] A: I",
+    "[91.65] B: but",
+    "[92.38] A: think if we both step up and uh outline our ideas Okay Now do uh doing the prototype gave us a bit more insight into the ergonomics of the design Um for one thing it turned out that the only point at which it needs to be articulated for handedness is um is h i is down here for the uh L_E_D_ As it turned out the whole thing transfers from the right to left hand fairly well from the point of view of operating the uh function buttons and joystick though it might be an idea to be able to a adjust the positions for the base of the joystick just a little bit for",
+    "[140.65] B: Okay",
+    "[140.69] A: uh ju just a thought You could simply have a slightly ovoid shaped joystick that could then just be turn uh twisted round so that the uh sticky uh so that the bit that sticks out a bit more is on one side or the other But as you as you see with the uh with holding it in the left hand the L_ uh the L_C_D_ is nowhere useful so that would need to be articulated uh if we're going to retain ergonomic design Um now I I got your note about uh keeping the cost"
+  ],
+  "chunks": [
+    "query: [90.00] B: way to do this is I'm not sure\n[91.14] A: I\n[91.65] B: but\n[92.38] A: think if we both step up and uh outline our ideas Okay Now do uh doing the prototype gave us a bit more insight into the ergonomics of the design Um for one thing it turned out that the only point at which it needs to be articulated for handedness is um is h i is down here for the uh L_E_D_ As it turned out the whole thing transfers from the right to left hand fairly well from the point of view of operating the uh function buttons and joystick though it might be an idea to be able to a adjust the positions for the base of the joystick just a little bit for\n[140.65] B: Okay\n[140.69] A: uh ju just a thought You could simply have a slightly ovoid shaped joystick that could then just be turn uh twisted round so that the uh sticky uh so that the bit that sticks out a bit more is on one side or the other But as you as you see with the uh with holding it in the left hand the L_ uh the L_C_D_ is nowhere useful so that would need to be articulated uh if we're going to retain ergonomic design Um now I I got your note about uh keeping the cost"
+  ]
+}

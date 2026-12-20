@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.11] D: then more original ones are single curved one or one with a double curved Um the materials are tha there as you can see but uh you can't have a titanium one for a double curved uh which would",
+    "[282.84] C: Titanium",
+    "[282.92] D: be",
+    "[283.55] C: the really strong metal titanium",
+    "[285.52] D: Yeah",
+    "[286.24] C: Is it not",
+    "[286.54] D: and",
+    "[286.65] C: also",
+    "[286.77] D: light",
+    "[286.98] C: it's expensive",
+    "[288.37] D: Uh i think so as well yeah They make",
+    "[290.98] B: Um",
+    "[291.27] D: mountain bikes out of that don't they",
+    "[292.72] B: Um",
+    "[293.10] D: So it's really light as well",
+    "[294.48] B: Curious Um I don't know if you'd be able to off the top of your head or not the single curved and double curved would you be able to give an example",
+    "[302.30] D: Um",
+    "[302.95] B: Um could you maybe",
+    "[304.36] D: T",
+    "[304.64] B: draw",
+    "[304.68] D: yeah",
+    "[304.94] B: something I you don't doesn't have to be perfect it's just 'cause I'm not quite sure if I understand the difference between the two",
+    "[310.46] D: Uh Well for a curved well I was thinking to f for to sit in your the palm of your hand Uh maybe like this with the uh joy pad here Joystick here And maybe um an okay button around here so that the thumb can uh use it quite easily Um I don't exactly Double curved It probably means this is probably double curved Uh whereas a single curved would be like that I guess Or not necessarily",
+    "[356.23] B: So it might literally just be",
+    "[357.88] C: Two curves"
+  ],
+  "chunks": [
+    "query: [270.11] D: then more original ones are single curved one or one with a double curved Um the materials are tha there as you can see but uh you can't have a titanium one for a double curved uh which would\n[282.84] C: Titanium\n[282.92] D: be\n[283.55] C: the really strong metal titanium\n[285.52] D: Yeah\n[286.24] C: Is it not\n[286.54] D: and\n[286.65] C: also\n[286.77] D: light\n[286.98] C: it's expensive\n[288.37] D: Uh i think so as well yeah They make\n[290.98] B: Um\n[291.27] D: mountain bikes out of that don't they\n[292.72] B: Um\n[293.10] D: So it's really light as well\n[294.48] B: Curious Um I don't know if you'd be able to off the top of your head or not the single curved and double curved would you be able to give an example\n[302.30] D: Um\n[302.95] B: Um could you maybe\n[304.36] D: T\n[304.64] B: draw\n[304.68] D: yeah\n[304.94] B: something I you don't doesn't have to be perfect it's just 'cause I'm not quite sure if I understand the difference between the two\n[310.46] D: Uh Well for a curved well I was thinking to f for to sit in your the palm of your hand Uh maybe like this with the uh joy pad here Joystick here And maybe um an okay button around here so that the thumb can uh use it quite easily Um I don't exactly Double curved It probably means this is probably double curved Uh whereas a single curved would be like that I guess Or not necessarily\n[356.23] B: So it might literally just be\n[357.88] C: Two curves"
+  ]
+}

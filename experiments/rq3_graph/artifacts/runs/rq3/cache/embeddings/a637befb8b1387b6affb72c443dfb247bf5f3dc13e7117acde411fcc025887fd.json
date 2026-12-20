@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.37] C: is twice as important I mean the second point is twice as important as the third point People want it I is it has to be cooler than easy to use you know if it has the newest features even if it's difficult to use prefer it to have the newest features And if it's easy to use that's a bonus The fashion now this is seems a bit odd to me but fruit and veg is the new is the new black for furniture for clothes for shoes How that relates to a remote control I don't know But I I see I come on to that in the next in the next slide Spongy I've als I've been saying everything's the new black Well spongy's the new black as well So we have the choice between rubber and plastic If it's the type of rubber that you can squeeze you know it's spongy then",
+    "[1217.13] D: Oh",
+    "[1217.27] C: can",
+    "[1217.33] D: yeah",
+    "[1217.42] C: I",
+    "[1217.43] D: I",
+    "[1217.46] C: skip",
+    "[1217.47] D: forgot to",
+    "[1217.77] C: the",
+    "[1217.81] D: mention",
+    "[1217.84] C: rest",
+    "[1218.13] D: that The uh rubber material is the type of stress ball material",
+    "[1223.32] C: Okay",
+    "[1223.43] D: not just normal rubber",
+    "[1225.25] C: Okay",
+    "[1225.59] D: Forgot",
+    "[1225.66] C: so",
+    "[1225.86] D: to say that",
+    "[1226.34] C: kinda spongy material So",
+    "[1229.46] B: Okay",
+    "[1230.53] C: um so my personal opinion Um we want something fancy and techni technologically innovative obviously But what we what we need is something that looks like it's from the future that looks cool that's that's different you know that's everyone has a white remote control black remote control you need something cool Like titanium is cool but it's expensive And maybe it's a bit of overkill for a remote control Um now the fruit and"
+  ],
+  "chunks": [
+    "query: [1170.37] C: is twice as important I mean the second point is twice as important as the third point People want it I is it has to be cooler than easy to use you know if it has the newest features even if it's difficult to use prefer it to have the newest features And if it's easy to use that's a bonus The fashion now this is seems a bit odd to me but fruit and veg is the new is the new black for furniture for clothes for shoes How that relates to a remote control I don't know But I I see I come on to that in the next in the next slide Spongy I've als I've been saying everything's the new black Well spongy's the new black as well So we have the choice between rubber and plastic If it's the type of rubber that you can squeeze you know it's spongy then\n[1217.13] D: Oh\n[1217.27] C: can\n[1217.33] D: yeah\n[1217.42] C: I\n[1217.43] D: I\n[1217.46] C: skip\n[1217.47] D: forgot to\n[1217.77] C: the\n[1217.81] D: mention\n[1217.84] C: rest\n[1218.13] D: that The uh rubber material is the type of stress ball material\n[1223.32] C: Okay\n[1223.43] D: not just normal rubber\n[1225.25] C: Okay\n[1225.59] D: Forgot\n[1225.66] C: so\n[1225.86] D: to say that\n[1226.34] C: kinda spongy material So\n[1229.46] B: Okay\n[1230.53] C: um so my personal opinion Um we want something fancy and techni technologically innovative obviously But what we what we need is something that looks like it's from the future that looks cool that's that's different you know that's everyone has a white remote control black remote control you need something cool Like titanium is cool but it's expensive And maybe it's a bit of overkill for a remote control Um now the fruit and"
+  ]
+}

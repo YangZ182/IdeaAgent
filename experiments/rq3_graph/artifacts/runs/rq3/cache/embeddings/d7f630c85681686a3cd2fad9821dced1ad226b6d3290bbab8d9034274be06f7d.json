@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1350.94] A: Interesting Okay um well we're not gonna the management has decided we're not gonna work with that Um Okay um and we're also gonna w like your question earlier um whether this is going to be t for television video or etcetera Just for television That's",
+    "[1371.09] C: Right",
+    "[1371.18] A: what we're focused on Um otherwise becomes to complex we wanna get this out um very quickly We only have a a short amount of time",
+    "[1379.26] B: 'Kay",
+    "[1379.89] A: Um and finally there's more marketing I think um our corporate image has to be recognisable So while we're gonna make it",
+    "[1386.87] B: Mm",
+    "[1386.95] A: look pretty we need to use our colour and our slogan i in the new design",
+    "[1394.24] C: So what's our corporate image like It's It's kind of yellow colour with uh",
+    "[1398.31] A: Looks",
+    "[1398.46] C: we",
+    "[1398.48] A: like",
+    "[1398.57] C: put",
+    "[1398.82] A: yeah",
+    "[1398.96] C: fashion",
+    "[1399.06] A: kind of",
+    "[1399.24] C: in",
+    "[1399.30] A: a yellow",
+    "[1399.39] C: electronics",
+    "[1399.65] A: and black and we have that the emphasis on the R_s in",
+    "[1402.81] C: It's like",
+    "[1403.03] A: um",
+    "[1403.13] C: double R_",
+    "[1404.11] A: mm-hmm",
+    "[1404.71] C: Yeah",
+    "[1405.97] A: But it's yeah we put the um fashion in electronics So we gotta keep that in that in mind",
+    "[1414.54] B: Okay so we want something that looks good",
+    "[1416.71] A: Yep Yep",
+    "[1417.69] B: and is yellow",
+    "[1419.42] A: Yeah or ha maybe some buttons could be yellow",
+    "[1422.04] B: Okay",
+    "[1422.36] A: Like we can we can play around with it a little bit Um Okay we need to talk about our functions and our target group We need to decide who our target group is You um in your analysis of different market um of the marketing",
+    "[1436.67] D: Mm-hmm",
+    "[1436.99] A: you identified that different groups wanted different"
+  ],
+  "chunks": [
+    "query: [1350.94] A: Interesting Okay um well we're not gonna the management has decided we're not gonna work with that Um Okay um and we're also gonna w like your question earlier um whether this is going to be t for television video or etcetera Just for television That's\n[1371.09] C: Right\n[1371.18] A: what we're focused on Um otherwise becomes to complex we wanna get this out um very quickly We only have a a short amount of time\n[1379.26] B: 'Kay\n[1379.89] A: Um and finally there's more marketing I think um our corporate image has to be recognisable So while we're gonna make it\n[1386.87] B: Mm\n[1386.95] A: look pretty we need to use our colour and our slogan i in the new design\n[1394.24] C: So what's our corporate image like It's It's kind of yellow colour with uh\n[1398.31] A: Looks\n[1398.46] C: we\n[1398.48] A: like\n[1398.57] C: put\n[1398.82] A: yeah\n[1398.96] C: fashion\n[1399.06] A: kind of\n[1399.24] C: in\n[1399.30] A: a yellow\n[1399.39] C: electronics\n[1399.65] A: and black and we have that the emphasis on the R_s in\n[1402.81] C: It's like\n[1403.03] A: um\n[1403.13] C: double R_\n[1404.11] A: mm-hmm\n[1404.71] C: Yeah\n[1405.97] A: But it's yeah we put the um fashion in electronics So we gotta keep that in that in mind\n[1414.54] B: Okay so we want something that looks good\n[1416.71] A: Yep Yep\n[1417.69] B: and is yellow\n[1419.42] A: Yeah or ha maybe some buttons could be yellow\n[1422.04] B: Okay",
+    "query: [1422.36] A: Like we can we can play around with it a little bit Um Okay we need to talk about our functions and our target group We need to decide who our target group is You um in your analysis of different market um of the marketing\n[1436.67] D: Mm-hmm\n[1436.99] A: you identified that different groups wanted different"
+  ]
+}

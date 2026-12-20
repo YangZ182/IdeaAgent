@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1530.80] A: what controls do we need So maybe you can tell us",
+    "[1536.39] D: Yeah maybe we can first have a discussion uh on the the product requirements you just uh said",
+    "[1542.79] A: Sorry",
+    "[1543.78] D: The the requirements you just said",
+    "[1545.86] A: Yes",
+    "[1546.16] D: maybe we should first have a discussion about that",
+    "[1549.00] A: Yes it's",
+    "[1549.54] D: I uh",
+    "[1550.02] A: okay",
+    "[1550.05] D: personally think uh teletext is a good option Uh not everyone um who is looking T_V_ can go to internet when they want to see the latest news",
+    "[1561.53] A: Yeah but we don't use it It's a new requirement So it's not my requirement",
+    "[1571.65] C: 'Kay we'll just have to do that",
+    "[1573.10] A: We have to do this",
+    "[1573.72] C: Okay",
+    "[1575.09] D: Okay",
+    "[1575.52] C: No discussion",
+    "[1575.81] D: Okay sorry",
+    "[1576.16] C: about",
+    "[1576.44] D: Then",
+    "[1576.44] C: it",
+    "[1576.66] D: uh",
+    "[1576.76] A: No",
+    "[1577.21] C: Okay Unfortunately",
+    "[1579.81] A: So what controls do we need Who first",
+    "[1590.70] B: Well a power button",
+    "[1592.86] A: Okay Uh power",
+    "[1600.56] B: Uh the well um I think separate channels So",
+    "[1608.99] A: Uh mm channel",
+    "[1613.45] B: But then both the the separate channels So so uh",
+    "[1616.28] A: Channel",
+    "[1616.41] B: zero to nine or something",
+    "[1619.43] A: Zero to"
+  ],
+  "chunks": [
+    "query: [1530.80] A: what controls do we need So maybe you can tell us\n[1536.39] D: Yeah maybe we can first have a discussion uh on the the product requirements you just uh said\n[1542.79] A: Sorry\n[1543.78] D: The the requirements you just said\n[1545.86] A: Yes\n[1546.16] D: maybe we should first have a discussion about that\n[1549.00] A: Yes it's\n[1549.54] D: I uh\n[1550.02] A: okay\n[1550.05] D: personally think uh teletext is a good option Uh not everyone um who is looking T_V_ can go to internet when they want to see the latest news\n[1561.53] A: Yeah but we don't use it It's a new requirement So it's not my requirement\n[1571.65] C: 'Kay we'll just have to do that\n[1573.10] A: We have to do this\n[1573.72] C: Okay\n[1575.09] D: Okay\n[1575.52] C: No discussion\n[1575.81] D: Okay sorry\n[1576.16] C: about\n[1576.44] D: Then\n[1576.44] C: it\n[1576.66] D: uh\n[1576.76] A: No\n[1577.21] C: Okay Unfortunately\n[1579.81] A: So what controls do we need Who first\n[1590.70] B: Well a power button\n[1592.86] A: Okay Uh power\n[1600.56] B: Uh the well um I think separate channels So\n[1608.99] A: Uh mm channel\n[1613.45] B: But then both the the separate channels So so uh\n[1616.28] A: Channel\n[1616.41] B: zero to nine or something\n[1619.43] A: Zero to"
+  ]
+}

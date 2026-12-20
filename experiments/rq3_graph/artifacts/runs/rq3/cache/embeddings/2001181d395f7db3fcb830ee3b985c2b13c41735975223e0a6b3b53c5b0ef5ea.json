@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "手形/游戏手柄式遥控器外形",
+    "将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳；结合硬塑料内核和橡胶包边，使其可握持、防摔并区别于普通遥控器。",
+    "First uh , the younger people , they want like soft mat uh materials and primary colours . Like , totally yellow , totally red . Uh , so it's visible . Uh , the shapes are curved and round , like uh you also said .",
+    "Maybe it's nice to uh get a remote control not like all the other ones , straight and uh flat and long . But to give him the shape of your hand , so you it's easier to use or something like that . But that's just an idea . And then ,",
+    "And maybe like it's hand-shaped . Uh , so uh you take it here in your hand and here are the buttons . Uh material , you use plastic . Hard plastic uh because uh it won't have to burst uh like in the in one time . And also rubber because the younger people like that , what we see in the research .",
+    "But then we'll I think we must discuss who uh what will be better . If we have a better shape of the um remote control , or better options on it . With a scroll menu , a w scroll thing , and a L_C_D_ . And then a flat um remote control . Or , a more hand-shaped remote control , with scroll , without L_C_D_ .",
+    "We have this , and we had the idea of an um a more uh uh uh like sh in the shape of your hand .",
+    "No , if you have like uh an uh uh a ni a uh Playstation uh game controller . And you move up , f forward , down , left . Then you have uh just , yeah , a little bit curved . It's not just uh straight .",
+    "Hard plastic , uh the shape , and around it hard uh around it rubber . And the uh the hand shape is also rubber ."
+  ],
+  "chunks": [
+    "passage: 手形/游戏手柄式遥控器外形\n将遥控器由传统的细长平面外壳改为贴合手掌的手形或类似游戏手柄的三维曲线外壳;结合硬塑料内核和橡胶包边,使其可握持、防摔并区别于普通遥控器。\nFirst uh, the younger people, they want like soft mat uh materials and primary colours. Like, totally yellow, totally red. Uh, so it's visible. Uh, the shapes are curved and round, like uh you also said.\nMaybe it's nice to uh get a remote control not like all the other ones, straight and uh flat and long. But to give him the shape of your hand, so you it's easier to use or something like that. But that's just an idea. And then,\nAnd maybe like it's hand-shaped. Uh, so uh you take it here in your hand and here are the buttons. Uh material, you use plastic. Hard plastic uh because uh it won't have to burst uh like in the in one time. And also rubber because the younger people like that, what we see in the research.\nBut then we'll I think we must discuss who uh what will be better. If we have a better shape of the um remote control, or better options on it. With a scroll menu, a w scroll thing, and a L_C_D_. And then a flat um remote control. Or, a more hand-shaped remote control, with scroll, without L_C_D_.\nWe have this, and we had the idea of an um a more uh uh uh like sh in the shape of your hand.\nNo, if you have like uh an uh uh a ni a uh Playstation uh game controller. And you move up, f forward, down, left. Then you have uh just, yeah, a little bit curved. It's not just uh straight.\nHard plastic, uh the shape, and around it hard uh around it rubber. And the uh the hand shape is also rubber."
+  ]
+}

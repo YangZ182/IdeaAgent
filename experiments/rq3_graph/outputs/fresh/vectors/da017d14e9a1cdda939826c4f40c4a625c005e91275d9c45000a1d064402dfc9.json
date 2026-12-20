@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "乳胶外壳与水果蔬菜色系设计",
+    "采用硬质内壳、外覆乳胶层的外壳设计，提供握持感，并以水果或蔬菜颜色作为时尚配色。",
+    "N oh wha what I've what I've seen , just not related to this , but of latex cases before , is that there's uh like a hard plastic inside , and it's just covered with the latex . Not too thick a layer of latex , just enough to be grippable , like bike handles or or anything that you've seen like that . The inside is hard . I don't think we need to worry about protecting the circuit board , I think that that's done for us .",
+    "Okay . So we uh we do want latex .",
+    "Latex . Um and probably in colours , maybe fruity , vegetable colours .",
+    "Yeah , so something , m m instead of a necess yeah , grip , I'm thinking grip more than like sinking into your hands , you know , i and I think I'm envisioning more like , you know , the material that you have when you sit on like a bicycle , so that it doesn't hurt when you're sitting down for a long time , like I'm imagining that sort of thing , I don't know what th that material's called .",
+    "could we go in fruit and vegetable colours ? We could colour-co-ordinate them , li"
+  ],
+  "chunks": [
+    "passage: 乳胶外壳与水果蔬菜色系设计\n采用硬质内壳、外覆乳胶层的外壳设计,提供握持感,并以水果或蔬菜颜色作为时尚配色。\nN oh wha what I've what I've seen, just not related to this, but of latex cases before, is that there's uh like a hard plastic inside, and it's just covered with the latex. Not too thick a layer of latex, just enough to be grippable, like bike handles or or anything that you've seen like that. The inside is hard. I don't think we need to worry about protecting the circuit board, I think that that's done for us.\nOkay. So we uh we do want latex.\nLatex. Um and probably in colours, maybe fruity, vegetable colours.\nYeah, so something, m m instead of a necess yeah, grip, I'm thinking grip more than like sinking into your hands, you know, i and I think I'm envisioning more like, you know, the material that you have when you sit on like a bicycle, so that it doesn't hurt when you're sitting down for a long time, like I'm imagining that sort of thing, I don't know what th that material's called.\ncould we go in fruit and vegetable colours? We could colour-co-ordinate them, li"
+  ]
+}

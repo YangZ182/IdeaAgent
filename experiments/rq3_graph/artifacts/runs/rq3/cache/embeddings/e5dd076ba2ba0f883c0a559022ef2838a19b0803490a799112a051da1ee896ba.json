@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.18] C: controls that are big they have a lot of buttons you have to hold down more than one key at one time to do something they're just not great to use We just got a lot of bad complaints about remote controls people do not like remote controls Some of the good stuff we got Between the age of uh fifteen and twenty five most people would be willing to pay extra for voice recognition software Now don't get excited yet I've got more to say on that Most people'd be willing to pay for that um most people want remote controls to be pretty they want it to be fancy th they they want it to be different everybody has a white remote control with black buttons and a red button and a green button not everybody wants that Finally my opinion",
+    "[316.90] B: Yep",
+    "[318.31] C: The voice recognition thing is cool And uh voice recognition the software open source software exist already It's a bit sketchy at some times uh you're not gonna get good always accurate results but for a very fixed number of words you know you have how many different words can you have for a remote control up down left right channel five channel seven you know how many you can't have that many words For a fixed vocabulary it works quite well I'm pretty sure people would buy it But after a while people may wanna return it because if you have to to say som I mean most people use a remote control for switching to channels and they say they do that about ninety eight percent of the time Using the"
+  ],
+  "chunks": [
+    "query: [270.18] C: controls that are big they have a lot of buttons you have to hold down more than one key at one time to do something they're just not great to use We just got a lot of bad complaints about remote controls people do not like remote controls Some of the good stuff we got Between the age of uh fifteen and twenty five most people would be willing to pay extra for voice recognition software Now don't get excited yet I've got more to say on that Most people'd be willing to pay for that um most people want remote controls to be pretty they want it to be fancy th they they want it to be different everybody has a white remote control with black buttons and a red button and a green button not everybody wants that Finally my opinion\n[316.90] B: Yep\n[318.31] C: The voice recognition thing is cool And uh voice recognition the software open source software exist already It's a bit sketchy at some times uh you're not gonna get good always accurate results but for a very fixed number of words you know you have how many different words can you have for a remote control up down left right channel five channel seven you know how many you can't have that many words For a fixed vocabulary it works quite well I'm pretty sure people would buy it But after a while people may wanna return it because if you have to to say som I mean most people use a remote control for switching to channels and they say they do that about ninety eight percent of the time Using the"
+  ]
+}

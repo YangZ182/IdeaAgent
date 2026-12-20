@@ -1,0 +1,1460 @@
+{
+  "query_id": "ES2007d_Q04",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02",
+        "ES2007c-I01",
+        "ES2007b-I04",
+        "ES2007b-I07",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+        "ES2007b-I05",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+        "ES2007b-I06",
+        "ES2007b-I03",
+        "ES2007b-I01"
+      ],
+      "seeds": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+        "ES2007b-I07",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+        "ES2007b-I04",
+        "ES2007c-I01",
+        "ES2007b-I05",
+        "ES2007b-I03",
+        "ES2007b-I06",
+        "ES2007b-I01"
+      ],
+      "seeds": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02"
+      ],
+      "scores": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": 0.1530839444616119,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": 0.09959739913405904,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": 0.12443520312689893,
+        "ES2007b-I02": 0.16661152662802325,
+        "ES2007b-I03": 0.062103971378575144,
+        "ES2007b-I04": 0.08946265997813752,
+        "ES2007b-I05": 0.0775694822675789,
+        "ES2007b-I06": 0.03706973686624912,
+        "ES2007b-I07": 0.1024426061409571,
+        "ES2007c-I01": 0.08762347001790909
+      },
+      "paths": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01"
+        ],
+        "ES2007b-I02": [
+          "ES2007b-I02"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03"
+        ],
+        "ES2007b-I07": [
+          "ES2007b-I02",
+          "ES2007b-I07"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02"
+        ],
+        "ES2007b-I04": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "ES2007b-I04"
+        ],
+        "ES2007c-I01": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007c-I01"
+        ],
+        "ES2007b-I05": [
+          "ES2007b-I02",
+          "ES2007b-I05"
+        ],
+        "ES2007b-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "ES2007b-I03"
+        ],
+        "ES2007b-I06": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007b-I06"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "翻盖遥控器方案若要解决“放在沙发上误按导致电视开启”的问题，需以锁定/合盖不可用功能作为防误触前提之一。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "目标卡片给出的翻盖合上只留基本按键结构，可作为源卡片中“用盖子/翻盖闭合实现锁定”的具体实现方式。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定功能若采用物理开关或翻盖，会占用遥控器面板空间，需以按键区域的人机工程学优化方案为前提来确定可行布局。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "锁定功能的具体实现（如锁按钮/翻盖）需要考虑并融入企业形象识别（标志/配色），因此以I07的外观品牌要求为前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07提出企业形象设计，I02的锁定功能（如锁按钮附近放置公司标志/配色）给出了将品牌识别落实到具体交互部件的细化方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target的翻盖式设计为source的物理锁/翻盖锁定设想提供了具体的实现结构，合上仅留基本键可兼作误操作防护。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "source的物理翻盖锁定思路可细化target翻盖遥控器中合盖状态的功能目标，说明其可防止沙发误触。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "两张卡都提出遥控器锁定功能，I03进一步给出了手机键盘式锁定和盖子闭合等具体实现及儿童误换台场景，是对I02设想的细化。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02补充了物理开关或翻盖这一实现选项以及保持企业形象的设计约束，使I03的锁定方案在实现方式和外观约束上更完整。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢是易用性设计中的一个具体子问题，可作为易用性改进方案的一部分。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "面向老年用户的易用性设计若包含“容易找到”这一目标，则需要跟踪定位方案作为前提或支撑。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢装置与大按键/触感键同属为易用性受限人群（老人、视力不佳者）改进遥控器的具体设计方向，可共同细化产品定位。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "面向特定人群的按键易用设计与遥控器防丢是同一易用性诉求下的互补细化，讨论大按键时可召回防丢跟踪方案以完善适老体验。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "跟踪定位防丢失的方案以遥控器仍需防误触和防儿童误换台为前提，锁定/翻盖功能可让定位方案更完整，但非同一问题。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定遥控器的设计若以老人和儿童误操作为主要场景，需要先确保设备不会因丢失而找不到，因此防丢失跟踪可作为该目标成立的前提之一。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04提出面向老年用户的易学易用遥控器，I05具体通过人机工程学降低按键高度来减少按压幅度，可视为其易用性设计在按键交互上的细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "面向老年用户的易用性设计提案（I04）仍需满足企业形象识别与品牌一致性的约束，因此其可行性与落地效果以I07所讨论的品牌外观要求为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "source提出老年用户遥控器易学易用目标，target的翻盖/折叠式设计只暴露基本按键、隐藏复杂按键，正是对该易用性目标的具体结构方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "target的翻盖设计通过合盖保留基本按键来降低学习与误触负担，细化了source所强调的老年用户易学、易操作需求。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "两者都聚焦易用性设计，但source针对老年用户整体易学难寻，target将其细化为大按键和触感按键、面向视障或残障用户的细分定位，构成对易用设计人群与交互方式的具体化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "target给出老年用户学习新遥控器耗时、遥控器易丢失等易用性痛点，source则以大按键和触感按键回应视障或残障用户的易用需求，可视为对target易用性设计方向的具体功能细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007b-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I06用触摸感应替代实体按压，是对I05降低按键高度、减少按压幅度思路的进一步具体化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "I05通过降低按键高度和采用扁平按键来减少按压，是I06触摸式替代方案可参照的低负担人机设计基础。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "ES2007b-I05 讨论通过降低按键高度和按压幅度减少劳损，而 I02 提出面向视力不佳或残障用户的大按键与触感按键方案，属于对人机工程学按键设计的更具体人群化细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "I02 的大按键、触感按键构想可借鉴 ES2007b-I05 的按键位置、高度和扁平化人机工程学优化方法，用于降低特定人群的按压负担。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "ES2007b-I06提出以触摸感应替代实体按压，而ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02面向视力不佳或残障用户依赖大按键与触感按键，两者在是否保留实体按压和触感反馈上存在具体张力。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "两者都涉及减少按键误触/按压力度，触摸替代按压可进一步细化遥控器防误按设计。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I06",
+          "relation": "dependency",
+          "base_weight": 0.4,
+          "reason": "遥控器锁/盖要防误按时，需明确其触发方式；若采用触摸感应替代实体按压，锁功能的交互前提会改变。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "企业形象识别要求统一可识别性，而面向视障/残障的大按键与触感按键形成差异化小众定位，二者在通用性与差异化之间存在张力，值得召回以讨论如何兼顾。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "小众易用方向若要在品牌下推出，需以遥控器外观仍保留企业标志/配色可识别性为前提，因此该方案依赖企业形象识别约束。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "公司标志/配色可放在锁按钮附近，该外观方案以遥控器具备锁功能或锁按钮为位置前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I07",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "锁功能卡提出防误按与防儿童误换台，并进一步示例把公司标志/配色放在锁按钮附近，补充了与品牌形象识别的结合方式。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者用低成本跟踪装置解决遥控器丢失问题；后者以可揉捏橡胶材质作为减压卖点，若成真，用户随手扔摔遥控器可能使丢失率更高，从而削弱跟踪方案的必要性。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.45,
+          "reason": "前者把可揉捏的橡胶外壳/挤压动作当作能量与交互媒介；后者可把相同的柔性可挤压材料嵌入跟踪装置的外壳，使防丢挂件在挤压时产生动能供电。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "易用性设计需要解决电池更换和防摔问题，而挤压橡胶动能发电方案可直接移植为免电池、耐摔的实现手段。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "橡胶挤压发电与抗RSI设计为老年易用性目标提供了具体物理实现方式，使遥控器更易握持、无需充电且不怕摔。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007c-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "source提出通过降低按键高度和按压幅度减少RSI，target的可挤压橡胶机身与抗击RSI设计进一步具体化了同一主题的缓解方案。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "source以可揉捏橡胶机身实现抗RSI和发电，target的按键人机工程优化可补充其按键按压幅度方面的具体设计。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "品牌识别要求外观保留可辨认的公司标志/配色，而挤压橡胶机身是差异化材质设计，可能需要在品牌一致性上作出让步或约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用可挤压橡胶作为独特卖点，其具体外观/配色方案仍需满足公司形象识别这一前提约束。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "橡胶挤压主体方案与目标项的大按键/触感按键同属遥控器易用性设计，前者可作为后者的具体实现或补充方向，但目标项明确聚焦视力不佳/残障用户和触感按键，因此是细化而非反向依赖。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "目标项强调面向视力不佳或残障用户的大按键与触感按键，而源项仅将橡胶机身作为减压/发电卖点，未直接回应特定人群的可操作性与触觉反馈，因此源项对目标项的产品主张构成具体补充性质疑。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+        "ES2007b-I07",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+        "ES2007b-I04",
+        "ES2007c-I01",
+        "ES2007b-I05",
+        "ES2007b-I03",
+        "ES2007b-I06",
+        "ES2007b-I01"
+      ],
+      "seeds": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02"
+      ],
+      "scores": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": 0.1530839444616119,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": 0.09959739913405904,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": 0.12443520312689893,
+        "ES2007b-I02": 0.16661152662802325,
+        "ES2007b-I03": 0.062103971378575144,
+        "ES2007b-I04": 0.08946265997813752,
+        "ES2007b-I05": 0.0775694822675789,
+        "ES2007b-I06": 0.03706973686624912,
+        "ES2007b-I07": 0.1024426061409571,
+        "ES2007c-I01": 0.08762347001790909
+      },
+      "paths": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01"
+        ],
+        "ES2007b-I02": [
+          "ES2007b-I02"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03"
+        ],
+        "ES2007b-I07": [
+          "ES2007b-I02",
+          "ES2007b-I07"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02"
+        ],
+        "ES2007b-I04": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "ES2007b-I04"
+        ],
+        "ES2007c-I01": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007c-I01"
+        ],
+        "ES2007b-I05": [
+          "ES2007b-I02",
+          "ES2007b-I05"
+        ],
+        "ES2007b-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "ES2007b-I03"
+        ],
+        "ES2007b-I06": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007b-I06"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "翻盖遥控器方案若要解决“放在沙发上误按导致电视开启”的问题，需以锁定/合盖不可用功能作为防误触前提之一。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "目标卡片给出的翻盖合上只留基本按键结构，可作为源卡片中“用盖子/翻盖闭合实现锁定”的具体实现方式。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定功能若采用物理开关或翻盖，会占用遥控器面板空间，需以按键区域的人机工程学优化方案为前提来确定可行布局。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "锁定功能的具体实现（如锁按钮/翻盖）需要考虑并融入企业形象识别（标志/配色），因此以I07的外观品牌要求为前提。",
+          "weight": 0.65,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07提出企业形象设计，I02的锁定功能（如锁按钮附近放置公司标志/配色）给出了将品牌识别落实到具体交互部件的细化方案。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target的翻盖式设计为source的物理锁/翻盖锁定设想提供了具体的实现结构，合上仅留基本键可兼作误操作防护。",
+          "weight": 0.72,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "source的物理翻盖锁定思路可细化target翻盖遥控器中合盖状态的功能目标，说明其可防止沙发误触。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "两张卡都提出遥控器锁定功能，I03进一步给出了手机键盘式锁定和盖子闭合等具体实现及儿童误换台场景，是对I02设想的细化。",
+          "weight": 0.75,
+          "query_weight": 0.75
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02补充了物理开关或翻盖这一实现选项以及保持企业形象的设计约束，使I03的锁定方案在实现方式和外观约束上更完整。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢是易用性设计中的一个具体子问题，可作为易用性改进方案的一部分。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "面向老年用户的易用性设计若包含“容易找到”这一目标，则需要跟踪定位方案作为前提或支撑。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢装置与大按键/触感键同属为易用性受限人群（老人、视力不佳者）改进遥控器的具体设计方向，可共同细化产品定位。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "面向特定人群的按键易用设计与遥控器防丢是同一易用性诉求下的互补细化，讨论大按键时可召回防丢跟踪方案以完善适老体验。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "跟踪定位防丢失的方案以遥控器仍需防误触和防儿童误换台为前提，锁定/翻盖功能可让定位方案更完整，但非同一问题。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定遥控器的设计若以老人和儿童误操作为主要场景，需要先确保设备不会因丢失而找不到，因此防丢失跟踪可作为该目标成立的前提之一。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04提出面向老年用户的易学易用遥控器，I05具体通过人机工程学降低按键高度来减少按压幅度，可视为其易用性设计在按键交互上的细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "面向老年用户的易用性设计提案（I04）仍需满足企业形象识别与品牌一致性的约束，因此其可行性与落地效果以I07所讨论的品牌外观要求为前提。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "source提出老年用户遥控器易学易用目标，target的翻盖/折叠式设计只暴露基本按键、隐藏复杂按键，正是对该易用性目标的具体结构方案。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "target的翻盖设计通过合盖保留基本按键来降低学习与误触负担，细化了source所强调的老年用户易学、易操作需求。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "两者都聚焦易用性设计，但source针对老年用户整体易学难寻，target将其细化为大按键和触感按键、面向视障或残障用户的细分定位，构成对易用设计人群与交互方式的具体化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "target给出老年用户学习新遥控器耗时、遥控器易丢失等易用性痛点，source则以大按键和触感按键回应视障或残障用户的易用需求，可视为对target易用性设计方向的具体功能细化。",
+          "weight": 0.6,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007b-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I06用触摸感应替代实体按压，是对I05降低按键高度、减少按压幅度思路的进一步具体化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "I05通过降低按键高度和采用扁平按键来减少按压，是I06触摸式替代方案可参照的低负担人机设计基础。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "ES2007b-I05 讨论通过降低按键高度和按压幅度减少劳损，而 I02 提出面向视力不佳或残障用户的大按键与触感按键方案，属于对人机工程学按键设计的更具体人群化细化。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "I02 的大按键、触感按键构想可借鉴 ES2007b-I05 的按键位置、高度和扁平化人机工程学优化方法，用于降低特定人群的按压负担。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "ES2007b-I06提出以触摸感应替代实体按压，而ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02面向视力不佳或残障用户依赖大按键与触感按键，两者在是否保留实体按压和触感反馈上存在具体张力。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "两者都涉及减少按键误触/按压力度，触摸替代按压可进一步细化遥控器防误按设计。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I06",
+          "relation": "dependency",
+          "base_weight": 0.4,
+          "reason": "遥控器锁/盖要防误按时，需明确其触发方式；若采用触摸感应替代实体按压，锁功能的交互前提会改变。",
+          "weight": 0.4,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "企业形象识别要求统一可识别性，而面向视障/残障的大按键与触感按键形成差异化小众定位，二者在通用性与差异化之间存在张力，值得召回以讨论如何兼顾。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "小众易用方向若要在品牌下推出，需以遥控器外观仍保留企业标志/配色可识别性为前提，因此该方案依赖企业形象识别约束。",
+          "weight": 0.58,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "公司标志/配色可放在锁按钮附近，该外观方案以遥控器具备锁功能或锁按钮为位置前提。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I07",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "锁功能卡提出防误按与防儿童误换台，并进一步示例把公司标志/配色放在锁按钮附近，补充了与品牌形象识别的结合方式。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者用低成本跟踪装置解决遥控器丢失问题；后者以可揉捏橡胶材质作为减压卖点，若成真，用户随手扔摔遥控器可能使丢失率更高，从而削弱跟踪方案的必要性。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.45,
+          "reason": "前者把可揉捏的橡胶外壳/挤压动作当作能量与交互媒介；后者可把相同的柔性可挤压材料嵌入跟踪装置的外壳，使防丢挂件在挤压时产生动能供电。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "易用性设计需要解决电池更换和防摔问题，而挤压橡胶动能发电方案可直接移植为免电池、耐摔的实现手段。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "橡胶挤压发电与抗RSI设计为老年易用性目标提供了具体物理实现方式，使遥控器更易握持、无需充电且不怕摔。",
+          "weight": 0.45,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007c-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "source提出通过降低按键高度和按压幅度减少RSI，target的可挤压橡胶机身与抗击RSI设计进一步具体化了同一主题的缓解方案。",
+          "weight": 0.7,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "source以可揉捏橡胶机身实现抗RSI和发电，target的按键人机工程优化可补充其按键按压幅度方面的具体设计。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "品牌识别要求外观保留可辨认的公司标志/配色，而挤压橡胶机身是差异化材质设计，可能需要在品牌一致性上作出让步或约束。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用可挤压橡胶作为独特卖点，其具体外观/配色方案仍需满足公司形象识别这一前提约束。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "橡胶挤压主体方案与目标项的大按键/触感按键同属遥控器易用性设计，前者可作为后者的具体实现或补充方向，但目标项明确聚焦视力不佳/残障用户和触感按键，因此是细化而非反向依赖。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "目标项强调面向视力不佳或残障用户的大按键与触感按键，而源项仅将橡胶机身作为减压/发电卖点，未直接回应特定人群的可操作性与触觉反馈，因此源项对目标项的产品主张构成具体补充性质疑。",
+          "weight": 0.5,
+          "query_weight": 0.5
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+        "ES2007b-I07",
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+        "ES2007b-I04",
+        "ES2007c-I01",
+        "ES2007b-I05",
+        "ES2007b-I03",
+        "ES2007b-I06",
+        "ES2007b-I01"
+      ],
+      "seeds": [
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+        "ES2007b-I02"
+      ],
+      "scores": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": 0.15528186683446932,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": 0.09760935410884342,
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": 0.13280010341633874,
+        "ES2007b-I02": 0.16790899663336584,
+        "ES2007b-I03": 0.05983641279638335,
+        "ES2007b-I04": 0.08844883208982346,
+        "ES2007b-I05": 0.07670216577193362,
+        "ES2007b-I06": 0.03902717008417642,
+        "ES2007b-I07": 0.09890120370666536,
+        "ES2007c-I01": 0.08348389455800068
+      },
+      "paths": {
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01"
+        ],
+        "ES2007b-I02": [
+          "ES2007b-I02"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03"
+        ],
+        "ES2007b-I07": [
+          "ES2007b-I02",
+          "ES2007b-I07"
+        ],
+        "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02"
+        ],
+        "ES2007b-I04": [
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "ES2007b-I04"
+        ],
+        "ES2007c-I01": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007c-I01"
+        ],
+        "ES2007b-I05": [
+          "ES2007b-I02",
+          "ES2007b-I05"
+        ],
+        "ES2007b-I03": [
+          "ES2007b-I02",
+          "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "ES2007b-I03"
+        ],
+        "ES2007b-I06": [
+          "ES2007b-I02",
+          "ES2007b-I05",
+          "ES2007b-I06"
+        ]
+      },
+      "edges": [
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "翻盖遥控器方案若要解决“放在沙发上误按导致电视开启”的问题，需以锁定/合盖不可用功能作为防误触前提之一。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "目标卡片给出的翻盖合上只留基本按键结构，可作为源卡片中“用盖子/翻盖闭合实现锁定”的具体实现方式。",
+          "weight": 0.7,
+          "reinforcement_count": 1,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定功能若采用物理开关或翻盖，会占用遥控器面板空间，需以按键区域的人机工程学优化方案为前提来确定可行布局。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.65,
+          "reason": "锁定功能的具体实现（如锁按钮/翻盖）需要考虑并融入企业形象识别（标志/配色），因此以I07的外观品牌要求为前提。",
+          "weight": 0.65,
+          "reinforcement_count": 0,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I07提出企业形象设计，I02的锁定功能（如锁按钮附近放置公司标志/配色）给出了将品牌识别落实到具体交互部件的细化方案。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.72,
+          "reason": "target的翻盖式设计为source的物理锁/翻盖锁定设想提供了具体的实现结构，合上仅留基本键可兼作误操作防护。",
+          "weight": 0.72,
+          "reinforcement_count": 0,
+          "query_weight": 0.72
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "source的物理翻盖锁定思路可细化target翻盖遥控器中合盖状态的功能目标，说明其可防止沙发误触。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I02",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.75,
+          "reason": "两张卡都提出遥控器锁定功能，I03进一步给出了手机键盘式锁定和盖子闭合等具体实现及儿童误换台场景，是对I02设想的细化。",
+          "weight": 0.85,
+          "reinforcement_count": 1,
+          "query_weight": 0.85
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "I02补充了物理开关或翻盖这一实现选项以及保持企业形象的设计约束，使I03的锁定方案在实现方式和外观约束上更完整。",
+          "weight": 0.7,
+          "reinforcement_count": 1,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢是易用性设计中的一个具体子问题，可作为易用性改进方案的一部分。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.6,
+          "reason": "面向老年用户的易用性设计若包含“容易找到”这一目标，则需要跟踪定位方案作为前提或支撑。",
+          "weight": 0.6,
+          "reinforcement_count": 0,
+          "query_weight": 0.6
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "跟踪防丢装置与大按键/触感键同属为易用性受限人群（老人、视力不佳者）改进遥控器的具体设计方向，可共同细化产品定位。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I03",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "面向特定人群的按键易用设计与遥控器防丢是同一易用性诉求下的互补细化，讨论大按键时可召回防丢跟踪方案以完善适老体验。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "跟踪定位防丢失的方案以遥控器仍需防误触和防儿童误换台为前提，锁定/翻盖功能可让定位方案更完整，但非同一问题。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I03",
+          "relation": "dependency",
+          "base_weight": 0.45,
+          "reason": "锁定遥控器的设计若以老人和儿童误操作为主要场景，需要先确保设备不会因丢失而找不到，因此防丢失跟踪可作为该目标成立的前提之一。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I04提出面向老年用户的易学易用遥控器，I05具体通过人机工程学降低按键高度来减少按压幅度，可视为其易用性设计在按键交互上的细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.7,
+          "reason": "面向老年用户的易用性设计提案（I04）仍需满足企业形象识别与品牌一致性的约束，因此其可行性与落地效果以I07所讨论的品牌外观要求为前提。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "source提出老年用户遥控器易学易用目标，target的翻盖/折叠式设计只暴露基本按键、隐藏复杂按键，正是对该易用性目标的具体结构方案。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.58,
+          "reason": "target的翻盖设计通过合盖保留基本按键来降低学习与误触负担，细化了source所强调的老年用户易学、易操作需求。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "两者都聚焦易用性设计，但source针对老年用户整体易学难寻，target将其细化为大按键和触感按键、面向视障或残障用户的细分定位，构成对易用设计人群与交互方式的具体化。",
+          "weight": 0.7,
+          "reinforcement_count": 1,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.6,
+          "reason": "target给出老年用户学习新遥控器耗时、遥控器易丢失等易用性痛点，source则以大按键和触感按键回应视障或残障用户的易用需求，可视为对target易用性设计方向的具体功能细化。",
+          "weight": 0.7,
+          "reinforcement_count": 1,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007b-I06",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "I06用触摸感应替代实体按压，是对I05降低按键高度、减少按压幅度思路的进一步具体化。",
+          "weight": 0.65,
+          "reinforcement_count": 1,
+          "query_weight": 0.65
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "I05通过降低按键高度和采用扁平按键来减少按压，是I06触摸式替代方案可参照的低负担人机设计基础。",
+          "weight": 0.55,
+          "reinforcement_count": 1,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "ES2007b-I05 讨论通过降低按键高度和按压幅度减少劳损，而 I02 提出面向视力不佳或残障用户的大按键与触感按键方案，属于对人机工程学按键设计的更具体人群化细化。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I05",
+          "relation": "method_transfer",
+          "base_weight": 0.5,
+          "reason": "I02 的大按键、触感按键构想可借鉴 ES2007b-I05 的按键位置、高度和扁平化人机工程学优化方法，用于降低特定人群的按压负担。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "ES2007b-I06提出以触摸感应替代实体按压，而ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02面向视力不佳或残障用户依赖大按键与触感按键，两者在是否保留实体按压和触感反馈上存在具体张力。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ES2007b-I06",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "两者都涉及减少按键误触/按压力度，触摸替代按压可进一步细化遥控器防误按设计。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I06",
+          "relation": "dependency",
+          "base_weight": 0.4,
+          "reason": "遥控器锁/盖要防误按时，需明确其触发方式；若采用触摸感应替代实体按压，锁功能的交互前提会改变。",
+          "weight": 0.4,
+          "reinforcement_count": 0,
+          "query_weight": 0.4
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "objection",
+          "base_weight": 0.62,
+          "reason": "企业形象识别要求统一可识别性，而面向视障/残障的大按键与触感按键形成差异化小众定位，二者在通用性与差异化之间存在张力，值得召回以讨论如何兼顾。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.58,
+          "reason": "小众易用方向若要在品牌下推出，需以遥控器外观仍保留企业标志/配色可识别性为前提，因此该方案依赖企业形象识别约束。",
+          "weight": 0.58,
+          "reinforcement_count": 0,
+          "query_weight": 0.58
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "公司标志/配色可放在锁按钮附近，该外观方案以遥控器具备锁功能或锁按钮为位置前提。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03",
+          "target_id": "ES2007b-I07",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "锁功能卡提出防误按与防儿童误换台，并进一步示例把公司标志/配色放在锁按钮附近，补充了与品牌形象识别的结合方式。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I03",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "前者用低成本跟踪装置解决遥控器丢失问题；后者以可揉捏橡胶材质作为减压卖点，若成真，用户随手扔摔遥控器可能使丢失率更高，从而削弱跟踪方案的必要性。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I03",
+          "relation": "method_transfer",
+          "base_weight": 0.45,
+          "reason": "前者把可揉捏的橡胶外壳/挤压动作当作能量与交互媒介；后者可把相同的柔性可挤压材料嵌入跟踪装置的外壳，使防丢挂件在挤压时产生动能供电。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I04",
+          "target_id": "ES2007c-I01",
+          "relation": "method_transfer",
+          "base_weight": 0.55,
+          "reason": "易用性设计需要解决电池更换和防摔问题，而挤压橡胶动能发电方案可直接移植为免电池、耐摔的实现手段。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I04",
+          "relation": "refinement",
+          "base_weight": 0.45,
+          "reason": "橡胶挤压发电与抗RSI设计为老年易用性目标提供了具体物理实现方式，使遥控器更易握持、无需充电且不怕摔。",
+          "weight": 0.45,
+          "reinforcement_count": 0,
+          "query_weight": 0.45
+        },
+        {
+          "source_id": "ES2007b-I05",
+          "target_id": "ES2007c-I01",
+          "relation": "refinement",
+          "base_weight": 0.7,
+          "reason": "source提出通过降低按键高度和按压幅度减少RSI，target的可挤压橡胶机身与抗击RSI设计进一步具体化了同一主题的缓解方案。",
+          "weight": 0.7,
+          "reinforcement_count": 0,
+          "query_weight": 0.7
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I05",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "source以可揉捏橡胶机身实现抗RSI和发电，target的按键人机工程优化可补充其按键按压幅度方面的具体设计。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007b-I07",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.55,
+          "reason": "品牌识别要求外观保留可辨认的公司标志/配色，而挤压橡胶机身是差异化材质设计，可能需要在品牌一致性上作出让步或约束。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ES2007b-I07",
+          "relation": "dependency",
+          "base_weight": 0.5,
+          "reason": "若采用可挤压橡胶作为独特卖点，其具体外观/配色方案仍需满足公司形象识别这一前提约束。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        },
+        {
+          "source_id": "ES2007c-I01",
+          "target_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "relation": "refinement",
+          "base_weight": 0.55,
+          "reason": "橡胶挤压主体方案与目标项的大按键/触感按键同属遥控器易用性设计，前者可作为后者的具体实现或补充方向，但目标项明确聚焦视力不佳/残障用户和触感按键，因此是细化而非反向依赖。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        },
+        {
+          "source_id": "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02",
+          "target_id": "ES2007c-I01",
+          "relation": "objection",
+          "base_weight": 0.5,
+          "reason": "目标项强调面向视力不佳或残障用户的大按键与触感按键，而源项仅将橡胶机身作为减压/发电卖点，未直接回应特定人群的可操作性与触觉反馈，因此源项对目标项的产品主张构成具体补充性质疑。",
+          "weight": 0.5,
+          "reinforcement_count": 0,
+          "query_weight": 0.5
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I01": 0.8387079238891602,
+    "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I02": 0.8224994540214539,
+    "ee6d51df-6caf-4bf0-b3d4-69b37af5fa86-I03": 0.8203498125076294,
+    "ES2007b-I01": 0.8082771301269531,
+    "ES2007b-I02": 0.83812016248703,
+    "ES2007b-I03": 0.8105427026748657,
+    "ES2007b-I04": 0.8348153829574585,
+    "ES2007b-I05": 0.8207887411117554,
+    "ES2007b-I06": 0.8157370090484619,
+    "ES2007b-I07": 0.8345082998275757,
+    "ES2007c-I01": 0.8380054235458374
+  },
+  "intent": "neutral",
+  "graph_hash": "988edf193c67a6a2c8fb267aa7c6f8a867b41d0932a06386e4c797288537463d",
+  "labels_hash": "6c400bcf43c344545cfdf986d4a15b98bc54cb39005036c288b96dd5629a6455",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

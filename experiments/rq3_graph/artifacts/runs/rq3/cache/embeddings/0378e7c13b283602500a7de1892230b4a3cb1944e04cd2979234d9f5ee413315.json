@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "动力电池（kinetic battery）方案",
+    "利用遥控器日常晃动或按键动作将动能转化为电能，为遥控器充电，从而无需更换电池。",
+    "Alright , so um decisions , what the okay deci decisions on energy I'm thinking is based on the battery . Um I dunno , what do people think about this kinetic battery idea ?",
+    "t totally take care of our problem of not wanting to change batteries .",
+    "Right , I haven't gotten any yeah , any more information on cost other than it's more expensive than a regular battery , but um but if we're using a an i a cheaper chip , then it'll even out , I think ."
+  ],
+  "chunks": [
+    "passage: 动力电池(kinetic battery)方案\n利用遥控器日常晃动或按键动作将动能转化为电能,为遥控器充电,从而无需更换电池。\nAlright, so um decisions, what the okay deci decisions on energy I'm thinking is based on the battery. Um I dunno, what do people think about this kinetic battery idea?\nt totally take care of our problem of not wanting to change batteries.\nRight, I haven't gotten any yeah, any more information on cost other than it's more expensive than a regular battery, but um but if we're using a an i a cheaper chip, then it'll even out, I think."
+  ]
+}

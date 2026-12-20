@@ -1,0 +1,138 @@
+{
+  "query_id": "ES2014b_Q09",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+      ],
+      "seeds": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+      ],
+      "seeds": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+      ],
+      "seeds": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.62,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.55,
+          "query_weight": 0.55
+        }
+      ]
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02"
+      ],
+      "seeds": [
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+        "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": [
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "relation": "refinement",
+          "base_weight": 0.62,
+          "reason": "I01 主张通过精简按键提升易用性，I03 进一步把改善配套说明作为降低操作复杂度的补充方案，直接细化了解决按钮过多导致困惑的路径。",
+          "weight": 0.62,
+          "reinforcement_count": 0,
+          "query_weight": 0.62
+        },
+        {
+          "source_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03",
+          "target_id": "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01",
+          "relation": "dependency",
+          "base_weight": 0.55,
+          "reason": "I03 的更好说明能否奏效取决于 I01 所处理的按键数量与可识别性问题；若按键仍过多、难辨，单纯改进说明不足以实现简洁操作。",
+          "weight": 0.55,
+          "reinforcement_count": 0,
+          "query_weight": 0.55
+        }
+      ]
+    }
+  },
+  "vector_scores": {
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I01": 0.8253499269485474,
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I02": 0.8118249177932739,
+    "aed57fe4-54f2-449b-bb70-d87bd65581d8-I03": 0.8297338485717773
+  },
+  "intent": "neutral",
+  "graph_hash": "ff97654bccdc83c5d5088b2c51e9ae5bef432935e31ffba27318c0c22622f5e4",
+  "labels_hash": "b9218c805b7547d5c4775fade5a337ca25d4570753215648bb19f63590270e8c",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.04] D: an hour earlier",
+    "[990.37] A: we've made i we've made we've designed the product we've ma we've got the prototype it's within budget it's does everything that we wanted it to do It's new it's it's um something that uh that isn't out there already",
+    "[1006.63] C: I think actually and one advantage of of this is that after the uh you know after this fad of fruit and vegetables passes this will still be c a cool",
+    "[1016.28] D: Mm",
+    "[1016.30] C: remote you know We're not we're not you know tying tying our cart to that one horse",
+    "[1022.10] D: Mm",
+    "[1022.60] A: Yeah Well this",
+    "[1023.90] D: Definitely",
+    "[1023.99] A: is very marketable in that it is it's it's something that's kind of new and looks a bit quirky for people who want that it's that it's um hang on I wrote it down here somewhere Oh no I thi I put it in one of my e-mails that I sent off Um that you know it's marketable in the sense that it's whilst all these other remotes uh actually do give you repetitive strain injury our one",
+    "[1052.28] C: Mm",
+    "[1052.29] A: does the complete opposite",
+    "[1053.82] C: Mm",
+    "[1054.19] A: you know so that's something that's new which is one of the criteria they asked us to come up with something",
+    "[1059.05] C: Mm",
+    "[1059.31] A: with something new",
+    "[1060.32] C: It make watching T_V_ healthy",
+    "[1062.41] A: Yeah and",
+    "[1062.90] D: Yeah",
+    "[1062.93] A: if you're not having a good time with the T_V_ you can f throw it about you know It's fine it's kid proof",
+    "[1068.23] D: Just don't sh don't",
+    "[1069.15] C: Uh",
+    "[1069.38] D: throw it at any of the ornaments and break them",
+    "[1072.05] A: Well you can break the ornaments but you won't break that",
+    "[1074.16] D: No"
+  ],
+  "chunks": [
+    "query: [990.04] D: an hour earlier\n[990.37] A: we've made i we've made we've designed the product we've ma we've got the prototype it's within budget it's does everything that we wanted it to do It's new it's it's um something that uh that isn't out there already\n[1006.63] C: I think actually and one advantage of of this is that after the uh you know after this fad of fruit and vegetables passes this will still be c a cool\n[1016.28] D: Mm\n[1016.30] C: remote you know We're not we're not you know tying tying our cart to that one horse\n[1022.10] D: Mm\n[1022.60] A: Yeah Well this\n[1023.90] D: Definitely\n[1023.99] A: is very marketable in that it is it's it's something that's kind of new and looks a bit quirky for people who want that it's that it's um hang on I wrote it down here somewhere Oh no I thi I put it in one of my e-mails that I sent off Um that you know it's marketable in the sense that it's whilst all these other remotes uh actually do give you repetitive strain injury our one\n[1052.28] C: Mm\n[1052.29] A: does the complete opposite\n[1053.82] C: Mm\n[1054.19] A: you know so that's something that's new which is one of the criteria they asked us to come up with something\n[1059.05] C: Mm\n[1059.31] A: with something new\n[1060.32] C: It make watching T_V_ healthy\n[1062.41] A: Yeah and\n[1062.90] D: Yeah\n[1062.93] A: if you're not having a good time with the T_V_ you can f throw it about you know It's fine it's kid proof\n[1068.23] D: Just don't sh don't\n[1069.15] C: Uh\n[1069.38] D: throw it at any of the ornaments and break them",
+    "query: [1072.05] A: Well you can break the ornaments but you won't break that\n[1074.16] D: No"
+  ]
+}

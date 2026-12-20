@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[450.02] B: Yeah And also it doesn't break as easily maybe I dunno",
+    "[453.98] A: when a T_V_ programme's got one watching the match and your team's just lost you can fuzz it across the room and it'll bounce off the wall back",
+    "[461.32] D: Yeah",
+    "[461.44] A: at you Yeah I like that idea",
+    "[465.81] D: Mm",
+    "[467.57] B: So rubber would be Okay",
+    "[470.12] D: I think rubber's",
+    "[472.31] A: Rubber we're all we're all going we're all liking that idea You think you can market",
+    "[476.13] D: But after",
+    "[476.34] A: that",
+    "[476.58] D: my after my fashion thing I think you'll realise that rubber is more",
+    "[482.14] B: Uh",
+    "[482.15] A: Ooh we",
+    "[482.56] B: s",
+    "[482.66] A: like rubber ooh",
+    "[484.05] D: People",
+    "[484.13] B: so if d okay And then there are the push-buttons so you can have basic push-buttons or a scroll-wheels like you have on a mouse um or you could have um L_C_D_ which gives you a display Um scroll buttons as well",
+    "[506.52] A: Uh-huh",
+    "[507.00] B: So if you use a rubber double curved case you must use rubber push-buttons So if we're going for rubber then we have to decide for the case Um and if we choose double curved then we have to go for rubber push-buttons So it's",
+    "[522.92] A: Well",
+    "[523.01] B: a constraint",
+    "[523.23] A: we're gonna go with I think we've decided that it's gonna be a rubber case",
+    "[526.08] B: Yeah but",
+    "[526.37] A: so",
+    "[526.45] B: is it a double curved one or not If it's not a double curved then we've got the choice for the push-buttons if it's a double curve we've gotta go for rubber push-buttons If that makes sense",
+    "[538.12] A: push buttons instead of"
+  ],
+  "chunks": [
+    "query: [450.02] B: Yeah And also it doesn't break as easily maybe I dunno\n[453.98] A: when a T_V_ programme's got one watching the match and your team's just lost you can fuzz it across the room and it'll bounce off the wall back\n[461.32] D: Yeah\n[461.44] A: at you Yeah I like that idea\n[465.81] D: Mm\n[467.57] B: So rubber would be Okay\n[470.12] D: I think rubber's\n[472.31] A: Rubber we're all we're all going we're all liking that idea You think you can market\n[476.13] D: But after\n[476.34] A: that\n[476.58] D: my after my fashion thing I think you'll realise that rubber is more\n[482.14] B: Uh\n[482.15] A: Ooh we\n[482.56] B: s\n[482.66] A: like rubber ooh\n[484.05] D: People\n[484.13] B: so if d okay And then there are the push-buttons so you can have basic push-buttons or a scroll-wheels like you have on a mouse um or you could have um L_C_D_ which gives you a display Um scroll buttons as well\n[506.52] A: Uh-huh\n[507.00] B: So if you use a rubber double curved case you must use rubber push-buttons So if we're going for rubber then we have to decide for the case Um and if we choose double curved then we have to go for rubber push-buttons So it's\n[522.92] A: Well\n[523.01] B: a constraint\n[523.23] A: we're gonna go with I think we've decided that it's gonna be a rubber case\n[526.08] B: Yeah but\n[526.37] A: so",
+    "query: [526.45] B: is it a double curved one or not If it's not a double curved then we've got the choice for the push-buttons if it's a double curve we've gotta go for rubber push-buttons If that makes sense\n[538.12] A: push buttons instead of"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "B: what should we make our specific remote control out of Um So we need to examine each element separately but we're designing a full thing so you wanna keep it integrated as a whole The main elements of remote controls in general and therefore ours as well are the case the buttons the circuit board with the chip and the battery These are all things that we had sort of addressed before but I'm gonna take each one a little bit separately here as we figure out what they should be made of and what they should look like The case uh the options that I've gotten from headquarters about what we can do um there's there's the shape of a case we could do a flat sh a flat case a curved case or maybe even a double double-curved case I haven't seen any pictures of what this exactly looks like yet just keep that in mind but these are the options that we have from manufacturing and we can make our case out of plastic the m the main base will be plastic but we have all these sort of fashion and technological elements we can add in wood latex titanium rubber or other coloured types of plastic That would be our case Um buttons for buttons we have um pushbuttons which is what Real Reaction uses the most often but we also have scror scroll wheels which can",
+    "A: Mm",
+    "B: have integrated pushbuttons or we could go all high-tech and have an L_ L_C_D_ screen Um circuit board and chip we can have a simple one a regular one or an advanced one depending on what our other"
+  ],
+  "chunks": [
+    "query: B: what should we make our specific remote control out of Um So we need to examine each element separately but we're designing a full thing so you wanna keep it integrated as a whole The main elements of remote controls in general and therefore ours as well are the case the buttons the circuit board with the chip and the battery These are all things that we had sort of addressed before but I'm gonna take each one a little bit separately here as we figure out what they should be made of and what they should look like The case uh the options that I've gotten from headquarters about what we can do um there's there's the shape of a case we could do a flat sh a flat case a curved case or maybe even a double double-curved case I haven't seen any pictures of what this exactly looks like yet just keep that in mind but these are the options that we have from manufacturing and we can make our case out of plastic the m the main base will be plastic but we have all these sort of fashion and technological elements we can add in wood latex titanium rubber or other coloured types of plastic That would be our case Um buttons for buttons we have um pushbuttons which is what Real Reaction uses the most often but we also have scror scroll wheels which can\nA: Mm\nB: have integrated pushbuttons or we could go all high-tech and have an L_ L_C_D_ screen Um circuit board and chip we can have a simple one a regular one or an advanced one depending on what our other"
+  ]
+}

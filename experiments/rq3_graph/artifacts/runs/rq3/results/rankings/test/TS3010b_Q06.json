@@ -1,0 +1,79 @@
+{
+  "query_id": "TS3010b_Q06",
+  "methods": {
+    "vector": {
+      "selected_ids": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+      ],
+      "seeds": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "static_graph": {
+      "selected_ids": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+      ],
+      "seeds": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "intent_graph": {
+      "selected_ids": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+      ],
+      "seeds": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    },
+    "ideaagent": {
+      "selected_ids": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03"
+      ],
+      "seeds": [
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01",
+        "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02"
+      ],
+      "scores": {},
+      "paths": {},
+      "edges": []
+    }
+  },
+  "vector_scores": {
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I01": 0.827709436416626,
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I02": 0.8057529926300049,
+    "b84b2f4a-1d63-45c7-87b0-82b0e5c66617-I03": 0.7882151007652283
+  },
+  "intent": "neutral",
+  "graph_hash": "1225f757cf18b14a805499f86e31d3f64474ea5526ca08f7393fd2a8506ff9dc",
+  "labels_hash": "dffd1ffde229793f0e2faf493f465f9c7cf8fd4704f08e47fc91830ef0410cbc",
+  "embedding_identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  }
+}

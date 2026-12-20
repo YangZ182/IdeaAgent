@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[630.12] B: If we get an advanced chip which is um used for the L_C_D_ the display thing then that's even more expensive",
+    "[643.93] A: Simple yeah Chip on print It's a bit Okay uh what I'm not understanding here",
+    "[665.67] B: Mm",
+    "[666.66] A: is uh okay advanced chip on print which I presume is like one P_C_B_ and that's got all the electronics on one board",
+    "[676.32] B: Yeah",
+    "[676.39] A: including the um",
+    "[679.09] B: The infra-red",
+    "[679.31] A: infra-red sender",
+    "[680.53] B: Yeah",
+    "[681.59] A: Right Um what a what alternatives do we have to that Y um what alternatives do we have to the chip",
+    "[692.34] B: Well",
+    "[692.55] A: on",
+    "[692.68] B: if",
+    "[692.89] A: print",
+    "[692.98] B: if it's not chip on print then I guess you get different chip components and you build them separately and doesn't include the infra-red It's less expensive mm",
+    "[704.72] A: so it sounds",
+    "[705.16] B: Technically speaking it's not as advanced but it does the job too",
+    "[709.78] A: So why would we not go for that If it's something",
+    "[713.94] B: Fo",
+    "[713.98] A: that's inside the the unit",
+    "[716.31] B: It doesn't",
+    "[716.46] A: I",
+    "[716.79] B: yeah",
+    "[716.79] A: it",
+    "[717.01] B: yeah yeah",
+    "[717.27] A: doesn't affects whether the customer's",
+    "[718.44] B: Totally",
+    "[718.81] A: gonna buy it or"
+  ],
+  "chunks": [
+    "query: [630.12] B: If we get an advanced chip which is um used for the L_C_D_ the display thing then that's even more expensive\n[643.93] A: Simple yeah Chip on print It's a bit Okay uh what I'm not understanding here\n[665.67] B: Mm\n[666.66] A: is uh okay advanced chip on print which I presume is like one P_C_B_ and that's got all the electronics on one board\n[676.32] B: Yeah\n[676.39] A: including the um\n[679.09] B: The infra-red\n[679.31] A: infra-red sender\n[680.53] B: Yeah\n[681.59] A: Right Um what a what alternatives do we have to that Y um what alternatives do we have to the chip\n[692.34] B: Well\n[692.55] A: on\n[692.68] B: if\n[692.89] A: print\n[692.98] B: if it's not chip on print then I guess you get different chip components and you build them separately and doesn't include the infra-red It's less expensive mm\n[704.72] A: so it sounds\n[705.16] B: Technically speaking it's not as advanced but it does the job too\n[709.78] A: So why would we not go for that If it's something\n[713.94] B: Fo\n[713.98] A: that's inside the the unit\n[716.31] B: It doesn't\n[716.46] A: I\n[716.79] B: yeah\n[716.79] A: it\n[717.01] B: yeah yeah\n[717.27] A: doesn't affects whether the customer's\n[718.44] B: Totally\n[718.81] A: gonna buy it or"
+  ]
+}

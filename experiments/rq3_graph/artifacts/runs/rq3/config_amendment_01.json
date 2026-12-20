@@ -1,0 +1,6 @@
+{
+  "reason": "Test extraction failed schema validation for nonexistent evidence indices; preserve original cache and retry with same v5 prompt plus validation correction.",
+  "changed_file": "experiments\\rq3\\build_cards.py",
+  "sha256": "0609c9e93758ebee2bad2b7b8255cda80f0d40587c58b83c213e702d7db67ee4",
+  "changes_to_retrieval_or_scoring": false
+}

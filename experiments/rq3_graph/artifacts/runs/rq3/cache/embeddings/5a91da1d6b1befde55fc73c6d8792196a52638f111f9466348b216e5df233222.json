@@ -1,0 +1,29 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "passage",
+  "utterances": [
+    "翻盖/折叠式遥控器：外侧基本按键、翻开后显示完整按键",
+    "提出类似翻盖手机的遥控器：合上时外侧只保留基本按键，翻开后露出全部按键；可与侧边滑出独立控制面（电视、DVD等）的嵌套滑出式结构结合，使用时滑出对应面、收纳时合成一个紧凑遥控器。",
+    "Don't we have one that comes out?",
+    "And then you have one for your DVD and you sort of slide it out.",
+    "So it slides.",
+    "So it's not, you're actually just putting three or four different remotes together, but making them thinner.",
+    "OK. Have one very complicated one on one side with all the DVD and VCR access and stuff.",
+    "Or something like a flip telephone, something like that maybe.",
+    "Flip it open and you've got all the buttons or you flip it closed and you've just got their basic buttons on the outside maybe.",
+    "Having little nested remotes and saying.",
+    "I think a flip-up thing because you always have this problem of like if it's on this what I did anyway like we had five or six remotes and they'd be lying on the couch and you'd come and sit down and the television switched on or something so maybe something that like"
+  ],
+  "chunks": [
+    "passage: 翻盖/折叠式遥控器:外侧基本按键、翻开后显示完整按键\n提出类似翻盖手机的遥控器:合上时外侧只保留基本按键,翻开后露出全部按键;可与侧边滑出独立控制面(电视、DVD等)的嵌套滑出式结构结合,使用时滑出对应面、收纳时合成一个紧凑遥控器。\nDon't we have one that comes out?\nAnd then you have one for your DVD and you sort of slide it out.\nSo it slides.\nSo it's not, you're actually just putting three or four different remotes together, but making them thinner.\nOK. Have one very complicated one on one side with all the DVD and VCR access and stuff.\nOr something like a flip telephone, something like that maybe.\nFlip it open and you've got all the buttons or you flip it closed and you've just got their basic buttons on the outside maybe.\nHaving little nested remotes and saying.\nI think a flip-up thing because you always have this problem of like if it's on this what I did anyway like we had five or six remotes and they'd be lying on the couch and you'd come and sit down and the television switched on or something so maybe something that like"
+  ]
+}

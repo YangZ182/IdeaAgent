@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.64] B: Yes yes",
+    "[271.60] A: and the bit after the evaluation criteria is uh is the finance",
+    "[279.42] D: Right",
+    "[279.48] B: Okay",
+    "[279.61] A: And the and the cost implication The only snag about this is that uh the cost is probably kind of important So um and then the production evaluation as to how easy that would be to uh to manufacture",
+    "[297.49] B: Mm-hmm",
+    "[298.47] A: Um and whether it would uh",
+    "[304.57] D: So if you had to do a presentation or will you just work it on the prototype",
+    "[308.76] C: Uh",
+    "[308.77] B: This this is",
+    "[309.32] C: that's",
+    "[309.36] B: a yes this",
+    "[310.11] D: That's",
+    "[310.13] B: is our presentation",
+    "[310.34] D: the pr",
+    "[310.49] C: it",
+    "[311.05] B: of the prototype",
+    "[312.93] D: Okay",
+    "[313.04] A: Right so uh as far as the the finance of it would be concern would be to make sure that the cost aye the production cost 'cause you may remember that was one of the first uh considerations was to be in d under um uh twelve fifty or two and a half",
+    "[327.83] B: Mm-hmm",
+    "[328.01] A: uh twelve and a half Euros So there's no redesign So that should uh Right so seems to me that the thing that I have to do is is quickly find that uh",
+    "[358.06] B: Could we get this on the board just so we can see"
+  ],
+  "chunks": [
+    "query: [270.64] B: Yes yes\n[271.60] A: and the bit after the evaluation criteria is uh is the finance\n[279.42] D: Right\n[279.48] B: Okay\n[279.61] A: And the and the cost implication The only snag about this is that uh the cost is probably kind of important So um and then the production evaluation as to how easy that would be to uh to manufacture\n[297.49] B: Mm-hmm\n[298.47] A: Um and whether it would uh\n[304.57] D: So if you had to do a presentation or will you just work it on the prototype\n[308.76] C: Uh\n[308.77] B: This this is\n[309.32] C: that's\n[309.36] B: a yes this\n[310.11] D: That's\n[310.13] B: is our presentation\n[310.34] D: the pr\n[310.49] C: it\n[311.05] B: of the prototype\n[312.93] D: Okay\n[313.04] A: Right so uh as far as the the finance of it would be concern would be to make sure that the cost aye the production cost 'cause you may remember that was one of the first uh considerations was to be in d under um uh twelve fifty or two and a half\n[327.83] B: Mm-hmm\n[328.01] A: uh twelve and a half Euros So there's no redesign So that should uh Right so seems to me that the thing that I have to do is is quickly find that uh\n[358.06] B: Could we get this on the board just so we can see"
+  ]
+}

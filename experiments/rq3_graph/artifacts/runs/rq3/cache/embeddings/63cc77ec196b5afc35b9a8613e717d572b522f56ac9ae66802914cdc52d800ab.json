@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[2070.00] B: I dunno that might contribute to less people losing it too if",
+    "[2073.10] A: Mm-hmm",
+    "[2073.40] B: it it stays in one place",
+    "[2075.41] D: Mm",
+    "[2076.87] A: We have to think about um space in living-rooms too like",
+    "[2080.39] B: Mm",
+    "[2080.62] A: 'cause they're I mean would you put it on top of the T_V_ I don't know just think okay that's that's a good idea we'll keep it",
+    "[2086.18] B: Yeah",
+    "[2086.63] A: Think it's",
+    "[2086.83] B: That's just off the top of my head",
+    "[2088.32] A: And maybe fun Okay Um 'kay we're gonna conclude now has everyone said their functions and",
+    "[2095.96] C: Yep",
+    "[2096.01] A: 'kay Um after the meeting we're gonna each complete a sks um a questionnaire and a summaries summary I don't know what summarisation Um and then we'll have our lunch break After that we have thirty minutes of individual work Um I'll make sure to put up um the minutes and the project documentation and including these PowerPoint slides If everyone could do that as well that'd be great Um you each have individual actions I_ um I_D_ Industrial Design you've your components concept User Interface the user interface concept market trend wa watching And as as per last time you'll get specific incrat instructions from your personal coach e-mailed to you And hopefully I hope next time you'll be able to access more of the web site that they they seem to tell you that you could",
+    "[2142.36] B: Yeah",
+    "[2142.73] A: It's kinda",
+    "[2143.14] B: who knows",
+    "[2143.29] A: frustrating but um Be sure to note any frustrations or any um issues that come up in your um in your um summary",
+    "[2157.05] B: Okay",
+    "[2158.95] A: Mm 'kay",
+    "[2159.46] B: Sounds"
+  ],
+  "chunks": [
+    "query: [2070.00] B: I dunno that might contribute to less people losing it too if\n[2073.10] A: Mm-hmm\n[2073.40] B: it it stays in one place\n[2075.41] D: Mm\n[2076.87] A: We have to think about um space in living-rooms too like\n[2080.39] B: Mm\n[2080.62] A: 'cause they're I mean would you put it on top of the T_V_ I don't know just think okay that's that's a good idea we'll keep it\n[2086.18] B: Yeah\n[2086.63] A: Think it's\n[2086.83] B: That's just off the top of my head\n[2088.32] A: And maybe fun Okay Um 'kay we're gonna conclude now has everyone said their functions and\n[2095.96] C: Yep\n[2096.01] A: 'kay Um after the meeting we're gonna each complete a sks um a questionnaire and a summaries summary I don't know what summarisation Um and then we'll have our lunch break After that we have thirty minutes of individual work Um I'll make sure to put up um the minutes and the project documentation and including these PowerPoint slides If everyone could do that as well that'd be great Um you each have individual actions I_ um I_D_ Industrial Design you've your components concept User Interface the user interface concept market trend wa watching And as as per last time you'll get specific incrat instructions from your personal coach e-mailed to you And hopefully I hope next time you'll be able to access more of the web site that they they seem to tell you that you could\n[2142.36] B: Yeah\n[2142.73] A: It's kinda\n[2143.14] B: who knows\n[2143.29] A: frustrating but um Be sure to note any frustrations or any um issues that come up in your um in your um summary\n[2157.05] B: Okay\n[2158.95] A: Mm 'kay\n[2159.46] B: Sounds"
+  ]
+}

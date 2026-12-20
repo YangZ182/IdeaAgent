@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[270.07] C: uh user are are are mm will be uh very happy to have a a a nice remote For the interface uh I think that we can ach achieve uh all the desired functionalities by s just uh using uh rubber buttons simple buttons and th thus this allow to use a regular chip that are uh well cheaper",
+    "[302.37] B: Mm",
+    "[302.92] C: And s so uh we can move to the next slide",
+    "[307.22] B: Sorry",
+    "[307.97] C: Yeah",
+    "[308.48] B: What is this single curved what does it mean",
+    "[311.88] C: Well uh uh i i it's uh it's the the shape of the um",
+    "[315.68] B: So it's",
+    "[316.07] C: of",
+    "[316.14] B: it's",
+    "[316.19] C: the",
+    "[316.30] B: not",
+    "[316.31] C: remote You you will have the well um the the curve will fit into",
+    "[322.94] B: Yo",
+    "[323.09] C: your",
+    "[323.19] B: l",
+    "[323.28] C: hand when you",
+    "[323.99] B: yeah When",
+    "[324.76] C: grab",
+    "[324.82] B: you hold",
+    "[325.13] C: the",
+    "[325.20] B: on it it is comfortable to hold",
+    "[327.55] C: Yeah It's more confog f comfortable that if these",
+    "[331.14] B: Okay",
+    "[331.45] C: uh it's completely flat",
+    "[333.46] B: Yeah And the battery is it kind of a rechargeable or it doesn't matter",
+    "[338.27] C: Yeah the um that's the point The kinetic one is uh y you can recharge uh by the um",
+    "[346.42] B: That that's what it means by",
+    "[348.10] C: Yeah and",
+    "[348.63] B: kinetic",
+    "[348.71] C: by well by just by moving the ar uh",
+    "[351.87] B: Okay",
+    "[352.19] C: your arm the",
+    "[353.82] B: Mm-hmm",
+    "[353.85] C: mm well the remote will uh accumulate energy",
+    "[357.44] B: Okay",
+    "[357.99] C: But I d I"
+  ],
+  "chunks": [
+    "query: [270.07] C: uh user are are are mm will be uh very happy to have a a a nice remote For the interface uh I think that we can ach achieve uh all the desired functionalities by s just uh using uh rubber buttons simple buttons and th thus this allow to use a regular chip that are uh well cheaper\n[302.37] B: Mm\n[302.92] C: And s so uh we can move to the next slide\n[307.22] B: Sorry\n[307.97] C: Yeah\n[308.48] B: What is this single curved what does it mean\n[311.88] C: Well uh uh i i it's uh it's the the shape of the um\n[315.68] B: So it's\n[316.07] C: of\n[316.14] B: it's\n[316.19] C: the\n[316.30] B: not\n[316.31] C: remote You you will have the well um the the curve will fit into\n[322.94] B: Yo\n[323.09] C: your\n[323.19] B: l\n[323.28] C: hand when you\n[323.99] B: yeah When\n[324.76] C: grab\n[324.82] B: you hold\n[325.13] C: the\n[325.20] B: on it it is comfortable to hold\n[327.55] C: Yeah It's more confog f comfortable that if these\n[331.14] B: Okay\n[331.45] C: uh it's completely flat\n[333.46] B: Yeah And the battery is it kind of a rechargeable or it doesn't matter\n[338.27] C: Yeah the um that's the point The kinetic one is uh y you can recharge uh by the um\n[346.42] B: That that's what it means by\n[348.10] C: Yeah and\n[348.63] B: kinetic\n[348.71] C: by well by just by moving the ar uh\n[351.87] B: Okay\n[352.19] C: your arm the\n[353.82] B: Mm-hmm\n[353.85] C: mm well the remote will uh accumulate energy\n[357.44] B: Okay",
+    "query: [357.99] C: But I d I"
+  ]
+}

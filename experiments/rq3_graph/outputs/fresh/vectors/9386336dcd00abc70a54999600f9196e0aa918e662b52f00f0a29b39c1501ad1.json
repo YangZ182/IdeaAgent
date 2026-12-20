@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "A: then then then then then then Then",
+    "C: We're not gonna make it",
+    "A: Uh no It's too expensive",
+    "C: Yeah Wh",
+    "A: So we",
+    "C: What",
+    "A: have to change",
+    "C: what",
+    "A: something",
+    "C: are the costs",
+    "A: Fifteen Euros",
+    "C: Fifteen",
+    "A: Yeah well uh when we lose one scroll-wheel it's okay 'Cause we can't lose the battery We can't lose the advanced chip We can't lose the double curve We have rubber",
+    "D: We would have",
+    "A: special",
+    "D: uh",
+    "A: colour",
+    "D: n",
+    "C: A special colour Uh",
+    "A: Oh",
+    "C: I don't",
+    "A: no",
+    "C: think",
+    "A: we",
+    "C: it's a very",
+    "A: No it's",
+    "C: special",
+    "A: uh",
+    "C: colour",
+    "A: Sorry",
+    "C: Yellow Uh is it a special colour",
+    "D: For a remote control I've",
+    "C: What",
+    "D: For a remote control I think it is",
+    "C: Yeah",
+    "D: If we would have uh uh normal buttons instead of uh the joystick For up",
+    "A: Um",
+    "D: down left right",
+    "A: then we uh lose two Euros Then we have thirteen Euros Half a Euro too much Exactly the special colours",
+    "C: And",
+    "A: So",
+    "C: what if we use only one sort of um"
+  ],
+  "chunks": [
+    "query: A: then then then then then then Then\nC: We're not gonna make it\nA: Uh no It's too expensive\nC: Yeah Wh\nA: So we\nC: What\nA: have to change\nC: what\nA: something\nC: are the costs\nA: Fifteen Euros\nC: Fifteen\nA: Yeah well uh when we lose one scroll-wheel it's okay 'Cause we can't lose the battery We can't lose the advanced chip We can't lose the double curve We have rubber\nD: We would have\nA: special\nD: uh\nA: colour\nD: n\nC: A special colour Uh\nA: Oh\nC: I don't\nA: no\nC: think\nA: we\nC: it's a very\nA: No it's\nC: special\nA: uh\nC: colour\nA: Sorry\nC: Yellow Uh is it a special colour\nD: For a remote control I've\nC: What\nD: For a remote control I think it is\nC: Yeah\nD: If we would have uh uh normal buttons instead of uh the joystick For up\nA: Um\nD: down left right\nA: then we uh lose two Euros Then we have thirteen Euros Half a Euro too much Exactly the special colours\nC: And\nA: So\nC: what if we use only one sort of um"
+  ]
+}

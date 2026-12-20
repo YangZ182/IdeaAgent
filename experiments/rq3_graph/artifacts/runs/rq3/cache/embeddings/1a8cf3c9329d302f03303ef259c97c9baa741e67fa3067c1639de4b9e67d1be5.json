@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[990.23] C: Okay so I'm continuing with the user interface uh topic And so basically I consulted with our manufacturing division It sounded like Catherine was also speaking with them Uh I also took uh Reissa's marketing findings from the last meeting into consideration um 'cause I think that's that's crucial as far as uh what keys we're going to inc inclu what buttons we are going to include and and how they're laid out",
+    "[1020.84] A: Mm",
+    "[1021.08] C: Uh and so the manufacturing division uh sent some some samples of of uh interface components that we might be interested in using that have been used in other products uh like the coffee machine So I already mentioned the speech recognition interface I guess we we basically vetoed that idea It's it's pointless",
+    "[1042.09] A: Mm",
+    "[1043.32] C: Uh it's just a sample sensor sample output It would just be probably the most expensive part of our remote without any actual interesting functionality as far as operating the T_V_ Uh so yeah they they also give the uh they they suggested the idea of using a spinning wheel like you use on the",
+    "[1062.18] D: Mm",
+    "[1062.25] C: side of",
+    "[1062.58] A: Mm",
+    "[1062.61] C: an M_P_ three player like iPod Um so we've already addressed that and I think that would actually be worse for something like R_S_I_ I mean you got that thumb movement",
+    "[1070.04] A: Yeah",
+    "[1070.18] C: that you're constantly",
+    "[1070.45] D: Mm",
+    "[1070.94] C: doing",
+    "[1072.28] D: That does get",
+    "[1072.68] C: Um",
+    "[1072.70] D: annoying",
+    "[1073.75] C: the other suggestion and I I have a feeling that we're interested in in"
+  ],
+  "chunks": [
+    "query: [990.23] C: Okay so I'm continuing with the user interface uh topic And so basically I consulted with our manufacturing division It sounded like Catherine was also speaking with them Uh I also took uh Reissa's marketing findings from the last meeting into consideration um 'cause I think that's that's crucial as far as uh what keys we're going to inc inclu what buttons we are going to include and and how they're laid out\n[1020.84] A: Mm\n[1021.08] C: Uh and so the manufacturing division uh sent some some samples of of uh interface components that we might be interested in using that have been used in other products uh like the coffee machine So I already mentioned the speech recognition interface I guess we we basically vetoed that idea It's it's pointless\n[1042.09] A: Mm\n[1043.32] C: Uh it's just a sample sensor sample output It would just be probably the most expensive part of our remote without any actual interesting functionality as far as operating the T_V_ Uh so yeah they they also give the uh they they suggested the idea of using a spinning wheel like you use on the\n[1062.18] D: Mm\n[1062.25] C: side of\n[1062.58] A: Mm\n[1062.61] C: an M_P_ three player like iPod Um so we've already addressed that and I think that would actually be worse for something like R_S_I_ I mean you got that thumb movement\n[1070.04] A: Yeah\n[1070.18] C: that you're constantly\n[1070.45] D: Mm\n[1070.94] C: doing\n[1072.28] D: That does get\n[1072.68] C: Um\n[1072.70] D: annoying\n[1073.75] C: the other suggestion and I I have a feeling that we're interested in in"
+  ]
+}

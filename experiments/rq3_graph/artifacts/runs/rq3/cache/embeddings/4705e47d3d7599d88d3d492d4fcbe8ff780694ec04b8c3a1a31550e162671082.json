@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "model": "intfloat/multilingual-e5-base",
+    "fingerprints": {
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    "pooling": "masked_mean_then_equal_chunk_mean_then_l2",
+    "max_length": 512
+  },
+  "kind": "query",
+  "utterances": [
+    "[1170.14] D: nice And older user think uh they will be scared of change I think And they won't like it And another thing how would you like to have a speech recognition on it Well here we see the same Young users uh think that's an interesting idea And old users not Uh well we uh found out that there are two several markets at which we can aim Uh the first are the younger the age between sixteen and forty five Uh they are highly interested in the features as you can see uh here And um they are more critical on their money spending Uh the second group is the older group Aged between forty six and sixty five They are less interested in uh new features But uh they spend their money more easily Now if we look back at this graph we can see that among the first group is about um sixty percent And the second group about forty percent So the the first group is bigger Well then I come to my uh personal preferences Uh yeah the first question is uh also we have to ask is at the which market do we aim at Uh of course n uh saying we aim at the young group doesn't say that old people won't"
+  ],
+  "chunks": [
+    "query: [1170.14] D: nice And older user think uh they will be scared of change I think And they won't like it And another thing how would you like to have a speech recognition on it Well here we see the same Young users uh think that's an interesting idea And old users not Uh well we uh found out that there are two several markets at which we can aim Uh the first are the younger the age between sixteen and forty five Uh they are highly interested in the features as you can see uh here And um they are more critical on their money spending Uh the second group is the older group Aged between forty six and sixty five They are less interested in uh new features But uh they spend their money more easily Now if we look back at this graph we can see that among the first group is about um sixty percent And the second group about forty percent So the the first group is bigger Well then I come to my uh personal preferences Uh yeah the first question is uh also we have to ask is at the which market do we aim at Uh of course n uh saying we aim at the young group doesn't say that old people won't"
+  ]
+}
