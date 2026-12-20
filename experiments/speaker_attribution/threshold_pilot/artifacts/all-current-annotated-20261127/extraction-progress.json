@@ -1,0 +1,17 @@
+{
+  "pid": 13460,
+  "status": "paused_by_user",
+  "total_recordings": 22,
+  "completed_recordings": 1,
+  "completed_parts": 3,
+  "failures": [],
+  "updated_at": "2026-11-27T05:27:28.520654+00:00",
+  "recording_code": "ES2003a",
+  "recording_index": 1,
+  "part": "probe",
+  "phase_started_at": "2026-11-27T05:27:15.347092+00:00",
+  "completed_blocks": 10,
+  "total_blocks": 10,
+  "phase_elapsed_seconds": 6.25,
+  "batch_elapsed_seconds": 22.48399999999674
+}

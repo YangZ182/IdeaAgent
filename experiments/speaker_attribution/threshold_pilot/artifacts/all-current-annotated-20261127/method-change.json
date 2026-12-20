@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-27T05:26:14.908479+00:00",
+  "status": "user_authorized_method_change",
+  "stopped_pid": 15028,
+  "original_method": "Full production diarization plus full/enroll/probe extraction",
+  "new_method": "Manual AMI utterance annotations minus cross-speaker overlaps; at most 30 sampled seconds per speaker and part; same speaker embedding model; no diarization",
+  "reason": "User explicitly selected annotation-assisted fast experiment, with production clustering validation to be reported separately.",
+  "last_original_progress": {
+    "pid": 15028,
+    "started_at": "2026-11-27T05:23:02.027480+00:00",
+    "total_recordings": 22,
+    "completed_recordings": 0,
+    "completed_parts": 0,
+    "status": "extracting",
+    "failures": [],
+    "updated_at": "2026-11-27T05:23:37.468562+00:00",
+    "recording_code": "ES2003a",
+    "recording_index": 1,
+    "part": "full",
+    "percent": 20.16,
+    "phase_started_at": "2026-11-27T05:23:06.755737+00:00",
+    "phase_elapsed_seconds": 30.7
+  },
+  "old_outputs_preserved": true,
+  "production_services_touched": false
+}

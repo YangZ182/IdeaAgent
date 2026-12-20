@@ -54,7 +54,7 @@ class SpeakerInput(BaseModel):
 
 
 class HistoryInput(BaseModel):
-    excluded_ids: list[UUID] = Field(default_factory=list)
+    excluded_ids: list[UUID | Annotated[str, Field(pattern=r"^[0-9a-f-]{36}-I[0-9]+$")]] = Field(default_factory=list)
 
 
 class PublishInput(BaseModel):
@@ -201,8 +201,10 @@ class OrganizerService:
                 if current is None or question.get("attempts", 0) > current.get("attempts", 0):
                     questions[key] = question
             if row["question_id"] is not None:
+                origins = next((q.get("idea_ids", []) for q in json.loads(row["questions"]) if q["id"] == row["question_id"]), [])
                 answers[int(row["question_id"])] = {
                     "id": int(row["question_id"]), "question": row["question"], "answer": row["answer"],
+                    **({"idea_ids": origins} if origins else {}),
                 }
         answered_text = {" ".join(item["question"].split()).casefold() for item in answers.values()}
         defaults = [item["question"] for key, item in questions.items()
@@ -224,7 +226,12 @@ class OrganizerService:
                 overflow.append(task.question)
                 continue
             questions.append({"id": total + len(questions) + 1, "question": task.question,
-                              "reason": task.reason, "attempts": 0, "defaulted": False})
+                              "reason": task.reason, "attempts": 0, "defaulted": False,
+                              "idea_ids": list(dict.fromkeys(t.idea_id for t in plan.tasks
+                                  if t.idea_id and " ".join(t.question.split()).casefold() == key))})
+        for question in questions:
+            question["idea_titles"] = [item["idea"]["title"] for item in plan.ideas
+                if item["idea"]["idea_id"] in question.get("idea_ids", [])]
         return questions, overflow
 
     def _write_provenance(self, folder: Path, plan: Any, questions: list[dict], answers: list[dict]) -> None:
@@ -237,16 +244,15 @@ class OrganizerService:
         folder = self.store.meeting_folder(meeting_id)
         self.store.update_meeting(meeting_id, "processing", "正在匹配人物并读取相关历史…")
         people = self.memory.identify(meeting_id, chunks)
-        candidates = self.memory.candidates(meeting_id)
-        for candidate in candidates:
-            source = self.store.meeting(candidate["id"])
-            idea = self.cards.idea(candidate["id"], revision=source["revision"],
-                                   legacy_folder=self.store.meeting_folder(candidate["id"]))
-            if idea:
-                candidate["summary"] = idea
+        graph_cards = self.memory.graph_candidates(meeting_id, self.cards)
+        by_meeting = {}
+        for card in graph_cards:
+            by_meeting.setdefault(card["meeting_id"], []).append(card)
+        candidates = [card for source in self.memory.candidates(meeting_id)
+                      for card in by_meeting.get(source["id"], [])]
         answers, defaults, known = self._answers_and_defaults(meeting_id)
-        plan = self.pipeline.plan_research(
-            chunks, answers, defaults,
+        plan = self.pipeline.plan_ideas(
+            folder, chunks, answers, defaults,
             len(known) < self.pipeline.MAX_CLARIFICATION_QUESTIONS,
             history=candidates, people=people,
         )
@@ -255,22 +261,22 @@ class OrganizerService:
         self.memory.save_context(meeting_id, candidates, plan.history_ids)
         self.pipeline.replace_json(folder / "history_context.json", {
             "candidates": candidates, "selected_ids": plan.history_ids, "people": people,
-            "limits": {"candidates": 20, "selected": 5, "characters": 12000},
+            "limits": {"candidate_meetings": 20, "selected": 5},
         })
+        self._write_provenance(folder, plan, questions, answers)
         if questions:
-            self._write_provenance(folder, plan, questions, answers)
             self.store.save_clarification_batch(meeting_id, questions)
             return "waiting_user", f"有 {len(questions)} 个高层问题待回答，可选择稍后。"
         if any(task.source_type == "user" for task in plan.tasks):
-            plan = self.pipeline.plan_research(
-                chunks, answers, list(dict.fromkeys([*defaults, *overflow])), False,
+            plan = self.pipeline.plan_ideas(
+                folder, chunks, answers, list(dict.fromkeys([*defaults, *overflow])), False,
                 history=candidates, people=people,
             )
             self.memory.save_memory(meeting_id, plan, chunks)
             self.memory.save_context(meeting_id, candidates, plan.history_ids)
+        self._write_provenance(folder, plan, [], answers)
         by_id = {item["id"]: item for item in candidates}
         selected_ids = list(plan.history_ids)
-        graph_cards = self.memory.graph_candidates(meeting_id, self.cards)
         graph_snapshot = {}
         try:
             if graph_cards and selected_ids:
@@ -300,8 +306,8 @@ class OrganizerService:
         with self.store.connect() as db:
             db.execute("UPDATE meetings SET stale=0,revision=? WHERE id=?", (revision, meeting_id))
         try:
-            card = self.cards.load(meeting_id, revision=revision)
-            all_cards = graph_cards + ([card] if card and card.get("idea") else [])
+            current_cards = self.cards.load_all(meeting_id, revision=revision)
+            all_cards = graph_cards + [card for card in current_cards if card["status"] == "ready"]
             pairs = rank_pairs(all_cards)
             total = len(list(combinations(all_cards, 2)))
             graph_snapshot["pair_counts"] = {"selected": len(pairs), "total": total}
@@ -315,7 +321,7 @@ class OrganizerService:
             logging.getLogger(__name__).exception("Graph update incomplete; saved report remains available")
         self.pipeline.replace_json(folder / "history_context.json", {
             "candidates": snapshot_candidates, "selected_ids": plan.history_ids, "people": people,
-            "graph": graph_snapshot, "limits": {"selected": 5, "characters": 12000},
+            "graph": graph_snapshot, "limits": {"selected": 5},
         })
         return ("draft", "报告已保存；部分检索未完成，请检查。") if partial else (
             "draft", "报告已保存。")
@@ -391,7 +397,7 @@ class OrganizerService:
         }
 
     @staticmethod
-    def report_payload(meeting: dict, chunks: list[dict], markdown: str, idea: str | None = None) -> dict:
+    def report_payload(meeting: dict, chunks: list[dict], markdown: str, idea: str | None = None, ideas=None) -> dict:
         cards = []
         for chunk in chunks:
             for event in chunk.get("events", []):
@@ -404,7 +410,7 @@ class OrganizerService:
                     }})
         return {"meeting_id": meeting["id"], "title": meeting["title"],
                 "published_at": meeting.get("published_at"), "idea": idea,
-                "markdown": markdown, "cards": cards}
+                "markdown": markdown, "cards": cards, "ideas": ideas or []}
 
     def meeting_detail(self, meeting_id: str) -> dict:
         meeting = self.store.meeting(meeting_id)
@@ -422,7 +428,7 @@ class OrganizerService:
         batch = self.store.pending_batch(meeting_id)
         result = {**meeting, "stale": bool(meeting["stale"]),
                   "excluded_history": json.loads(meeting["excluded_history"]),
-                  "transcript": chunks or None, "report": self.report_payload(meeting, chunks, markdown, idea) if markdown else None,
+                  "transcript": chunks or None, "report": self.report_payload(meeting, chunks, markdown, idea, self.cards.load_all(meeting_id, revision=meeting["revision"], legacy_folder=folder)) if markdown else None,
                   "live_transcript": self.pipeline.read_json(folder / "live_transcript.json", []),
                   "audio_ready": (folder / "audio.m4a").is_file(),
                   "speakers": self.memory.speakers(meeting_id), "history": self.memory.context(meeting_id),
@@ -533,6 +539,7 @@ def create_router(service: OrganizerService) -> APIRouter:
             payload = service.pipeline.read_json(path, {})
             meeting = service.store.meeting(meeting_id)
             payload["idea"] = service.cards.idea(str(meeting_id), revision=meeting["revision"], legacy_folder=folder)
+            payload["ideas"] = service.cards.load_all(str(meeting_id), revision=meeting["revision"], legacy_folder=folder)
             return Response(json.dumps(payload, ensure_ascii=False), media_type="application/json",
                             headers={"Content-Disposition": 'attachment; filename="report.json"'})
         markdown_path = folder / "report.md"
@@ -597,7 +604,7 @@ def create_router(service: OrganizerService) -> APIRouter:
         idea = service.cards.idea(str(meeting_id), revision=meeting["revision"], legacy_folder=folder)
         if not isinstance(idea, str):
             idea = None
-        payload = service.report_payload(meeting, chunks, markdown, idea)
+        payload = service.report_payload(meeting, chunks, markdown, idea, service.cards.load_all(str(meeting_id), revision=meeting["revision"], legacy_folder=folder))
         try:
             return service.store.publish_snapshot(
                 str(meeting_id), payload, markdown, expected_revision=meeting["revision"])

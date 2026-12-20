@@ -1,0 +1,450 @@
+{
+  "frozen_at": "2026-11-27T13:24:03.338597+08:00",
+  "seed": 20261127,
+  "purpose": "User-selected fast oracle-labelled speaker embedding pilot. All 20 current AMI files; max 30s clean speech/person/part. Full outputs are voiceprint samples, not whole-file diarization.",
+  "partitions": {
+    "development": [
+      "ES2003a",
+      "ES2004a",
+      "ES2007a",
+      "ES2010a",
+      "ES2015a",
+      "IN1009",
+      "IS1001a",
+      "IS1006a",
+      "IS1007a",
+      "IS1008a"
+    ],
+    "test": [
+      "ES2008a",
+      "ES2011a",
+      "ES2012a",
+      "ES2013a",
+      "ES2014a",
+      "IS1003a",
+      "IS1004a",
+      "IS1005a",
+      "IS1009a",
+      "TS3010a"
+    ]
+  },
+  "records": [
+    {
+      "code": "ES2003a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2003a.m4a",
+      "source_sha256": "748c4da3fa8d92119e30e3b03830ce0a8febdf6b8bb67b26fb13614d19ea39af",
+      "known_people": [
+        "MEE009",
+        "MEE012"
+      ],
+      "unknown_people": [
+        "MEE010",
+        "MEE011"
+      ],
+      "all_people": [
+        "MEE009",
+        "MEE010",
+        "MEE011",
+        "MEE012"
+      ]
+    },
+    {
+      "code": "ES2004a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2004a.m4a",
+      "source_sha256": "70c5f97b2ac843664e70f12ac857765f079899403469028248bc803ce1ea6b67",
+      "known_people": [
+        "FEE016",
+        "MEE014"
+      ],
+      "unknown_people": [
+        "FEE013",
+        "MEO015"
+      ],
+      "all_people": [
+        "FEE013",
+        "FEE016",
+        "MEE014",
+        "MEO015"
+      ]
+    },
+    {
+      "code": "ES2007a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2007a.m4a",
+      "source_sha256": "85c9842d297ae2e3482947a1421c5ad0d2e75a6fbbfe284ba84ce38231ad1811",
+      "known_people": [
+        "FEE028",
+        "FEO026"
+      ],
+      "unknown_people": [
+        "MEE025",
+        "MEE027"
+      ],
+      "all_people": [
+        "FEE028",
+        "FEO026",
+        "MEE025",
+        "MEE027"
+      ]
+    },
+    {
+      "code": "ES2008a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2008a.m4a",
+      "source_sha256": "0a152394182101d9d2894392e9e1cf104f97de49697addc6706be58c4595f317",
+      "known_people": [
+        "FEE029",
+        "MEE031"
+      ],
+      "unknown_people": [
+        "FEE030",
+        "FEE032"
+      ],
+      "all_people": [
+        "FEE029",
+        "FEE030",
+        "FEE032",
+        "MEE031"
+      ]
+    },
+    {
+      "code": "ES2010a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2010a.m4a",
+      "source_sha256": "6dd90d48e6e96fe009e69d6633f0e92da9b7c2451501fd52fdaab2f9367155ed",
+      "known_people": [
+        "FEE037",
+        "FEE040"
+      ],
+      "unknown_people": [
+        "FEE038",
+        "FEE039"
+      ],
+      "all_people": [
+        "FEE037",
+        "FEE038",
+        "FEE039",
+        "FEE040"
+      ]
+    },
+    {
+      "code": "ES2011a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2011a.m4a",
+      "source_sha256": "54c71e50d7b933c1aa5ede42e72f604ce59c2b2496d9826c566fcf6b9f27bcc4",
+      "known_people": [
+        "FEE043",
+        "FEE044"
+      ],
+      "unknown_people": [
+        "FEE041",
+        "FEE042"
+      ],
+      "all_people": [
+        "FEE041",
+        "FEE042",
+        "FEE043",
+        "FEE044"
+      ]
+    },
+    {
+      "code": "ES2012a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2012a.m4a",
+      "source_sha256": "a93de364a60149aba65c3f1bd4ff185134ffc2aa31ae200394e7b38cc132385e",
+      "known_people": [
+        "FEE047",
+        "MEE045"
+      ],
+      "unknown_people": [
+        "FEE046",
+        "MEE048"
+      ],
+      "all_people": [
+        "FEE046",
+        "FEE047",
+        "MEE045",
+        "MEE048"
+      ]
+    },
+    {
+      "code": "ES2013a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2013a.m4a",
+      "source_sha256": "ec3d263b7c0ca6f9dd230774588471ad1d359c053752474480bd688ab9bd534b",
+      "known_people": [
+        "FEE049",
+        "FEE051"
+      ],
+      "unknown_people": [
+        "FEE050",
+        "FEE052"
+      ],
+      "all_people": [
+        "FEE049",
+        "FEE050",
+        "FEE051",
+        "FEE052"
+      ]
+    },
+    {
+      "code": "ES2014a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2014a.m4a",
+      "source_sha256": "487fa49ac4b0c4d14763989f6dadd730e0d24ef008aaa7e173aad25e84ca20cd",
+      "known_people": [
+        "FEE055",
+        "MEE053"
+      ],
+      "unknown_people": [
+        "MEE054",
+        "MEE056"
+      ],
+      "all_people": [
+        "FEE055",
+        "MEE053",
+        "MEE054",
+        "MEE056"
+      ]
+    },
+    {
+      "code": "ES2015a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2015a.m4a",
+      "source_sha256": "49e8609ba9f4176d04ea0b12b3d144919a31a4258a25e2906528efd905f4bd2d",
+      "known_people": [
+        "FEE058",
+        "FEE059"
+      ],
+      "unknown_people": [
+        "FEE057",
+        "FEE060"
+      ],
+      "all_people": [
+        "FEE057",
+        "FEE058",
+        "FEE059",
+        "FEE060"
+      ]
+    },
+    {
+      "code": "IN1009",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IN1009.m4a",
+      "source_sha256": "7db4b14a33e918abf82090a4708cb2924c208cd25680b24b3ec8a6ac0ada0dcb",
+      "known_people": [
+        "MIO099",
+        "MIO101"
+      ],
+      "unknown_people": [
+        "MIO018",
+        "MIO100"
+      ],
+      "all_people": [
+        "MIO018",
+        "MIO099",
+        "MIO100",
+        "MIO101"
+      ]
+    },
+    {
+      "code": "IS1001a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1001a.m4a",
+      "source_sha256": "d50f3cf24ac5c2bdaceb8528381566aecb1cc8d81f0c07c997818b4762bd0622",
+      "known_people": [
+        "FIO074",
+        "MIO020"
+      ],
+      "unknown_people": [
+        "MIO012",
+        "MIO043"
+      ],
+      "all_people": [
+        "FIO074",
+        "MIO012",
+        "MIO020",
+        "MIO043"
+      ]
+    },
+    {
+      "code": "IS1003a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1003a.m4a",
+      "source_sha256": "4a4cfb1f70b77e6c0ce976dadd98cdf82db6911cfb8f5e5b597cc9565030ddd9",
+      "known_people": [
+        "MIO023",
+        "MIO035"
+      ],
+      "unknown_people": [
+        "FIO017",
+        "MIO005"
+      ],
+      "all_people": [
+        "FIO017",
+        "MIO005",
+        "MIO023",
+        "MIO035"
+      ]
+    },
+    {
+      "code": "IS1004a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1004a.m4a",
+      "source_sha256": "191a84a87ce772c2c2ca615564b0e8580d51824764c1886063bec82892a14bc1",
+      "known_people": [
+        "MIO022",
+        "MIO047"
+      ],
+      "unknown_people": [
+        "MIE090",
+        "MIO019"
+      ],
+      "all_people": [
+        "MIE090",
+        "MIO019",
+        "MIO022",
+        "MIO047"
+      ]
+    },
+    {
+      "code": "IS1005a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1005a.m4a",
+      "source_sha256": "cef422da9defa938575189a886320aba8ddfa6c4086e483a5ef16af5c6fc6f51",
+      "known_people": [
+        "MIO055",
+        "MIO077"
+      ],
+      "unknown_people": [
+        "MIE002",
+        "MIO076"
+      ],
+      "all_people": [
+        "MIE002",
+        "MIO055",
+        "MIO076",
+        "MIO077"
+      ]
+    },
+    {
+      "code": "IS1006a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1006a.m4a",
+      "source_sha256": "e5137a77d7261c5d7f248260c7d99b6ae3d2b686549d14b0b0744c2e06cc7578",
+      "known_people": [
+        "MIO008",
+        "MIO078"
+      ],
+      "unknown_people": [
+        "FIO041",
+        "MIO040"
+      ],
+      "all_people": [
+        "FIO041",
+        "MIO008",
+        "MIO040",
+        "MIO078"
+      ]
+    },
+    {
+      "code": "IS1007a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1007a.m4a",
+      "source_sha256": "5b87fccdabf3f87448a257b356920c58a88e43392a33b6ff9910db8363ed5ad7",
+      "known_people": [
+        "MIO025",
+        "MIO072"
+      ],
+      "unknown_people": [
+        "MIO049",
+        "MIO075"
+      ],
+      "all_people": [
+        "MIO025",
+        "MIO049",
+        "MIO072",
+        "MIO075"
+      ]
+    },
+    {
+      "code": "IS1008a",
+      "partition": "development",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1008a.m4a",
+      "source_sha256": "fbc9c2b8f8b070f5f6e82b14c0c6dddc73db92c831bbd54621045ce791992cb1",
+      "known_people": [
+        "FIE038",
+        "MIE085"
+      ],
+      "unknown_people": [
+        "FIE073",
+        "MIO086"
+      ],
+      "all_people": [
+        "FIE038",
+        "FIE073",
+        "MIE085",
+        "MIO086"
+      ]
+    },
+    {
+      "code": "IS1009a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1009a.m4a",
+      "source_sha256": "0c390eb038cb7bfc1383d69dae2f75ae158edb6d632a8f735db0fdec095bdfc3",
+      "known_people": [
+        "FIO084",
+        "FIO089"
+      ],
+      "unknown_people": [
+        "FIE088",
+        "FIO087"
+      ],
+      "all_people": [
+        "FIE088",
+        "FIO084",
+        "FIO087",
+        "FIO089"
+      ]
+    },
+    {
+      "code": "TS3010a",
+      "partition": "test",
+      "path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI TS3010a.m4a",
+      "source_sha256": "82a5c0684313c34b5dc5296b5903083ffdbedd38f681d89565f6a48eef8d8461",
+      "known_people": [
+        "MTD037PM",
+        "MTD038ID"
+      ],
+      "unknown_people": [
+        "MTD039UID",
+        "MTD040ME"
+      ],
+      "all_people": [
+        "MTD037PM",
+        "MTD038ID",
+        "MTD039UID",
+        "MTD040ME"
+      ]
+    }
+  ],
+  "threshold_grid": {
+    "t_min": -1,
+    "t_max": 1,
+    "t_step": 0.005,
+    "m_min": 0,
+    "m_max": 2,
+    "m_step": 0.01
+  },
+  "selection_rule": "Development FPIR <= 0.01 and known wrong-ID rate <= 0.01; maximize known correct automatic rate; tie: lower wrong-ID, then larger t, then larger m. No useful candidate => manual confirmation, not all-reject success.",
+  "quality_mapping": "Identity comes from manual speaker/time annotations. Missing or <3s clean speech and invalid vectors are coverage failures. No automatic cluster-quality validation claim.",
+  "reference_policy": "One frozen enrollment-half reference per known person, no probe updates, no full-file centroids used as references.",
+  "max_probe_duration_seconds": null,
+  "scope": "20 meeting-samples AMI files plus supplementary ES2003b/c; no new audio downloads",
+  "production_write": false,
+  "method": "AMI manual speaker/time annotations; remove overlapping other-speaker speech; at most30s per person and nonoverlapping10s blocks; same installed embedding model, no automatic diarization/clustering. Nonoverlapping recording halves primary; ES2003b/c supplementary.",
+  "frozen_split_inherited_from": "experiments\\speaker-threshold-pilot\\artifacts\\all-current-20261127\\evaluation_manifest.json",
+  "user_method_change": "2026-11-27: user selected annotated fast voiceprint experiment, automatic clustering validation deferred."
+}

@@ -1,0 +1,6 @@
+{
+  "status": "intentionally_stopped_performance_trial",
+  "pid": 15260,
+  "reason": "Embedding batch size 1 showed approximately 20-minute full-recording runtime; parent authorized a bounded batched benchmark before the formal batch. No completed extraction output was discarded.",
+  "at": "2026-11-27T05:16:06.614538+00:00"
+}

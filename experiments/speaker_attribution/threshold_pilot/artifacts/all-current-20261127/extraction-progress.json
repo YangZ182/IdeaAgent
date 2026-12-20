@@ -1,0 +1,16 @@
+{
+  "pid": 15028,
+  "started_at": "2026-11-27T05:23:02.027480+00:00",
+  "total_recordings": 22,
+  "completed_recordings": 0,
+  "completed_parts": 0,
+  "status": "intentionally_stopped_method_change",
+  "failures": [],
+  "updated_at": "2026-11-27T05:26:14.908479+00:00",
+  "recording_code": "ES2003a",
+  "recording_index": 1,
+  "part": "full",
+  "percent": 20.16,
+  "phase_started_at": "2026-11-27T05:23:06.755737+00:00",
+  "phase_elapsed_seconds": 30.7
+}

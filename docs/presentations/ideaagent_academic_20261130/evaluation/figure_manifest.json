@@ -1,0 +1,30 @@
+{
+  "palette": {
+    "ideaagent": "#7895B2",
+    "baseline": "#C8D0D8",
+    "auxiliary": "#8FAEAA",
+    "pending": "#CDB98F",
+    "risk": "#C89A92",
+    "grid": "#E8EDF1",
+    "text": "#314250",
+    "muted_text": "#697887"
+  },
+  "figure_data": {
+    "fixed_query_counts": "Historical saved pair, no human quality labels",
+    "current_stage_time": "Fresh real API replay; no ASR; no-human-answer assumptions branch",
+    "qmsum_meeting_p5": "Fresh 30 real API calls and deterministic BM25; official labels",
+    "ami15_delivery": "Historical task status recount; not current end-to-end success",
+    "url_scope_health": "Historical HTTP outcomes, exact URL strings",
+    "speaker_audit": "Saved tiny pilot scores; paused experiment not resumed",
+    "har_confusion": "Fresh .venv TFLite inference on 2947 public windows"
+  },
+  "files": {
+    "ami15_delivery.png": "43cf7739bc1170d77a3512189b03ba6f5e61d128e07274d7705cb6f2896b8744",
+    "current_stage_time.png": "9dea03c3a6c33eafbd04b9d3a2a7e004b4584b95fd952970d0bce1b8381df3ec",
+    "fixed_query_counts.png": "072a3601a074227ce828f1d3c693354fac21bf2989d6bbfa39ffcecb789ddcf0",
+    "har_confusion.png": "f700fbcc11873b3edf414d0b4b7a90dab4336d5ecc401e40a0981d95c10fad40",
+    "qmsum_meeting_p5.png": "a354a881350506d119ed3445dfad846949c4722c470dadc0d9f759daca5de6f4",
+    "speaker_audit.png": "0d66bff8f37b896738f75c9ca38921898dedce2cdc8e033e97920f8888c3ce32",
+    "url_scope_health.png": "cfeb5a27f9299990be4b95deca7642af8b6705b35f29e261f0700e18928c29c9"
+  }
+}

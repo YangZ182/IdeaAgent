@@ -1,0 +1,1554 @@
+{
+  "vertical_position": "categorical layout only; no numerical meaning",
+  "link_meaning": "dominant official identity from existing reference-word time overlap; no voice inference",
+  "official_points": [
+    {
+      "meeting": "ES2003a",
+      "person": "MEE011",
+      "agent": "A",
+      "x": -0.2,
+      "y": 3
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE009",
+      "agent": "B",
+      "x": -0.2,
+      "y": 2
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE012",
+      "agent": "C",
+      "x": -0.2,
+      "y": 1
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE010",
+      "agent": "D",
+      "x": -0.2,
+      "y": 0
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "MEO015",
+      "agent": "A",
+      "x": 0.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "FEE013",
+      "agent": "B",
+      "x": 0.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "MEE014",
+      "agent": "C",
+      "x": 0.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "FEE016",
+      "agent": "D",
+      "x": 0.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "MEE025",
+      "agent": "A",
+      "x": 1.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "FEO026",
+      "agent": "B",
+      "x": 1.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "MEE027",
+      "agent": "C",
+      "x": 1.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "FEE028",
+      "agent": "D",
+      "x": 1.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE029",
+      "agent": "A",
+      "x": 2.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE030",
+      "agent": "B",
+      "x": 2.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "MEE031",
+      "agent": "C",
+      "x": 2.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE032",
+      "agent": "D",
+      "x": 2.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE037",
+      "agent": "A",
+      "x": 3.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE038",
+      "agent": "B",
+      "x": 3.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE039",
+      "agent": "C",
+      "x": 3.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE040",
+      "agent": "D",
+      "x": 3.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE041",
+      "agent": "A",
+      "x": 4.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE042",
+      "agent": "B",
+      "x": 4.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE043",
+      "agent": "C",
+      "x": 4.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE044",
+      "agent": "D",
+      "x": 4.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "MEE045",
+      "agent": "A",
+      "x": 5.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "FEE046",
+      "agent": "B",
+      "x": 5.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "FEE047",
+      "agent": "C",
+      "x": 5.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "MEE048",
+      "agent": "D",
+      "x": 5.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE049",
+      "agent": "A",
+      "x": 6.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE050",
+      "agent": "B",
+      "x": 6.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE051",
+      "agent": "C",
+      "x": 6.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE052",
+      "agent": "D",
+      "x": 6.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE053",
+      "agent": "A",
+      "x": 7.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE054",
+      "agent": "B",
+      "x": 7.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "FEE055",
+      "agent": "C",
+      "x": 7.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE056",
+      "agent": "D",
+      "x": 7.8,
+      "y": 0
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE057",
+      "agent": "A",
+      "x": 8.8,
+      "y": 3
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE058",
+      "agent": "B",
+      "x": 8.8,
+      "y": 2
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE059",
+      "agent": "C",
+      "x": 8.8,
+      "y": 1
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE060",
+      "agent": "D",
+      "x": 8.8,
+      "y": 0
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO100",
+      "agent": "A",
+      "x": 9.8,
+      "y": 3
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO099",
+      "agent": "B",
+      "x": 9.8,
+      "y": 2
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO101",
+      "agent": "C",
+      "x": 9.8,
+      "y": 1
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO018",
+      "agent": "D",
+      "x": 9.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO043",
+      "agent": "A",
+      "x": 10.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO012",
+      "agent": "B",
+      "x": 10.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO020",
+      "agent": "C",
+      "x": 10.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "FIO074",
+      "agent": "D",
+      "x": 10.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "FIO017",
+      "agent": "A",
+      "x": 11.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO035",
+      "agent": "B",
+      "x": 11.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO005",
+      "agent": "C",
+      "x": 11.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO023",
+      "agent": "D",
+      "x": 11.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO019",
+      "agent": "A",
+      "x": 12.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIE090",
+      "agent": "B",
+      "x": 12.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO022",
+      "agent": "C",
+      "x": 12.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO047",
+      "agent": "D",
+      "x": 12.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO055",
+      "agent": "A",
+      "x": 13.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO077",
+      "agent": "B",
+      "x": 13.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO076",
+      "agent": "C",
+      "x": 13.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIE002",
+      "agent": "D",
+      "x": 13.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "FIO041",
+      "agent": "A",
+      "x": 14.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO040",
+      "agent": "B",
+      "x": 14.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO078",
+      "agent": "C",
+      "x": 14.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO008",
+      "agent": "D",
+      "x": 14.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO049",
+      "agent": "A",
+      "x": 15.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO025",
+      "agent": "B",
+      "x": 15.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO075",
+      "agent": "C",
+      "x": 15.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO072",
+      "agent": "D",
+      "x": 15.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "MIO086",
+      "agent": "A",
+      "x": 16.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "FIE038",
+      "agent": "B",
+      "x": 16.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "FIE073",
+      "agent": "C",
+      "x": 16.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "MIE085",
+      "agent": "D",
+      "x": 16.8,
+      "y": 0
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIE088",
+      "agent": "A",
+      "x": 17.8,
+      "y": 3
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO087",
+      "agent": "B",
+      "x": 17.8,
+      "y": 2
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO084",
+      "agent": "C",
+      "x": 17.8,
+      "y": 1
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO089",
+      "agent": "D",
+      "x": 17.8,
+      "y": 0
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD037PM",
+      "agent": "A",
+      "x": 18.8,
+      "y": 3
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD039UID",
+      "agent": "B",
+      "x": 18.8,
+      "y": 2
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD038ID",
+      "agent": "C",
+      "x": 18.8,
+      "y": 1
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD040ME",
+      "agent": "D",
+      "x": 18.8,
+      "y": 0
+    }
+  ],
+  "system_points": [
+    {
+      "meeting": "ES2003a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MEE011",
+      "x": 0.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2003a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MEE009",
+      "x": 0.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2003a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MEE012",
+      "x": 0.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2003a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MEE010",
+      "x": 0.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2004a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MEO015",
+      "x": 1.2,
+      "y": 2.83
+    },
+    {
+      "meeting": "ES2004a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MEO015",
+      "x": 1.2,
+      "y": 3.17
+    },
+    {
+      "meeting": "ES2004a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FEE013",
+      "x": 1.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2004a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MEE014",
+      "x": 1.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2004a",
+      "system_speaker": "SPEAKER_04",
+      "dominant_person": "FEE016",
+      "x": 1.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2007a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MEE025",
+      "x": 2.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2007a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEO026",
+      "x": 2.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2007a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MEE027",
+      "x": 2.2,
+      "y": 0.83
+    },
+    {
+      "meeting": "ES2007a",
+      "system_speaker": "SPEAKER_04",
+      "dominant_person": "MEE027",
+      "x": 2.2,
+      "y": 1.17
+    },
+    {
+      "meeting": "ES2007a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE028",
+      "x": 2.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2008a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FEE029",
+      "x": 3.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2008a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEE030",
+      "x": 3.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2008a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MEE031",
+      "x": 3.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2008a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE032",
+      "x": 3.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2010a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FEE037",
+      "x": 4.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2010a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEE038",
+      "x": 4.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2010a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FEE039",
+      "x": 4.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2010a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE040",
+      "x": 4.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2011a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FEE041",
+      "x": 5.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2011a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEE043",
+      "x": 5.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2011a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE044",
+      "x": 5.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2012a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MEE045",
+      "x": 6.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2012a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE046",
+      "x": 6.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2012a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FEE047",
+      "x": 6.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2012a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MEE048",
+      "x": 6.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2013a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE049",
+      "x": 7.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2013a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEE050",
+      "x": 7.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2013a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FEE051",
+      "x": 7.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2013a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FEE052",
+      "x": 7.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2014a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MEE053",
+      "x": 8.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "ES2014a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MEE054",
+      "x": 8.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2014a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE055",
+      "x": 8.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2014a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MEE056",
+      "x": 8.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "ES2015a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FEE057",
+      "x": 9.2,
+      "y": 2.83
+    },
+    {
+      "meeting": "ES2015a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FEE057",
+      "x": 9.2,
+      "y": 3.17
+    },
+    {
+      "meeting": "ES2015a",
+      "system_speaker": "SPEAKER_04",
+      "dominant_person": "FEE058",
+      "x": 9.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "ES2015a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FEE059",
+      "x": 9.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "ES2015a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FEE060",
+      "x": 9.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IN1009",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO100",
+      "x": 10.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IN1009",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MIO099",
+      "x": 10.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IN1009",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO101",
+      "x": 10.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IN1009",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO018",
+      "x": 10.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1001a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO043",
+      "x": 11.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1001a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO012",
+      "x": 11.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1001a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO020",
+      "x": 11.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1001a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FIO074",
+      "x": 11.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1003a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FIO017",
+      "x": 12.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1003a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO035",
+      "x": 12.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1003a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO005",
+      "x": 12.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1003a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO023",
+      "x": 12.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1004a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO019",
+      "x": 13.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1004a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MIE090",
+      "x": 13.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1004a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO022",
+      "x": 13.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1004a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO047",
+      "x": 13.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1005a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO055",
+      "x": 14.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1005a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO077",
+      "x": 14.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1005a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO076",
+      "x": 14.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1005a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MIE002",
+      "x": 14.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1006a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FIO041",
+      "x": 15.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1006a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO040",
+      "x": 15.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1006a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO078",
+      "x": 15.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1006a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO008",
+      "x": 15.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1007a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MIO049",
+      "x": 16.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1007a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIO025",
+      "x": 16.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1007a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO075",
+      "x": 16.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1007a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MIO072",
+      "x": 16.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1008a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MIO086",
+      "x": 17.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1008a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FIE038",
+      "x": 17.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1008a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FIE073",
+      "x": 17.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1008a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MIE085",
+      "x": 17.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "IS1009a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "FIE088",
+      "x": 18.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "IS1009a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "FIO087",
+      "x": 18.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "IS1009a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "FIO084",
+      "x": 18.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "IS1009a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "FIO089",
+      "x": 18.2,
+      "y": 0.0
+    },
+    {
+      "meeting": "TS3010a",
+      "system_speaker": "SPEAKER_02",
+      "dominant_person": "MTD037PM",
+      "x": 19.2,
+      "y": 3.0
+    },
+    {
+      "meeting": "TS3010a",
+      "system_speaker": "SPEAKER_00",
+      "dominant_person": "MTD039UID",
+      "x": 19.2,
+      "y": 2.0
+    },
+    {
+      "meeting": "TS3010a",
+      "system_speaker": "SPEAKER_03",
+      "dominant_person": "MTD038ID",
+      "x": 19.2,
+      "y": 1.0
+    },
+    {
+      "meeting": "TS3010a",
+      "system_speaker": "SPEAKER_01",
+      "dominant_person": "MTD040ME",
+      "x": 19.2,
+      "y": 0.0
+    }
+  ],
+  "links": [
+    {
+      "meeting": "ES2003a",
+      "person": "MEE011",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE009",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE012",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2003a",
+      "person": "MEE010",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "MEO015",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "MEO015",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "FEE013",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "MEE014",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2004a",
+      "person": "FEE016",
+      "system_speaker": "SPEAKER_04"
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "MEE025",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "FEO026",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "MEE027",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "MEE027",
+      "system_speaker": "SPEAKER_04"
+    },
+    {
+      "meeting": "ES2007a",
+      "person": "FEE028",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE029",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE030",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "MEE031",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2008a",
+      "person": "FEE032",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE037",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE038",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE039",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2010a",
+      "person": "FEE040",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE041",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE043",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2011a",
+      "person": "FEE044",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "MEE045",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "FEE046",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "FEE047",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2012a",
+      "person": "MEE048",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE049",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE050",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE051",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2013a",
+      "person": "FEE052",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE053",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE054",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "FEE055",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2014a",
+      "person": "MEE056",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE057",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE057",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE058",
+      "system_speaker": "SPEAKER_04"
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE059",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "ES2015a",
+      "person": "FEE060",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO100",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO099",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO101",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IN1009",
+      "person": "MIO018",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO043",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO012",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "MIO020",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1001a",
+      "person": "FIO074",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "FIO017",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO035",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO005",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1003a",
+      "person": "MIO023",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO019",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIE090",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO022",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1004a",
+      "person": "MIO047",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO055",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO077",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIO076",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1005a",
+      "person": "MIE002",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "FIO041",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO040",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO078",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1006a",
+      "person": "MIO008",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO049",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO025",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO075",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1007a",
+      "person": "MIO072",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "MIO086",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "FIE038",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "FIE073",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "IS1008a",
+      "person": "MIE085",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIE088",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO087",
+      "system_speaker": "SPEAKER_01"
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO084",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "IS1009a",
+      "person": "FIO089",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD037PM",
+      "system_speaker": "SPEAKER_02"
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD039UID",
+      "system_speaker": "SPEAKER_00"
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD038ID",
+      "system_speaker": "SPEAKER_03"
+    },
+    {
+      "meeting": "TS3010a",
+      "person": "MTD040ME",
+      "system_speaker": "SPEAKER_01"
+    }
+  ]
+}

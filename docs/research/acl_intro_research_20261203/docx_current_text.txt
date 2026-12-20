@@ -1,0 +1,155 @@
+[1] IdeaAgent: A Context-Aware Research Assistant for Scientific Discussions
+[2] Abstract
+[3] 计划覆盖：科研讨论中的关键前提缺失、来源分流与选择性澄清、证据可追溯的调研输出。
+[4] 结果只概述可核验的已完成实验；主效果与用户负担的对照结果尚待补充，暂不写优越性结论。
+[5] 1 Introduction
+[6] 科研讨论能够提出值得追踪的方向，却未必同时明确研究目标和实施条件。将这些讨论转化为可执行的调研任务，需要区分已确认的条件与仍待澄清的前提。若直接依据未确认的假设检索和生成方案，后续工作就可能偏离研究者的实际需求。
+[7] 例如，讨论提出“使用公开数据做活动识别”时，数据集包含哪些标签可以通过公开资料核实，而任务是否必须定位动作边界，则需要研究者确认。后一项答复会影响数据集、方法和评价指标的选择。因此，助手需要识别必须由研究者确认的关键信息，并将答复正确用于后续计划。
+[8] 已有研究将主动澄清与后续规划相结合（Zhang et al., 2024），也探索了通过询问获取用户未表达的约束（Huang et al., 2025）。沿着这一思路，本文考察科研讨论中的澄清能否带来具体的决策收益：来源分流与澄清是否减少违背已确认条件的建议，并提高建议对研究目标的适用性、证据支持程度和下一步的可执行性。提问是否有用，需要结合最终建议评价。
+[9] 获取答复还需要占用研究者的时间与注意力（Wang et al., 2026）。发现问题后立即询问可能打断正在进行的活动，持续等待又可能延迟调研完成。因此，交互时机也应纳入评价，考察其对回答负担、完成时间和用户接受度的影响。
+[10] 基于上述问题，我们构建 IdeaAgent，将讨论中的问题按答案来源分流，使需要研究者确认的前提进入待答队列；保存答复后，重新规划调研任务、查询与依赖，形成关联讨论依据和检索来源的简报。系统还设计了基于活动状态变化的邀请流程，由研究者确认是否开始简短交互，并保留延期答复的选择。
+[11] 后续评价严格围绕三个问题展开：能否识别必须由研究者确认的关键信息，并将答复正确用于后续计划（RQ1）；来源分流与澄清是否减少约束违反、提高研究建议的有效性（RQ2）；交互时机选择如何影响回答负担、完成时间与用户接受度（RQ3）。
+[12] 2 Related Work
+[13] 2.1 Meeting and Scientific Research Assistants
+[14] 参考 PPT 第 3 页：InsightToast、CoLabScience、Are We On Track?、Omakase、Scideator、Temporal Work。
+[15] 比较维度：输入来源、主动介入位置、用户答复用途、跨会议状态、证据追溯；避免用工程功能数量评价贡献。
+[16] 待补：逐篇核对原文、正式题名、年份和实验场景，再形成英文参考文献；PPT 简写保留为检索线索。
+[17] 2.2 Clarification and Context-Aware Interaction
+[18] 参考 PPT 第 4、8 页：CLAM、Active Task Disambiguation、SAGE-Agent，以及活动断点、声音情境和可打扰性研究。
+[19] 区分“问题值得询问”与“当前适合邀请”；将腕上入口、活动识别和音频线索定位为交互实现条件。
+[20] 拟研究缺口：在科研前提尚未明确时，澄清能否减少约束违反、改善建议有效性，并控制交互成本；需文献与实验共同支持。
+[21] 3 Task Formulation
+[22] 3.1 Inputs, State, and Outputs
+[23] 输入：会议逐字稿、人物与历史信息、已确认条件，以及公开检索证据；标明各项数据的时间和来源。
+[24] 状态：候选问题、user/web/academic 来源标签、待答批次、原始答复、显式默认假设、任务依赖。
+[25] 输出：与讨论片段和外部来源关联的调研建议、未决事项及结构化简报。
+[26] 3.2 Decisions and Research Questions
+[27] 行动：直接检索、等待答复、邀请用户、延期、记录默认假设后继续、答复后重规划。
+[28] RQ1：能否识别必须由研究者确认的关键信息，并将答复正确用于后续计划？
+[29] RQ2：来源分流与澄清是否减少约束违反、提高研究建议的有效性？
+[30] RQ3：交互时机选择如何影响回答负担、完成时间与用户接受度？
+[31] 建议正文篇幅：Introduction 1.0 页；Related Work 0.7 页；Task Formulation 0.8 页；Framework 2.0 页；Experimental Setup 0.9 页；Results and Analysis 2.0 页；Discussion and Conclusion 0.6 页。总计 8 页，含正文图表；本提纲页数不作为投稿页数。
+[32] 4 IdeaAgent Framework
+[33] 4.1 Source Routing and Clarification
+[34] 系统流程衔接录音输入、转写与问题组织、用户确认、检索综合及报告保存。本节保留流程说明，架构与概念示意图待独立程序导出后补充。
+[35] 来源分流使 user 任务进入待答队列；保存原始答复后，重规划任务、查询和依赖。需说明答复改变了哪些后续选择。
+[36] 边界：当前公开检索使用 DeepSeek Search；academic 为规划来源标签，学术专用检索尚未接入。连续转写、腕上交互与自动分发等设计须按实现情况分别说明。
+[37] 4.2 Interaction Timing and User Confirmation
+[38] 活动断点作为候选邀请窗口；用户确认后开始简短交互，选择“稍后”则保留待答问题。IMU 为原型，音频辅助与腕上入口仍需接入及真机验证。
+[39] 4.3 History, Recovery, and Implementation
+[40] 参考 PPT 第 9、12、13 页：用会议 ID、问题批次和原始答复串联等待、续跑与人工纠正；历史失效当前主要为一跳传播。
+[41] 说明“三次未答后记录显式默认假设”的当前规则，评估错误默认、延迟答复和旧批次答复的影响。
+[42] 5 Experimental Setup
+[43] 拟议比较采用 B1 无澄清、B2 通用 Agent 与 IdeaAgent；固定模型、工具、上下文、预算和输出数量。该设计尚未形成科研任务主效果的程序结果图。
+[44] 任务与标注：采样科研讨论，人工标注硬约束、答案来源、必要澄清及应随答复改变的决策；数据与划分待确定。
+[45] 主指标：约束违反率、建议有效性、答复利用正确率；补充用户耗时、修改量、打扰感、token 与等待时间。
+[46] 控制与分析：预先固定主指标；盲评并报告评分一致性、样本量和不确定区间；补充来源分流、重规划与时机模块消融。
+[47] 6 Results and Analysis
+[48] 6.1 Existing Evidence and Its Scope
+[49] Figure 1 展示历史 15 场会议任务交付，Figure 2 展示 QMSum 给定问题定位。前者 64 个计划任务中 61 个产出带引用建议；后者 DeepSeek P@5 为 67.3%，BM25 为 24.7%。两项评估的任务定义不同。
+[50] 
+[51] Figure 1: Historical Task Delivery from Saved AMI Runs.
+[52] 程序原图：ami15_delivery.png；代码：draw_evidence.py；数据：ami15-historical-recount.json。历史 15 场会议状态重计；带引用交付不等于人工判定正确。
+[53] 
+[54] Figure 2: QMSum Localization Precision at Five.
+[55] 程序原图：qmsum_meeting_p5.png；代码：draw_evidence.py；数据：qmsum_current.json。30 个给定问题的定位评估；五场会议各 6 题，按问题等权聚合。
+[56] 解释：61/64（95.3%）衡量带引用建议的交付；27/30 至少命中一条与 P@5 分开报告。引用出现、定位命中均不能直接证明建议正确或澄清有效。
+[57] QMSum 原始结果包含 30 个问题，五场会议各 6 题；DeepSeek P@5 为 0.6733，BM25 为 0.2467，按问题等权平均。图中各会议柱高为展示用舍入值，复算以 qmsum_current.json 为准。
+[58] 6.2 Main Comparison and Ablations
+[59] 待补：按 RQ1–RQ3 报告同条件主对照、必要澄清的消融和失败案例；当前不填推测性数值。
+[60] 6.3 Runtime Cost and Failure Analysis
+[61] Figure 3 展示 2026-11-30 单场公开会议回放的分阶段耗时。metrics.json 与 api_usage.json 记录 2 次 LLM、5 次 Search，共 60,065 token；转写后总耗时 27.82 秒。
+[62] 
+[63] Figure 3: Post-Transcript Pipeline Latency.
+[64] 程序原图：current_stage_time.png；代码：draw_evidence.py；数据：metrics.json。2026-11-30 单场真实调用；不含 ASR 与用户等待，运行时关闭用户提问并使用显式假设。
+[65] 分阶段解释：规划 13,070 token、6.51 秒；搜索 5 次、3.70 秒；综合 46,995 token、17.60 秒。分阶段舍入之和可能与总耗时略有差异。
+[66] 费用只能根据已记录 token、Search 次数和明确费率进行估算；本文图表直接引用运行输出，未将历史费率估算当作实际账单。
+[67] qmsum_current.json 另记录 30 次定位 API 全部成功，p50 为 1.17 秒、p90 为 1.39 秒；该耗时与端到端调研耗时分开报告。
+[68] 失败案例计划：来源误分、遗漏硬约束、答复未被利用、检索证据不足、默认假设错误、邀请时机不合适。
+[69] 7 Discussion and Conclusion
+[70] 7.1 Discussion
+[71] 讨论澄清何时改变任务选择、何时只增加等待；用具体前提变化与输出变化支撑解释。
+[72] 讨论证据追溯与长期历史的作用；图像可访问、URL 可打开、带引用建议分别建立可检验的证据标准。
+[73] 交互收益需结合研究建议质量与用户时间；活动分类准确率需要进一步连接到实际邀请窗口和接受度。
+[74] 7.2 Conclusion
+[75] 概括来源分流、澄清重规划和证据关联的系统设计；结论强度限定在最终实验支持的范围。
+[76] 待主对照完成后，再回答三个研究问题并概述适用范围；当前保留为写作计划。
+[77] Limitations
+[78] 已有评估以历史会议、单案例和小样本为主；真实科研长期收益、专家效用与用户负担尚待系统验证。
+[79] 公开会议与实际个人科研讨论存在领域差异；P@5 与交付率的任务定义不同，缺少统一端到端质量标注。
+[80] 移动端后台监测、腕上入口、音频辅助及活动转换触发仍需真机评价；窗口分类结果的外部有效性有限。
+[81] 声纹阈值和错误默认假设可能引入身份、历史与计划偏差；当前材料不足以确定最优阈值。
+[82] ACL/ARR 要求独立 Limitations，放在结论之后、参考文献之前；仅讨论局限，不放新增方法、实验或分析。本工作稿的附录承接已有补充图。
+[83] Ethical Considerations
+[84] 计划说明录音与人物信息的知情同意、访问权限、保存和删除安排；记录同意与数据范围需由实际研究流程确认。
+[85] 区分本地原始录音、提交模型的逐字稿与外部检索查询；说明可能向第三方服务发送哪些内容。
+[86] 允许拒绝或延期交互、纠正身份与撤销信息；避免未经核验的研究建议被自动当作事实或对外传播。
+[87] 正式研究补充适用的伦理审批、数据可用性与 AI 使用披露；不在工作稿中虚构审批编号或开放承诺。
+[88] Acknowledgments
+[89] 如形成最终接收稿，再按实际贡献、资金与披露要求填写；匿名评审稿删除本节。
+[90] References
+[91] 正式论文采用 ACL 作者—年份引用。下列文献对应 Introduction 的文中引用；Related Work 中其余名称仍为 PPT 检索线索，待逐篇核验后补充。
+[92] Tenghao Huang, Sihao Chen, Muhao Chen, Jonathan May, Longqi Yang, Mengting Wan, and Pei Zhou. 2025. Teaching Language Models To Gather Information Proactively. In Findings of the Association for Computational Linguistics: EMNLP 2025, pages 15588–15599, Suzhou, China. Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-emnlp.843
+[93] Yuanfei Wang, Xinju Huang, Fangwei Zhong, Yaodong Yang, Yizhou Wang, Yuanpei Chen, and Hao Dong. 2026. Communication-Efficient Desire Alignment for Proactive Embodied Human–Agent Interaction. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 14094–14108, San Diego, California, United States. Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.acl-long.641
+[94] Xuan Zhang, Yang Deng, Zifeng Ren, See-Kiong Ng, and Tat-Seng Chua. 2024. Ask-before-Plan: Proactive Language Agents for Real-World Planning. In Findings of the Association for Computational Linguistics: EMNLP 2024, pages 10836–10863, Miami, Florida, USA. Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-emnlp.636
+[95] ACL Rolling Review: Call for Papers
+[96] ACLPUB: Paper Formatting Guidelines
+[97] 规则核对日期：2026-12-02。正式投稿时重新核对目标年度与 track 的 CFP；本文件为章节提纲，尚未进行投稿就绪性审核。
+[98] Appendix A: Auxiliary Recognition Evidence
+[99] Figure 4 直接链接程序生成的声纹审计图：6 个有效历史比较（2 个同人、4 个异人），其中极小留出集仅含 1 个同人和 3 个异人试验，不能据此确定最优阈值。
+[100] 
+[101] Figure 4: Speaker Similarity and Threshold Audit.
+[102] 程序原图：speaker_audit.png；代码：draw_evidence.py；数据：scores.csv。仅重绘已保存的小样本比较；没有恢复声纹实验，也没有调整阈值。
+[103] Figure 5 直接链接 UCI HAR 官方测试窗口混淆矩阵：2491/2947（84.53%）。该结果不直接衡量腕上触发效果或可打扰性。
+[104] 
+[105] Figure 5: TinyHAR Confusion Matrix on Official UCI HAR Test Windows.
+[106] 程序原图：har_confusion.png；代码：draw_evidence.py；数据：har_current.json。2947 个官方测试窗口；矩阵行是真实类别，列为预测类别。
+[107] 待补：跨人物/设备的声纹检验、真实走停事件检测、邀请窗口命中率与端侧时延；本任务不重新运行训练或更改阈值。
+[108] Appendix B: Prototype Interface Examples
+[109] 待补：从当前程序运行界面直接导出待答、答复与报告查看示例。本节暂不插入来源不完整的界面图片。
+[110] Appendix C: Additional Visualization and Asset Map
+[111] Figure 6 直接链接项目绘图程序生成的搜索任务来源时间线。横轴为会议相对进度，各任务颜色表示已映射的讨论片段，任务编号在各样本内独立。
+[112] 
+[113] Figure 6: Search-Task Source Timeline.
+[114] 程序原图：overview.png；代码：build_color_strips.py；数据：data.json。4 场会议、18 项搜索任务、48 段已映射来源；横轴为会议相对进度。
+[115] 该图由 data.json 中的时间戳与来源片段生成，包含 4 场会议、18 项任务、48 段映射。样本与 Figure 2 的 QMSum 五场会议不同，不混用定位指标。
+[116] Table 1: Program Figure Provenance
+[117] Figure
+[118] Output
+[119] Generator
+[120] Data
+[121] 1
+[122] ami15_delivery.png
+[123] draw_evidence.py
+[124] ami15-historical-recount.json
+[125] 2
+[126] qmsum_meeting_p5.png
+[127] draw_evidence.py
+[128] qmsum_current.json
+[129] 3
+[130] current_stage_time.png
+[131] draw_evidence.py
+[132] metrics.json
+[133] 4
+[134] speaker_audit.png
+[135] draw_evidence.py
+[136] scores.csv
+[137] 5
+[138] har_confusion.png
+[139] draw_evidence.py
+[140] har_current.json
+[141] 6
+[142] overview.png
+[143] build_color_strips.py
+[144] data.json
+[145] Appendix D: Linked Figures and Refresh Guide
+[146] D.1 Program Sources
+[147] 本文 6 张图均通过 WORD 原生链接图片直接引用 D:\projects\IdeaAgent 中已有的独立绘图输出；没有链接 PPT 页面、裁切图或桌面旧 exports 缓存。
+[148] 图 1–5 的生成代码为 projects/ideaagent_academic_20261130/draw_evidence.py，分别读取历史任务重计、QMSum 结果、运行耗时、保存的声纹分数与 HAR 结果。图 6 的代码为 artifacts/figures/timelines/search-task-timelines-20261201/build_color_strips.py。
+[149] 具体图片、矢量文件、代码、数据与文件校验值集中记录在桌面 figures/source-map.json；正文图下也提供原图、代码和数据链接。
+[150] D.2 Refresh Workflow
+[151] 在项目真实环境中运行绘图脚本，生成同名 PNG 后，在 Word 的“文件—信息—编辑文件链接”中选择“立即更新”，或运行刷新脚本后保存。只改代码或数据而未重新输出 PNG，Word 不会同步。
+[152] 批量刷新可运行 figures/code/refresh_word.ps1。该脚本读取 source-map.json，将字段绑定到项目程序输出并恢复正确纵横比；不会回退到 PPT 导出文件。
+[153] D.3 Update Limits and Evidence
+[154] 链接采用本机绝对路径，移动项目或重命名输出文件后需更新 source-map.json 再刷新；将 DOCX 单独发送给其他人可能断链。自动更新受 Word 信任策略、字段锁定和缓存影响，不保证打开即同步。
+[155] 本次使用已有输出与保存数据核对，不重新调用模型、不训练模型，也不恢复已暂停的声纹实验。程序图与源记录的校验、Word 链接更新和独立副本刷新测试记录保存在 figures/verification。

@@ -1,0 +1,18 @@
+{
+  "official_dots": 80,
+  "system_dots": 82,
+  "links_match_existing_mapping": true,
+  "one_dot_per_record": true,
+  "y_axis": "categorical layout only; ticks and label removed",
+  "unmatched_official_people": [
+    {
+      "meeting": "ES2011a",
+      "person": "FEE042",
+      "agent": "B",
+      "x": 4.8,
+      "y": 2
+    }
+  ],
+  "scoring_inputs_unchanged": true,
+  "visual_review": "Actual PNG opened: 4 official people per meeting, split branches, ES2011a unmatched green point, no y scale, no titles, readable meeting labels"
+}

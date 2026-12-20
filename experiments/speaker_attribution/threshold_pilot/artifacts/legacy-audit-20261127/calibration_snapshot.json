@@ -1,0 +1,30 @@
+{
+  "model": "whisperx-3.8.6/pyannote-audio-4.0.0/community-1",
+  "validated": true,
+  "min_similarity": 0.5,
+  "min_margin": 0.1,
+  "calibrated_at": "2026-11-13T14:47:00+08:00",
+  "sample": {
+    "registered_contacts": 1,
+    "calibration_recordings": 2,
+    "holdout_recordings": 2,
+    "calibration_positive": 0.931127,
+    "calibration_highest_negative": 0.069805,
+    "holdout_familiar_scores": [
+      0.893317
+    ],
+    "holdout_unknown_scores": [
+      0.020976,
+      0.08844,
+      0.120743
+    ]
+  },
+  "holdout_counts": {
+    "familiar_correct": 1,
+    "familiar_unknown": 0,
+    "wrong_identity": 0,
+    "unknown_false_accept": 0,
+    "unknown_kept_unknown": 3
+  },
+  "note": "AMI 90-second clips starting at 65 seconds; ES2003a enrolled, ES2003b and ES2004a calibrated, ES2003c and ES2007a held out. min_margin was not exercised because only one contact was enrolled."
+}

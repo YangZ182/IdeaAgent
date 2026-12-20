@@ -1,0 +1,17 @@
+﻿true,predicted,count
+A,A,18
+A,B,0
+A,C,0
+A,D,0
+B,A,0
+B,B,18
+B,C,0
+B,D,0
+C,A,0
+C,B,0
+C,C,17
+C,D,1
+D,A,0
+D,B,0
+D,C,0
+D,D,18

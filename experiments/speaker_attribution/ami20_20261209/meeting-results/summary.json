@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "scope": "within-meeting post-meeting person matching on saved outputs",
+  "model_inference_executed": false,
+  "elapsed_seconds": 0.542,
+  "meetings": 20,
+  "people_expected": 80,
+  "voice_complete_meetings": 19,
+  "missing_meeting_embeddings": [
+    "ES2004a"
+  ],
+  "people_recovered": 53,
+  "people_recovery_all_expected": 0.6625,
+  "identity_matched_people": 75,
+  "identity_people_match_all_expected": 0.9375,
+  "identity_people_match_voice_complete": 0.9868421052631579,
+  "identity_people_with_only_mixed_clusters": 22,
+  "people_in_voice_complete_meetings": 76,
+  "people_recovered_in_voice_complete_meetings": 53,
+  "people_recovery_voice_complete": 0.6973684210526315,
+  "predicted_clusters": 82,
+  "identity_scorable_clusters": 77,
+  "identity_correct_clusters": 77,
+  "identity_selection_accuracy": 1.0,
+  "mixed_clusters": 24,
+  "unassigned_timed_words": 63,
+  "unassigned_word_policy": "Keep unassigned; no inherited segment labels or new word assignments",
+  "clearly_matched_clusters": 55,
+  "purity_threshold": 0.8,
+  "reference_aggregation": "L2 each valid existing vector, equal mean per global ID, then L2",
+  "identity_candidates": "actual people in the same meeting; independent argmax for each cluster, no forced assignment",
+  "missing_values": "blank plotted rate means unavailable; all-expected recovery reports missing people as not demonstrated",
+  "limitations": [
+    "Reference voices overlap the query recording; sample-level functional check, not independent recognition validation.",
+    "Purity uses reference speech-overlap seconds; not whole-audio cleanliness.",
+    "A clearly matched cluster requires correct voice identity and purity >= 0.8.",
+    "Identity-selection accuracy includes mixed clusters and is conditional on scorable clusters.",
+    "The 20 meetings have distinct people; no cross-meeting same-person result is claimed."
+  ]
+}

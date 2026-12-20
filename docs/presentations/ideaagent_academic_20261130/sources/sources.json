@@ -1,0 +1,94 @@
+{
+  "H1": [
+    "项目阶段记录",
+    "C:\\Users\\win11\\.codex\\attachments\\b326792f-9fe9-4c29-8305-9663f6df258b\\已粘贴的文本.txt"
+  ],
+  "P1": [
+    "项目研究与工程进展报告",
+    "D:\\projects\\IdeaAgent\\artifacts\\deliverables\\pdf\\IdeaAgent项目研究与工程进展报告.pdf"
+  ],
+  "C1": [
+    "当前实现与启动说明",
+    "D:\\projects\\IdeaAgent\\README.md"
+  ],
+  "C2": [
+    "整场规划与问题分流代码",
+    "D:\\projects\\IdeaAgent\\idea_agent.py"
+  ],
+  "C3": [
+    "会议状态与答复恢复代码",
+    "D:\\projects\\IdeaAgent\\ideaagent\\organizer.py"
+  ],
+  "C4": [
+    "跨会议记忆代码",
+    "D:\\projects\\IdeaAgent\\memory_store.py"
+  ],
+  "C5": [
+    "HAR 活动窗口与触发代码",
+    "D:\\projects\\IdeaAgent\\har_runtime.py"
+  ],
+  "E1": [
+    "15场 AMI 原始指标",
+    "D:\\projects\\IdeaAgent-archive-20261126\\legacy-apps\\IdeaAgent-insighttoast\\private\\eval\\ami-manual-15-20261117\\metrics.json"
+  ],
+  "E2": [
+    "15场 AMI 图表口径说明",
+    "D:\\projects\\IdeaAgent-archive-20261126\\legacy-apps\\IdeaAgent-insighttoast\\private\\eval\\ami-manual-15-20261117\\图表说明.md"
+  ],
+  "E3": [
+    "固定查询两轮历史复算",
+    "D:\\projects\\IdeaAgent\\artifacts/figures/speaker-attributions\\research-audit-20261130\\evidence\\fixed-query-historical-recount.json"
+  ],
+  "E4": [
+    "7任务运行时间记录",
+    "D:\\projects\\IdeaAgent\\.idea-agent\\eval-20261113-122618\\metrics.json"
+  ],
+  "E5": [
+    "HAR 2947窗口离线记录",
+    "D:\\projects\\IdeaAgent\\artifacts/figures/speaker-attributions\\research-audit-20261130\\evidence\\uci-har-current-local.json"
+  ],
+  "E6": [
+    "声纹审计逐项分数",
+    "D:\\projects\\IdeaAgent\\experiments\\speaker-threshold-pilot\\artifacts\\legacy-audit-20261127\\scores.csv"
+  ],
+  "E7": [
+    "声纹审计样本与置信上界",
+    "D:\\projects\\IdeaAgent\\experiments\\speaker-threshold-pilot\\artifacts\\legacy-audit-20261127\\summary.json"
+  ],
+  "E8": [
+    "声纹扩样暂停检查点",
+    "D:\\projects\\IdeaAgent\\experiments\\speaker-threshold-pilot\\artifacts\\all-current-annotated-20261127\\pause-checkpoint.json"
+  ],
+  "E9": [
+    "限定编排检查与代码核验",
+    "D:\\projects\\IdeaAgent\\artifacts/figures/speaker-attributions\\research-audit-20261130\\code-verification.md"
+  ],
+  "R1": [
+    "InsightToast",
+    "https://arxiv.org/html/2608.31115v2"
+  ],
+  "R2": [
+    "Omakase",
+    "https://arxiv.org/html/2604.08898"
+  ],
+  "R3": [
+    "Scideator",
+    "https://arxiv.org/html/2409.14634"
+  ],
+  "R4": [
+    "CoLabScience",
+    "https://arxiv.org/html/2604.15588"
+  ],
+  "R5": [
+    "Voicenotes on Watch",
+    "https://voicenotes.com/watch"
+  ],
+  "R6": [
+    "Quiet Scribe",
+    "https://quietscribe.app/en/"
+  ],
+  "R7": [
+    "Halliday Meeting Flow",
+    "https://www.hallidayglobal.com/flow"
+  ]
+}

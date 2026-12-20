@@ -1,0 +1,253 @@
+{
+  "schema": "ppt-master.fact-provenance.v1",
+  "topic": "IdeaAgent 学术汇报背景文献补充",
+  "facts": [
+    {
+      "fact_id": "F001",
+      "claim": "CLAM 将选择性澄清分为歧义检测、生成追问和答复后回答，并使用带特权信息的模拟用户自动评价多轮对话。它处理已由用户提出的问题，不能直接证明从多人讨论主动发现研究前提的能力。",
+      "source_title": "CLAM: Selective Clarification for Ambiguous Questions with Generative Language Models",
+      "source_url": "https://arxiv.org/html/2212.07769v2",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Kuhn et al., 2023",
+      "authors": [
+        "Lorenz Kuhn",
+        "Yarin Gal",
+        "Sebastian Farquhar"
+      ],
+      "venue_or_version": "arXiv:2212.07769v2，2023-02-20",
+      "evidence_scope": "论文摘要、§3–5；模拟澄清问答，非真实科研会议研究",
+      "gap": "选择性澄清与问题价值"
+    },
+    {
+      "fact_id": "F002",
+      "claim": "Active Task Disambiguation 将歧义消解建模为贝叶斯实验设计，采样兼容解和候选问题，以预期信息增益减成本选择问题。实验包括二十问与代码生成；实验中成本设为常数，代码任务通过程序执行取得答案和检验兼容性。",
+      "source_title": "Active Task Disambiguation with LLMs",
+      "source_url": "https://arxiv.org/html/2502.04485",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Kobalczyk et al., 2025",
+      "authors": [
+        "Katarzyna Kobalczyk",
+        "Nicolás Astorga",
+        "Tennison Liu",
+        "Mihaela van der Schaar"
+      ],
+      "venue_or_version": "arXiv:2502.04485v1，2025-02-06",
+      "evidence_scope": "§2–4；可操作化的信息增益先例，尚不能外推真实科研研究决定的效用",
+      "gap": "选择性澄清与问题价值"
+    },
+    {
+      "fact_id": "F003",
+      "claim": "Horvitz 提出混合主动界面原则，强调用户目标不确定性、自动动作成本收益、注意与时机，并把对话作为行动和不行动之外的选项，以 LookOut 日程辅助系统说明预期效用决策。",
+      "source_title": "Principles of Mixed-Initiative User Interfaces",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Horvitz, 1999",
+      "authors": [
+        "Eric Horvitz"
+      ],
+      "venue_or_version": "CHI '99，159–166；DOI 10.1145/302979.303030",
+      "evidence_scope": "原文原则、预期效用与对话章节；设计原则和示例系统，不作为IdeaAgent效益证据",
+      "gap": "混合主动交互与控制"
+    },
+    {
+      "fact_id": "F004",
+      "claim": "Are We On Track? 以 15 名知识工作者的真实会议数据进行技术探针研究，对比被动可视反馈与主动提问。主动介入可引发即时反思与行动，也有打断讨论的风险；提出反思内容、时机与参与者的设计权衡。",
+      "source_title": "Are We On Track? AI-Assisted Active and Passive Goal Reflection During Meetings",
+      "source_url": "https://www.microsoft.com/en-us/research/publication/are-we-on-track-ai-assisted-active-and-passive-goal-reflection-during-meetings/",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Chen et al., 2025",
+      "authors": [
+        "Xinyue Chen",
+        "Lev Tankelevitch",
+        "Rishi Vanukuru",
+        "Ava Elizabeth Scott",
+        "Payod Panda",
+        "Sean Rintel"
+      ],
+      "venue_or_version": "CHI '25，22页；DOI 10.1145/3706598.3714052",
+      "evidence_scope": "作者机构摘要与书目；技术探针，评价会议目标反思，未评价会后文献检索约束传播",
+      "gap": "混合主动交互与控制"
+    },
+    {
+      "fact_id": "F005",
+      "claim": "Iqbal 与 Bailey 的通知管理系统使用统计模型把通知延迟至任务断点。两项研究分别检验断点检测和通知安排的用户影响；相较立即投递，断点投递减少挫折与反应时间，通知相关性影响适合的断点类型。",
+      "source_title": "Effects of Intelligent Notification Management on Users and Their Tasks",
+      "source_url": "https://interruptions.net/literature/Iqbal-CHI08.pdf",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Iqbal & Bailey, 2008",
+      "authors": [
+        "Shamsi T. Iqbal",
+        "Brian P. Bailey"
+      ],
+      "venue_or_version": "CHI '08，93–102；DOI 10.1145/1357054.1357070",
+      "evidence_scope": "原论文摘要和实验；桌面任务断点与通知安排，不等于手机运动识别或科研澄清收益",
+      "gap": "活动断点与可打扰性"
+    },
+    {
+      "fact_id": "F006",
+      "claim": "Obuchi 等在 30 人、4 天的野外研究中考察智能手机活动识别 API 支持的断点通知。摘要报告步行转静止情形下最佳情况响应时间改善 70.0%；该值是特定情形的结果，不能当总体平均或移用为IdeaAgent效果。",
+      "source_title": "Investigating interruptibility at activity breakpoints using smartphone activity recognition API",
+      "source_url": "https://keio.elsevierpure.com/en/publications/investigating-interruptibility-at-activity-breakpoints-using-smar/",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Obuchi et al., 2016",
+      "authors": [
+        "Mikio Obuchi",
+        "Jin Nakazawa",
+        "Wataru Sasaki",
+        "Hideyuki Tokuda",
+        "Tadashi Okoshi"
+      ],
+      "venue_or_version": "UbiComp 2016 Adjunct，1602–1607；DOI 10.1145/2968219.2968556",
+      "evidence_scope": "作者机构记录与摘要；未取得该页之外全文，保留 best-case 与场景条件",
+      "gap": "活动断点与可打扰性"
+    },
+    {
+      "fact_id": "F007",
+      "claim": "Memoro 用对话上下文推断记忆需求、检索历史并通过骨传导耳机给出简短反馈。20 人对话研究报告较少设备交互时间及较高回忆信心。Queryless Mode 仍需用户触发；实验使用键盘触发键，文中移动场景设想为戒指按钮。",
+      "source_title": "Memoro: Using Large Language Models to Realize a Concise Interface for Real-Time Memory Augmentation",
+      "source_url": "https://www.samanthachan.net/publication/zulfikar-memoro-2024.pdf",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Zulfikar et al., 2024",
+      "authors": [
+        "Wazeer Zulfikar",
+        "Samantha Chan",
+        "Pattie Maes"
+      ],
+      "venue_or_version": "CHI '24；DOI 10.1145/3613904.3642450",
+      "evidence_scope": "原论文§3、§5及摘要；对话内记忆辅助，Queryless不代表无需触发的全自主推送",
+      "gap": "记忆与跨会议连续性"
+    },
+    {
+      "fact_id": "F008",
+      "claim": "Generative Agents 用自然语言记录经验，检索记忆、形成反思并规划行为，在含 25 个代理的交互沙盒中展示社会行为；消融评价观察、规划与反思对行为可信度的作用。其对象是模拟代理，不证明真实科研历史记忆的正确性或收益。",
+      "source_title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "source_url": "https://arxiv.org/html/2304.03442v2",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Park et al., 2023",
+      "authors": [
+        "Joon Sung Park",
+        "Joseph C. O’Brien",
+        "Carrie J. Cai",
+        "Meredith Ringel Morris",
+        "Percy Liang",
+        "Michael S. Bernstein"
+      ],
+      "venue_or_version": "UIST '23；arXiv v2 2023-08-06；DOI 10.1145/3586183.3606763",
+      "evidence_scope": "原论文摘要、§4、§6–7；模拟行为与架构消融",
+      "gap": "记忆与跨会议连续性"
+    },
+    {
+      "fact_id": "F009",
+      "claim": "Vanukuru 等从真实周期性会议的探索分析出发，以回顾与前瞻组织跨会议时间性工作，提出框架、工具及界面概念与原型，支持跨多个时间尺度的知识工作。",
+      "source_title": "Designing Interfaces that Support Temporal Work Across Meetings with Generative AI",
+      "source_url": "https://www.microsoft.com/en-us/research/publication/designing-interfaces-that-support-temporal-work-across-meetings-with-generative-ai/",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Vanukuru et al., 2025",
+      "authors": [
+        "Rishi Vanukuru",
+        "Payod Panda",
+        "Xinyue Chen",
+        "Ava Elizabeth Scott",
+        "Lev Tankelevitch",
+        "Sean Rintel"
+      ],
+      "venue_or_version": "DIS '25，21页；DOI 10.1145/3715336.3735833",
+      "evidence_scope": "作者机构摘要与书目；作者全文链接因体积限制未读取，不追加未核实样本量或效果",
+      "gap": "记忆与跨会议连续性"
+    },
+    {
+      "fact_id": "F010",
+      "claim": "InsightToast 实时监测会议发言，识别信息需求并主动检索，通过简短文字与图表呈现可追溯结果。原文将输出关联到触发发言和底层资料；比较研究为 16 人的政策决策任务。",
+      "source_title": "InsightToast: Proactive Information Retrieval & Glanceable Visualization in the Side Channel of Data-Rich Meetings",
+      "source_url": "https://arxiv.org/html/2608.31115v2",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Abolnejadian & Brehmer, 2026",
+      "authors": [
+        "Mohammad Abolnejadian",
+        "Matthew Brehmer"
+      ],
+      "venue_or_version": "UIST '26；arXiv:2608.31115v2，2026-09-04；DOI 10.1145/3830398.3830522",
+      "evidence_scope": "原论文摘要、§4及arXiv书目；政策任务不等于科研调研验证",
+      "gap": "已有核心工作元数据与边界"
+    },
+    {
+      "fact_id": "F011",
+      "claim": "Omakase 监测项目文档，推断及时科研问题，再把深度研究输出整理成与项目相关的行动建议。论文摘要的 N=42 汇总多个研究；其形成性观察阶段为 28 人、8 周，不能把42人当作单次统一实验。",
+      "source_title": "Omakase: proactive assistance with actionable suggestions for evolving scientific research projects",
+      "source_url": "https://arxiv.org/html/2604.08898",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Siangliulue et al., 2026",
+      "authors": [
+        "Pao Siangliulue",
+        "Jonathan Bragg",
+        "Doug Downey",
+        "Joseph Chee Chang",
+        "Daniel S. Weld"
+      ],
+      "venue_or_version": "arXiv:2604.08898v1，2026-04-10",
+      "evidence_scope": "原论文摘要、§3.2与系统章节；本次未确认正式发表会议",
+      "gap": "已有核心工作元数据与边界"
+    },
+    {
+      "fact_id": "F012",
+      "claim": "Scideator 从用户提供及相关论文中提取目的、机制、评估要素，支持要素重组、类比检索和新颖性检查。当前 v7 标明 ACM CAIS 2026；早期 arXiv 首发为2024年，引用当前结果时应说明版本。",
+      "source_title": "Scideator: Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation",
+      "source_url": "https://arxiv.org/html/2409.14634",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Radensky et al., 2026",
+      "authors": [
+        "Marissa Radensky",
+        "Simra Shahid",
+        "Raymond Fok",
+        "Pao Siangliulue",
+        "Tom Hope",
+        "Daniel S. Weld"
+      ],
+      "venue_or_version": "ACM CAIS '26；arXiv:2409.14634v7，2026-05-16；DOI 10.1145/3786335.3813161",
+      "evidence_scope": "原论文v7图1、摘要与会议信息；与原始2024预印本版本区分",
+      "gap": "已有核心工作元数据与边界"
+    },
+    {
+      "fact_id": "F013",
+      "claim": "CoLabScience 用 PULI 学习在科研讨论中何时介入与如何提出建议，主要实验基于 PubMed 派生的模拟科研对话。另请两名有生物医学背景的硕士研究者盲评100对干预回复；这不构成真实科研团队长期使用研究。",
+      "source_title": "“Excuse me, may I say something…” CoLabScience, A Proactive AI Assistant for Biomedical Discovery and LLM-Expert Collaborations",
+      "source_url": "https://arxiv.org/html/2604.15588",
+      "classification": "external",
+      "retrieved_at": "2026-11-30",
+      "author_year": "Wu et al., 2026",
+      "authors": [
+        "Yang Wu",
+        "Jinhong Yu",
+        "Jingwei Xiong",
+        "Zhimin Tao",
+        "Xiaozhong Liu"
+      ],
+      "venue_or_version": "arXiv:2604.15588v1，2026-04-16；arXiv注释标明ACL 2026 Main Conference",
+      "evidence_scope": "原论文摘要与§5.6；模拟数据加人工评分，不能称无人类评价",
+      "gap": "已有核心工作元数据与边界"
+    }
+  ],
+  "research_scope": {
+    "new_papers": 9,
+    "existing_papers_metadata_checked": 4,
+    "covered_gaps": 5,
+    "unresolved_gaps": 0,
+    "material_conflicts": [
+      "Scideator 当前论文为2026年v7，早期首发2024年，必须区分版本",
+      "活动断点2016论文第一作者为Obuchi，不能误写Okoshi",
+      "Memoro Queryless仍由用户触发，实验使用键盘键而非全自主推送"
+    ]
+  }
+}

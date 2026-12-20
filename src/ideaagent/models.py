@@ -5,10 +5,11 @@ from __future__ import annotations
 from typing import Literal
 from uuid import UUID
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StrictInt
 
 
 class ResearchTask(BaseModel):
+    idea_id: str | None = None
     id: int = Field(default=0, ge=0)
     question: str
     reason: str
@@ -20,6 +21,8 @@ class ResearchTask(BaseModel):
 
 
 class ResearchPlan(BaseModel):
+    idea_mode: bool = False
+    ideas: list[dict] = Field(default_factory=list)
     stage: str
     tasks: list[ResearchTask]
     assumptions: list[str] = Field(default_factory=list)
@@ -81,3 +84,23 @@ class MobileImuBatch(BaseModel):
     seq: int = Field(ge=0)
     samples: list[MobileImuSample] = Field(min_length=1, max_length=64)
 
+
+
+class IdeaDraft(BaseModel):
+    idea_id: str = ""
+    title: str = Field(min_length=1)
+    description: str = Field(min_length=1)
+    motivation: str = Field(min_length=1)
+    stage: str = Field(min_length=1)
+    evidence_ids: list[StrictInt] = Field(min_length=1)
+
+
+class ConfirmedMeetingFact(BaseModel):
+    text: str = Field(min_length=1)
+    evidence_ids: list[StrictInt] = Field(min_length=1)
+
+
+class IdeaExtraction(BaseModel):
+    meeting_id: str
+    ideas: list[IdeaDraft]
+    confirmed_facts: list[ConfirmedMeetingFact] = Field(default_factory=list)

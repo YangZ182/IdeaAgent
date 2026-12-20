@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="48 28 1184 58"><rect x="48" y="28" width="180" height="56" fill="#042F68"/><text x="70" y="65" font-size="26" font-weight="bold" fill="#FFFFFF">证据质量</text><text x="252" y="65" font-size="32" font-weight="bold" fill="#042F68">检索数量与证据支持度</text></g>
+<g id="takeaway" data-pptx-bounds="48 124 1184 91"><text x="48" y="157" font-size="26" font-weight="bold" fill="#263747">历史 580 个全局去重 URL 中，347 个返回 2xx（59.8%）。</text><text x="48" y="201" fill="#5F6F7E">16 个 404/410（2.8%）；217 个无法判定（37.4%）。正文支持度未逐条核验。</text></g>
+<g id="url-figure" data-pptx-bounds="48 240 1184 374"><image href="../images/url_scope_health.png" x="48" y="240" width="1184" height="374" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="retrieval-shortfall" data-pptx-bounds="48 615 1184 55"><text x="48" y="633" font-size="18" fill="#987B3C">历史 8 题目标论文识别：搜一次 1/8，追加一次 2/8，给正确题名 6/8。</text><text x="48" y="657" font-size="16" fill="#5F6F7E">Sage 5 题加权召回摘要为 0%，可能有身份匹配漏计；原权重未复核，均非本次新搜索结果。</text></g>
+<g id="footer" data-pptx-bounds="48 675 1184 24"><text x="48" y="693" font-size="13" fill="#5F6F7E">E1/E2 历史HTTP保存结果；完整URL字符串去重，保留参数与镜像。184为建议实际引用，580为报告层收录，非连续漏斗。</text><text x="1232" y="693" text-anchor="end" font-size="16" fill="#042F68">16 / 20</text></g>
+</svg>

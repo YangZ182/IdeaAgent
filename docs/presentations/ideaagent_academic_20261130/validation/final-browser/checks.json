@@ -1,0 +1,145 @@
+{
+  "browser": "installed Microsoft Edge",
+  "checks": [
+    {
+      "slide": 1,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 2,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 3,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 4,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 5,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 6,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 7,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 8,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 9,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 10,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 11,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 12,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 13,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 14,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 15,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 16,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 17,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 18,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 19,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "slide": 20,
+      "images": 1,
+      "loaded": true,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

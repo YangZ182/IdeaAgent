@@ -1,0 +1,21 @@
+{
+  "pid": 8300,
+  "python": "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+  "started_at": "2026-12-09T02:59:54.430150+00:00",
+  "status": "stopped_scope_revised",
+  "versions": {
+    "torch": "2.8.0",
+    "whisperx": "3.8.6",
+    "pyannote.audio": "4.0.0"
+  },
+  "model_snapshot": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+  "total_parts": 60,
+  "completed_parts": 3,
+  "updated_at": "2026-12-09T03:22:41.308667+00:00",
+  "meeting": "IS1004a",
+  "part": "full",
+  "percent": 87.90878378378378,
+  "phase_started_at": "2026-12-09T03:15:09.061995+00:00",
+  "phase_elapsed_seconds": 452.25,
+  "stop_reason": "User requested meeting-level person matching using saved outputs; no additional diarization or half-recording inference."
+}

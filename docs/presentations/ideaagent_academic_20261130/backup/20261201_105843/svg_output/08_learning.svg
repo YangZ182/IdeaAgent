@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="48 28 1184 58"><rect x="48" y="28" width="180" height="56" fill="#042F68"/><text x="70" y="65" font-size="26" font-weight="bold" fill="#FFFFFF">工程复盘</text><text x="252" y="65" font-size="32" font-weight="bold" fill="#042F68">学习与兼容成本 常规缺陷</text></g>
+<g id="issue-categories" data-pptx-bounds="48 126 1184 134"><text x="48" y="158" font-size="26" font-weight="bold" fill="#042F68">环境与学习</text><text x="300" y="158" fill="#263747">Windows 依赖、模型缓存、手机 SDK、签名与授权</text><text x="48" y="207" font-size="26" font-weight="bold" fill="#042F68">实现与测量</text><text x="300" y="207" fill="#263747">来源上限、轮询、姓名显示、参数传递与配置保存</text><text x="48" y="247" font-size="18" fill="#5F6F7E">按问题性质分类；排障时长不足以判断个人能力或创新价值。</text></g>
+<g id="fixed-query-figure" data-pptx-bounds="48 278 1184 330"><image href="../images/fixed_query_counts.png" x="48" y="278" width="1184" height="328" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="interpretation" data-pptx-bounds="48 620 1184 38"><text x="48" y="647" fill="#987B3C" font-weight="bold">来源记录 15 → 50；完成与引用计数均未变化，内容质量未标注。</text></g>
+<g id="footer" data-pptx-bounds="48 675 1184 24"><text x="48" y="693" font-size="13" fill="#5F6F7E">历史固定 5 查询配对；(50−15)/15=233.3% 为数量增长，不能解释为质量增益。程序重绘，见 E3。</text><text x="1232" y="693" text-anchor="end" font-size="16" fill="#042F68">08 / 20</text></g>
+</svg>

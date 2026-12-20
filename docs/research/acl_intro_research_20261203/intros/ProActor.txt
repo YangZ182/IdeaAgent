@@ -1,0 +1,351 @@
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 18257–18303
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+ProActor: Timing-Aware Reinforcement Learning for Proactive Task
+Scheduling Agents
+Lei Ding1, Bin He2, Chenguang Wang1, and Yang Liu1
+1University of California, Santa Cruz
+2Zillow Group
+Abstract
+Proactive task-oriented agents must au-
+tonomously anticipate user needs, identify ac-
+tionable opportunities, and trigger software ac-
+tions at appropriate moments—fundamentally
+shifting from reactive systems that await
+explicit instructions. However, existing
+approaches lack generalizable end-to-end
+solutions for measuring and optimizing such
+anticipatory behaviors.
+This paper introduces ProActor, a unified
+framework for conversational task scheduling
+that integrates: (1) a domain-agnostic auto-
+mated annotation methodology that enables
+scalable proactiveness reinforcement learning
+(RL) by generating full opportunity time win-
+dows instead of rigid point labels, (2) system-
+atic proactiveness metrics capturing both tim-
+ing quality and reference action alignment, and
+(3) RL optimization using GRPO with various
+reward designs. Our insight is that RULER-
+based rewards with proactiveness rubrics are
+crucial for improving timing quality, and that
+proactiveness optimization enabled by stage-
+aware composite rewards is key to balancing
+timing quality and reference action alignment.
+Timing-aware RL requires extensive explo-
+ration, demanding efficient infrastructure. We
+develop ART-F, an adaptive framework com-
+bining request-adaptive inference clusters with
+DDP-based training on single-node multi-
+GPU systems, enabling LoRA training of
+4-bit Qwen2.5-14B-ProActor-Q4 with 4–8×
+speedups. Experiments on two newly auto-
+annotated datasets demonstrate significant im-
+provements in proactive timing while maintain-
+ing action consistency comparable to state-of-
+the-art (SOTA) baselines. Ablations validate
+the effectiveness of distinct composite reward
+variations.
+1 Introduction
+As AI assistants evolve, a paradigm shift is emerg-
+ing—from reactive systems that wait for explicit
+Command 
+Explicitly
+Agent Waits 
+Until Asked
+Breaking 
+conversation 
+flow 
+Please hold—I need 
+to check the system...
+Annotator 
+agent
+Proactive 
+metrics
+RL 
+ProActor
+The Shift Great—your quote is already prepared.
+Reactive Agent
+ Proactive Agent
+APIs
+Sub-Agents
+MCPs
+Timing
+Unified 
+Action 
+Catalog
+Reactive Agent Proactive Agent
+Figure 1: Our ProActor shifts conversational agents
+from reactive execution to proactive task scheduling.
+An automated annotation pipeline provides reference ac-
+tions, proactiveness metrics quantify timing and predic-
+tion action alignment, and RL optimizes timing-aware
+policies over a unified action catalog—enabling agents
+to act proactively without disrupting conversation flow.
+instructions to anticipatory agents (Lu et al., 2025;
+Wu et al., 2025b). Empowered by large language
+models (LLMs), proactive agents can anticipate
+user needs, surface relevant actions, and guide
+workflows before being asked. A case in point
+is an agent that continuously monitors conversa-
+tions between professionals and clients, identifies
+emerging opportunities, and intervenes seamlessly
+when action is appropriate (Figure 1). Such ambi-
+ent agents point toward a future in which AI agents
+are deeply embedded in daily interactions, sup-
+porting decision-making across customer service,
+enterprise automation, and real-time assistance.
+Recent work has explored proactive behavior
+optimization via stronger prompting (Deng et al.,
+2023), improved context engineering (Yoon et al.,
+2025), supervised fine-tuning (SFT) (Dong et al.,
+2025), and reward-driven optimization (Lu et al.,
+2025; Wu et al., 2025b). However, they remain
+insufficient in conversational task scheduling. First,
+proactive behavior allows multiple valid timing
+choices rather than a single correct answer (Sodhi
+et al., 2023), making SFT unsuitable because re-
+producing exact reference timings penalizes valid
+alternatives and obscures underlying timing princi-
+18257
+Task Scheduling
+Timing Quality Reference Action Alignment Auxiliary Metrics
+Proactiveness Metrics
+Dialogue Turn-Wise Optimization
+GRPO Algorithm
+Metric-based/Ruler-
+based /Composite
+Rewards
+ART-F
+Efficient Inference & Training
+Conversation Data
+Proactive Agent
+MCP Tooling-Style 
+Action Catalog
+Action
+Opportunities
+Oracle Annotation
+Agent
+Reference ActionsAlignment Validation
+System Workflow
+Observed Triggered
+Actions
+MCP Tooling-Style 
+Action Catalog
+Automatic Annotation Pipeline
+Metadata Spec
+Figure 2: Overview of ProActor for end-to-end proac-
+tiveness optimization. ProActor integrates (1) an auto-
+mated annotation pipeline that generates high-quality
+MCP-style reference actions, (2) a suite of proactive-
+ness metrics that quantify action quality and timing, and
+(3) ART-F, an efficient RL framework enabling scalable
+training in GPU-constrained environments. Proactive-
+ness optimization in conversational task scheduling is
+formalized as a dialogue turn–level RL problem.
+ples (Sodhi et al., 2023; Kim et al., 2025). More-
+over, the lack of automated pipelines for proactive
+action annotation (Wu et al., 2023; Sodhi et al.,
+2023) further amplifies challenges of proactive opti-
+mization. To fill these gaps, we introduce a domain-
+agnostic automated annotation pipeline that con-
+structs a unified action catalog and leverages an
+oracle LLM annotator to generate proactive action
+candidates, referred to as reference actions. Our
+pipeline also supports evaluating the quality of ref-
+erence actions with the ready status by the align-
+ment with action observations actually triggered,
+and preserving only high-quality references.
+Second, existing methods (Wu et al., 2023; Deng
+et al., 2023; Zhou et al., 2024a) struggle to quanti-
+tatively capture timing-sensitive factors—such as
+readiness and termination—crucial for conversa-
+tional task scheduling. By contrast, we treat refer-
+ence actions as proactiveness anchors and define
+a suite of quantitative metrics to evaluate tim-
+ing quality and action consistency, complemented
+by preference-based RULER rewards (OpenPipe,
+2025) for ambiguity-aware proactiveness evalua-
+tion. Guided by these signals—particularly stage-
+aware composite rewards—we apply Group Rel-
+ative Policy Optimization (GRPO) (Shao et al.,
+2024) at the dialogue turn level, formalizing proac-
+tiveness optimization as a principled trade-off be-
+tween better proactive timing and consistency with
+reference actions.
+Last but not least, RL post-training for LLMs
+is highly resource-intensive, requiring large-scale
+rollout generation, interaction among policy, ref-
+erence, and reward models, and tightly coordi-
+nated distributed training across GPUs (Ouyang
+et al., 2022; Shao et al., 2024). Motivated by
+evidence that LoRA-based RL can match full-
+parameter tuning (Schulman and Lab, 2025), we
+apply Low-Rank Adaptation (LoRA) (Hu et al.,
+2022a) to quantized LLMs and introduce Adap-
+tive Resource Training Framework (ART-F), an
+efficient end-to-end RL framework that integrates
+a request-adaptive inference cluster with DDP-
+based training to maximize GPU utilization on
+single-node, multi-GPU systems. Using ART-F,
+we train Qwen2.5-14B-ProActor-Q4, a 4-bit LoRA-
+tuned model, achieving 4–8× training speedups on
+4×H200 and 8×H100 GPUs while delivering sub-
+stantial gains in proactive timing and maintaining
+SOTA action consistency on two newly annotated
+datasets, ABCD+ and Home Loan. Ablation stud-
+ies further confirm that the stage-aware composite
+reward is critical for achieving our optimization
+goal. We plan to open source the ART-F and anno-
+tation pipelines in the future.
+In summary, our main contributions are:
+• We introduce an automated domain-agnostic
+annotation pipeline to extract a unified action
+catalog and generate high-quality reference ac-
+tions, delivering new datasets: ABCD+ and
+Home Loan.
+• We propose a comprehensive suite of proactive-
+ness metrics that quantitatively capture timing
+quality, alignment between predicted and refer-
+ence actions, enabling systematic evaluation and
+optimization of task-scheduling agents.
+• We formulate proactiveness optimization as a
+trade-off between timing accuracy and ref-
+erence alignment, and introduce a dialogue
+turn–level RL-based proposal that leverages
+metric-based, RULER-based, and composite re-
+wards to optimize proactive decision-making.
+• We introduce ART-F, an efficient RL post-
+training framework for quantized LLMs,
+and demonstrate its effectiveness by training
+Qwen2.5-14B-ProActor-Q4 that attains 4–8×
+faster training while achieving strong gains
+in proactive timing without sacrificing action
+consistency.
+2 Related Works
+Proactive Agents and Task Scheduling Recent
+advances in proactive agents (Lu et al., 2025; Wu
+et al., 2025b; Deng et al., 2024) fundamentally
+reshape intelligent assistant design (Abbas et al.,
+18258
+2025; Liu et al., 2025c) and their application to task
+scheduling (Xu et al., 2025; Yoon et al., 2025; Yu
+et al., 2025; Liu et al., 2024). To optimize proactive
+behaviors, researchers invested efforts in generaliz-
+ing tool abstractions, standardizing action represen-
+tations (Rastogi et al., 2020; Liu et al., 2025b; Qin
+et al., 2024) and constructing data pipelines (Zhang
+et al., 2025; Wei et al., 2025) in specific domains.
+Despite progress, existing evaluations (Liu et al.,
+2025a; Lu et al., 2025; AlShikh et al., 2025) largely
+overlook time-sensitive proactive behaviors (Kim
+et al., 2025): they treat proactive timing as a single-
+answer problem, penalizing predictions that devi-
+ate from labels even when earlier timings represent
+valid proactive behavior (Sodhi et al., 2023). This
+limitation motivates our RL-based approach: we
+generate reference action ranges and use turn-level
+optimization to explore proactive timing rather than
+replicating exact one reference point.
+RL Optimization & Efficient Training RL has
+been applied to conversational task scheduling,
+from dialogue policy learning (Peng et al., 2018;
+Li et al., 2021; Zhao et al., 2024) to multi-step
+tool optimization (Qin et al., 2024; Zheng et al.,
+2024; Zhang et al., 2024). Despite explicit timing
+models (Chen et al., 2025; Zhou et al., 2024a),
+time-sensitive proactivity in conversational set-
+tings remains underexplored. We address this
+gap by formulating proactive timing as a step-
+wise optimization problem with composite rewards
+to balance early action with correctness. Fur-
+thermore, RL training incurs substantial compu-
+tational cost and infrastructure complexity (Lat-
+timore et al., 2013; Espeholt et al., 2018; Krish-
+nan et al., 2019). While distributed RL frame-
+works improve scalability (Wang et al., 2025b;
+Bartoldson et al., 2025), LoRA-based (Hu et al.,
+2022a) quantized RL on single-node GPUs often
+suffers from rollout–training imbalance and under-
+utilization (Dettmers et al., 2023; Hu et al., 2022a).
+ART-F targets this by enabling efficient, collocated
+RL training through a lightweight request-adaptive
+inference and asynchronous payload distribution in
+GPU-constrained environments.
+3 Methodology
+3.1 Domain-Agnostic Automated Annotation
+Pipeline for Reference Actions
+Given RL needs large volumes of reference action
+ranges, which is infeasible for humans to label, it
+is crucial to develop an automated pipeline that
+Reference Actions
+MCP Tools
+REST API
+Custom AI Agent
+Action Samples
+Application Domain
+Metadata Spec
+Ontology
+Type Specification
+Parameter
+Property Estimate
+Agent Conﬁguration
+Conversation Data
+in JSON format
+Agent YAML
+Configuration
+MCP Tooling-Style 
+Action Catalog
+Opportunity
+Identification
+Parameter
+Extraction
+Context Analysis
+Readiness
+Assessment
+Quality Scoring Real Execution Alignment
+Automatic Annotation by LLM Annotator
+Unify & Templating
+Figure 3: Automated annotation pipeline: Heteroge-
+neous tools are unified through a domain-agnostic,
+configuration-driven Catalog Generator, while an LLM
+annotator with a global dialogue view produces high-
+quality reference actions at each dialogue turn.
+can produce these annotations at scale. Follow-
+ing (Chen et al., 2021), we introduce a unified meta-
+data schema that normalizes heterogeneous action
+interfaces into a standardized JSON representation,
+capturing action ontology, type signatures, and pa-
+rameter properties. The schema supports diverse
+automation backends and is rendered into a unified
+action catalog (Appendix B.1) using Jinja2 (Pallets,
+2025).
+Given a dialogue and the generated tool cata-
+log, we initialize an oracle LLM annotator (Ap-
+pendix B.2) with access to the full conversa-
+tion—including future turns—and instruct it to
+identify proactive opportunities at each dialogue
+turn by following the predefined procedure in
+Figure 3, analogous to hindsight experience re-
+play (Andrychowicz et al., 2017). This delib-
+erate design endows the annotator with action-
+forecasting capability, enabling it to identify ac-
+tions that would have been beneficial at each mo-
+ment rather than merely retrospectively explaining
+outcomes. We further compare against a strictly
+causal oracle annotator that has no access to fu-
+ture turns, demonstrating the necessity of incorpo-
+rating hindsight into the annotation process (Ap-
+pendix B.3.3). Importantly, the entire pipeline is
+fully automated and model-agnostic: adapting to
+new domains or LLMs requires only configuration
+changes.
+Reference Actions: Guidance Over Ground
+Truth. We term annotation outputs as reference
+actions because they represent one or more valid
+timing choices given each dialogue turn context—
+not ground truth. The oracle annotator identifies
+suitable actions, not necessarily optimal ones; more
+aggressive proactive timing could also be valid.
+This multiplicity motivates RL over SFT: we op-
+timize policies exploring proactive opportunities
+18259

@@ -19,4 +19,21 @@
 /mobile/harmony-api8/local.properties
 /mobile/android/build/
 
+# 中间产物 / 原始数据 / 第三方库：不纳入版本库
+/artifacts/
+/data/
+/vendor/
+/slidep/
+/.slidep/
+/.workbuddy/
+**/__pycache__/
+**/*.pyc
+*.pyc
+
+# 实验中的上游评测数据集（第三方数据，非本项目脚本与结果）
+/experiments/clarification/upstream/
+
+# PPT 渲染中间产物（且该目录权限异常）
+/docs/presentations/**/svg_final/
+
 /artifacts/training/

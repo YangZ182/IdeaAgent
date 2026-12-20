@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    ".idea-agent\\speaker-qa\\enroll\\audio.json": "c595b0a1314cddf5718f3ccb32f3d0899a00411ed55dcfcaa87437e752f4347c",
+    ".idea-agent\\speaker-qa\\cal\\audio.json": "7ac0ad38dcb386e0a76cbf92145c0e6c11ba96d45857ffed210c8bdcf4451d39",
+    ".idea-agent\\speaker-qa\\cal_unknown\\audio.json": "8da516c1a9d6846fe8b93259a42fd541a842287d6d237a0ad3f80f41c9f43243",
+    ".idea-agent\\speaker-qa\\holdout\\audio.json": "b8c1d8e29b9a6ced33ecb34edf5c6c9be34c1713d16239fdec87b52942bc0b54",
+    ".idea-agent\\speaker-qa\\holdout_unknown\\audio.json": "b10ae9abbabe05e3c1ce53f8a67f2c363ea3672b453d450441c8ec1979e83508",
+    ".idea-agent\\speaker_calibration.json": "24b6b9d85734af8813b69c418aa64c5927eebe8a1a52f7a40d2bf0abc9ecf232",
+    ".idea-agent\\speaker-qa\\annotations.zip": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
+  },
+  "self_cosine": 0.9999999999999999,
+  "development_valid": 2,
+  "invalid_zero_vectors": 1,
+  "holdout_target_trials": 1,
+  "holdout_non_target_trials": 3,
+  "zero_error_threshold_interval": {
+    "lower_exclusive": 0.12074332230128082,
+    "upper_inclusive": 0.8933173759486535
+  },
+  "independent_binomial_upper_95_for_zero_of_three": 0.6315968501359612,
+  "independent_zero_error_trials_for_upper_below_one_percent": 299,
+  "identity_audit": "Dominant overlap of diarization segments with AMI timed words; mixed clusters retained and disclosed. This is not an audio purity estimate.",
+  "threshold_provenance": "No selection script located; 0.5 is stored in legacy calibration metadata. No ROC/DET or cost-based selection evidence found.",
+  "production_config_changed": false
+}

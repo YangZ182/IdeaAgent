@@ -9,7 +9,7 @@ IdeaAgent 通过一个本地服务处理会议录音、主动澄清、调研、�
 | 本地转写 | 接收 WAV、MP3、M4A。生成逐字稿、起止时间和 `SPEAKER_00` 等说话人标签，保留原始 `audio.json`。 | 直接调用 **WhisperX 3.8.6 CLI**，转写、时间对齐和 pyannote 说话人区分由 WhisperX 完成。**FFmpeg** 转换音频。IdeaAgent 负责 Windows 运行适配和 JSON 字段转换。 |
 | 跨会议人物与记忆 | 在本机比较 WhisperX 声纹，由用户确认、撤销或重新匹配人物。相关历史会议作为带来源的规划上下文，未决问题保留原始依据。 | SQLite 和会议文件保存在 `.idea-agent\runtime`，重启服务后仍可读取。 |
 | 网页交互 | 使用音频播放器回听录音，查看时间线和字幕、展开卡片、定位主依据发言、点开网页来源。支持上传录音、运行本地会议样本、查看状态和下载 Markdown。 | IdeaAgent 独立实现 React 前端。早期交互设计参考过 InsightToast 的卡片、引用和逐字稿呈现方式，相关来源记录保存在 `frontend/THIRD_PARTY_NOTICES.md`；运行时不依赖其代码或服务。 |
-| 制定调研计划 | 一次 DeepSeek JSON 调用组织当前想法并初步确认可行性，最多保留五项会改变路线判断的高层问题。排除模型版本、API、硬件参数和工程步骤等实现细节。 | 提示词参照 [Omakase 附录 C.4–C.5](https://arxiv.org/html/2604.08898v1)。 |
+| 制定调研计划 | 从全文提取多个 Idea，逐 Idea 调用 DeepSeek 组织想法并初步确认可行性，每个 Idea 最多保留十项会改变路线判断的高层问题。排除模型版本、API、硬件参数和工程步骤等实现细节。 | 提示词参照 [Omakase 附录 C.4–C.5](https://arxiv.org/html/2604.08898v1)。 |
 | 执行检索 | 所有公开调研任务统一用 **DeepSeek Search**，包括论文相关问题和跨论文比较。每项保存来源、证据和执行状态。 | IdeaAgent 负责调用、字段转换和网页引用展示。 |
 | 生成和保存报告 | 有证据时，用一次 DeepSeek 调用把检索结果整理成发现、路线影响、证据缺口和下一步验证。报告生成后自动保存在本机，可直接回看和下载，无需发布。 | 建议生成参照 Omakase 附录 C.6。FastAPI 提供上传、后台任务、状态和文件导出。 |
 
@@ -230,7 +230,7 @@ $adb = 'D:\projects\IdeaAgent\.tools\android-platform-tools-usb\scrcpy-win64-v3.
 
 召回使用直接排序前两张有效卡作为等权种子，图可扩展到组织者全库中通过时间、状态和手动排除过滤的历史卡，最多采用五张。找旧质疑或验证方法时，对应关系的查询权重乘二。本场的历史快照记录实际采用的卡片与图路径。
 
-会后反馈按来源会议和卡片对保存。整场会议内有共同讨论理由及每张卡原话依据的多卡共同提及，按组内卡片对每场增加 0.10，共同进入报告上下文的卡片每场增加 0.02，后者累计上限 0.10。同场采用较强信号，重跑覆盖本场记录，后续会议才使用这些增量。图数据保存在原有 SQLite 中。
+会后反馈按来源会议和卡片对保存。整场会议内有共同讨论理由及每张卡原话依据的多卡共同提及，按组内卡片对每场增加 0.10，强化后的边权上限为 1。共同进入报告上下文的卡片对默认只记录共同召回，不增加权重。同场采用较强信号，重跑覆盖本场记录，后续会议才使用这些增量。图数据保存在原有 SQLite 中。
 
 持续回归在项目解释器下运行。
 
@@ -238,3 +238,124 @@ $adb = 'D:\projects\IdeaAgent\.tools\android-platform-tools-usb\scrcpy-win64-v3.
 .\.venv\Scripts\python.exe -m unittest discover -s tests\unit -t .
 .\.venv\Scripts\python.exe -m unittest discover -s tests\integration -t .
 ```
+
+## 多 Idea 识别与问题生成实验（P1–P2）
+
+这个实验检查能否先从一场会议识别多个可以独立验证的想法，再围绕每个想法提出研究问题。P1 每场读取一次完整逐字稿，同时提取附有发言引用的已确认范围和约束（`confirmed_facts`），P2 针对每个 Idea 单独读取同一份全文，生成 0–10 项候选任务。模型使用现有 DeepSeek 配置。结果用于评估拆分和规划质量，尚未接入网页会议处理。
+
+输入来自已完成的 20 场 AMI WhisperX 转写批次 `artifacts/transcripts/local/ami20-local-20261208-152422`。原始录音位于 `data/datasets`，WhisperX 将录音转换为含时间戳和说话人标签的 `results/<会议编号>/audio.json`。历史 `question_breakdown` 实验使用官方人工稿，它与本实验的发言编号分别计算。
+
+```text
+data/datasets/*.m4a
+  → 已完成的 WhisperX 转写 → artifacts/transcripts/local/.../results/<会议>/audio.json
+  → P1 提取 → artifacts/runs/idea_planning/<run_id>/<会议>/ideas.json
+  → P2 逐 Idea 规划 → 同目录 plans.json
+  → 逐批统计 → <run_id>/summary.json
+```
+
+实验在 Windows 项目目录中使用 Python 3.11 虚拟环境。模型调用需要联网，根目录 `.env` 或进程环境变量中需要设置 `DEEPSEEK_API_KEY`，进程环境优先。运行会产生模型费用，每场正常调用次数为 1 加 Idea 数，失败最多重试一次。
+
+先运行三场样本，终端显示本次时间戳批次编号。
+
+```powershell
+Set-Location -LiteralPath 'D:\projects\IdeaAgent'
+.\.venv\Scripts\python.exe -B -X utf8 experiments\question_breakdown\run_idea_planning.py --meetings ES2014a IN1009 IS1008a
+```
+
+检查三场结果后扩展到 20 场，替换 `$runId` 为终端打印的批次编号。已完成的阶段和 Idea 会复用。
+
+```powershell
+$runId = '20261215-142857'
+.\.venv\Scripts\python.exe -B -X utf8 experiments\question_breakdown\run_idea_planning.py --resume $runId --all
+```
+
+中断后补跑原批次和重新生成统计分别使用下面两条命令。统计模式只读取已有结果，无模型调用。
+
+```powershell
+.\.venv\Scripts\python.exe -B -X utf8 experiments\question_breakdown\run_idea_planning.py --resume $runId
+.\.venv\Scripts\python.exe -B -X utf8 experiments\question_breakdown\run_idea_planning.py --resume $runId --summary-only
+```
+
+每场只保存两个 JSON，批次级保存两个 JSON，总共 42 个文件。全文保留在原输入位置，产物通过文件路径与 SHA-256 关联输入。
+
+| 文件 | 产生者与来源 | 内容与下游用途 |
+|---|---|---|
+| 转写批次 `manifest.json` | 已有转写任务读取原始录音信息生成 | 指定 20 场会议清单，供实验选择输入 |
+| 转写 `results/<会议>/audio.json` | WhisperX 从录音生成 | 保存原文、秒数和说话人，是所有引用的核对依据 |
+| 实验批次 `manifest.json` | 实验入口生成并逐次更新 | 保存模型配置、代码及输入哈希、会议清单、API 请求状态和 Token 用量，用于恢复与复现 |
+| 实验 `<会议>/ideas.json` | P1 读取全文生成并校验 | `result.ideas` 保存标题、描述、动机、阶段和直接依据，供 P2 逐个读取 |
+| 实验 `<会议>/plans.json` | P2 针对当前 Idea 读取全文生成 | 保存每个 Idea 的规划、候选问题、分类、查询及原文依据，供质量审阅和后续研究 |
+| 实验批次 `summary.json` | 从已保存的结果汇总 | 保存 Idea 数、问题数、分类与数量分布、失败项和调用统计，方便检查整个批次 |
+
+`idea_id` 按首次依据在全文出现的顺序生成，例如 `ES2014a-I01`。同批次恢复时直接读取已有 ID。`evidence_ids` 对应标准逐字稿的 `chunk_index`，它是跳过空发言后从 0 开始的编号。题目可以引用 P1 直接依据以外的全文发言。定位一道题需要同时指定会议、Idea ID 和 `plan.tasks[].id`。`source_type` 的 `user` 表示需要用户掌握的信息，`web` 表示公开产品、统计或案例，`academic` 表示论文证据。`depends_on` 只引用同一 Idea 规划中的任务编号。本实验保存查询和依赖，暂不执行这些任务。
+
+P1 的 `ready` 表示提取成功，包括 `result.ideas=[]` 的合法空结果。P2 的 `ready` 可以包含零问题。`failed` 表示两次尝试仍未通过调用或输出校验，包含错误原因。P1 失败时 `plans.json` 为 `blocked`，P2 单项失败时会议为 `partial`，其他 Idea 继续保存。中间保存的文件可能尚无会议级完成状态，查看各条目的状态和进程输出即可确认进度。恢复时补齐失败项。输入哈希或代码配置变化会要求开启新批次，避免混合不同实验条件。
+
+结果追溯可以先打开 `ES2014a/ideas.json` 找到 `ES2014a-I01`，再在同目录 `plans.json` 查找同一 ID 的问题。把问题的 `evidence_ids` 对照 `audio.json` 中跳过空文本后的发言列表，即可查看引用原文及时间。当前验证批次 `20261215-142857` 中，P1 的首个想法为“按键易按、易读且操作简便的电视遥控器”，直接引用编号为 103、104、108、118。`plans.json` 中该 Idea 的第 1 道问题属于 `academic`，询问低成本按键易用性方案的公开先例，引用 124、125、126、127、129，涉及按钮数量与功能复杂度的权衡。后续新批次的拆分可能变化，应以该批次保存的结果为准。
+
+实验输出位于 `artifacts/runs/idea_planning`，固定基线位于 `artifacts/baselines`，人工反馈位于 `data/feedback`，训练输出位于 `artifacts/training`，正式会议及卡片位于 `.idea-agent/runtime`。本入口通过共享业务模块和实验客户端运行，导入时无需初始化正式会议数据库。人工质量判断应单独保存，并标明审阅者及对应批次，不应把候选问题数量作为质量结论。
+
+
+
+`confirmed_facts` 从本场发言提取，包含 `text` 与 `evidence_ids`，用于明确会议已经决定的范围及约束。它描述会上说了什么，公开事实仍需后续检索验证。P2 每次仍接收完整逐字稿，不局限于这些事实或目标 Idea 的直接引用。
+
+同一批次中，原始发言文件与代码内容的哈希必须一致才能恢复。`--summary-only` 可读取旧批次重新统计，无需恢复模型运行。批次 `manifest.json` 的 `requests` 为每次模型请求记录会议、Idea、阶段、调用状态和原始 Token 用量，`summary.json` 另提供分类合计、Token 合计、问题数量分布和有效发言编号引用数。有效引用比例仅验证编号存在，语义是否支持问题需要审阅。
+
+前三场的 Codex 逐项审阅保存在 `data/feedback/idea_planning/20261215-142857/agent_review.json`。其中明确标注审阅者为 Codex，并记录拆分、覆盖、引用、问题聚焦、全文利用和重复问题。此记录与人工用户反馈区分，没有代填用户答案或标注为人工金标准。当前样本发现 IS1008a 两道外观与易用性取舍问题语义相近，IN1009 一道实时与离线用途问题可能存在重复确认，后续展示给用户前仍需要筛选。前期试验批次保留在同一实验目录，各自的代码哈希和结果可追溯，正式汇总使用当前验证批次。
+
+本轮验证批次 `20261215-142857` 已完成 20/20 场，共生成 61 个 Idea、247 项候选问题，其中 `user` 55 项、`web` 111 项、`academic` 81 项。IS1003a 和 IS1004a 返回合法的零 Idea 结果，另有一个 Idea 返回零问题。83 次模型请求包含两次输出校验后的重试，所有会议最终均为 `ready`。当前批次 Token 合计 1,001,628，前期试验费用另计，保留在各自批次的请求记录中。
+
+验收核对了 20 份输入哈希、所有参与模块的源代码哈希、Idea 与规划的一一对应、每 Idea 最多五题、任务依赖和 960 处问题引用，引用编号存在比例为 100%。这不代表语义正确率为 100%。已实际执行恢复与只读统计，模型请求保持 83 次。项目虚拟环境中的 99 项单元测试与 6 项集成测试通过。测试覆盖零 Idea、零问题、全文共享、跨段依据、无效引用、数量上限、部分失败、断点复用、输入变化拒绝和实验导入隔离。
+
+
+
+## 正式会议的多 Idea 处理
+
+网页中的音频上传、样本运行与“开始会后分析/重新分析”现已使用多 Idea 流程。服务先读取整场正式逐字稿，识别可独立验证的 Idea 及带原话依据的已确认事实，再逐个 Idea 生成候选问题。每次规划都会收到完整逐字稿、当前 Idea、已确认事实、用户答复与相关历史上下文。
+
+```text
+完整逐字稿 → Idea 提取及缓存 → 逐 Idea 出题
+  → 原有会议澄清批次 → 答复后复用 Idea ID 并重新规划
+  → 逐 Idea 调用原调研、证据综合与短卡生成
+  → 独立 Idea Cards + 按 Idea 分节的会议报告
+```
+
+问题通过 `idea_id` 关联想法，会议内任务编号统一且不重复。沿用每场最多五个用户澄清问题、原有稍后回答次数与保守假设规则，每个 Idea 最多十项候选任务。相同文本的问题可共享一次答复，并在页面显示关联的 Idea 标题。其他 Idea 的相关发言和已确认答复可以作为共享背景。所有待确认问题完成后开始调研，各 Idea 分别检索、综合并生成一张对应短卡。
+
+业务编排集中在已有 `research/service.py`，全文规划与校验集中在 `research/pipeline.py`，会议状态仍由 `meetings/organizer.py` 管理。复用 `idea_cards/extractor.py`，此次正式接入没有新增业务源文件。网页通过报告的 `ideas` 数组显示多卡及原文依据按钮，旧 `idea` 字段继续兼容旧报告。
+
+运行数据以 `.idea-agent/runtime/meetings/<meeting_id>` 为会议根目录，来源与用途如下。
+
+| 路径 | 来源 | 用途 |
+|---|---|---|
+| `audio.json` | 原录音经 WhisperX 转写 | 正式发言与时间戳来源，已有结果继续复用 |
+| `input.json` | 正式转写读取器生成，调研结束补充证据事件 | 所有 Idea 共用的全文及页面证据定位，不在每个 Idea 下重复保存 |
+| `ideas.json` | P1 模型读取全文后生成 | 保存提取结果、已确认事实、输入哈希和提取 Prompt 版本，澄清恢复时复用拆分及 ID |
+| `draft_plan.json` | 逐 Idea 规划后由会议编排保存 | 保存合并后的任务、Idea 元信息、澄清问题和归属，方便追溯规划 |
+| `user_answers.json` | 原有澄清批次读取用户答复后生成 | 保留用户答复，模型假设仍保存在计划中 |
+| `ideas/<idea_id>/research.json` | 当前 Idea 的原调研执行器生成 | 保存该 Idea 的问题、检索来源、结果与执行状态 |
+| `ideas/<idea_id>/report.md` 与 `report.json` | 当前 Idea 的原综合逻辑生成 | 保存该 Idea 的独立调研报告，作为对应短卡的生成材料 |
+| 根目录 `research.json` | 各 Idea 结果汇总 | 按 Idea 分组并兼容读取扁平任务列表 |
+| 根目录 `report.md` 与 `report.json` | 各 Idea 独立报告汇总 | 网页报告和下载内容，JSON 包含全部 Idea Cards |
+| `.idea-agent/runtime/idea_cards/<meeting_id>.json` | 原卡片存储模块写入 | schema 2 保存带唯一 Idea ID、标题、原文依据、文本哈希、状态和报告版本的卡片集合 |
+
+卡片的 `ready`、`empty`、`failed` 分别表示生成成功、合法空结果和生成失败。某个 Idea 的规划或调研失败会在对应卡片保留错误状态，其他 Idea 继续处理，会议提示部分未完成。零 Idea 时保留空集合和会议报告。旧 schema 1 单卡及旧报告内嵌 Idea 可继续读取，无需批量迁移。发布快照与 JSON 下载包含整个卡片集合。
+
+每张 ready 卡片以 `idea_id` 独立参与历史筛选、关系判断、PPR、共同提及和共同召回。同一场会议可有多个节点。旧的单卡报告沿用原来的会议 ID。旧的会议级汇总边不分摊给新节点，后续会后分析按卡片对重判并缓存。已保存的报告和历史快照保留生成时的结果。
+
+在 Windows PowerShell 使用原环境运行，启动方式保持一致。
+
+```powershell
+Set-Location -LiteralPath 'D:\projects\IdeaAgent'
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests\unit -t .
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests\integration -t .
+Push-Location frontend
+npm.cmd run build
+Pop-Location
+.\Start-IdeaAgent.cmd
+```
+
+网页地址为 `http://127.0.0.1:4344/`。已有服务进程需重启一次以加载新后端，浏览器刷新后加载新前端。已完成的旧会议保持原报告，点击重新分析才会生成多 Idea 结果。独立实验入口仍可使用；正式模块变更后，旧实验批次的源代码哈希检查会阻止继续生成新结果，可用 `--summary-only` 阅读旧统计，新的实验应开启新批次。
+
+本次正式接入验收使用项目原有虚拟环境，99 项单元测试、9 项集成测试及前端 lint/build 通过。合成会议的两个 Idea 分别完成三项真实公开检索、证据综合和卡片生成，页面已实际打开并检查多卡显示与原文定位。验收会议已清理，未保留在正式历史记忆中。

@@ -1,0 +1,59 @@
+{
+  "original_files_unchanged": 63,
+  "hashed_scoring_input_files": 62,
+  "source_audio_hashes_verified": 20,
+  "meetings": 20,
+  "people": 80,
+  "missing_embeddings": "ES2004a: empty rates and marker; no bar",
+  "title_or_annotation_text": false,
+  "svg_text_preserved": true,
+  "visual_review": "Latest paired-point overview opened and inspected: both figures, axes, legends, missing marker and clipping checked; no titles or explanatory annotations",
+  "model_inference_executed": false,
+  "assets": [
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure1_person_recovery.pdf",
+      "bytes": 14511,
+      "sha256": "020f952a4d55c4dc4ecf2a254ec5f592033f84ce3faeb39d1f8d67a8a1b0c22e"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure1_person_recovery.png",
+      "bytes": 164082,
+      "sha256": "a425a642eb1c3a12ce9b0052c13253a5742c0f7634a713dcad81c804cd32eff9"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure1_person_recovery.svg",
+      "bytes": 26916,
+      "sha256": "5a06eda93046dcb7635c49b34fad658a9a9802064b64c3c5ab541a01967096b0"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure2_speaker_counts.pdf",
+      "bytes": 13190,
+      "sha256": "83ef6cd91b4cdad5029313e0b5cf0b9f213c95e4039340bbc9f78cd9b97829b2"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure2_speaker_counts.png",
+      "bytes": 123077,
+      "sha256": "fc0b38a8762177770b052b82af68ef591a8da358af6de4ac50fc07f3047b2fe5"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\figure2_speaker_counts.svg",
+      "bytes": 26577,
+      "sha256": "9a85c07c6915237201f61e426d5a2fea3a04bca12ee96363a9e91f98ad88666c"
+    },
+    {
+      "path": "experiments\\speaker-evaluation-ami20-20261209\\meeting-figures\\overview.png",
+      "bytes": 288875,
+      "sha256": "bc6f1868deb25d1e5bc7157fe9a7d82b525fc3edd1239986ed563de3caae7942"
+    }
+  ],
+  "plot_style": "paired points connected by thin gray lines; equal values remain horizontally separated",
+  "paired_point_values_match_csv": true,
+  "point_values_checked": 78,
+  "connecting_lines_by_figure": [
+    19,
+    20
+  ],
+  "bars_present": false,
+  "scoring_inputs_unchanged": true,
+  "presentation_only_revision": true
+}

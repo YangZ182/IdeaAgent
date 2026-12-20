@@ -1,0 +1,9 @@
+2026-11-27 13:26:59,205 INFO Embedding model loaded in 3.36s; PyannoteAudioPretrainedSpeakerEmbedding, dimension=256
+2026-11-27 13:27:00,636 INFO START ES2003a full: 12 blocks, 4 people
+2026-11-27 13:27:08,587 INFO DONE ES2003a full in 7.95s, 4/4 valid vectors
+2026-11-27 13:27:08,605 INFO START ES2003a enroll: 10 blocks, 4 people
+2026-11-27 13:27:15,335 INFO DONE ES2003a enroll in 6.73s, 4/4 valid vectors
+2026-11-27 13:27:15,363 INFO START ES2003a probe: 10 blocks, 4 people
+2026-11-27 13:27:21,674 INFO DONE ES2003a probe in 6.31s, 4/4 valid vectors
+2026-11-27 13:27:21,690 INFO RECORD DONE ES2003a 22.47s
+2026-11-27 13:27:21,702 INFO BATCH DONE: 1 recordings, 3 parts, 0 failures

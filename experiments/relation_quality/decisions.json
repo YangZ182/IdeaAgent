@@ -1,0 +1,81 @@
+{
+  "prompt_version": "idea-relations-v2",
+  "model": "deepseek-flash",
+  "pairs": [
+    {
+      "first_id": "0dbb843a-b3cc-4720-bfc1-aad9549e017e",
+      "second_id": "0dbd34c1-16b2-4a29-8f2e-ad97f66f2a1e",
+      "edges": []
+    },
+    {
+      "first_id": "0dbb843a-b3cc-4720-bfc1-aad9549e017e",
+      "second_id": "286026a5-d338-4123-ba96-8d1e7469252b",
+      "edges": []
+    },
+    {
+      "first_id": "0dbb843a-b3cc-4720-bfc1-aad9549e017e",
+      "second_id": "312335e0-4abb-42f5-b9aa-89579a84ea70",
+      "edges": []
+    },
+    {
+      "first_id": "0dbb843a-b3cc-4720-bfc1-aad9549e017e",
+      "second_id": "901d5c6e-b84f-4914-943d-5dd7e788cdce",
+      "edges": []
+    },
+    {
+      "first_id": "0dbb843a-b3cc-4720-bfc1-aad9549e017e",
+      "second_id": "dd4971b7-b465-4c4e-b5b6-d774fa93861c",
+      "edges": []
+    },
+    {
+      "first_id": "0dbd34c1-16b2-4a29-8f2e-ad97f66f2a1e",
+      "second_id": "286026a5-d338-4123-ba96-8d1e7469252b",
+      "edges": []
+    },
+    {
+      "first_id": "0dbd34c1-16b2-4a29-8f2e-ad97f66f2a1e",
+      "second_id": "312335e0-4abb-42f5-b9aa-89579a84ea70",
+      "edges": []
+    },
+    {
+      "first_id": "0dbd34c1-16b2-4a29-8f2e-ad97f66f2a1e",
+      "second_id": "901d5c6e-b84f-4914-943d-5dd7e788cdce",
+      "edges": []
+    },
+    {
+      "first_id": "0dbd34c1-16b2-4a29-8f2e-ad97f66f2a1e",
+      "second_id": "dd4971b7-b465-4c4e-b5b6-d774fa93861c",
+      "edges": []
+    },
+    {
+      "first_id": "286026a5-d338-4123-ba96-8d1e7469252b",
+      "second_id": "312335e0-4abb-42f5-b9aa-89579a84ea70",
+      "edges": []
+    },
+    {
+      "first_id": "286026a5-d338-4123-ba96-8d1e7469252b",
+      "second_id": "901d5c6e-b84f-4914-943d-5dd7e788cdce",
+      "edges": []
+    },
+    {
+      "first_id": "286026a5-d338-4123-ba96-8d1e7469252b",
+      "second_id": "dd4971b7-b465-4c4e-b5b6-d774fa93861c",
+      "edges": []
+    },
+    {
+      "first_id": "312335e0-4abb-42f5-b9aa-89579a84ea70",
+      "second_id": "901d5c6e-b84f-4914-943d-5dd7e788cdce",
+      "edges": []
+    },
+    {
+      "first_id": "312335e0-4abb-42f5-b9aa-89579a84ea70",
+      "second_id": "dd4971b7-b465-4c4e-b5b6-d774fa93861c",
+      "edges": []
+    },
+    {
+      "first_id": "901d5c6e-b84f-4914-943d-5dd7e788cdce",
+      "second_id": "dd4971b7-b465-4c4e-b5b6-d774fa93861c",
+      "edges": []
+    }
+  ]
+}

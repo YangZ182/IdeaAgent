@@ -1,0 +1,536 @@
+{
+  "started_at": "2026-12-08T06:24:24.007985+00:00",
+  "pid": 9140,
+  "python": "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+  "python_version": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "torch": "2.8.0",
+    "whisperx": "3.8.6",
+    "pyannote.audio": "4.0.0"
+  },
+  "method": "AMI manual utterance intervals minus other-speaker overlaps; first 30 clean seconds/person/part; non-overlapping 10-second blocks; duration-weighted raw mean then L2 normalization",
+  "ground_truth_assistance": true,
+  "diarization_executed": false,
+  "model": "pyannote/speaker-diarization-community-1",
+  "torch_threads": 4,
+  "embedding_batch_size": 8,
+  "random_seed": 20261127,
+  "parts": [
+    "enroll",
+    "probe"
+  ],
+  "reuses_es2003a": true,
+  "excluded_sources": [
+    "ES2003b",
+    "ES2003c"
+  ],
+  "script_sha256": "a7480bb1283f4122a5a1152306b7573ad03d5a8a9d7159f37e6e140cfc3dc43b",
+  "helper_sha256": "a7480bb1283f4122a5a1152306b7573ad03d5a8a9d7159f37e6e140cfc3dc43b",
+  "original_script_sha256": "4f53116e10606215dbc8601c7e6974d0207aa0a1c741aa4b4fcd473f5d79cf03",
+  "annotations_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "input_sources": [
+    {
+      "recording_code": "ES2003a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2003a.m4a",
+      "source_sha256": "748c4da3fa8d92119e30e3b03830ce0a8febdf6b8bb67b26fb13614d19ea39af"
+    },
+    {
+      "recording_code": "ES2004a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2004a.m4a",
+      "source_sha256": "70c5f97b2ac843664e70f12ac857765f079899403469028248bc803ce1ea6b67"
+    },
+    {
+      "recording_code": "ES2007a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2007a.m4a",
+      "source_sha256": "85c9842d297ae2e3482947a1421c5ad0d2e75a6fbbfe284ba84ce38231ad1811"
+    },
+    {
+      "recording_code": "ES2008a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2008a.m4a",
+      "source_sha256": "0a152394182101d9d2894392e9e1cf104f97de49697addc6706be58c4595f317"
+    },
+    {
+      "recording_code": "ES2010a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2010a.m4a",
+      "source_sha256": "6dd90d48e6e96fe009e69d6633f0e92da9b7c2451501fd52fdaab2f9367155ed"
+    },
+    {
+      "recording_code": "ES2011a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2011a.m4a",
+      "source_sha256": "54c71e50d7b933c1aa5ede42e72f604ce59c2b2496d9826c566fcf6b9f27bcc4"
+    },
+    {
+      "recording_code": "ES2012a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2012a.m4a",
+      "source_sha256": "a93de364a60149aba65c3f1bd4ff185134ffc2aa31ae200394e7b38cc132385e"
+    },
+    {
+      "recording_code": "ES2013a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2013a.m4a",
+      "source_sha256": "ec3d263b7c0ca6f9dd230774588471ad1d359c053752474480bd688ab9bd534b"
+    },
+    {
+      "recording_code": "ES2014a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2014a.m4a",
+      "source_sha256": "487fa49ac4b0c4d14763989f6dadd730e0d24ef008aaa7e173aad25e84ca20cd"
+    },
+    {
+      "recording_code": "ES2015a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2015a.m4a",
+      "source_sha256": "49e8609ba9f4176d04ea0b12b3d144919a31a4258a25e2906528efd905f4bd2d"
+    },
+    {
+      "recording_code": "IN1009",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IN1009.m4a",
+      "source_sha256": "7db4b14a33e918abf82090a4708cb2924c208cd25680b24b3ec8a6ac0ada0dcb"
+    },
+    {
+      "recording_code": "IS1001a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1001a.m4a",
+      "source_sha256": "d50f3cf24ac5c2bdaceb8528381566aecb1cc8d81f0c07c997818b4762bd0622"
+    },
+    {
+      "recording_code": "IS1003a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1003a.m4a",
+      "source_sha256": "4a4cfb1f70b77e6c0ce976dadd98cdf82db6911cfb8f5e5b597cc9565030ddd9"
+    },
+    {
+      "recording_code": "IS1004a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1004a.m4a",
+      "source_sha256": "191a84a87ce772c2c2ca615564b0e8580d51824764c1886063bec82892a14bc1"
+    },
+    {
+      "recording_code": "IS1005a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1005a.m4a",
+      "source_sha256": "cef422da9defa938575189a886320aba8ddfa6c4086e483a5ef16af5c6fc6f51"
+    },
+    {
+      "recording_code": "IS1006a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1006a.m4a",
+      "source_sha256": "e5137a77d7261c5d7f248260c7d99b6ae3d2b686549d14b0b0744c2e06cc7578"
+    },
+    {
+      "recording_code": "IS1007a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1007a.m4a",
+      "source_sha256": "5b87fccdabf3f87448a257b356920c58a88e43392a33b6ff9910db8363ed5ad7"
+    },
+    {
+      "recording_code": "IS1008a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1008a.m4a",
+      "source_sha256": "fbc9c2b8f8b070f5f6e82b14c0c6dddc73db92c831bbd54621045ce791992cb1"
+    },
+    {
+      "recording_code": "IS1009a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1009a.m4a",
+      "source_sha256": "0c390eb038cb7bfc1383d69dae2f75ae158edb6d632a8f735db0fdec095bdfc3"
+    },
+    {
+      "recording_code": "TS3010a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI TS3010a.m4a",
+      "source_sha256": "82a5c0684313c34b5dc5296b5903083ffdbedd38f681d89565f6a48eef8d8461"
+    }
+  ],
+  "inputs": [
+    {
+      "recording_code": "ES2003a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2003a.m4a",
+      "source_sha256": "748c4da3fa8d92119e30e3b03830ce0a8febdf6b8bb67b26fb13614d19ea39af",
+      "pcm_sha256": "e9f8726138015dd5150f2e8b7888066ee8f78e426a86126ad05e99cc26a1bac7",
+      "parts": {
+        "enroll": {
+          "status": "reused",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2003a\\enroll.json"
+        },
+        "probe": {
+          "status": "reused",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2003a\\probe.json"
+        }
+      }
+    },
+    {
+      "recording_code": "ES2004a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2004a.m4a",
+      "source_sha256": "70c5f97b2ac843664e70f12ac857765f079899403469028248bc803ce1ea6b67",
+      "pcm_sha256": "00ada997c0d2ebce27e3436be4c3af19de57c4151e879ee2ba382008f43a4ce3",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2004a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2004a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2007a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2007a.m4a",
+      "source_sha256": "85c9842d297ae2e3482947a1421c5ad0d2e75a6fbbfe284ba84ce38231ad1811",
+      "pcm_sha256": "7e876a4a1fca32f1a28056e6ced681100afc2fa7164ccec79d6853a8d25ac762",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2007a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2007a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2008a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2008a.m4a",
+      "source_sha256": "0a152394182101d9d2894392e9e1cf104f97de49697addc6706be58c4595f317",
+      "pcm_sha256": "2c2ae1891b987dcdc0007a046717d87c8d27b2f4e3ecaf33bb7a81d91043b343",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2008a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2008a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2010a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2010a.m4a",
+      "source_sha256": "6dd90d48e6e96fe009e69d6633f0e92da9b7c2451501fd52fdaab2f9367155ed",
+      "pcm_sha256": "ef2a6dbb4f3096ad592e6c85ed0c034bdf9ef4b275f318fea3aa077b7f3f5d63",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2010a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 3
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2010a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2011a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2011a.m4a",
+      "source_sha256": "54c71e50d7b933c1aa5ede42e72f604ce59c2b2496d9826c566fcf6b9f27bcc4",
+      "pcm_sha256": "da1f917cd0df34ee603046d4740383dfe96501c9d8521baa71e404561ffb39bf",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2011a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2011a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2012a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2012a.m4a",
+      "source_sha256": "a93de364a60149aba65c3f1bd4ff185134ffc2aa31ae200394e7b38cc132385e",
+      "pcm_sha256": "fc49a85a237cb73b62e73f872a35fb4d46756393baf9cd5e285b9b5139367b5d",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2012a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2012a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2013a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2013a.m4a",
+      "source_sha256": "ec3d263b7c0ca6f9dd230774588471ad1d359c053752474480bd688ab9bd534b",
+      "pcm_sha256": "8bba3c25f376c9af2a8e1710d27d0bd3256ec16e636ffa9eb2d43be6905969f6",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2013a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2013a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2014a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2014a.m4a",
+      "source_sha256": "487fa49ac4b0c4d14763989f6dadd730e0d24ef008aaa7e173aad25e84ca20cd",
+      "pcm_sha256": "b6936c277776a2d915b91e9ef5bfba04bea54d1e0ca64fc4b3909bf336acdb80",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2014a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2014a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "ES2015a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI ES2015a.m4a",
+      "source_sha256": "49e8609ba9f4176d04ea0b12b3d144919a31a4258a25e2906528efd905f4bd2d",
+      "pcm_sha256": "bbab449a2e948794c551b192f638b5a34c9a991a63da5eb6ba69a94bfac12c4f",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2015a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2015a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IN1009",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IN1009.m4a",
+      "source_sha256": "7db4b14a33e918abf82090a4708cb2924c208cd25680b24b3ec8a6ac0ada0dcb",
+      "pcm_sha256": "407257152dcc46c6c6fa39e2c13f282e24a261d34efcfabf3f4ecdaf24a173d2",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IN1009\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IN1009\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1001a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1001a.m4a",
+      "source_sha256": "d50f3cf24ac5c2bdaceb8528381566aecb1cc8d81f0c07c997818b4762bd0622",
+      "pcm_sha256": "4efdab52c6b0ec101924e14b794f5d1f26e680ce9b294e1e3df2f0d454131af9",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1001a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1001a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 3
+        }
+      }
+    },
+    {
+      "recording_code": "IS1003a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1003a.m4a",
+      "source_sha256": "4a4cfb1f70b77e6c0ce976dadd98cdf82db6911cfb8f5e5b597cc9565030ddd9",
+      "pcm_sha256": "083ac6a0908fa4dbdb0f6278162577a2054261aeb232c55a49a11b429cab2d02",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1003a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1003a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1004a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1004a.m4a",
+      "source_sha256": "191a84a87ce772c2c2ca615564b0e8580d51824764c1886063bec82892a14bc1",
+      "pcm_sha256": "fb7e3f848852fa97dfd7d452e67e3d1040f201588415867520b5e73c824568b0",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1004a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1004a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1005a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1005a.m4a",
+      "source_sha256": "cef422da9defa938575189a886320aba8ddfa6c4086e483a5ef16af5c6fc6f51",
+      "pcm_sha256": "2e813ec0dd3b27ecccf0c647493c73458d0500ff194fb7533450d8d7b3e4532c",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1005a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1005a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1006a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1006a.m4a",
+      "source_sha256": "e5137a77d7261c5d7f248260c7d99b6ae3d2b686549d14b0b0744c2e06cc7578",
+      "pcm_sha256": "1e0c9e2f297badc43ce8c17c7a9efac67f1bf00edc11600c5bb2fd15ed86cfcf",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1006a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1006a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1007a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1007a.m4a",
+      "source_sha256": "5b87fccdabf3f87448a257b356920c58a88e43392a33b6ff9910db8363ed5ad7",
+      "pcm_sha256": "f6fb4a4b62531103c85e182da150b54a228fc4c956dbb110f23083d9d382e79d",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1007a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1007a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1008a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1008a.m4a",
+      "source_sha256": "fbc9c2b8f8b070f5f6e82b14c0c6dddc73db92c831bbd54621045ce791992cb1",
+      "pcm_sha256": "5cd30606fdc3632ecdf551935ab286d2cf65bc92078fe7a39477349aeaf08a61",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1008a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1008a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "IS1009a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI IS1009a.m4a",
+      "source_sha256": "0c390eb038cb7bfc1383d69dae2f75ae158edb6d632a8f735db0fdec095bdfc3",
+      "pcm_sha256": "7328b99355f76d3987c9d336d17a4c27abf965ed6d3995e7dc30f23e7a54781c",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1009a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1009a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    },
+    {
+      "recording_code": "TS3010a",
+      "source_path": "D:\\projects\\IdeaAgent\\meeting-samples\\AMI TS3010a.m4a",
+      "source_sha256": "82a5c0684313c34b5dc5296b5903083ffdbedd38f681d89565f6a48eef8d8461",
+      "pcm_sha256": "0d45a691b1807b5b933c5ca7dfb91fea8aeda7b71c43cb2ec170f890f655437e",
+      "parts": {
+        "enroll": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\TS3010a\\enroll.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        },
+        "probe": {
+          "status": "completed",
+          "path": "D:\\projects\\IdeaAgent\\experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\TS3010a\\probe.json",
+          "speakers": 4,
+          "valid_speakers": 4
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "embedding_class": "pyannote.audio.pipelines.speaker_verification.PyannoteAudioPretrainedSpeakerEmbedding",
+  "embedding_dimension": 256,
+  "model_snapshot": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+  "completed_at": "2026-12-08T06:26:54.599062+00:00"
+}

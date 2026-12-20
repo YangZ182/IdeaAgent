@@ -23,6 +23,8 @@ export interface ReportPayload {
   title: string;
   published_at: string | null;
   idea: string | null;
+  ideas?: { idea_id: string; title: string; idea: string | null; status: "ready" | "empty" | "failed";
+    error?: string; evidence_ids?: number[] }[];
   markdown: string;
   cards: ReportCard[];
 }
@@ -62,7 +64,7 @@ export interface Meeting {
   history?: HistoryUse[];
   excluded_history?: string[];
   clarification_batch_id?: string | null;
-  questions?: { id: number; question: string; reason: string; attempts: number; defaulted: boolean }[];
+  questions?: { idea_ids?: string[]; idea_titles?: string[]; id: number; question: string; reason: string; attempts: number; defaulted: boolean }[];
 }
 
 export interface Person {

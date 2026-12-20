@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-11-30T13:10:28.022225+00:00",
+  "runtime": "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+  "input": "D:\\projects\\IdeaAgent\\.idea-agent\\c416cd53-97fe-46ad-89a4-d966e60c0a88\\audio.json",
+  "chunks": 232,
+  "seconds": {
+    "planning": 6.507634199922904,
+    "retrieval": 3.702506999950856,
+    "synthesis": 17.598362200078554,
+    "rendering": 0.008639900013804436
+  },
+  "wall_seconds": 27.82278419996146,
+  "scope": "One public AMI saved transcript; actual model/search/synthesis; no ASR; allow_user_questions=False; assumptions not human confirmation",
+  "tasks": [
+    {
+      "id": 1,
+      "status": "done",
+      "source_type": "web",
+      "retrieved": 10,
+      "cited": 4
+    },
+    {
+      "id": 2,
+      "status": "done",
+      "source_type": "academic",
+      "retrieved": 10,
+      "cited": 4
+    },
+    {
+      "id": 3,
+      "status": "done",
+      "source_type": "academic",
+      "retrieved": 10,
+      "cited": 3
+    },
+    {
+      "id": 4,
+      "status": "done",
+      "source_type": "web",
+      "retrieved": 10,
+      "cited": 4
+    },
+    {
+      "id": 5,
+      "status": "done",
+      "source_type": "web",
+      "retrieved": 10,
+      "cited": 4
+    }
+  ],
+  "assumptions": [
+    "目标市场按会议所述为国际大众消费市场（含美、澳等），以家庭日常影音设备为主。",
+    "价格与成本按会上给出的25欧元售价、12.5欧元生产成本作为保守约束。",
+    "首年5000万欧元利润目标视为待评估的既定目标，而非已论证数据。"
+  ],
+  "quality_judge": null
+}

@@ -47,3 +47,26 @@ def whisperx_command(ffmpeg_bin, media, *, device="cpu", compute_type="int8", ou
         "--batch_size", "4", "--diarize", "--speaker_embeddings",
         "--output_format", "json", "--output_dir", str(output_dir), "--verbose", "False",
     ]
+
+
+import json
+
+
+def load_transcript(path):
+    transcript = json.loads(path.read_text(encoding="utf-8"))
+    chunks = []
+    for segment in transcript["segments"]:
+        content = segment["text"].strip()
+        if not content:
+            continue
+        start, end = segment["start"], segment["end"]
+        chunks.append({
+            "chunk_index": len(chunks), "content": content,
+            "speaker": segment.get("speaker") or "未识别",
+            "start_timestamp": start, "end_timestamp": end,
+            "duration_seconds": end - start, "events": [],
+        })
+    if not chunks:
+        raise RuntimeError("录音中没有识别到可用的发言。")
+    return chunks
+

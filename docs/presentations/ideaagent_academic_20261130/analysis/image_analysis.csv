@@ -1,0 +1,8 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,ami15_delivery.png,1928,848,2.27,2.27,,native,PNG,False,1,,bitmap,True,True,47.9,Ultra-wide
+2,current_stage_time.png,2450,630,3.89,3.89,,native,PNG,False,1,,bitmap,True,True,52.6,Ultra-wide
+3,fixed_query_counts.png,2738,758,3.61,3.61,,native,PNG,False,1,,bitmap,True,True,102.6,Ultra-wide
+4,har_confusion.png,1451,1172,1.24,1.24,,native,PNG,False,1,,bitmap,True,True,182.6,Standard landscape
+5,qmsum_meeting_p5.png,2270,830,2.73,2.73,,native,PNG,False,1,,bitmap,True,True,72.5,Ultra-wide
+6,speaker_audit.png,2486,830,3.00,3.00,,native,PNG,False,1,,bitmap,True,True,143.9,Ultra-wide
+7,url_scope_health.png,2414,828,2.92,2.92,,native,PNG,False,1,,bitmap,True,True,107.3,Ultra-wide

@@ -3,7 +3,7 @@
 import json
 from itertools import combinations
 
-from .relations import PROMPT_VERSION, judge_pair
+from .relations import PROMPT_VERSION, card_id, judge_pair
 
 RETRIEVAL_BONUS = False
 
@@ -44,8 +44,8 @@ class GraphStore:
 
     @staticmethod
     def _key(first, second):
-        first, second = sorted((first, second), key=lambda card: card["meeting_id"])
-        return (first["meeting_id"], second["meeting_id"], first["content_hash"], second["content_hash"], PROMPT_VERSION)
+        first, second = sorted((first, second), key=card_id)
+        return (card_id(first), card_id(second), first["content_hash"], second["content_hash"], PROMPT_VERSION)
 
     def ensure_relations(self, cards, complete, pairs=None):
         prefiltered = bool(pairs)
@@ -65,7 +65,7 @@ class GraphStore:
                                (*key, json.dumps(edges, ensure_ascii=False)))
 
     def edges(self, cards, before):
-        indexed = {card["meeting_id"]: card for card in cards}
+        indexed = {card_id(card): card for card in cards}
         with self.meetings.connect() as db:
             rows = db.execute('''SELECT d.* FROM idea_graph_pair_decisions d
                 LEFT JOIN meetings m ON m.id=d.source_meeting_id
@@ -99,7 +99,7 @@ class GraphStore:
         return list(found.values())
 
     def replace_feedback(self, meeting_id, cards, selected_ids, mentions, complete=None):
-        indexed = {card["meeting_id"]: card for card in cards}
+        indexed = {card_id(card): card for card in cards}
         events = {}
         for first_id, second_id in combinations(dict.fromkeys(value for value in selected_ids if value in indexed), 2):
             first, second = sorted((first_id, second_id))
@@ -140,7 +140,15 @@ class GraphStore:
                 self.delete_meeting(meeting_id, connection)
             return
         value = str(meeting_id)
-        db.execute("DELETE FROM idea_graph_feedback WHERE meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
-        db.execute("DELETE FROM idea_graph_pair_decisions WHERE source_meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
-        db.execute("DELETE FROM idea_graph_meeting_relations WHERE source_meeting_id=? OR first_id=? OR second_id=?", (value, value, value))
-        db.execute("DELETE FROM idea_graph_pair_candidates WHERE first_id=? OR second_id=?", (value, value))
+        # Include cards from superseded revisions as well as the legacy meeting node.
+        pattern = value + "-I[0-9]*"
+        for table, source in (("idea_graph_feedback", "meeting_id"),
+                              ("idea_graph_pair_decisions", "source_meeting_id"),
+                              ("idea_graph_meeting_relations", "source_meeting_id"),
+                              ("idea_graph_pair_candidates", None)):
+            where = "first_id=? OR second_id=? OR first_id GLOB ? OR second_id GLOB ?"
+            args = (value, value, pattern, pattern)
+            if source:
+                where += f" OR {source}=?"
+                args += (value,)
+            db.execute(f"DELETE FROM {table} WHERE {where}", args)

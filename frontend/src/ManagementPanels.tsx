@@ -110,7 +110,7 @@ export function MeetingMemory({ meeting, onChanged, onSeek }: {
     </details>}
     {meeting.status === "waiting_user" && <div className="clarification-panel"><h2>调研前需要明确的问题</h2><p>达到现有询问上限后，会采用明确标注的保守假设。</p>
       {!opened ? <button disabled={busy} onClick={() => void run(() => clarify("open"))}>查看并回答问题</button> : <>
-        {(meeting.questions || []).map(q => <label key={q.id}>{q.question}<small>{q.reason}</small><textarea maxLength={2000} value={answers[q.id] || ""} onChange={e => setAnswers({ ...answers, [q.id]: e.target.value })} /></label>)}
+        {(meeting.questions || []).map(q => <label key={q.id}>{q.idea_titles?.length ? <strong>{q.idea_titles.join(" / ")}</strong> : null}{q.question}<small>{q.reason}</small><textarea maxLength={2000} value={answers[q.id] || ""} onChange={e => setAnswers({ ...answers, [q.id]: e.target.value })} /></label>)}
         <div className="action-row"><button disabled={busy || !Object.values(answers).some(a => a.trim())} onClick={() => void run(() => clarify("submit"))}>提交答复</button>
           <button disabled={busy} onClick={() => void run(() => clarify("later"))}>稍后回答</button></div></>}
     </div>}

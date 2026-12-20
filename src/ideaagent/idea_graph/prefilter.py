@@ -3,7 +3,7 @@
 Similarity is character-bigram Jaccard over the normalized idea text (Chinese
 characters are split into bigrams directly; whitespace is normalized first).
 Pairs are selected greedily in descending similarity order with ties broken by
-meeting_id, keeping every card to at most ``limit`` partners. That bounds the
+idea_id, keeping every card to at most ``limit`` partners. That bounds the
 returned undirected pairs to ``len(cards) * limit // 2`` (84 for 21 cards and
 ``limit=8``), so relation judging stays within budget.
 
@@ -12,6 +12,8 @@ identical inputs always produce identical results.
 """
 
 from itertools import combinations
+
+from .relations import card_id
 
 
 def _text(card):
@@ -40,7 +42,7 @@ def _similarity(first, second):
 
 
 def _ordered(first, second):
-    if first["meeting_id"] <= second["meeting_id"]:
+    if card_id(first) <= card_id(second):
         return (first, second)
     return (second, first)
 
@@ -53,7 +55,7 @@ def rank_pairs(cards, limit=8):
     for first, second in combinations(cards, 2):
         first, second = _ordered(first, second)
         similarity = _similarity(_text(first), _text(second))
-        scored.append((similarity, first["meeting_id"], second["meeting_id"], first, second))
+        scored.append((similarity, card_id(first), card_id(second), first, second))
     if limit <= 0:
         scored.sort(key=lambda item: (item[1], item[2]))
         return [(item[3], item[4]) for item in scored]
@@ -66,5 +68,5 @@ def rank_pairs(cards, limit=8):
         degree[first_id] = degree.get(first_id, 0) + 1
         degree[second_id] = degree.get(second_id, 0) + 1
         selected.append((first, second))
-    selected.sort(key=lambda pair: (pair[0]["meeting_id"], pair[1]["meeting_id"]))
+    selected.sort(key=lambda pair: (card_id(pair[0]), card_id(pair[1])))
     return selected

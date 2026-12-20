@@ -1,0 +1,344 @@
+Findings of the Association for Computational Linguistics: ACL 2026, pages 40811–40838
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+Structured Uncertainty guided Clarification for LLM Agents
+Manan Suri♠, Puneet Mathur⋄, Nedim Lipka⋄,
+Franck Dernoncourt⋄, Ryan A. Rossi⋄, Dinesh Manocha♠
+♠University of Maryland, College Park
+⋄Adobe Research
+manans@umd.edu, puneetm@adobe.com
+Abstract
+LLM agents with tool-calling capabilities of-
+ten fail when user instructions are ambigu-
+ous or incomplete, leading to incorrect invo-
+cations and task failures. Existing approaches
+operate in unstructured language spaces, gen-
+erating clarifying questions through prompting
+strategies that lack principled criteria for de-
+termining which questions to ask and when to
+stop. We introduce a principled formulation
+of structured uncertainty that operates directly
+over tool parameters and their domains, cleanly
+separating specification uncertainty (what the
+user wants) from model uncertainty (what the
+LLM predicts). Our formulation uses Expected
+Value of Perfect Information (EVPI) to quan-
+tify the disambiguation value of each poten-
+tial question, balanced against aspect-based
+cost modeling that prevents redundant ques-
+tioning. We demonstrate the versatility of this
+formulation through two applications. First,
+SAGE-Agent uses structured uncertainty for
+inference-time question selection, achieving 7–
+39% higher coverage on ambiguous tasks while
+reducing clarification questions by 1.5–2.7×
+compared to strong prompting and uncertainty-
+based baselines. Second, we show that struc-
+tured uncertainty provides effective training
+signals: uncertainty-guided reward modeling
+boosts When2Call accuracy from 36.5% to
+65.2% (3B model) and 36.7% to 62.9% (7B
+model) through uncertainty-weighted GRPO
+training, demonstrating more sample-efficient
+reinforcement learning for tool-calling agents.
+To enable evaluation, we present ClarifyBench,
+the first multi-turn dynamic tool-calling dis-
+ambiguation benchmark. Our results establish
+structured uncertainty as a principled frame-
+work that improves both inference-time inter-
+action efficiency and training-time sample effi-
+ciency in tool-augmented agents.
+1 Introduction
+LLM Agents are AI systems that extend large lan-
+guage models (LLMs) with the ability to take real-
+Hey! can you call Alex from
+work for me?
+Please ask Maya on text if
+she  can pick the party
+supplies on Saturday?
+Alex C.
+(Work) +1 202 XXXX
+Alex M.
+(Home) +1 231 XXXX
+Maya S.
+(Home)   +1 XXX  2703
+[Default]
+(Work)     +1 XXX  2002
+Contacts
+LLM Agent
+Token
+Space
+Domain
+Space
+Token
+Space
+Domain
+Space
+Which Alex do you want
+to call?
+Call( [Alex C. (Work)])
+SMS( [Maya S.], “Can you
+pick the party supplies on
+Saturday?) 
+Should I text her on her
+home phone?
+Redundant question, since only
+one Alex has a work number
+Assumes default phone number  for
+Maya, which in this case turns out to be
+her work contact.
+Disambiguation Strategy
+Figure 1: Disambiguation based on language modeling fails
+to use tool schemas, triggering unnecessary clarifications and
+inappropriate defaults. Grounding disambiguation in struc-
+tured tool parameter domains mitigates these problems.
+world actions autonomously accumulate observa-
+tions (Huang et al., 2024b). These agents often
+invoke external APIs and tools based on struc-
+tured function definitions, enabling interaction with
+databases, web services, and software applications
+(Schick et al., 2023). These agents have been
+successfully deployed across diverse domains in-
+cluding travel planning, document processing, fi-
+nance, vehicle control, and drug discovery (Xie
+et al., 2024; Mathur et al., 2024; Yu et al., 2024;
+Huang et al., 2024a; Liu et al., 2024). However,
+their effectiveness is fundamentally limited by am-
+biguous or incomplete user instructions that lead
+to incorrect tool invocations, failed transactions,
+and degraded user experience—problems that be-
+come increasingly critical as these systems handle
+more complex, high-stakes tasks. Ambiguity in
+user requests poses unique challenges for LLM
+agents, where imprecise interpretation can cascade
+into costly execution errors (Wang et al., 2024;
+Vijayvargiya et al., 2025). User ambiguity mani-
+fests through vague task specifications ("find me a
+good restaurant"), incomplete parameters ("book
+a meeting for tomorrow"), or implicit assumptions
+about system capabilities (Wang et al., 2025). The
+structured nature of API schemas—with their spe-
+cific parameter types, constraints, and interdepen-
+40811
+dencies—amplifies this challenge, as a single am-
+biguous user query often maps to multiple valid
+API configurations with vastly different outcomes
+(Bandlamudi et al., 2025). For example, "cancel
+my subscription" could apply to multiple services,
+cancellation types (pause vs. permanent), or effec-
+tive dates, each requiring different API calls with
+distinct consequences.
+Existing disambiguation approaches suffer from
+fundamental limitations in the agentic tool-calling
+context. Due to their next-token prediction train-
+ing, LLMs often hallucinate missing arguments
+when faced with incomplete information, lead-
+ing to incorrect tool invocations (Wang et al.,
+2024). Current methods operate primarily in un-
+structured language spaces—generating clarify-
+ing questions as arbitrary text sequences through
+prompting strategies—rather than leveraging the
+structured constraints and dependencies that de-
+fine tool schemas (Kobalczyk et al., 2025; Zhang
+et al., 2024). While prompting improvements can
+enhance question phrasing, they cannot fundamen-
+tally address the core limitation: without explicit
+modeling of parameter relationships, importance
+hierarchies, and feasibility constraints, agents lack
+principled criteria for determining which questions
+to ask and when to stop asking them. This results
+in over-clarification of low-impact details, under-
+clarification of critical missing information, and
+inability to distinguish feasible from infeasible re-
+quests, as demonstrated in Fig. 1. We address
+these limitations through a structured uncertainty
+formulation that operates directly in the space of
+tool parameters and their domains, rather than un-
+structured language space. By maintaining explicit
+probabilistic beliefs over structured tool-call can-
+didates, our approach cleanly separates specifica-
+tion uncertainty (ambiguity in what the user wants)
+from model uncertainty (limitations in LLM capa-
+bilities). The key challenge is determining which
+clarifying question provides the most value—too
+many questions frustrate users, while too few lead
+to incorrect executions. We resolve this through Ex-
+pected Value of Perfect Information (EVPI), a prin-
+ciple from Bayesian decision theory that quantifies
+how much each potential question would reduce
+uncertainty about the correct tool call .
+Main contributions: (1) We introduce a principled
+formulation of structured uncertainty over tool-call
+parameters, using Expected Value of Perfect Infor-
+mation (EVPI) to optimally balance information
+gain against question cost through aspect-based
+redundancy modeling. This formulation cleanly
+separates specification uncertainty from model un-
+certainty by operating directly in the structured
+space of tool parameters and their domains.
+(2) We demonstrate two applications of this for-
+mulation: (i) SAGE-Agent, which uses struc-
+tured uncertainty for inference-time question se-
+lection, substantially improving task success rates
+while reducing clarification overhead compared to
+prompting and uncertainty-based baselines; and
+(ii) uncertainty-guided reward modeling, where
+structured uncertainty serves as an effective train-
+ing signal to train tool-calling models.
+(3) We present ClarifyBench, the first bench-
+mark for multi-turn tool-calling disambiguation,
+equipped with an LLM-based user simulator sup-
+porting realistic conversational progression across
+diverse domains including document editing, vehi-
+cle control, stock trading, travel booking, and file
+system manipulation.
+2 Related Work
+The challenge of resolving ambiguity in user in-
+teraction with LLMs through clarifying questions
+has gained increasing attention, particularly in tool-
+calling contexts. Early approaches to clarification
+focused on general dialogue systems, developing
+ranking-based methods for question selection (Rao
+and Daumé III, 2018; Xu et al., 2019) and Seq2Seq
+generation (Deng et al., 2022). Recent work has
+specifically addressed ambiguity in tool-calling
+scenarios: Ask-before-Plan introduces proactive
+planning agents that predict clarification needs and
+collect information before execution (Zhang et al.,
+2024), while Active Task Disambiguation frames
+the problem through Bayesian Experimental De-
+sign to maximize information gain from clarifying
+questions (Kobalczyk et al., 2025). Zhang and
+Choi propose intent-similarity based uncertainty
+estimation to determine when clarification is ben-
+eficial across various NLP tasks (Zhang and Choi,
+2023). Complementary approaches explore train-
+ing methods for clarification behavior: CollabLLM
+develops frameworks for transforming LLMs from
+passive responders into active collaborators (Wu
+et al., 2025) teach LLMs to ask clarifying ques-
+tions by modeling future conversation turns (Zhang
+et al., 2025) propose action-based contrastive self-
+training for multi-turn clarification dialogues (Chen
+et al., 2025). Related efforts explore implicit inten-
+tion understanding in language agents (Qian et al.,
+40812
+2024) and proactive dialogue systems that can
+handle ambiguous queries through goal planning
+(Deng et al., 2023). However, these approaches
+primarily operate in the general language space
+without leveraging the structured nature of tool
+schemas. (Oh et al., 2026) discusses concurrent
+work on uncertainty quantification for LLM agents.
+3 ClarifyBench
+The evaluation of clarification strategies in tool-
+calling agents requires benchmarks that capture the
+complexity of real-world user interactions, partic-
+ularly when dealing with ambiguous or infeasible
+requests. As shown in Table 1, existing benchmarks
+exhibit critical limitations: many lack support for
+ambiguous and infeasible queries, while those that
+include such scenarios are limited in scope or do-
+main coverage. Most critically, they rely on static
+evaluation without dynamic user simulation capa-
+bilities.
+We introduce ClarifyBench to address these lim-
+itations. The task involves multi-turn interactions
+between a tool-equipped LLM agent and a user
+simulator that maintains the true user intention and
+responds to clarifying questions. The agent must
+identify when clarification is needed, pose appropri-
+ate questions, and execute correct tool calls based
+on the information gathered, while the simulator
+provides contextually relevant responses that guide
+the agent toward the intended action. As illustrated
+in Figure 2, ClarifyBench provides: (1) dynamic
+user simulation enabling natural conversational pro-
+gression where users pose follow-up requests after
+clarification exchanges; (2) comprehensive cover-
+age across three query types (normal, ambiguous,
+and infeasible); and (3) multi-domain evaluation
+spanning five distinct domains. Evaluation com-
+pares ground truth tool calls with agent-generated
+actions, providing robust assessment of clarifica-
+tion effectiveness across realistic scenarios.
+Benchmark Dynamic User
+Simulation
+Ambiguous
+Queries
+Infeasible
+Queries
+Multi-turn
+Requests
+Tool Domains Number of Tools
+AgentBoard (Ma et al., 2024) ✗ ✗ ✗ ✗ Information Retrieval, Manipulation 50
+τ-bench (Yao et al., 2024) ✓ ✗ ✗ ✓ Retail, Airlines 24
+MMAU (Yin et al., 2024) ✗ ✗ ✗ ✗ RapidAPI Tools 364
+ToolSandbox (Lu et al., 2024) ✓ ✗ ✗ ✓ Personal Assistant 34
+Ask-Before-Plan (Zhang et al., 2024) ✓ ✓ ✓ ✗ Travel 6
+BFCL-v3 (Patil et al., 2025) ✗ ✓ ✗ ✓ Vehicle Control, Stocks, Travel, File System 129
+ClarifyBench ✓ ✓ ✓ ✓ Documents, Vehicle Control, Stocks, Travel, File System 92
+Table 1: Comparison of ClarifyBench with existing tool-
+calling benchmarks.
+3.1 Benchmark Design
+ClarifyBench encompasses five diverse domains
+that reflect real-world tool-calling scenarios: docu-
+User Simulator
+Tool-calling Agent
+Ground-truth
+Tool Call
+Evaluation
+Vehicle Control Travel Documents
+File System Stocks
+Initial Query
+User Intent Prompt
+Follow-up requests
+Explicit Requests
+Ambiguous Requests
+Infeasible Requests
+Query Types
+User-Agent
+Interaction
+Tool Call
+Tool use
+Tools
+Domains
+API 
+Figure 2: ClarifyBench evaluates agent clarification strategies
+through multi-turn interactions between a user simulator and
+tool-equipped LLM agents across normal, ambiguous, and
+infeasible queries in 5 domains.
+ment processing, vehicle management, stock trad-
+ing, travel planning, and file system management.
+These domains were selected to represent varying
+levels of complexity, different types of argument
+structures, and distinct sources of ambiguity that
+agents encounter in practice. Table 2 gives a statis-
+tical summary of the benchmark. Each sample in
+ClarifyBench is represented as a tuple: (user query,
+user intent, follow-up queries, ground truth tool
+call, domain).
+The benchmark includes three distinct query
+types that systematically evaluate different as-
+pects of clarification: 1. Explicit Queries: Well-
+specified requests that provide sufficient informa-
+tion for direct tool execution, serving as baseline
+performance indicators. 2. Ambiguous Queries:
+Requests with missing or unclear parameters that
+require clarification to determine the appropriate
+tool calls and arguments. 3. Infeasible Queries:
+Requests which if executed at face value would gen-
+erate errors due to invalid parameters, conflicting
+constraints, or impossible conditions.
+3.2 Benchmark Construction
+Data Sources. ClarifyBench draws from two pri-
+mary sources to ensure diversity and realism. First,
+we extract successfully executed tool calls from
+DocPilot (Mathur et al., 2024), which provides
+real user interactions in document processing sce-
+narios. Second, we leverage the Berkeley Function
+Calling Leaderboard (BFCL-v3) (Patil et al., 2025),
+which offers data across multiple domains: vehi-
+cle control, stock trading, travel planning, and file
+system management.
+Data Augmentation. To create the comprehen-
+40813

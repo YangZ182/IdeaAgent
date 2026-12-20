@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-11-27T05:11:45.346227+00:00",
+  "pid": 15260,
+  "python": "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+  "python_version": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "model": "pyannote/speaker-diarization-community-1",
+  "versions": {
+    "torch": "2.8.0",
+    "whisperx": "3.8.6",
+    "pyannote.audio": "4.0.0"
+  },
+  "device": "cpu",
+  "torch_threads": 8,
+  "parts": [
+    "full",
+    "enroll",
+    "probe"
+  ],
+  "split_policy": "first/second halves with a 10-second source gap; full embeddings are not evaluation references",
+  "script_sha256": "c5c9a79173f8c5214347d4cf40323ad6e732f40b649d3cf5ad970d32a46dc0f3",
+  "inputs": [],
+  "failures": []
+}

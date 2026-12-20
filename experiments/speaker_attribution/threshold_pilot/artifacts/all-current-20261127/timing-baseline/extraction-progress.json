@@ -1,0 +1,16 @@
+{
+  "pid": 15260,
+  "started_at": "2026-11-27T05:11:45.362780+00:00",
+  "total_recordings": 22,
+  "completed_recordings": 0,
+  "completed_parts": 0,
+  "status": "extracting",
+  "failures": [],
+  "updated_at": "2026-11-27T05:15:57.647147+00:00",
+  "recording_code": "ES2003a",
+  "recording_index": 1,
+  "part": "full",
+  "percent": 57.79,
+  "phase_started_at": "2026-11-27T05:11:48.602662+00:00",
+  "phase_elapsed_seconds": 249.05
+}

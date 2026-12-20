@@ -1,0 +1,32 @@
+test_mobile_session_helpers_keep_wire_shape (test_modules.ModuleBoundaryTests.test_mobile_session_helpers_keep_wire_shape) ... ok
+test_progress_is_explicit (test_modules.ModuleBoundaryTests.test_progress_is_explicit) ... ok
+test_shared_token_requires_configuration_and_exact_match (test_modules.ModuleBoundaryTests.test_shared_token_requires_configuration_and_exact_match) ... ok
+test_workflow_stops_before_retrieval_for_pending_questions (test_modules.ModuleBoundaryTests.test_workflow_stops_before_retrieval_for_pending_questions) ... ok
+test_batches_are_scoped_by_meeting_and_continue_atomically (test_meeting_store.MeetingStoreTests.test_batches_are_scoped_by_meeting_and_continue_atomically) ... ok
+test_grants_sessions_and_immutable_publication (test_meeting_store.MeetingStoreTests.test_grants_sessions_and_immutable_publication) ... ok
+test_people_voice_history_and_refresh_preserve_manual_assignment (test_meeting_store.MeetingStoreTests.test_people_voice_history_and_refresh_preserve_manual_assignment) ... ok
+test_processing_claim_and_clarification_batch_are_idempotent (test_meeting_store.MeetingStoreTests.test_processing_claim_and_clarification_batch_are_idempotent) ... ok
+test_publish_revision_check_expiry_and_interrupted_recovery (test_meeting_store.MeetingStoreTests.test_publish_revision_check_expiry_and_interrupted_recovery) ... ok
+test_browser_recordings_use_same_storage_and_default_to_local_date_title (test_organizer.OrganizerServiceTests.test_browser_recordings_use_same_storage_and_default_to_local_date_title) ... ok
+test_clarification_targets_batch_when_two_meetings_are_pending (test_organizer.OrganizerServiceTests.test_clarification_targets_batch_when_two_meetings_are_pending) ... ok
+test_duplicate_question_answer_is_rejected (test_organizer.OrganizerServiceTests.test_duplicate_question_answer_is_rejected) ... ok
+test_frontend_contract_routes_are_registered (test_organizer.OrganizerServiceTests.test_frontend_contract_routes_are_registered) ... ok
+test_meeting_detail_exposes_clarification_batch (test_organizer.OrganizerServiceTests.test_meeting_detail_exposes_clarification_batch) ... ok
+test_missing_processing_credentials_keeps_recording_for_retry (test_organizer.OrganizerServiceTests.test_missing_processing_credentials_keeps_recording_for_retry) ... ok
+test_personal_data_is_accessible_without_login_and_survives_reopening (test_organizer.OrganizerServiceTests.test_personal_data_is_accessible_without_login_and_survives_reopening) ... ok
+test_mobile_token_is_mandatory (test_har_runtime.MobileSessionTests.test_mobile_token_is_mandatory) ... ok
+test_prompt_open_reuses_clarification_attempt_state (test_har_runtime.MobileSessionTests.test_prompt_open_reuses_clarification_attempt_state) ... ok
+test_sample_trigger_arms_one_prompt_and_stops_collection (test_har_runtime.MobileSessionTests.test_sample_trigger_arms_one_prompt_and_stops_collection) ... ok
+test_session_keeps_accepting_samples_after_thirty_minutes (test_har_runtime.MobileSessionTests.test_session_keeps_accepting_samples_after_thirty_minutes) ... ok
+test_session_starts_only_for_unopened_pending_questions (test_har_runtime.MobileSessionTests.test_session_starts_only_for_unopened_pending_questions) ... ok
+test_status_recovers_triggered_session_for_notification_launch (test_har_runtime.MobileSessionTests.test_status_recovers_triggered_session_for_notification_launch) ... ok
+test_pinned_model_loads_and_returns_six_probabilities (test_har_runtime.TinyMLHarTests.test_pinned_model_loads_and_returns_six_probabilities) ... INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+ok
+test_sample_gap_resets_walk_history (test_har_runtime.TinyMLHarTests.test_sample_gap_resets_walk_history) ... ok
+test_three_walking_then_five_still_windows_trigger_once (test_har_runtime.TinyMLHarTests.test_three_walking_then_five_still_windows_trigger_once) ... ok
+test_upstream_axis_major_layout_is_preserved (test_har_runtime.TinyMLHarTests.test_upstream_axis_major_layout_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.644s
+
+OK

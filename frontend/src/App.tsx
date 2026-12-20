@@ -200,12 +200,21 @@ function OrganizerDetail({ meeting, onChanged }: { meeting: Meeting; onChanged: 
               </div>
             </section>
           )}
-          {meeting.report.idea && (
+          {meeting.report.ideas?.length ? (
             <section className="idea-summary">
-              <h2>短 Idea</h2>
-              <p>{meeting.report.idea}</p>
+              <h2>Idea Cards</h2>
+              {meeting.report.ideas.map(idea => <article key={idea.idea_id}>
+                <h3>{idea.title}</h3>
+                <p>{idea.idea || (idea.status === "failed" ? "此 Idea 处理未完成，可重新分析。" : "暂无可提炼的卡片。")}</p>
+                {idea.evidence_ids?.map(index => {
+                  const chunk = transcript.find(item => item.chunk_index === index);
+                  return chunk ? <button key={index} onClick={() => seek(chunk)}>查看依据 {index + 1}</button> : null;
+                })}
+              </article>)}
             </section>
-          )}
+          ) : meeting.report.idea ? (
+            <section className="idea-summary"><h2>短 Idea</h2><p>{meeting.report.idea}</p></section>
+          ) : null}
           <section className="markdown-report compact">
             <ReactMarkdown
               components={{ a: ({ href, children }) => <a href={href} target="_blank" rel="noreferrer">{children}</a> }}

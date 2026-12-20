@@ -262,10 +262,12 @@ class MemoryStore:
         for row in rows:
             if row["id"] in excluded:
                 continue
-            card = cards.load(row["id"], revision=row["revision"],
-                              legacy_folder=self.store.meeting_folder(row["id"]))
-            if card and card.get("idea"):
-                result.append({**card, **dict(row), "summary": card["idea"],
+            for card in cards.load_all(row["id"], revision=row["revision"],
+                                       legacy_folder=self.store.meeting_folder(row["id"])):
+                if card["status"] != "ready" or card["idea_id"] in excluded:
+                    continue
+                result.append({**dict(row), **card, "id": card["idea_id"], "summary": card["idea"],
+                               "title": row["title"] if card["idea_id"] == row["id"] else card.get("title") or row["title"],
                                "version": row["version"] or row["revision"]})
         return result
 
@@ -287,11 +289,15 @@ class MemoryStore:
                        (meeting_id, summary, json.dumps(items, ensure_ascii=False), version))
 
     def save_context(self, meeting_id, candidates, selected):
+        # The foreign key tracks invalidation per source meeting. The snapshot tracks card selection.
+        sources = {}
+        for item in candidates:
+            source = item.get("meeting_id", item["id"])
+            if source not in sources or item["id"] in selected:
+                sources[source] = (meeting_id, source, item["version"], int(item["id"] in selected))
         with self.store.connect() as db:
             db.execute("DELETE FROM context_uses WHERE meeting_id=?", (meeting_id,))
-            db.executemany("INSERT INTO context_uses VALUES (?,?,?,?)", [
-                (meeting_id, item["id"], item["version"], int(item["id"] in selected))
-                for item in candidates])
+            db.executemany("INSERT INTO context_uses VALUES (?,?,?,?)", sources.values())
 
     def context(self, meeting_id):
         with self.store.connect() as db:
@@ -299,7 +305,17 @@ class MemoryStore:
                 JOIN meetings m ON m.id=c.source_id WHERE c.meeting_id=? ORDER BY m.created_at DESC""",
                 (meeting_id,)).fetchall()
         snapshot = self.pipeline.read_json(self.store.meeting_folder(meeting_id) / "history_context.json", {})
-        summaries = {item["id"]: item["summary"] for item in snapshot.get("candidates", [])}
+        by_meeting = {}
+        for item in snapshot.get("candidates", []):
+            by_meeting.setdefault(item.get("meeting_id", item["id"]), []).append(item)
         order = {value: index for index, value in enumerate(snapshot.get("selected_ids", []))}
-        rows = sorted(rows, key=lambda row: (order.get(row["source_id"], len(order)), row["source_id"]))
-        return [{**dict(row), "summary": summaries.get(row["source_id"], "")} for row in rows]
+        history = []
+        for row in rows:
+            source = row["source_id"]
+            if source not in by_meeting:
+                history.append({**dict(row), "summary": ""})
+            for item in by_meeting.get(source, []):
+                history.append({**dict(row), "source_id": item["id"], "source_meeting_id": source,
+                                "title": item.get("title") or row["title"], "summary": item["summary"],
+                                "selected": int(item["id"] in order)})
+        return sorted(history, key=lambda row: (order.get(row["source_id"], len(order)), row["source_id"]))

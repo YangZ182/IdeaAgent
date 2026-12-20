@@ -1,0 +1,380 @@
+{
+  "python_module_dependencies": [
+    "standard library",
+    "numpy"
+  ],
+  "script_sha256": "6b9bf13ef0bbaeafde95a9fe3b65919e4330c3b4eaa84943bfaf28b98d63f959",
+  "plan_sha256": "9e8864ca6cbb52a42ea334fdf3cca4be6eb65ba3f915a6769a77598e25877ace",
+  "input_files": [
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\manifest.json",
+      "sha256": "ac46c74f59d23c9dd24c9cc21907e261c3bf933894f401f8a6eaa221bcaa6b7a"
+    },
+    {
+      "path": ".idea-agent\\speaker-qa\\annotations.zip",
+      "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2003a\\audio.json",
+      "sha256": "5de91c796ad03751fa85b8306d72badef173a03e81d1b083cde9fd4ec100d31b"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2003a\\enroll.json",
+      "sha256": "b3e4c5b55eb33c56c5c4ef86dece6f6e93a488ff2a4ee3f58786cb717479065a"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2003a\\probe.json",
+      "sha256": "e2bc42cd73364abc95b114bb91dff925d2ae87a3e2516df2d88469476b591efb"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2004a\\audio.json",
+      "sha256": "46492670bef5a9bfa4f0224a88715fedc9a7d3d291412682bb9a246b76cfb128"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2004a\\enroll.json",
+      "sha256": "e877656f7a84237ce82365843f9a51e40c9b370fcb39b8f40db84d45dc4f890a"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2004a\\probe.json",
+      "sha256": "afa9e8f17233e5c4d4493ffb6fc64c85166caa9132cccd63fd2f54e687ca00c6"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2007a\\audio.json",
+      "sha256": "dd317a317acc3de890af142fe743c2d9374081aa57770c0d212520a5496d37d4"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2007a\\enroll.json",
+      "sha256": "a5ad0b56fd8f33817f505b0bdc85750b3b1528c2b08b837159fcf24c298f9954"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2007a\\probe.json",
+      "sha256": "92661d699f512cc19dd69320ed7a17e606fb6a38f1b62ff93714c9cc0ce76320"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2008a\\audio.json",
+      "sha256": "d8a71a3e56c58b30a621d91c88bfa5ee3193e36fc5f40625a88f64e3d291797e"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2008a\\enroll.json",
+      "sha256": "64f7c00d1cc4a108ebffb399ccfd700524d9b673c7e2f78712cd2c17f5e6fce1"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2008a\\probe.json",
+      "sha256": "d0c1ee7b41b2d7c964ea86a3dfcae0a1f6cf364e2f44724a5c8f6b8875650265"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2010a\\audio.json",
+      "sha256": "974d38418cef7f74134589b8ddf3b5658721f882cf39124fa544ffff8ae1f51e"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2010a\\enroll.json",
+      "sha256": "bab3f1f96826e9b5f2b7bd479dbe3336a3b820ff9179e3f3f7fae10a375ceedd"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2010a\\probe.json",
+      "sha256": "51119ed14bd72f56a542ca7d886a2fcafa70caed5fb200a919c55d7c43f0ca8a"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2011a\\audio.json",
+      "sha256": "5d7ce3722d213fb8f1a81adc7dfbd3503f393cdd23ee7c1c128e5cf633d95811"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2011a\\enroll.json",
+      "sha256": "e5b46f020463f63e260f776ff54fc929d21a51712332466d4158ba8cd137b762"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2011a\\probe.json",
+      "sha256": "52eb5a92ebb00ee818299be418a3076d43532f0c20dbf037ddd56853ff81fa3b"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2012a\\audio.json",
+      "sha256": "584e6d7893c980c15174f416d590d7c29c88d3f60a0ccd74dba78ea35e9d4d82"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2012a\\enroll.json",
+      "sha256": "1bb2399fe6cf94be69122713af66087fdee34de90dfe3db13b236cd8fa5f3e32"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2012a\\probe.json",
+      "sha256": "49e2fa4a43cc225bfad648124562a7151e994e771a346e056b838f71a6702c92"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2013a\\audio.json",
+      "sha256": "4f85a2766bbf09d994b944875467d5b9cb83f67ceb791ce62555ae1626d257ad"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2013a\\enroll.json",
+      "sha256": "99242174e4e9d93d7c63014e27f11035db30be6a210ea54c1a6e2c7a083c5c5e"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2013a\\probe.json",
+      "sha256": "1a8f54f69a387e64a1c46eb2918a9d8166b1302af2e4804dfa06a18c43e38e92"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2014a\\audio.json",
+      "sha256": "c47dfb61ecc41813fa7a368af9df58dc2a65ab0f999b64735dd80b475966897c"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2014a\\enroll.json",
+      "sha256": "4a0220914c92ee815d798aa3f4a45611e1e40b7472ad1fe86f8bf702cd1fd523"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2014a\\probe.json",
+      "sha256": "792c68da0be8ec2505151eef016f74da7a083f9673343794929b82308ffe79c2"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2015a\\audio.json",
+      "sha256": "92434ca3ba9bf62a59a66f046ef3523b8b0e91d09c2272473098b1cf21840a8f"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2015a\\enroll.json",
+      "sha256": "46d33419e4013c851d6768ec97042c76867f58e3f91b6da3d0be098c77bb48dd"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\ES2015a\\probe.json",
+      "sha256": "94f3fb5491480ca91b84c2ee5079e4c3b0cb96af16f7a8c53add5fb6e1e746ac"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IN1009\\audio.json",
+      "sha256": "d32158ad337f2714fa491d02a57a1731cf1f6c227dba909a9a8f58340bdd3559"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IN1009\\enroll.json",
+      "sha256": "54c3122195f2406da905a24a924dbbc82466dcda4278ddc14978edde626a3e5a"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IN1009\\probe.json",
+      "sha256": "8df89a014ec844581bcd5247b9cf7c6e97e794a60c7e837e8fd8d83d14438f4a"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1001a\\audio.json",
+      "sha256": "64c1615cbffc45b6cd55b9dfa0718fd97908fef9562c7b78acc2ec7a909777ea"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1001a\\enroll.json",
+      "sha256": "e0c616a1b70a5dd6a2fe543a0a45577baccb65a652ee5bbd1e902e4ebc5080b5"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1001a\\probe.json",
+      "sha256": "1f11d9aefcbad31aa3221fe204e579f299145cf14596bd1238cde9315969d055"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1003a\\audio.json",
+      "sha256": "5cacc93ae097091f6ee2b08a55e351215003d58b9e6cc83bc2d23b3705eaa89d"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1003a\\enroll.json",
+      "sha256": "1560d0e4aa01b23700480c341eea224205e0b0e4d23cdcd67c6746cb5132e4e6"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1003a\\probe.json",
+      "sha256": "b60d041daf797a0b324121d4d778918d78fb5baf5cb61ca52859490d3e5a3709"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1004a\\audio.json",
+      "sha256": "3da397cfaccae97eef1a2be7e68ffabff358eaef99a5471363daaa632918f1b6"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1004a\\enroll.json",
+      "sha256": "06f7e603bd9c9e8fcaa4a7e2462f98addff30fecb963efe89f79c5f4175ccead"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1004a\\probe.json",
+      "sha256": "46e5b7962b805c9be05fb9feb3ec542eb8ae37aab4d9aa0a35a247dc58d5c012"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1005a\\audio.json",
+      "sha256": "c48ca84f33dc7b2024d81a7c45d1bb401e6e53f38e2bca48a9fdcdfd440a737e"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1005a\\enroll.json",
+      "sha256": "dc1ff05d5ff4911259675b29d23bf21039e41d5fe2552a09c5a2063a1b75ea8d"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1005a\\probe.json",
+      "sha256": "edba41289567b6588de874e9f1b88fecc9cdd2479be411dabc72bcdc0eb9ae43"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1006a\\audio.json",
+      "sha256": "af20b70fb1574c36da279d5034ef851cb96e33c71527af7586deab5171d179d6"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1006a\\enroll.json",
+      "sha256": "1e0efb6528deb98549aff766407e0cb5753982f98243bb48f8519e6ac515ac95"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1006a\\probe.json",
+      "sha256": "645a0e054a0d6aa3f2893f57c156950ebb255f32833fc8c3464d97d32c2bb9d8"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1007a\\audio.json",
+      "sha256": "14e7206babe6aa7186bdebe2b95fea48f981f562cb70e66f67014903df643bcc"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1007a\\enroll.json",
+      "sha256": "dc3a25e9cddda8c7190380a0cfde7cbda8db7b0187f7cc5b46c953e30d2b2c19"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1007a\\probe.json",
+      "sha256": "114c565d5475d35a9200df9b34e1ab07e84a2efeefc66623e9f0b8377d094503"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1008a\\audio.json",
+      "sha256": "1274d1b4326b1988eef9ef80c1398a00a0ce54ba2aba156be3417085c5b4b6f0"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1008a\\enroll.json",
+      "sha256": "a0c951cc518c6575e07f04f03726dae81b4309b6df24ba5e7a1955ff1c9b0bb9"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1008a\\probe.json",
+      "sha256": "ca7907486ecb1b5cb966be7ddf56c224265c321c78626f0542485605ad2ff81f"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1009a\\audio.json",
+      "sha256": "1d3550630ef177c7006c5bf16601438c44e371945b881fc6ee2503e571075932"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1009a\\enroll.json",
+      "sha256": "35b1fe4273a0f190412c3b4ce63c82ab0e9ff893339a92887685796675aabfcc"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\IS1009a\\probe.json",
+      "sha256": "5bda9bd36115bc4ba13bcb80a5ef02ddc11fc00a8b33c01a3ec4b324d21fbac9"
+    },
+    {
+      "path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\TS3010a\\audio.json",
+      "sha256": "cf930173fbf035e5199c05f6697f030c5897f5f5a78fd170ec368ad3a1547a0a"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\TS3010a\\enroll.json",
+      "sha256": "aa5ae451c54a4222d4b1522248197154961168ba3d995110da2517cd755669e2"
+    },
+    {
+      "path": "experiments\\speaker-attribution-step1\\artifacts\\run-20261208\\extractions\\TS3010a\\probe.json",
+      "sha256": "86724467fd19ad2ae0995f84bf77cd49b2774e3f06078aec55d9bbe1bed2e2e4"
+    }
+  ],
+  "recordings": [
+    {
+      "meeting": "ES2003a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2003a\\audio.json",
+      "source_audio_sha256": "748c4da3fa8d92119e30e3b03830ce0a8febdf6b8bb67b26fb13614d19ea39af",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2004a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2004a\\audio.json",
+      "source_audio_sha256": "70c5f97b2ac843664e70f12ac857765f079899403469028248bc803ce1ea6b67",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2007a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2007a\\audio.json",
+      "source_audio_sha256": "85c9842d297ae2e3482947a1421c5ad0d2e75a6fbbfe284ba84ce38231ad1811",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2008a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2008a\\audio.json",
+      "source_audio_sha256": "0a152394182101d9d2894392e9e1cf104f97de49697addc6706be58c4595f317",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2010a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2010a\\audio.json",
+      "source_audio_sha256": "6dd90d48e6e96fe009e69d6633f0e92da9b7c2451501fd52fdaab2f9367155ed",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2011a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2011a\\audio.json",
+      "source_audio_sha256": "54c71e50d7b933c1aa5ede42e72f604ce59c2b2496d9826c566fcf6b9f27bcc4",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2012a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2012a\\audio.json",
+      "source_audio_sha256": "a93de364a60149aba65c3f1bd4ff185134ffc2aa31ae200394e7b38cc132385e",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2013a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2013a\\audio.json",
+      "source_audio_sha256": "ec3d263b7c0ca6f9dd230774588471ad1d359c053752474480bd688ab9bd534b",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2014a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2014a\\audio.json",
+      "source_audio_sha256": "487fa49ac4b0c4d14763989f6dadd730e0d24ef008aaa7e173aad25e84ca20cd",
+      "reference_people": 4
+    },
+    {
+      "meeting": "ES2015a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\ES2015a\\audio.json",
+      "source_audio_sha256": "49e8609ba9f4176d04ea0b12b3d144919a31a4258a25e2906528efd905f4bd2d",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IN1009",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IN1009\\audio.json",
+      "source_audio_sha256": "7db4b14a33e918abf82090a4708cb2924c208cd25680b24b3ec8a6ac0ada0dcb",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1001a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1001a\\audio.json",
+      "source_audio_sha256": "d50f3cf24ac5c2bdaceb8528381566aecb1cc8d81f0c07c997818b4762bd0622",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1003a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1003a\\audio.json",
+      "source_audio_sha256": "4a4cfb1f70b77e6c0ce976dadd98cdf82db6911cfb8f5e5b597cc9565030ddd9",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1004a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1004a\\audio.json",
+      "source_audio_sha256": "191a84a87ce772c2c2ca615564b0e8580d51824764c1886063bec82892a14bc1",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1005a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1005a\\audio.json",
+      "source_audio_sha256": "cef422da9defa938575189a886320aba8ddfa6c4086e483a5ef16af5c6fc6f51",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1006a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1006a\\audio.json",
+      "source_audio_sha256": "e5137a77d7261c5d7f248260c7d99b6ae3d2b686549d14b0b0744c2e06cc7578",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1007a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1007a\\audio.json",
+      "source_audio_sha256": "5b87fccdabf3f87448a257b356920c58a88e43392a33b6ff9910db8363ed5ad7",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1008a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1008a\\audio.json",
+      "source_audio_sha256": "fbc9c2b8f8b070f5f6e82b14c0c6dddc73db92c831bbd54621045ce791992cb1",
+      "reference_people": 4
+    },
+    {
+      "meeting": "IS1009a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\IS1009a\\audio.json",
+      "source_audio_sha256": "0c390eb038cb7bfc1383d69dae2f75ae158edb6d632a8f735db0fdec095bdfc3",
+      "reference_people": 4
+    },
+    {
+      "meeting": "TS3010a",
+      "transcript_path": "artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\results\\TS3010a\\audio.json",
+      "source_audio_sha256": "82a5c0684313c34b5dc5296b5903083ffdbedd38f681d89565f6a48eef8d8461",
+      "reference_people": 4
+    }
+  ]
+}

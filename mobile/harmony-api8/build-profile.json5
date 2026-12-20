@@ -1,0 +1,41 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\win11\\.ohos\\config\\auto_debug_harmony-api8_com.zheyang.ideaagent.imu8_10086000026002627.cer",
+          "storePassword": "0000001B17E3AF8EF334F0E379F885BB8584227135A8CEFA336F8C4976E8BDC0E0D95E17EF9ED56A0AE676",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B1FD8B4013FB212AC888ED03585E5C0BCB02E3374CF8FEA9D9ABC35C47DAFF87A0B3D296D8425DE",
+          "profile": "C:\\Users\\win11\\.ohos\\config\\auto_debug_harmony-api8_com.zheyang.ideaagent.imu8_10086000026002627.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\win11\\.ohos\\config\\auto_debug_harmony-api8_com.zheyang.ideaagent.imu8_10086000026002627.p12"
+        }
+      }
+    ],
+    "compileSdkVersion": 8,
+    "compatibleSdkVersion": 8,
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

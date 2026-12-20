@@ -1,0 +1,91 @@
+{
+  "application": "Microsoft PowerPoint",
+  "version": "16.0",
+  "slides": 20,
+  "slide_width_points": 960.0,
+  "slide_height_points": 540.0,
+  "rendered_pngs": 20,
+  "pdf_bytes": 1161851,
+  "shape_counts": [
+    {
+      "slide": 1,
+      "shapes": 5
+    },
+    {
+      "slide": 2,
+      "shapes": 6
+    },
+    {
+      "slide": 3,
+      "shapes": 7
+    },
+    {
+      "slide": 4,
+      "shapes": 7
+    },
+    {
+      "slide": 5,
+      "shapes": 6
+    },
+    {
+      "slide": 6,
+      "shapes": 8
+    },
+    {
+      "slide": 7,
+      "shapes": 6
+    },
+    {
+      "slide": 8,
+      "shapes": 5
+    },
+    {
+      "slide": 9,
+      "shapes": 5
+    },
+    {
+      "slide": 10,
+      "shapes": 5
+    },
+    {
+      "slide": 11,
+      "shapes": 6
+    },
+    {
+      "slide": 12,
+      "shapes": 7
+    },
+    {
+      "slide": 13,
+      "shapes": 6
+    },
+    {
+      "slide": 14,
+      "shapes": 7
+    },
+    {
+      "slide": 15,
+      "shapes": 7
+    },
+    {
+      "slide": 16,
+      "shapes": 5
+    },
+    {
+      "slide": 17,
+      "shapes": 5
+    },
+    {
+      "slide": 18,
+      "shapes": 6
+    },
+    {
+      "slide": 19,
+      "shapes": 6
+    },
+    {
+      "slide": 20,
+      "shapes": 5
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="48 28 1184 58"><rect x="48" y="28" width="180" height="56" fill="#042F68"/><text x="70" y="65" font-size="26" font-weight="bold" fill="#FFFFFF">HAR 评测</text><text x="252" y="65" font-size="32" font-weight="bold" fill="#042F68">公开测试与交互边界</text></g>
+<g id="har-figure" data-pptx-bounds="48 126 662 512"><image href="../images/har_confusion.png" x="48" y="126" width="662" height="512" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="accuracy" data-pptx-bounds="758 129 474 127"><text x="758" y="193" font-family="Arial" font-size="64" font-weight="bold" fill="#042F68">84.53%</text><text x="758" y="241" fill="#263747">2491 / 2947 个测试窗口</text></g>
+<g id="class-recall" data-pptx-bounds="758 283 474 128"><text x="758" y="317" font-size="26" font-weight="bold" fill="#042F68">静止类仍有混淆</text><text x="758" y="361" fill="#263747">坐姿召回 65.38%<tspan x="758" dy="34">站姿召回 74.62%</tspan></text></g>
+<g id="har-boundary" data-pptx-bounds="758 437 474 198"><text x="758" y="470" font-weight="bold" fill="#987B3C">尚未验证</text><text x="758" y="511" fill="#263747">手机原始流预处理与携带分布<tspan x="758" dy="37">腕部活动识别与走停事件</tspan><tspan x="758" dy="37">真实询问时机和有效答复收益</tspan></text><text x="758" y="629" font-size="16" fill="#5F6F7E">复用模型，本次没有训练或调参。</text></g>
+<g id="footer" data-pptx-bounds="48 675 1184 24"><text x="48" y="693" font-size="13" fill="#5F6F7E">本次 .venv 运行官方UCI-HAR body acceleration；行真实、列预测。Accuracy=对角线和/总窗，Recall=对角线/行和。</text><text x="1232" y="693" text-anchor="end" font-size="16" fill="#042F68">18 / 20</text></g>
+</svg>

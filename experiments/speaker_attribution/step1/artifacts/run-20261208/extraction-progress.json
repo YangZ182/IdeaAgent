@@ -1,0 +1,11 @@
+{
+  "pid": 9140,
+  "status": "completed",
+  "total_recordings": 20,
+  "completed_recordings": 20,
+  "completed_parts": 40,
+  "failures": [],
+  "updated_at": "2026-12-08T06:26:54.601067+00:00",
+  "recording_code": "TS3010a",
+  "recording_index": 20
+}

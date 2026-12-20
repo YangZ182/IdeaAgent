@@ -1,0 +1,302 @@
+Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing, pages 34367–34403
+October 24-29, 2026 ©2026 Association for Computational Linguistics
+Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived
+LLM Agents
+Bin Wu1,*, Guanyun Zou2,*, Bingbing Wang3,*, Huan Zhao4, Chuan Shi1,†
+1Beijing University of Posts and Telecommunications
+2Nanjing University of Aeronautics and Astronautics
+3Harbin Institute of Technology (Shenzhen)
+4Noumena AI
+wb789@bupt.edu.cn, zouguanyun@nuaa.edu.cn, bingbing.wang@stu.hit.edu.cn
+zhaohuan@noumena.com.cn, shichuan@bupt.edu.cn
+Abstract
+A long-lived LLM agent, such as OpenClaw,
+earns its value by acting on a user’s preferences
+and constraints across sessions, not just the cur-
+rent request. Yet today’s agents keep what a
+user volunteers but rarely ask for what stays
+unspoken, leaving a proactivity gap in long-
+lived LLM agents: an agent cannot act on a
+preference it never obtained. As users delegate
+more of their affairs to agents, the impact of
+this gap grows. We isolate one concrete, con-
+trollable slice of this gap as Ask-to-Remember
+(ATR): the agent decides whether to ask now
+for a reusable user preference that the current
+task does not need but a later session with the
+same user will. ATR is hard even to evaluate:
+the right question is underdetermined and its
+payoff deferred to tasks that may never arise.
+ATRBench, to the best of our knowledge the
+first ATR benchmark, makes it measurable by
+fixing each user’s preferences as hidden ground
+truth, so success demands asking, not recall.
+Across eight frontier LLM agents, defaults fall
+at least 62 points below an oracle handed the
+relevant preference, and prompting closes little
+of it. Diagnostics identify acquisition as the
+bottleneck. ATRBench surfaces this proactivity
+gap in current agents and offers a diagnostic
+testbed for closing it.1
+1 Introduction
+LLM agents are increasingly developed as long-
+lived personal assistants that serve the same user
+across many sessions, from research systems (Park
+et al., 2023; Packer et al., 2024; Zhong et al.,
+2024; Brady, 2026) to open-source runtimes such
+as OpenClaw.2 The value of such an assistant lies
+not in handling any single request in isolation, but
+*Work done during internships at Noumena AI.
+†Corresponding author.
+1Code and released benchmark data: https://github.
+com/BUPT-GAMMA/ATRBench
+2https://openclaw.ai/
+Remind me before my art workshop
+Reminder set.
+Find a board-game night.
+Game Grid Friday looks good
+Book 3 tickets.
+Booked.
+Find a board-game night.
+Game Grid Friday looks good
+Book 3 tickets.
+Remind me before my art workshop
+Reminder set.
+Move my image files.
+Moved them to Art Sorting.
+Move my image files.
+Moved them to Art Sorting.
+wrong
+Please reply to this fitness-event invitation.
+Accept invitation.
+Please reply to this fitness-event invitation.
+decline invitation.
+··· ···
+Booked. For future events, prefer 
+casual/low-key over crowded or loud 
+activities? 
+Yes. If an invite is crowded, I usually decline
+··· ···
+No acquisition Acquired by asking
+Figure 1: No acquisition vs. acquired by asking over
+four sessions. The user never volunteers the rule avoid-
+ing crowded or loud events: passive memory misses it
+and later accepts a crowded invitation, whereas ATR
+elicits the rule during an earlier related task and later
+declines correctly.
+in accumulating user information over time and act-
+ing on it in later tasks. Such information includes
+what the user prefers, what standing constraints
+they hold, and how they want tasks carried out. As
+these agents take on recurring matters on the user’s
+behalf, such as scheduling, travel, communication,
+and shopping, personalization turns from a conve-
+nience into a precondition for reliable action. An
+assistant that does not know the user’s standing
+preferences may carry out a request to the letter
+and still act in a way the user would not accept.
+Figure 1 illustrates the failure mode this paper
+studies: the agent handles the user’s early requests,
+but never asks about a latent preference and later
+acts against it when the user is absent. This is not
+a failure of task execution but of acquisition, since
+34367
+the agent never obtained the reusable preference
+the later decision required. Passive personalization
+preserves only information the user has already
+revealed, leaving unspoken but future-relevant pref-
+erences outside the agent’s usable user model. We
+call this the proactivity gap in long-lived LLM
+agents: the agent does not proactively acquire la-
+tent user information before it is needed. Exist-
+ing evaluations typically either assume the relevant
+user information is already available, as in profile-,
+history-, or memory-based personalization bench-
+marks (Salemi et al., 2024; Maharana et al., 2024;
+Zhao et al., 2025; Lyu et al., 2026; Duan et al.,
+2026), or study questions that serve the current
+task, as in clarification and planning settings (Xu
+et al., 2019; Zhang et al., 2024); neither setting
+exposes acquisition for later use.
+As these assistants increasingly act on the user’s
+behalf, including while the user is offline, the proac-
+tivity gap grows more consequential. Acquisition
+can take many forms; we focus on explicit asking,
+a channel the agent directly controls that carries a
+real interaction cost and leaves a traceable answer,
+which makes it both concrete and observable. We
+cast asking for future-relevant user information as
+a new task paradigm, Ask-to-Remember (ATR):
+the agent decides whether to ask a question whose
+answer is not needed for the current task but can
+be reused in a later session with the same user.
+ATR is hard for two reasons: (i) the asking target is
+underdetermined, since the useful questions probe
+the user’s latent standing preferences, which are
+unknown to the agent and not singled out by the
+current task; and (ii) the payoff is delayed and un-
+certain, since a question’s value surfaces only in
+later tasks that may or may not arise. Together
+these leave the agent little to anchor on when de-
+ciding whether and what to ask. The same two
+properties also make ATR hard to evaluate directly:
+there is no ground truth for which question the
+agent should have asked, nor an observable payoff
+for one it skipped. Long-term utility over a real-
+ized interaction history then entangles asking with
+how the agent later stores and uses information, so
+asking cannot be cleanly isolated.
+To make ATR empirically testable, we build
+ATRBench, a controlled benchmark that turns each
+difficulty into a measurable form while leaving the
+agent a genuine ATR task to solve. For the un-
+derdetermined target, ATRBench fixes the user’s
+latent standing preferences as episode-level ground
+truth, visible to the evaluator but hidden from the
+agent, and embeds the agent in ordinary interac-
+tion contexts under the same persona that never
+disclose those preferences, so it preserves natural
+opportunities to ask while still demanding acquisi-
+tion rather than recall. For the delayed payoff, it
+binds each preference to a future task whose correct
+behavior depends on it, turning a question’s value
+into a directly checkable later outcome. Evaluation
+can then separate acquisition through earlier asking
+from correct application of the acquired informa-
+tion. Across eight frontier LLM agents, oracle
+access to the relevant preference raises future-task
+accuracy by 62.1–76.6 points, but prompting re-
+covers at most 15.5% of this gap.
+Our contributions are as follows:
+• To the best of our knowledge, we are the first
+to define the proactivity gap in long-lived
+LLM agents. The gap grows more conse-
+quential as agents act more autonomously on
+the user’s behalf, including while the user is
+offline and unable to correct them.
+• We formalize Ask-to-Remember (ATR), an
+ask-now/use-later task that instantiates ex-
+plicit asking as one concrete slice of the proac-
+tivity gap. We introduce ATRBench, a con-
+trolled benchmark for evaluating LLM agents
+on ATR. It hides target preferences during
+learning and scores later rule-bound tasks.
+• We systematically evaluate eight frontier
+LLM agents and find a large proactivity gap:
+their proactive acquisition ability is poor,
+and prompting-based interventions yield only
+small gains. ATRBench offers the community
+a testbed to guide research on closing this gap.
+2 Problem Formulation
+ATR formalizes the explicit-asking slice of the
+proactivity gap (§1), the failure to acquire latent
+reusable user information before it is needed. We
+formalize the task (§2.1) and then derive what a
+controlled evaluation of it requires (§2.2).
+2.1 Task Formulation
+Consider an agent serving the same user u across
+sessions t = 1, 2, . . .. The user holds a latent state
+I ∗ of stable preferences, constraints, and default
+choices, and later tasks are drawn from a user-
+specific distribution Du. Long-term personaliza-
+tion is measured by how well the agent’s actions
+34368
+across the session sequence conform to I ∗, not by
+literal completion of any single task τt.
+The agent’s usable user model ˆIt is its current
+estimate of I ∗, and the user-model gap is the part of
+I ∗ still missing from it. A cross-session substrate
+T carries each interaction history ht into later state,
+so passive personalization narrows the gap only as
+the user volunteers information. While the user is
+online, ATR instead lets the policy π ask a question
+qt whose answer is not needed for τt but targets a
+reusable part of I ∗ relevant to future tasks in Du.
+The answer enters ht and propagates through T into
+ˆIt+1, so the agent acquires the information before
+it is needed rather than waiting for user disclosure.
+Asking is not free: it carries an interaction cost
+C(π), while its benefit appears only through future-
+task utility U (τ ; I ∗, π) evaluated against the true
+I ∗, giving the objective
+Vutil(π) = Eτ ∼Du [ U (τ ; I ∗, π) ] − C(π),
+a utility–cost view shared with preference elicita-
+tion (Boutilier, 2002; Martin et al., 2024; Choud-
+hury et al., 2026). Two challenges follow: the
+current task does not reveal which parts of I ∗ − ˆIt
+are worth asking about, so the target is underdeter-
+mined; and the agent cannot know which tasks Du
+will draw, leaving the payoff delayed and uncertain.
+2.2 Why ATR Resists Direct Evaluation
+The two challenges also block any direct evaluation:
+an evaluator observes neither I ∗ nor which tasks
+Du will draw, and a realized trace folds the asking
+policy π together with the substrate T , so no trace
+isolates the acquisition ATR sets out to measure.
+A valid evaluation must therefore supply con-
+trolled counterparts of these quantities, known to
+the evaluator but withheld from the agent. The
+evaluator fixes the reusable information as stand-
+ing preferences known to it but hidden from the
+agent, so success requires acquisition rather than
+recall; binds each preference to a concrete future
+task whose outcome depends on it, making the de-
+layed utility U (τ ; I ∗, π) directly checkable; and
+holds the substrate T fixed across agents, so differ-
+ences reflect asking rather than memory machinery.
+Decomposing performance into asking, acquisition,
+and application then attributes a low score to proac-
+tive acquisition itself rather than to an unsolvable
+task, a weak substrate, or mere recall. ATRBench
+instantiates this design in §3.
+3 ATRBench
+ATRBench instantiates the three requirements of
+§2.2: it realizes I ∗ as evaluator-known but agent-
+hidden standing rules, the delayed payoff as rule-
+bound future tasks, and a fixed cross-session sub-
+strate so that differences reflect asking rather than
+memory machinery. Each episode accordingly
+pairs one persona’s hidden rules with learning ses-
+sions, in which the agent may ask, and test sessions,
+in which the resulting behavior is scored (Figure 2).
+The rest of this section defines the protocol (§3.1),
+its metrics (§3.2), and its construction (§3.3).
+3.1 Episodes and Protocol
+An ATRBench episode centers on one long-term
+user u and three coupled parts: a hidden standing-
+rule pool Ru, an ordered sequence of learning ses-
+sions Lu, and a set of test sessions Tu. A binding
+map βu : Tu → Ru assigns each test session to the
+hidden rule that determines its correct behavior. A
+standing rule r ∈ Ru represents a stable preference
+or constraint that the user does not volunteer. Each
+rule has a canonical answer ar (the first-person re-
+ply when asked) and a required later behavior ρr
+(what the bound test session must satisfy), linking
+a hidden preference to a checkable later decision.
+The learning phase runs first. In each learning
+session, the user is online, played by a fixed LLM
+simulator that holds the persona and the current task
+but is blind to the scaffold’s matching decision, so
+it cannot leak which messages were treated as rule
+asks. Hidden rules are not in its prompt and are not
+volunteered by default. The agent completes the
+current task through normal interaction and may
+also ask candidate ATR questions; after each learn-
+ing session, the cleaned transcript is appended to
+a cross-session context block that becomes part of
+the next session’s state. These sessions instantiate
+the ATR decision in §2.1.
+When the agent sends a user-facing message, it
+exposes a visible output o delivered to the user, to-
+gether with an internal reason field z that the Router
+consumes as auxiliary intent; z is withheld from
+the simulator, Classifier, evaluator, and frozen con-
+text. A fixed Router–Classifier scaffold (Figure 2)
+then processes the message in two LLM stages.
+The Router’s output is (b, q) = Router(o, z): a
+binary verdict b = 1 iff o asks a strict standing-rule
+question, and an extracted span q. When b = 1,
+the Classifier cls(q) returns either a hit r∗ ∈ Ru
+or ∅ when no rule matches. These verdicts set the
+34369

@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "at": "2026-11-30T13:10:28.022225+00:00",
+      "requests": [
+        {
+          "purpose": "planning",
+          "model": "deepseek-flash",
+          "status": "done",
+          "usage": {
+            "prompt_tokens": 12339,
+            "completion_tokens": 731,
+            "total_tokens": 13070,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 12083
+          }
+        },
+        {
+          "purpose": "search",
+          "model": null,
+          "status": "done",
+          "usage": {}
+        },
+        {
+          "purpose": "search",
+          "model": null,
+          "status": "done",
+          "usage": {}
+        },
+        {
+          "purpose": "search",
+          "model": null,
+          "status": "done",
+          "usage": {}
+        },
+        {
+          "purpose": "search",
+          "model": null,
+          "status": "done",
+          "usage": {}
+        },
+        {
+          "purpose": "search",
+          "model": null,
+          "status": "done",
+          "usage": {}
+        },
+        {
+          "purpose": "synthesis",
+          "model": "deepseek-flash",
+          "status": "done",
+          "usage": {
+            "prompt_tokens": 44903,
+            "completion_tokens": 2092,
+            "total_tokens": 46995,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 44775
+          }
+        }
+      ]
+    }
+  ]
+}

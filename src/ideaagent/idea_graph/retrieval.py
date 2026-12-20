@@ -2,13 +2,15 @@
 
 import networkx as nx
 
+from .relations import card_id
+
 
 def _order(seeds, expanded, direct, limit):
     return list(dict.fromkeys([*seeds, *expanded, *direct]))[:limit]
 
 
 def retrieve(cards, edges, direct_ids, intent="neutral", limit=5):
-    indexed = {card["meeting_id"]: card for card in cards}
+    indexed = {card_id(card): card for card in cards}
     direct = list(dict.fromkeys(value for value in direct_ids if value in indexed))[:limit]
     seeds = direct[:2]
     result = {"selected_ids": direct, "seeds": seeds, "scores": {}, "paths": {}, "edges": []}

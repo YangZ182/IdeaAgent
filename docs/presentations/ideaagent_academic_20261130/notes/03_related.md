@@ -1,0 +1,1 @@
+现有研究已经覆盖三条相邻路线。InsightToast、CoLabScience 和 Are We On Track 关注会议中的主动支持；Omakase、Scideator 与 Temporal Work 关注科研建议和跨会议延续；CLAM、Active Task Disambiguation 与 Mixed-Initiative UI 提供选择性澄清和控制的理论先例。它们共同说明主动检索、科研构思和澄清已有基础。这里仍缺少的连接，是从真实讨论还原未决前提，并记录答复如何改变后续调研约束与建议。

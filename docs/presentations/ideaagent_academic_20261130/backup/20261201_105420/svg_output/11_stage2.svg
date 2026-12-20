@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" font-size="24" data-pptx-page-role="content">
+<rect id="background" data-pptx-role="background" width="1280" height="720" fill="#FFFFFF"/>
+<g id="heading" data-pptx-bounds="48 28 1184 58"><rect x="48" y="28" width="180" height="56" fill="#042F68"/><text x="70" y="65" font-size="26" font-weight="bold" fill="#FFFFFF">阶段二</text><text x="252" y="65" font-size="32" font-weight="bold" fill="#042F68">整场规划与构思综述</text></g>
+<g id="change" data-pptx-bounds="48 127 1184 88"><text x="48" y="158" font-size="26" font-weight="bold" fill="#263747">逐卡搜索 → 完整逐字稿规划 → 整场构思、缺口与建议路径</text><text x="48" y="201" font-size="18" fill="#5F6F7E">利用会议后半段的否定与澄清；综合结构改善仍不证明结论可靠。</text></g>
+<g id="current-replay" data-pptx-bounds="48 232 1184 91"><text x="48" y="291" font-family="Arial" font-size="64" font-weight="bold" fill="#042F68">5 / 5</text><text x="300" y="268" font-size="26" font-weight="bold" fill="#263747">本次公开 AMI 重放产出带引用建议</text><text x="300" y="309" font-size="18" fill="#5F6F7E">232 段已保存转写；allow_user_questions=False，显式默认假设分支。</text></g>
+<g id="time-figure" data-pptx-bounds="48 342 1184 252"><image href="../images/current_stage_time.png" x="48" y="342" width="1184" height="252" preserveAspectRatio="xMidYMid meet"/></g>
+<g id="time-result" data-pptx-bounds="48 615 1184 42"><text x="48" y="644" fill="#987B3C" font-weight="bold">合计 27.8 秒；综合 17.6 秒，占阶段计时约 63.3%。</text></g>
+<g id="footer" data-pptx-bounds="48 675 1184 24"><text x="48" y="693" font-size="13" fill="#5F6F7E">本次真实 API 单次重放，不含 ASR、真人等待或质量评分。阶段和=27.817秒；17.598/27.817≈63.3%。</text><text x="1232" y="693" text-anchor="end" font-size="16" fill="#042F68">11 / 20</text></g>
+</svg>

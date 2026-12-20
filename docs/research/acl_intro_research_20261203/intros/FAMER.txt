@@ -1,0 +1,281 @@
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 14094–14108
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+Communication-Efficient Desire Alignment for Proactive Embodied
+Human–Agent Interaction
+Yuanfei Wang1,2, Xinju Huang3,5,6, Fangwei Zhong3,5,6†, Yaodong Yang2,4, Yizhou Wang1,4,
+Yuanpei Chen2,4†, Hao Dong1†
+1School of Computer Science, Peking University 2PKU-PsiBot Joint Lab
+3School of Artificial Intelligence, Beijing Normal University
+4Institute for Artificial Intelligence, Peking University
+5Beijing Key Laboratory of Artificial Intelligence for Education
+6Engineering Research Center of Intelligent Technology and Educational Application
+Abstract
+Effective real-world human–agent interactions,
+such as household robotic services, are often
+long-term and repeated. Beyond executing
+tasks, agents are expected to quickly become
+familiar with individual users. In everyday
+use, people do not want to repeatedly spec-
+ify precise instructions. Instead, they prefer
+agents that adapt to their habits and preferences
+over interaction while minimizing communi-
+cation effort. This poses a key challenge: en-
+abling agents to rapidly align with user needs
+and provide proactive assistance within limited
+communication. To study this problem in a
+realistic embodied setting, we first introduce
+HA-Desire, a home assistance simulation envi-
+ronment. HA-Desire features an LLM-driven
+proxy user with value-driven preferences and
+natural language behavior, enabling systematic
+evaluation of how agents adapt to users across
+interactions and satisfy their desires. We further
+propose FAMER, a framework that integrates
+goal-relevant memory, desire-centered mental
+reasoning, and efficient communication to infer
+user preferences from interaction while reduc-
+ing unnecessary dialogue. Experiments across
+embodied household tasks and different LLMs
+show that FAMER improves both task success
+and interaction efficiency compared to exist-
+ing baselines, highlighting the importance of
+communication-efficient desire alignment for
+proactive embodied agents that support users
+without requiring frequent instructions.
+1 Introduction
+Human–agent interaction requires agents to collab-
+orate with people in a natural, efficient, and user-
+centered manner. In many real-world applications,
+interaction is inherently long-term and repeated.
+Users expect agents to gradually become familiar
+with their habits, preferences, and needs, rather
+than requiring precise instructions for every task.
+† Corresponding Authors
+Welcome to 
+this home! That’s exactly 
+what I want!I am unfamiliar with this user. 
+AssistantStranger
+I have prepared 
+juice for you.
+Figure 1: An illustration of proactive communication-
+efficient human–agent interaction in a household setting.
+A home assistant robot initially interacts with an unfa-
+miliar user. Over interactions, the agent gradually mod-
+els the user’s habits and preferences, such as avoiding
+caffeine and preferring refreshing drinks in the morning
+due to poor sleep. Without requiring precise instruc-
+tions, the agent proactively serves juice, demonstrating
+effective user adaptation and high-quality service.
+Frequent clarification or excessive communication
+can interrupt interaction and increase user burden.
+This problem is particularly challenging for em-
+bodied agents operating in physical environments,
+which must not only interpret user desires but also
+perceive complex scenes, reason about objects and
+actions, and execute multi-step tasks. At the same
+time, users interacting with embodied agents of-
+ten provide brief or underspecified instructions, ex-
+pecting the agent to adapt through interaction and
+offer proactive assistance. As a result, enabling
+fast and communication-efficient alignment with
+individual users is a central challenge for embodied
+human–agent interaction.
+Home assistant robots exemplify this chal-
+lenge. Even when trained on broad human-centric
+datasets, an agent inevitably encounters unfamiliar
+users whose preferences and values are unknown
+at deployment. To be helpful, the agent must adapt
+through interaction, minimizing repetitive commu-
+nication while improving its understanding of the
+user. Ideally, the agent should behave like a con-
+siderate assistant that learns from experience and
+anticipates user needs. As illustrated in Figure 1, a
+robot entering a new home gradually learns that the
+14094
+user avoids caffeine and prefers refreshing break-
+fast options due to poor sleep. Rather than repeat-
+edly asking for instructions, the robot proactively
+serves juice, demonstrating successful alignment
+with the user’s preferences.
+Prior work has explored collaboration with un-
+familiar partners through paradigms such as ad-
+hoc teamwork (Rahman et al., 2021; Ravula, 2019;
+Stone et al., 2010) and zero-shot coordination (Cui
+et al., 2021; Hu et al., 2021, 2020). While these ap-
+proaches address coordination under limited prior
+knowledge, they are typically studied in simplified
+domains such as board games (Bard et al., 2020)
+or 2D grid-based environments (Albrecht and Ra-
+mamoorthy, 2015; Carroll et al., 2019). These set-
+tings lack realistic embodied actions, natural lan-
+guage interaction, and human-like, value-driven
+preferences, limiting their ability to capture the
+challenges of long-term adaptation in embodied
+human–agent interaction.
+To address this gap, we introduce HA-Desire
+(Home Assistance with Diverse Desire), an em-
+bodied simulation environment built on Virtual-
+Home (Puig et al., 2018). HA-Desire provides
+rich 3D household scenes, everyday tasks such as
+preparing snacks or setting a table, and an LLM-
+driven proxy user that exhibits value-driven pref-
+erences and communicates in natural language.
+Rather than repeatedly specifying goals, the proxy
+user provides preference-oriented instructions, re-
+flecting realistic interaction where users aim to min-
+imize communication effort. This design enables
+systematic evaluation of how efficiently an embod-
+ied agent can adapt to a user across interactions.
+Within HA-Desire, we further propose FAMER
+(Fast Adaptation via MEntal Reasoning), an LLM-
+driven framework for communication-efficient de-
+sire alignment. FAMER integrates three key com-
+ponents: (1) desire-centered mental reasoning to
+infer user preferences from interaction signals, (2)
+reflection-based efficient communication to reduce
+redundant dialogue, and (3) goal-relevant informa-
+tion extraction with cross-episode persistent mem-
+ory to enable reuse of previously acquired knowl-
+edge. Together, these components allow an agent to
+rapidly model user preferences and provide proac-
+tive assistance in complex embodied tasks.
+We evaluate FAMER on representative house-
+hold tasks in HA-Desire under varying goal com-
+plexities. Experiments with both LLM-driven
+proxy users and real human users show that
+FAMER significantly improves task success and
+communication efficiency compared to baselines.
+Ablation studies further confirm the contribution
+of each component, highlighting the importance
+of communication-efficient desire alignment for
+proactive embodied human–agent interaction.
+In summary, our contributions include: (1) We
+formulate the problem of communication-efficient
+adaptation to unfamiliar, value-driven users in em-
+bodied human–agent interaction, and introduce
+HA-Desire, a 3D home assistance simulation en-
+vironment with naturalistic user behavior for sys-
+tematic evaluation. (2) We propose FAMER, a new
+framework that integrates desire-centered mental
+reasoning, reflection-based efficient communica-
+tion, and goal-relevant information memory to en-
+able fast alignment with user preferences in com-
+plex embodied tasks. (3) We validate the effec-
+tiveness of both HA-Desire and FAMER through
+extensive quantitative and qualitative experiments,
+demonstrating improved task success and interac-
+tion efficiency compared to existing baselines.
+2 Related Work
+Value Alignment has been extensively studied in
+both language models and agent design. In the
+context of LLMs, alignment techniques such as
+RLHF (Ouyang et al., 2022; Dai et al., 2023; Ji
+et al., 2023) aim to align models with human pref-
+erences, but these efforts primarily focus on static,
+text-based tasks and do not address the challenges
+of dynamic, embodied interactions. In human-AI
+collaboration, value alignment involves inferring
+user preferences through feedback (Yuan et al.,
+2022; Hiatt et al., 2017; Fisac et al., 2020). More
+closely related to our setting are mental reasoning
+agents inspired by Theory of Mind (Rabinowitz
+et al., 2018; Wang et al., 2022), which model other
+agents’ beliefs and desires to support assistance.
+D2A (Wang et al., 2025) simulates human desires
+using LLMs, but is limited to text-based tasks.
+CHAIC (Du et al., 2024) introduces an embod-
+ied social intelligence challenge that focuses on
+reasoning under physical constraints, but does not
+address the diversity of human values and goals. In
+contrast, our work introduces an embodied simu-
+lation platform with naturalistic, value-driven goal
+generation and communication.
+Adaptive Agents. Adaptation in multi-agent set-
+tings has been studied under the paradigms of zero-
+shot coordination (ZSC) (Hu et al., 2020, 2021; Cui
+et al., 2021; Lupu et al., 2021; Strouse et al., 2021)
+14095
+EmbodiedSimulationEnvironment
+ PotentialGoalSet
+Vague Instruction
+Prepare an afternoon snack. 
+Various Value Attributes
+Value-drivenGoal Sampling
+Thirsty & Hungry & 
+Need refreshing:
+Desire-centered Human-like 
+Communication
+How about some 
+cupcake and wine?
+No, I’m in the mood of 
+something crunchy and 
+refreshing.
+Figure 2: Overview of the HA-Desire environment. The simulation contains diverse objects and scenes. A proxy
+human user is associated with latent value attributes that guide goal selection from a potential goal set via an LLM.
+Instead of explicitly specifying goals, the user communicates through preference-oriented, natural language hints.
+This setup enables systematic evaluation of how embodied agents infer user preferences through interaction and
+adapt their behavior while minimizing communication.
+and ad-hoc teamwork (AHT) (Stone et al., 2010;
+Rahman et al., 2021; Chen et al., 2020; Mirsky
+et al., 2020; Ma et al., 2024), where agents must co-
+ordinate with unseen partners without prior agree-
+ment. While these approaches are effective in struc-
+tured domains such as Hanabi (Bard et al., 2020)
+and Overcooked (Carroll et al., 2019), they rely on
+symbolic observations, making them less suitable
+for complex, embodied human-agent collaboration.
+More recently, LLM-based agent frameworks (Li
+et al., 2023; Yao et al., 2023; Zhang et al., 2024b,a;
+Liu et al., 2025) have demonstrated impressive ca-
+pabilities in reasoning and planning within interac-
+tive environments. However, most assume known
+goals or static user preferences and lack mecha-
+nisms for inferring latent values through interaction.
+Our work instead addresses the challenge of fast
+adaptation to unknown, value-driven user goals via
+desire inference, memory utilization, and efficient,
+human-like dialogue in rich embodied tasks.
+LLM-Agent Simulation. Recent work uses
+LLMs to build interactive human-like agents
+with memory and communication. Generative
+Agents (Park et al., 2023) introduced memory, re-
+flection, and planning for believable social sim-
+ulacra. Social reasoning has been benchmarked
+in Sotopia (Zhou et al., 2023) and extended to re-
+peated interactions in Lifelong-Sotopia (Goel and
+Zhu, 2025). Human simulation has also scaled
+from individualized behavior modeling in Genera-
+tive Agent Simulations of 1,000 People (Park et al.,
+2024) to societal-level simulation in AgentSoci-
+ety (Piao et al., 2025). Different from these works,
+our setting focuses on value-driven embodied hu-
+man user simulation, where a proxy user reveals
+latent values through repeated embodied interac-
+tion and communication, enabling the study of
+communication-efficient desire alignment in em-
+bodied tasks.
+3 Embodied Home Assistance Simulation
+Environment
+In real-world interaction, human often provide brief
+or underspecified instructions, either because their
+goals are still being formed or because they wish
+to minimize communication effort (Bettman et al.,
+1998). Repeated clarification can interrupt inter-
+action and increase user burden (Clark and Bren-
+nan, 1991). As a result, an effective assistant agent
+should be able to gradually model user preferences
+through interaction and adapt its behavior accord-
+ingly, reducing unnecessary communication while
+providing proactive assistance.
+To study communication-efficient user adapta-
+tion in embodied human–agent interaction, we in-
+troduce HA-Desire (Home Assistance with Di-
+verse Desire), a simulation environment designed
+around realistic household assistance scenarios. As
+shown in Figure 2, HA-Desire builds upon Vir-
+tualHome (Puig et al., 2018) and extends it with
+value-driven proxy human users. The environment
+includes six distinct home layouts with common
+rooms such as kitchens, living rooms, bathrooms,
+and bedrooms, containing on average 80 objects per
+14096

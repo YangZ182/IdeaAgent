@@ -1,0 +1,79 @@
+2026-12-08 14:24:30,309 INFO Embedding model loaded in 6.08s; PyannoteAudioPretrainedSpeakerEmbedding, dimension=256
+2026-12-08 14:24:31,255 INFO REUSED ES2003a (provenance verified)
+2026-12-08 14:24:32,017 INFO START ES2004a enroll: 12 blocks, 4 people
+2026-12-08 14:24:36,485 INFO DONE ES2004a enroll in 4.45s, 4/4 valid vectors
+2026-12-08 14:24:36,494 INFO START ES2004a probe: 12 blocks, 4 people
+2026-12-08 14:24:40,683 INFO DONE ES2004a probe in 4.19s, 4/4 valid vectors
+2026-12-08 14:24:41,493 INFO START ES2007a enroll: 12 blocks, 4 people
+2026-12-08 14:24:45,668 INFO DONE ES2007a enroll in 4.17s, 4/4 valid vectors
+2026-12-08 14:24:45,673 INFO START ES2007a probe: 12 blocks, 4 people
+2026-12-08 14:24:49,810 INFO DONE ES2007a probe in 4.14s, 4/4 valid vectors
+2026-12-08 14:24:50,471 INFO START ES2008a enroll: 12 blocks, 4 people
+2026-12-08 14:24:54,738 INFO DONE ES2008a enroll in 4.28s, 4/4 valid vectors
+2026-12-08 14:24:54,744 INFO START ES2008a probe: 12 blocks, 4 people
+2026-12-08 14:24:58,912 INFO DONE ES2008a probe in 4.17s, 4/4 valid vectors
+2026-12-08 14:24:59,341 INFO START ES2010a enroll: 8 blocks, 4 people
+2026-12-08 14:25:02,041 INFO DONE ES2010a enroll in 2.70s, 3/4 valid vectors
+2026-12-08 14:25:02,043 INFO START ES2010a probe: 9 blocks, 4 people
+2026-12-08 14:25:05,035 INFO DONE ES2010a probe in 2.98s, 4/4 valid vectors
+2026-12-08 14:25:05,752 INFO START ES2011a enroll: 10 blocks, 4 people
+2026-12-08 14:25:09,126 INFO DONE ES2011a enroll in 3.38s, 4/4 valid vectors
+2026-12-08 14:25:09,133 INFO START ES2011a probe: 10 blocks, 4 people
+2026-12-08 14:25:12,453 INFO DONE ES2011a probe in 3.33s, 4/4 valid vectors
+2026-12-08 14:25:13,165 INFO START ES2012a enroll: 10 blocks, 4 people
+2026-12-08 14:25:16,506 INFO DONE ES2012a enroll in 3.34s, 4/4 valid vectors
+2026-12-08 14:25:16,512 INFO START ES2012a probe: 12 blocks, 4 people
+2026-12-08 14:25:20,517 INFO DONE ES2012a probe in 4.02s, 4/4 valid vectors
+2026-12-08 14:25:21,000 INFO START ES2013a enroll: 9 blocks, 4 people
+2026-12-08 14:25:24,064 INFO DONE ES2013a enroll in 3.06s, 4/4 valid vectors
+2026-12-08 14:25:24,068 INFO START ES2013a probe: 10 blocks, 4 people
+2026-12-08 14:25:27,383 INFO DONE ES2013a probe in 3.31s, 4/4 valid vectors
+2026-12-08 14:25:27,982 INFO START ES2014a enroll: 12 blocks, 4 people
+2026-12-08 14:25:31,703 INFO DONE ES2014a enroll in 3.72s, 4/4 valid vectors
+2026-12-08 14:25:31,706 INFO START ES2014a probe: 12 blocks, 4 people
+2026-12-08 14:25:35,302 INFO DONE ES2014a probe in 3.59s, 4/4 valid vectors
+2026-12-08 14:25:35,953 INFO START ES2015a enroll: 10 blocks, 4 people
+2026-12-08 14:25:39,030 INFO DONE ES2015a enroll in 3.09s, 4/4 valid vectors
+2026-12-08 14:25:39,038 INFO START ES2015a probe: 12 blocks, 4 people
+2026-12-08 14:25:42,728 INFO DONE ES2015a probe in 3.70s, 4/4 valid vectors
+2026-12-08 14:25:43,368 INFO START IN1009 enroll: 12 blocks, 4 people
+2026-12-08 14:25:46,986 INFO DONE IN1009 enroll in 3.61s, 4/4 valid vectors
+2026-12-08 14:25:46,987 INFO START IN1009 probe: 12 blocks, 4 people
+2026-12-08 14:25:50,653 INFO DONE IN1009 probe in 3.66s, 4/4 valid vectors
+2026-12-08 14:25:51,171 INFO START IS1001a enroll: 10 blocks, 4 people
+2026-12-08 14:25:54,269 INFO DONE IS1001a enroll in 3.11s, 4/4 valid vectors
+2026-12-08 14:25:54,274 INFO START IS1001a probe: 9 blocks, 4 people
+2026-12-08 14:25:57,005 INFO DONE IS1001a probe in 2.73s, 3/4 valid vectors
+2026-12-08 14:25:57,518 INFO START IS1003a enroll: 11 blocks, 4 people
+2026-12-08 14:26:00,981 INFO DONE IS1003a enroll in 3.45s, 4/4 valid vectors
+2026-12-08 14:26:00,986 INFO START IS1003a probe: 12 blocks, 4 people
+2026-12-08 14:26:04,680 INFO DONE IS1003a probe in 3.69s, 4/4 valid vectors
+2026-12-08 14:26:05,148 INFO START IS1004a enroll: 10 blocks, 4 people
+2026-12-08 14:26:08,283 INFO DONE IS1004a enroll in 3.14s, 4/4 valid vectors
+2026-12-08 14:26:08,287 INFO START IS1004a probe: 10 blocks, 4 people
+2026-12-08 14:26:11,308 INFO DONE IS1004a probe in 3.02s, 4/4 valid vectors
+2026-12-08 14:26:11,869 INFO START IS1005a enroll: 12 blocks, 4 people
+2026-12-08 14:26:15,589 INFO DONE IS1005a enroll in 3.72s, 4/4 valid vectors
+2026-12-08 14:26:15,595 INFO START IS1005a probe: 12 blocks, 4 people
+2026-12-08 14:26:19,218 INFO DONE IS1005a probe in 3.61s, 4/4 valid vectors
+2026-12-08 14:26:19,729 INFO START IS1006a enroll: 9 blocks, 4 people
+2026-12-08 14:26:22,484 INFO DONE IS1006a enroll in 2.76s, 4/4 valid vectors
+2026-12-08 14:26:22,490 INFO START IS1006a probe: 12 blocks, 4 people
+2026-12-08 14:26:26,108 INFO DONE IS1006a probe in 3.61s, 4/4 valid vectors
+2026-12-08 14:26:26,634 INFO START IS1007a enroll: 12 blocks, 4 people
+2026-12-08 14:26:30,261 INFO DONE IS1007a enroll in 3.62s, 4/4 valid vectors
+2026-12-08 14:26:30,265 INFO START IS1007a probe: 12 blocks, 4 people
+2026-12-08 14:26:33,946 INFO DONE IS1007a probe in 3.67s, 4/4 valid vectors
+2026-12-08 14:26:34,459 INFO START IS1008a enroll: 10 blocks, 4 people
+2026-12-08 14:26:37,469 INFO DONE IS1008a enroll in 3.02s, 4/4 valid vectors
+2026-12-08 14:26:37,473 INFO START IS1008a probe: 11 blocks, 4 people
+2026-12-08 14:26:40,911 INFO DONE IS1008a probe in 3.44s, 4/4 valid vectors
+2026-12-08 14:26:41,396 INFO START IS1009a enroll: 10 blocks, 4 people
+2026-12-08 14:26:44,485 INFO DONE IS1009a enroll in 3.08s, 4/4 valid vectors
+2026-12-08 14:26:44,491 INFO START IS1009a probe: 10 blocks, 4 people
+2026-12-08 14:26:47,511 INFO DONE IS1009a probe in 3.02s, 4/4 valid vectors
+2026-12-08 14:26:48,111 INFO START TS3010a enroll: 9 blocks, 4 people
+2026-12-08 14:26:50,877 INFO DONE TS3010a enroll in 2.77s, 4/4 valid vectors
+2026-12-08 14:26:50,882 INFO START TS3010a probe: 12 blocks, 4 people
+2026-12-08 14:26:54,595 INFO DONE TS3010a probe in 3.70s, 4/4 valid vectors
+2026-12-08 14:26:54,603 INFO BATCH DONE: 20 recordings, 40 parts, 0 failures

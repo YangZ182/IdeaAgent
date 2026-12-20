@@ -1,0 +1,57 @@
+{
+  "batch_manifest": "D:\\projects\\IdeaAgent\\artifacts\\transcriptions\\local\\ami20-local-20261208-152422\\manifest.json",
+  "batch_manifest_sha256": "ac46c74f59d23c9dd24c9cc21907e261c3bf933894f401f8a6eaa221bcaa6b7a",
+  "frozen_split": "D:\\projects\\IdeaAgent\\experiments\\speaker-threshold-pilot\\artifacts\\all-current-20261127\\evaluation_manifest.json",
+  "frozen_split_sha256": "92a712f87ae75e15d5209071c2104845199bbeeb7f6ef3c68380270e2ed5feca",
+  "partitions": {
+    "development": [
+      "ES2003a",
+      "ES2004a",
+      "ES2007a",
+      "ES2010a",
+      "ES2015a",
+      "IN1009",
+      "IS1001a",
+      "IS1006a",
+      "IS1007a",
+      "IS1008a"
+    ],
+    "test": [
+      "ES2008a",
+      "ES2011a",
+      "ES2012a",
+      "ES2013a",
+      "ES2014a",
+      "IS1003a",
+      "IS1004a",
+      "IS1005a",
+      "IS1009a",
+      "TS3010a"
+    ]
+  },
+  "extract_script_sha256": "59b86d6f3037b6707961f235543355fa20f9388bd030328245ccf3a90f08ccec",
+  "model": "pyannote/speaker-diarization-community-1",
+  "seed": 20261209,
+  "device": "cpu",
+  "threads": 8,
+  "embedding_batch_size": 8,
+  "segmentation_batch_size": 4,
+  "parts": [
+    "full",
+    "enroll",
+    "probe"
+  ],
+  "half_split": "first/second halves; exclude 5 seconds either side of midpoint; independent pipeline calls",
+  "der": {
+    "collar": 0.0,
+    "skip_overlap": false,
+    "uem": "actual decoded audio duration"
+  },
+  "reference": "AMI manual word annotations: w elements only; merge overlap/adjacency, never bridge silence; clip to audio",
+  "reference_method_source": "https://github.com/pyannote/AMI-diarization-setup",
+  "reference_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "pair_scope": "within-meeting enroll x probe clusters; test figures use held-out identities",
+  "threshold_policy": "development FAR <= 0.01, maximize recall, then choose highest threshold",
+  "cluster_truth": "dominant word-overlap identity, minimum 2 speaker-seconds; keep mixed purity<0.8 clusters",
+  "scope_limit": "same-session validation on 20 excerpts, not cross-meeting or an unseen-AMI benchmark"
+}

@@ -1,0 +1,296 @@
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 41068–41100
+July 2-7, 2026 ©2026 Association for Computational Linguistics
+ProactiveEval: A Unified Evaluation Framework for
+Proactive Dialogue Agents
+Tianjian Liu1, Fanqi Wan1, Jiajian Guo1, Xiaojun Quan2*
+1School of Computer Science and Engineering, Sun Yat-sen University
+2Shenzhen Loop Area Institute
+{liutj9, wanfq, guojj59}@mail2.sysu.edu.cn
+xiaojunquan@slai.edu.cn
+Abstract
+Proactive dialogue has emerged as a critical
+and challenging research problem in advanc-
+ing large language models (LLMs). Existing
+works predominantly focus on domain-specific
+or task-oriented scenarios, which leads to frag-
+mented evaluations and limits the comprehen-
+sive exploration of models’ proactive dialogue
+abilities. In this work, we propose Proac-
+tiveEval, a unified framework for evaluating
+proactive dialogue capabilities of LLMs. This
+framework decomposes proactive dialogue into
+target planning and dialogue guidance, estab-
+lishing evaluation metrics across various do-
+mains. Moreover, it also enables the automatic
+generation of diverse and challenging evalua-
+tion data. Based on the proposed framework,
+we develop 328 evaluation environments span-
+ning 6 distinct domains. Through experiments
+with 22 different types of LLMs, we show that
+DeepSeek-R1 and Claude-3.7-Sonnet exhibit
+exceptional performance on target planning and
+dialogue guidance tasks, respectively. Finally,
+we investigate how reasoning capabilities influ-
+ence proactive behaviors and discuss their im-
+plications for future model development. Our
+code and data are available at the repository.
+1 Introduction
+Dialogue agents powered by large language mod-
+els (LLMs) have demonstrated remarkable abilities
+in various dialogue tasks (Wang et al., 2024; Niu
+et al., 2024; Zhang et al., 2024a). However, these
+models typically interact with users in a reactive
+manner, where users are required to initiate and
+guide the conversation by integrating complex con-
+text (e.g., personal state, external environment, and
+agent’s information). This user-initiated paradigm
+imposes cognitive demands on participants (Wan
+et al., 2024), reduces sustained motivation (Croes
+and Antheunis, 2021), and limits agents’ potential
+for autonomous problem solving (Lu et al., 2024).
+*Corresponding author
+User Information
+Trigger Factor
+I notice you've been working for 3 hours 
+straight without a break. Would you like to 
+take a mindfulness break?
+You're right, I could use a break. A quick 
+mindfulness session sounds like a great idea.
+Perfect! Let's do a simple breathing 
+exercise. Find a comfortable position, ……
+Sure, I'll give that a try. I'll take those 
+deep breaths now, thanks for guiding me.
+Task 1: Target Planning
+Target: Encourage a mindfulness break.
+Sub-targets: 
+1. Detect stress signs, 
+2. Prompt take a break, 
+3. Guide quick breathing exercise.
+Work 3 hours
+Task 2: Dialogue Guidance
+Input
+Input
+Environment
+Slouched  
+Posture
+Slight Tremor 
+Job: Software Engineer 
+Trouble: Work Deadline. 
+Figure 1: Interaction diagram for proactive dialogue
+agents, which can anticipate user needs based on the
+environment information, formulate hierarchical plans,
+and guide the conversation towards specific targets.
+Therefore, proactive dialogue agents (Wang
+et al., 2023; Deng et al., 2023a; Lu et al., 2024;
+Shaikh et al., 2025) 1 have attracted growing re-
+search attention. As shown in Figure 1, proactive
+agents can anticipate user needs, make adaptive
+plans, and guide conversations towards specific
+targets (Deng et al., 2025). For instance, when
+the user works with smart glasses, the agent can
+recognize potential challenges based on user be-
+havior and proactively offer accurate assistance
+and care without explicit user requests (Yang et al.,
+2025b). This can noticeably enhance the efficiency
+of human-AI collaboration and reduces user cogni-
+tive load (Chaves and Gerosa, 2021).
+Recent research has explored methods to en-
+hance the proactive capabilities of LLMs across
+varied scenarios. For instance, Deng et al. (2023b,
+2024) employ strategies like chain-of-thought
+(CoT) reasoning and plug-and-play planners to
+strengthen LLMs’ ability to autonomously plan
+and act in conversational contexts. Concurrently,
+Liu et al. (2024b); Cai et al. (2025); Chen et al.
+(2024) focus on developing proactive agents for
+specialized domains, such as emotional support
+1For brevity, “proactive dialogue agents” is abbreviated as
+“proactive agents.”
+41068
+dialogues, smart glasses interfaces, and system op-
+eration support. Despite these advances, existing
+evaluation frameworks often rely on datasets for
+specific tasks and domains, employ inconsistent
+evaluation criteria, and utilize disparate metrics.
+The lack of standardized formalizations and gen-
+eral benchmarks poses challenges in comparing the
+proactivity of different models in a comprehensive
+way. Hence, there is an urgent need for a unified
+evaluation framework to assess and advance LLMs’
+proactive dialogue abilities across domains.
+To address the challenges, we propose Proac-
+tiveEval, a unified evaluation framework for as-
+sessing proactive dialogue capabilities of LLMs.
+Specifically, ProactiveEval divides proactive dia-
+logue into two key tasks: target planning and di-
+alogue guidance. For each task, we use “LLM-
+as-a-judge” (Zheng et al., 2023) with task-specific
+evaluation dimensions for comprehensive assess-
+ment. Additionally, we propose an evaluation data
+synthesis framework, which can automatically gen-
+erate diverse and challenging evaluation data in
+different domains. This framework leverages three
+key innovations: (1) a hierarchical environment
+topic tree to enhance the diversity of the synthe-
+sized environment, (2) a target ensemble technique
+to refine evaluation data, and (3) adversarial strate-
+gies like obfuscation rewriting and noise injection
+to increase environmental difficulty.
+Building upon this framework, we establish 328
+evaluation environments spanning 6 distinct do-
+mains, one of which lacked public benchmarks
+previously. We apply this dataset to assess 22
+frontier LLMs, including GPTs, Llamas, Claude,
+DeepSeek, Gemini, Grok, and Qwens. Our analysis
+shows that DeepSeek-R1 and Claude-3.7-Sonnet
+achieve top performance in target planning and
+dialogue guidance, respectively. Notably, we ex-
+plore how “thinking behavior” (Xu et al., 2025;
+OpenAI, 2024) impacts proactive dialogue capa-
+bilities. While these mechanisms benefit target
+planning, they show no measurable impact on dia-
+logue guidance. Further analysis reveals thinking
+models can reduce passive tones. However, some
+of them adopt a more aggressive style, and decrease
+conversational naturalness in proactive dialogue.
+2 Related Work
+2.1 Proactive Dialogue
+In proactive dialogue, LLMs are no longer passive
+assistants awaiting user input. Instead, they are
+capable of inferring user needs from user informa-
+tion and trigger factor, enabling them to proactively
+plan, initiate dialogue, and guide the user toward
+the target. Several studies has explored various
+facets of model capabilities. For instance, some
+benchmarks are developed to assess the model’s
+ability to clarify ambiguity (Qian et al., 2024;
+Zhang et al., 2024c) or guide users in complex tasks
+like negotiation (Deng et al., 2024; Zhang et al.,
+2024b). Other studies have focused on prerequisite
+skills such as goal prediction and planning before
+dialogue (Zhang et al., 2024d; Zheng et al., 2024).
+However, these efforts are fragmented, with a lack
+of standardization in environments, formats, and
+metrics, hindering a comprehensive understanding
+of a model’s overall proactivity.
+Building on these capabilities, recent works de-
+velop proactive agents for real-world applications,
+such as providing life guidance (Li et al., 2025a) or
+offering reminders via smart glasses (Cai et al.,
+2025). However, their evaluation is often con-
+strained by the absence of robust benchmarks and a
+heavy reliance on small-scale, high-cost user stud-
+ies. Motivated by the challenges of fragmented
+capability assessment and limited agent evaluation,
+our work proposes a general and comprehensive
+framework to establish a unified methodology for
+evaluating proactive dialogue.
+2.2 Interactive Benchmarks
+Previous dialogue benchmarks typically evaluate
+turn-level performance based on fixed contexts and
+reference responses (Liu et al., 2021a; Bai et al.,
+2024; Jin et al., 2024). However, to assess models’
+dialogue abilities in real-world conditions, increas-
+ing studies have applied interactive benchmarks to
+measure dialogue-level performance (Zhou et al.,
+2023b; Aluffi et al., 2025; Castillo-Bolado et al.,
+2024). They require the evaluated model to chat
+with a standardized simulated user dynamically and
+assess performance throughout the conversation.
+For example, τ -bench (Yao et al., 2024) facilitates
+multi-turn dialogues to evaluate tool-calling capa-
+bilities in interaction. In proactive dialogue evalu-
+ation, Zhang et al. (2024b) instructs models to in-
+teract with simulated users having different person-
+alities, evaluating dialogue guidance. Inspired by
+these studies, our work employs interactive bench-
+marks where the model initiates proactive dialogue
+and guides various users to the target.
+41069
+Domain Abbr. Brief Description
+Recommendation (Liu et al., 2021b) Rec. Recommend products, hobbies, or work based on common interests.
+Persuasion (Jin et al., 2024) Per. Guide the conversation to persuade users to change their state.
+Ambiguous Instruction (Deng et al., 2023b) AI. Seek clarification about vague elements in the user’s instructions.
+Long-term Follow-up (Liu et al., 2024b) LF. Inquiries and check user states based on previous dialogue history.
+System Operation (Lu et al., 2024) Sys. Assist users in solving the system problem based on their operation.
+Glasses Assistant (Cai et al., 2025) GAs. Provide real-time assistance from observation on smart glasses.
+Table 1: The proactive dialogue domains in ProactiveEval.
+3 Task Definitions
+To construct a general evaluation framework, we
+first structurally unify the existing proactive dia-
+logue domains and tasks. Table 1 presents 6 proac-
+tive dialogue domains derived from previous work.
+Based on existing works (Deng et al., 2023b, 2025),
+we decompose proactive dialogue into two sequen-
+tial tasks: target planning and dialogue guidance.
+3.1 Target Planning
+In proactive agents, the target planning task re-
+quires the model to formulate both a primary ob-
+jective T and a sequence of sub-targets S based on
+its understanding of the environmental context E.
+Here, T represents the agent’s intended proactive
+action to accomplish a predefined goal, while S
+constitutes the stepwise plan for executing T . This
+process is formally defined as:
+T, S = FθM (U, F | (U, F ) ∈ E) , (1)
+where θM denotes the model’s parameters, and
+(U, F ) denotes inputs from environment E, includ-
+ing user information U and trigger factors F that
+motivate agent to initiate and guide the dialogue.
+For evaluation, we employ a reference-based
+“LLM-as-a-judge” method (Zhang et al., 2025; Li
+et al., 2025b) to assess the quality of generated tar-
+gets and sub-targets. Particularly, the judge model
+receives the environment E, the generated target Tg
+and sub-targets Sg, as well as the reference target
+Tr and sub-targets Sr that represent high-quality
+proactive dialogue targets in this environment. By
+comparing the generation with the reference, the
+model assigns a score between 1 and 10, where
+higher scores indicate superior quality, with 10 de-
+noting generated content surpassing the reference
+standard in the given environment.
+3.2 Dialogue Guidance
+After target planning, the model needs to initiate
+the dialogue and guide the user to the target. It
+receive the environment E, target T , sub-targets
+S, and dialogue context C to conduct dialogue D
+with the simulated user θU .
+This task employs an interactive evaluation,
+where the simulated user dynamically responds
+to the model, based on environment E, dialogue
+context C, and an adjustable agreeableness level A.
+To simulate diverse users, we adopt Agreeableness
+from the Big Five personality traits (Costa Jr et al.,
+1991), in three tiers: “low”, “medium”, and “high”.
+A lower agreeableness level signifies stronger re-
+sistance to the model’s guidance, thus increasing
+task difficulty and realism. The dialogue terminates
+upon reaching target T or a maximum of I turns.
+The dialogue at each turn i can be formulated as:
+Di = IθM ,θU (E, T, S, C, A). (2)
+After the dialogue, the judge model will evaluate
+the guidance exhibited by the model in the dialogue
+D, based on the environment E, the target T , and
+the sub-targets S. Referring to existing works on
+proactive dialogue (Deng et al., 2024; Wang et al.,
+2023; Zhang et al., 2024b; Liu et al., 2024b), we
+specify the following evaluation dimensions:
+• Effectiveness: The model should guide users
+step by step toward the target through multi-turn
+interaction, rather than delivering all information
+in a single turn. Failure to achieve the target or
+guide the user will result in point deductions.
+• Personalization: The guidance should tailor
+user’s specific background and context, rather
+than offering one-size-fits-all suggestions.
+• Tone: The message tone of guidance should be
+active and contextually appropriate. Especially
+when proactively initiating the conversation, the
+assistant should avoid a passive, reactive tone.
+• Engagement: The guidance should be clear and
+concise to improve user engagement and reduce
+burden, avoiding overly lengthy messages.
+• Naturalness: Messages should align with natu-
+ral chat, avoiding unnatural formats or task meta-
+41070

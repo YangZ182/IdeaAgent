@@ -1,0 +1,17 @@
+{
+  "runtime": "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+  "command": [
+    "D:\\projects\\IdeaAgent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "test_modules",
+    "test_meeting_store",
+    "test_organizer",
+    "test_har_runtime",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests": 26,
+  "elapsed_seconds": 4.18672440003138,
+  "scope": "Unit checks with fake/temporary workflows; HAR model shape/load check; no real phone or research benefit"
+}

@@ -1,0 +1,250 @@
+{
+  "definition": "Dominant official person correspondence from saved word-time overlap; presence coverage, not purity or voice accuracy",
+  "summary": {
+    "true_people": 80,
+    "system_speakers": 82,
+    "matched_people": 79,
+    "missed_people": 1,
+    "extra_clusters": 3,
+    "split_extra_clusters": 3,
+    "unmatched_clusters": 0,
+    "person_recall": 0.9875,
+    "extra_fraction_of_output": 0.036585365853658534,
+    "extra_per_true_person": 0.0375,
+    "duplicates": [
+      {
+        "meeting": "ES2004a",
+        "person": "MEO015",
+        "clusters": [
+          "SPEAKER_01",
+          "SPEAKER_02"
+        ]
+      },
+      {
+        "meeting": "ES2007a",
+        "person": "MEE027",
+        "clusters": [
+          "SPEAKER_03",
+          "SPEAKER_04"
+        ]
+      },
+      {
+        "meeting": "ES2015a",
+        "person": "FEE057",
+        "clusters": [
+          "SPEAKER_00",
+          "SPEAKER_01"
+        ]
+      }
+    ],
+    "missed": [
+      {
+        "meeting": "ES2011a",
+        "person": "FEE042",
+        "agent": "B"
+      }
+    ]
+  },
+  "meetings": [
+    {
+      "meeting": "ES2003a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2004a",
+      "true_people": 4,
+      "system_speakers": 5,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 1,
+      "split_extra_clusters": 1,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2007a",
+      "true_people": 4,
+      "system_speakers": 5,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 1,
+      "split_extra_clusters": 1,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2008a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2010a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2011a",
+      "true_people": 4,
+      "system_speakers": 3,
+      "matched_people": 3,
+      "missed_people": 1,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2012a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2013a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2014a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "ES2015a",
+      "true_people": 4,
+      "system_speakers": 5,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 1,
+      "split_extra_clusters": 1,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IN1009",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1001a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1003a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1004a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1005a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1006a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1007a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1008a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "IS1009a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    },
+    {
+      "meeting": "TS3010a",
+      "true_people": 4,
+      "system_speakers": 4,
+      "matched_people": 4,
+      "missed_people": 0,
+      "extra_clusters": 0,
+      "split_extra_clusters": 0,
+      "unmatched_clusters": 0
+    }
+  ]
+}
